@@ -52,7 +52,7 @@
 - [NUT Client App for Phone and PC - UPSight](https://miyarahub.com/nut-client-app/): A NUT client for iPhone, iPad, Android, Mac and Windows. Add a Network UPS Tools server by IP, port 3493 and UPS name.
 - [NUT Connection Refused: How to Fix It](https://miyarahub.com/nut-connection-refused/): Fix NUT errors in a UPS app: connection refused, access denied, data stale, driver not connected and unknown UPS.
 - [NUT Server Setup for a UPS App - UPSight](https://miyarahub.com/nut-server-setup/): Set up a NUT server on Linux so an app can read your UPS: ups.conf, upsd.conf, LISTEN, port 3493 and a user that can only read.
-- [PowerChute and PowerPanel Alternative App](https://miyarahub.com/powerchute-powerpanel-alternative/): What UPSight can take over from APC PowerChute or CyberPower PowerPanel, what it cannot do, and when to keep both.
+- [PowerChute and PowerPanel Alternative App](https://miyarahub.com/powerchute-powerpanel-alternative/): What UPSight can take over from APC PowerChute or CyberPower PowerPanel, and when to keep both.
 - [Powercom UPS Monitor App: USB, NUT - UPSight](https://miyarahub.com/powercom-ups-monitor/): Read a Powercom Black Knight, Imperial, Raptor or Smart King UPS on your phone through a NUT server.
 - [PowerWalker UPS Monitor App: VI, VFI - UPSight](https://miyarahub.com/powerwalker-ups-monitor/): Read a PowerWalker UPS over SNMP through an NMC card, or a VI or VFI model by USB through a NUT server.
 - [Riello UPS Monitor App with NetMan 204 - UPSight](https://miyarahub.com/riello-ups-monitor/): Read a Riello UPS over SNMP through a NetMan 204 card, or by USB and serial through a NUT server.
@@ -76,7 +76,7 @@
 - [UPSight Help: Messages and Fixes](https://miyarahub.com/upsight-help/): What the messages in UPSight mean, what to try first, and how to send us logs without showing your addresses.
 - [UPSight Price: One Payment, No Subscription](https://miyarahub.com/upsight-pricing/): UPSight costs $9.99 once per store. No subscription, no ads, no account. What is included and how stores handle it.
 - [UPSight Settings: What Every Option Does](https://miyarahub.com/upsight-settings/): All UPSight settings explained: alerts, limits, poll interval, theme, text size, language, backup and crash reports.
-- [Monitor a USB UPS from Your Phone - UPSight](https://miyarahub.com/usb-ups-monitor/): A phone cannot read a UPS on a USB cable. Share it with a NUT server or a NAS, then watch it on your phone with UPSight.
+- [Monitor a USB UPS from Your Phone - UPSight](https://miyarahub.com/usb-ups-monitor/): Connect a USB UPS to a NUT server or a NAS and see it on your phone with UPSight.
 - [Vertiv Liebert UPS Monitor App - UPSight](https://miyarahub.com/vertiv-liebert-ups-monitor/): Read a Vertiv Liebert UPS over SNMP through a Unity card, or by USB through a NUT server. Phone, tablet and computer.
 
 ## Almanox manual

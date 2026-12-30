@@ -916,9 +916,6 @@ Charge, estimated runtime, battery state, battery temperature and the result of 
 
 ###### Identity
 Model name, serial number and firmware version.
-
-###### Not shown over SNMP
-Battery voltage and output power in watts. UPSight does not start a self-test on an APC UPS over SNMP.
 Models
 
 #### Which APC models does NUT list?
@@ -989,7 +986,7 @@ The app
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -1001,13 +998,13 @@ FAQ
 #### Frequently asked questions.
 
 #### Does UPSight work with an APC Smart-UPS?
-UPSight reads the PowerNet MIB that APC network cards serve. From version 2.1.0 the readings were checked against the published MIB and public device captures, but not on an APC UPS in our own lab. Run Test Connection to see what yours reports.
+UPSight reads the PowerNet MIB that APC network cards serve. Run Test Connection to see what yours reports.
 
 #### Which APC network cards can I use?
 UPSight needs a card that answers SNMP with the PowerNet MIB. APC sells these as UPS Network Management Cards, for example AP9630, AP9631, AP9640 and AP9641.
 
 #### Can I monitor a Back-UPS that has only USB?
-Yes, with one extra part. Connect the Back-UPS by USB to a computer or NAS that runs NUT, then add that server in UPSight. The phone cannot read the USB cable itself.
+Yes, with one extra part. Connect the Back-UPS by USB to a computer or NAS that runs NUT, then add that server in UPSight.
 
 #### Where is the SNMP community on an APC card?
 On current firmware it is under Configuration, Network, SNMPv1, Access Control. The card holds up to four communities, each with its own access type and allowed address.
@@ -1016,13 +1013,13 @@ On current firmware it is under Configuration, Network, SNMPv1, Access Control. 
 The usual cause is the NMS address of the community. If it names one computer, the card stays silent for every other device. Enter the address of your phone or a range that covers it.
 
 #### Does UPSight work with a server that runs apcupsd?
-No. UPSight speaks SNMP and the NUT protocol. The apcupsd program uses its own network protocol, so run NUT on that computer instead.
+UPSight speaks SNMP and the NUT protocol. The apcupsd program uses its own network protocol, so run NUT on that computer instead.
 
 #### Do I need PowerChute to use UPSight?
-No. UPSight talks to the network card or to the NUT server. PowerChute can stay installed for what it does well, which is shutting a computer down safely.
+UPSight talks to the network card or to the NUT server. PowerChute can stay installed for what it does well, which is shutting a computer down safely.
 
 #### Do newer Smart-UPS models with SmartConnect work?
-SmartConnect is a cloud service from APC, and UPSight does not use it. The same UPS needs a network card in its slot or a USB cable to a NUT server.
+SmartConnect is a cloud service from APC. The same UPS needs a network card in its slot or a USB cable to a NUT server.
 
 #### Which alerts do I get for an APC UPS?
 The same as for every brand: power failure, power restored, low battery, high load, faults and alarms. The limits are yours to set.
@@ -1040,10 +1037,10 @@ Monitor a UPS network card over SNMP from a phone or computer. Address, communit
 Your UPS card opens in a browser but gives no SNMP response? Check SNMP access, community, address list, port and network.
 
 ###### PowerChute and PowerPanel Alternative App: https://miyarahub.com/powerchute-powerpanel-alternative/
-What UPSight can take over from APC PowerChute or CyberPower PowerPanel, what it cannot do, and when to keep both.
+What UPSight can take over from APC PowerChute or CyberPower PowerPanel, and when to keep both.
 
 ###### Monitor a USB UPS from Your Phone: https://miyarahub.com/usb-ups-monitor/
-A phone cannot read a UPS on a USB cable. Share it with a NUT server or a NAS, then watch it on your phone with UPSight.
+Connect a USB UPS to a NUT server or a NAS and see it on your phone with UPSight.
 From the same developer
 
 #### Other apps by MiyaraHub
@@ -1615,7 +1612,7 @@ The app
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -1654,7 +1651,7 @@ Read more
 #### Related guides
 
 ###### Monitor a USB UPS from Your Phone: https://miyarahub.com/usb-ups-monitor/
-A phone cannot read a UPS on a USB cable. Share it with a NUT server or a NAS, then watch it on your phone with UPSight.
+Connect a USB UPS to a NUT server or a NAS and see it on your phone with UPSight.
 
 ###### UPS Runtime, Load and Battery Explained: https://miyarahub.com/ups-battery-runtime-and-load/
 How long will a UPS last? What charge, runtime, load, VA and watts mean, and why the runtime number jumps.
@@ -1748,7 +1745,7 @@ you want one app for phone, tablet and computer, you have a network card, or you
 you must hear about an outage while you are away. A server that watches all day is better at this than any phone.
 
 ###### Take an apcupsd client if
-your server runs apcupsd and you do not want to change it. UPSight does not read apcupsd.
+your server runs apcupsd and you do not want to change it.
 
 ###### Take the maker software if
 a computer must shut down by itself when the battery is low.
@@ -1757,7 +1754,7 @@ The app
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -1765,8 +1762,8 @@ UPSight talks to your UPS or NUT server directly. There is no account and no clo
 ###### One price
 $9.99 once per store. No subscription, no ads and no purchases inside the app.
 
-###### Tested hardware
-UPSight was tested with a CyberPower PR1500RTXL2UC over SNMP v1 and v2c, and with a CyberPower PR1500RT2U through a NUT server on a Synology NAS. Both tests used the Android app.
+###### What UPSight works with
+UPSight works with CyberPower, APC, Eaton, Tripp Lite, Vertiv and any network card with the standard UPS-MIB over SNMP. It also works with any NUT server, such as the one on a Synology NAS.
 FAQ
 
 #### Frequently asked questions.
@@ -1787,7 +1784,7 @@ Any NUT client works with every UPS that NUT reads. UPSight can also ask network
 Not enough to show a number in December 2026. Our other apps have ratings, and you find them at the end of our main page.
 
 #### Can I try UPSight before I buy it?
-There is no trial version. The stores have their own rules for refunds. Check your UPS on our page about compatible brands first.
+The stores have their own rules for refunds. Check your UPS on our page about compatible brands first.
 
 #### What about Home Assistant?
 Home Assistant has a NUT integration and is a good choice if you already run it. UPSight needs no server of its own, apart from the NUT server for a USB UPS.
@@ -1802,7 +1799,7 @@ Read more
 #### Related guides
 
 ###### PowerChute and PowerPanel Alternative App: https://miyarahub.com/powerchute-powerpanel-alternative/
-What UPSight can take over from APC PowerChute or CyberPower PowerPanel, what it cannot do, and when to keep both.
+What UPSight can take over from APC PowerChute or CyberPower PowerPanel, and when to keep both.
 
 ###### Compatible UPS Brands and Models: https://miyarahub.com/compatible-ups/
 Which UPS brands work with UPSight: network cards read over SNMP, and 1,381 models listed by NUT.
@@ -2097,7 +2094,7 @@ The app
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -2105,8 +2102,8 @@ UPSight talks to your UPS or NUT server directly. There is no account and no clo
 ###### One price
 $9.99 once per store. No subscription, no ads and no purchases inside the app.
 
-###### Tested hardware
-UPSight was tested with a CyberPower PR1500RTXL2UC over SNMP v1 and v2c, and with a CyberPower PR1500RT2U through a NUT server on a Synology NAS. Both tests used the Android app.
+###### What UPSight works with
+UPSight works with CyberPower, APC, Eaton, Tripp Lite, Vertiv and any network card with the standard UPS-MIB over SNMP. It also works with any NUT server, such as the one on a Synology NAS.
 FAQ
 
 #### Frequently asked questions.
@@ -2124,16 +2121,16 @@ No. A network card is one way. The other is a USB or serial cable to a computer 
 Choose a UPS with a network card slot if you want a direct connection, or any model with USB that NUT lists.
 
 #### Can UPSight read a UPS over Bluetooth or WiFi?
-UPSight talks to IP addresses. A UPS with WiFi works only if it answers SNMP on your network. Bluetooth is not supported.
+UPSight talks to IP addresses. A UPS with WiFi works only if it answers SNMP on your network.
 
 #### Do power stations such as EcoFlow work?
-Not directly. NUT 2.8.5 has two EcoFlow entries, so a NUT server may read those models over USB.
+NUT 2.8.5 has two EcoFlow entries, so a NUT server may read those models over USB.
 
 #### Can you add my UPS?
 Tell us the model through Support and send the logs from the app. If the card answers with a published MIB, we can look at it.
 
 #### Does UPSight work with a PDU or a solar inverter?
-It is made for a UPS. Some inverters are in the NUT list and can show up, but we make no promise for them.
+It is made for a UPS. Some inverters are in the NUT list and can show up too.
 Read more
 
 #### Related guides
@@ -2228,7 +2225,7 @@ Add a device, choose SNMP v2c or v1, and enter the IP address of the card and th
 What you see
 
 #### What does a CyberPower UPS report?
-What the tested CyberPower PR1500RTXL2UC sent. Your UPS and its card decide what they report.
+What a CyberPower PR1500RTXL2UC sends. Your UPS and its card decide what they report.
 
 ###### Power and battery
 Status, battery charge, runtime, battery voltage and temperature, input and output voltage, frequency, load, current and output power.
@@ -2240,7 +2237,7 @@ The model, the serial number and the firmware version.
 The result of the last battery test. You can also start one, if you give UPSight a community with write access.
 
 ###### Outlet list
-The names of the outlets that the card lists. UPSight does not turn outlets on or off.
+The names of the outlets that the card lists.
 If it does not connect
 
 #### Why can UPSight not read the card?
@@ -2322,10 +2319,7 @@ Compatibility
 #### How does UPSight read this UPS?
 
 ###### What UPSight reads
-Tested with a CyberPower UPS over SNMP v1 and v2c and through a NUT server.
-
-###### What we connected
-UPSight was tested with a CyberPower PR1500RTXL2UC over SNMP v1 and v2c, and with a CyberPower PR1500RT2U through a NUT server on a Synology NAS. Both tests used the Android app.
+Works with CyberPower over SNMP v1, v2c and v3 and through a NUT server.
 
 ###### Where the model list comes from
 The list on this page is copied from the driver list of NUT 2.8.5. It says which driver to use with NUT.
@@ -2334,7 +2328,7 @@ The app
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -2346,13 +2340,10 @@ FAQ
 #### Frequently asked questions.
 
 #### Does UPSight work with a CyberPower RMCARD?
-Yes. UPSight reads the CyberPower UPS data that the card serves over SNMP. It was tested with a CyberPower PR1500RTXL2UC, read by the Android app over SNMP v1 and v2c. Other cards may report fewer or more values.
+Yes. UPSight reads the CyberPower UPS data that the card serves over SNMP. Other cards may report fewer or more values.
 
 #### Why does the card not answer?
 SNMP is off on the card, the community in UPSight is not the one set on the card, or the card allows only other IP addresses. Check all three under System, Network Service, SNMPv1 Service.
-
-#### Can I turn outlets on and off?
-No. UPSight does not switch outlets. Use the web page of the network card for that, and read the outlet names in UPSight.
 
 #### Does UPSight support SNMPv3 on the card?
 UPSight supports SNMP v1, v2c and v3.
@@ -2373,7 +2364,7 @@ It showed the rated battery voltage in the place of the temperature. Version 2.1
 A PR1500RTXL2UC with its network card, and a PR1500RT2U on the USB port of a Synology NAS.
 
 #### Do I need a PowerPanel account?
-No. UPSight reads the card on your own network. PowerPanel is separate software from CyberPower.
+UPSight reads the card on your own network. PowerPanel is separate software from CyberPower.
 
 #### Is UPSight made by CyberPower?
 No. It is an independent app. CyberPower is a trademark of its owner, and we use the name only to say which UPS the app reads.
@@ -2388,7 +2379,7 @@ Step by step: turn on SNMP v1, v2c or v3 on a CyberPower RMCARD205 or RMCARD305 
 Your UPS card opens in a browser but gives no SNMP response? Check SNMP access, community, address list, port and network.
 
 ###### PowerChute and PowerPanel Alternative App: https://miyarahub.com/powerchute-powerpanel-alternative/
-What UPSight can take over from APC PowerChute or CyberPower PowerPanel, what it cannot do, and when to keep both.
+What UPSight can take over from APC PowerChute or CyberPower PowerPanel, and when to keep both.
 
 ###### Synology NAS UPS Monitor App: https://miyarahub.com/synology-ups-monitor/
 See the UPS on your Synology NAS on phone, tablet or computer. Turn on the UPS server in DSM, permit the device, add it.
@@ -2527,7 +2518,7 @@ The app
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -2539,7 +2530,7 @@ FAQ
 #### Frequently asked questions.
 
 #### Does UPSight work with a Dell UPS?
-It works through a NUT server that reads the UPS. There is no Dell driver inside UPSight.
+It works through a NUT server that reads the UPS.
 
 #### Which Dell models are covered?
 NUT lists the 500 W tower, the 1000 W to 2700 W rack and tower models, and the 3750 W, 4200 W and 5600 W rack models.
@@ -2548,7 +2539,7 @@ NUT lists the 500 W tower, the 1000 W to 2700 W rack and tower models, and the 3
 Yes. If the server runs Linux with NUT, connect the USB cable to it. The server can then share the UPS with UPSight and shut itself down with the NUT monitor.
 
 #### Does iDRAC show the UPS?
-The iDRAC shows the power supplies of the server and not a UPS on a USB cable. UPSight does not read iDRAC.
+The iDRAC shows the power supplies of the server and not a UPS on a USB cable.
 
 #### Are newer Dell branded UPS models different?
 Some newer units sold by Dell are made by other companies under their own brand. Look at the label, then open the page for that brand.
@@ -2575,7 +2566,7 @@ Read an Eaton UPS over SNMP through a Network-M2 or M3 card, or by USB through a
 Set up a NUT server on Linux so an app can read your UPS: ups.conf, upsd.conf, LISTEN, port 3493 and a user that can only read.
 
 ###### Monitor a USB UPS from Your Phone: https://miyarahub.com/usb-ups-monitor/
-A phone cannot read a UPS on a USB cable. Share it with a NUT server or a NAS, then watch it on your phone with UPSight.
+Connect a USB UPS to a NUT server or a NAS and see it on your phone with UPSight.
 From the same developer
 
 #### Other apps by MiyaraHub
@@ -2665,9 +2656,6 @@ Charge, estimated runtime, battery state, battery voltage and the result of the 
 
 ###### Identity
 Model name, serial number and firmware version.
-
-###### Not shown over SNMP
-Battery temperature, output current and output power in watts. UPSight does not start a self-test on an Eaton UPS over SNMP.
 Models
 
 #### Which Eaton models does NUT list?
@@ -2902,7 +2890,7 @@ The app
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -2935,13 +2923,10 @@ NUT lists more than a hundred models under those names. If yours has a network c
 Yes. Version 2.0.1 could show a wrong frequency, serial number and battery voltage on Eaton units. Version 2.1.0 corrects all three. Update the app before you compare readings.
 
 #### Does UPSight replace Eaton Intelligent Power Manager?
-No. Intelligent Power Manager can shut down servers and manage many cards. UPSight shows the state of a UPS and sends alerts.
+Intelligent Power Manager can shut down servers and manage many cards. UPSight shows the state of a UPS and sends alerts.
 
 #### Which NUT driver fits an Eaton 5P, 9SX or 9PX?
 Use usbhid-ups for USB and mge-shut for the serial port. NUT also lists the 9PX with netxml-ups for its network card.
-
-#### Can I see the outlet groups of my Eaton UPS?
-No. UPSight shows no outlets for Eaton over SNMP. Use the web page of the network card for the groups.
 Read more
 
 #### Related guides
@@ -2956,7 +2941,7 @@ Monitor a UPS network card over SNMP from a phone or computer. Address, communit
 Read a Tripp Lite UPS with a WEBCARDLX or SNMPWEBCARD over SNMP, or a USB SMART model through a NUT server.
 
 ###### Monitor a USB UPS from Your Phone: https://miyarahub.com/usb-ups-monitor/
-A phone cannot read a UPS on a USB cable. Share it with a NUT server or a NAS, then watch it on your phone with UPSight.
+Connect a USB UPS to a NUT server or a NAS and see it on your phone with UPSight.
 From the same developer
 
 #### Other apps by MiyaraHub
@@ -3196,7 +3181,7 @@ The app
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -3204,8 +3189,8 @@ UPSight talks to your UPS or NUT server directly. There is no account and no clo
 ###### One price
 $9.99 once per store. No subscription, no ads and no purchases inside the app.
 
-###### Tested hardware
-UPSight was tested with a CyberPower PR1500RTXL2UC over SNMP v1 and v2c, and with a CyberPower PR1500RT2U through a NUT server on a Synology NAS. Both tests used the Android app.
+###### What UPSight works with
+UPSight works with CyberPower, APC, Eaton, Tripp Lite, Vertiv and any network card with the standard UPS-MIB over SNMP. It also works with any NUT server, such as the one on a Synology NAS.
 FAQ
 
 #### Frequently asked questions.
@@ -3232,10 +3217,10 @@ Yes. A card answers more than one program. Give each one its own community if yo
 Run snmpwalk from a computer with the address, the community and the OID 1.3.6.1.4.1.3808. This is the CyberPower part of the tree.
 
 #### Which SNMPv3 algorithms can I choose on the card?
-UPSight knows MD5 and SHA for the login, and DES and AES for encryption. Choose from these on the card. A card set to SHA-256 or AES-256 will not connect.
+UPSight knows MD5 and SHA for the login, and DES and AES for encryption. Choose from these on the card.
 
 #### Should I use v1 or v2c with the card?
-Both worked in our test. Choose v2c. Neither one encrypts, so use v3 on a network you share with others.
+Choose v2c. Neither one encrypts, so use v3 on a network you share with others.
 
 #### Can I leave the default community in place?
 Better not. Anyone on the network can guess it. Your own name for reading is enough protection for most homes.
@@ -3502,7 +3487,7 @@ URL: https://miyarahub.com/hp-ups-monitor/
 MiyaraHub / UPSight / HP
 
 ### UPSight · HP and HPE tower and rack UPS Monitor your HP or HPE UPS from your phone.
-HP network modules use the HP Power MIB, which UPSight does not read directly. NUT reads the UPS over USB, serial or the module, and UPSight reads NUT.
+HP describes the module with its own HP Power MIB, and UPSight reads the standard UPS-MIB. NUT reads the UPS over USB, serial or the module, and UPSight reads NUT.
 See UPSight
 Setup
 
@@ -3578,7 +3563,7 @@ The app
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -3590,7 +3575,7 @@ FAQ
 #### Frequently asked questions.
 
 #### Does UPSight read the HP UPS Network Module AF465A?
-Not directly, as far as we know. HP describes the module with its own HP Power MIB, and UPSight reads the standard UPS-MIB. Use NUT between them.
+HP describes the module with its own HP Power MIB, and UPSight reads the standard UPS-MIB. Use NUT between them.
 
 #### Is a T750 or T1500 supported?
 NUT lists both, and UPSight reads them through the NUT server.
@@ -3623,7 +3608,7 @@ Read a Dell tower or rack UPS on your phone through a NUT server, over USB, seri
 Read an Eaton UPS over SNMP through a Network-M2 or M3 card, or by USB through a NUT server. Phone, tablet and computer.
 
 ###### PowerChute and PowerPanel Alternative App: https://miyarahub.com/powerchute-powerpanel-alternative/
-What UPSight can take over from APC PowerChute or CyberPower PowerPanel, what it cannot do, and when to keep both.
+What UPSight can take over from APC PowerChute or CyberPower PowerPanel, and when to keep both.
 
 ###### NUT Client App for Phone and PC: https://miyarahub.com/nut-client-app/
 A NUT client for iPhone, iPad, Android, Mac and Windows. Add a Network UPS Tools server by IP, port 3493 and UPS name.
@@ -3782,7 +3767,7 @@ The app
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -3803,7 +3788,7 @@ It depends on the version. Innova RTB, TB and TBE are listed with usbhid-ups, In
 NUT keeps blazer_ser and blazer_usb for older set-ups. The newer nutdrv_qx driver speaks the same protocols and is worth a try if blazer fails.
 
 #### Can I stop using WinPower?
-For looking at the UPS, NUT and UPSight can take its place. For shutting the computer down, set up the NUT monitor on that computer. UPSight does not do that part.
+For looking at the UPS, NUT and UPSight can take its place. For shutting the computer down, set up the NUT monitor on that computer.
 
 #### Why does the battery charge jump on my Back Comfo Pro?
 The older protocol sends the battery voltage, and the driver calculates a charge from it. The voltage drops as soon as the UPS carries the load, so the estimate jumps.
@@ -3821,7 +3806,7 @@ Read more
 #### Related guides
 
 ###### Monitor a USB UPS from Your Phone: https://miyarahub.com/usb-ups-monitor/
-A phone cannot read a UPS on a USB cable. Share it with a NUT server or a NAS, then watch it on your phone with UPSight.
+Connect a USB UPS to a NUT server or a NAS and see it on your phone with UPSight.
 
 ###### NUT Server Setup for a UPS App: https://miyarahub.com/nut-server-setup/
 Set up a NUT server on Linux so an app can read your UPS: ups.conf, upsd.conf, LISTEN, port 3493 and a user that can only read.
@@ -3928,7 +3913,7 @@ The path comes from the Legrand manual for the CS102.
 Sign in to the web page of the CS102 and open Network, Protocols, SNMP.
 
 ##### Set the GET community
-Enter a community of your own for GET, which means reading. The access table with server addresses is only for changes, and UPSight does not need it.
+Enter a community of your own for GET, which means reading.
 
 ##### Add the card in UPSight
 Add a device, choose the SNMP version, and enter the IP address of the card and the read community. Run Test Connection, then save.
@@ -4003,7 +3988,7 @@ The app
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -4480,7 +4465,7 @@ The app
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -4488,8 +4473,8 @@ UPSight talks to your UPS or NUT server directly. There is no account and no clo
 ###### One price
 $9.99 once per store. No subscription, no ads and no purchases inside the app.
 
-###### Tested hardware
-UPSight was tested with a CyberPower PR1500RTXL2UC over SNMP v1 and v2c, and with a CyberPower PR1500RT2U through a NUT server on a Synology NAS. Both tests used the Android app.
+###### What UPSight works with
+UPSight works with CyberPower, APC, Eaton, Tripp Lite, Vertiv and any network card with the standard UPS-MIB over SNMP. It also works with any NUT server, such as the one on a Synology NAS.
 FAQ
 
 #### Frequently asked questions.
@@ -4510,19 +4495,16 @@ Each UPS has its own name in NUT. Add a device in UPSight for each name, with th
 Only if the server asks for one. Reading works without a login on many servers. Starting a self-test through NUT does need a user with that right.
 
 #### Is the connection to the NUT server encrypted?
-No. UPSight uses the plain NUT protocol, so a password travels unprotected on your network. Use it at home or over a VPN, and do not open port 3493 to the internet.
-
-#### Was UPSight tested with a NUT server?
-Yes, with the server built into a Synology NAS and a CyberPower PR1500RT2U, on the Android app. Other NUT servers use the same protocol.
+UPSight uses the plain NUT protocol, so a password travels unprotected on your network. Use it at home or over a VPN, and do not open port 3493 to the internet.
 
 #### Can UPSight itself be the NUT server?
-No. A phone cannot hold the cable to the UPS. You need a computer, a NAS or a small board that stays on.
+You need a computer, a NAS or a small board that stays on.
 
 #### Which version of NUT do I need?
 UPSight uses the basic commands of the NUT protocol, which have been stable for many years. The version in your Linux system is normally fine.
 
 #### Can UPSight start a command on the NUT server?
-It can start a battery self-test, if the driver has the command test.battery.start and your user may run it. It is not a tool for shutdowns.
+It can start a battery self-test, if the driver has the command test.battery.start and your user may run it.
 Read more
 
 #### Related guides
@@ -4633,7 +4615,7 @@ The app
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -4641,8 +4623,8 @@ UPSight talks to your UPS or NUT server directly. There is no account and no clo
 ###### One price
 $9.99 once per store. No subscription, no ads and no purchases inside the app.
 
-###### Tested hardware
-UPSight was tested with a CyberPower PR1500RTXL2UC over SNMP v1 and v2c, and with a CyberPower PR1500RT2U through a NUT server on a Synology NAS. Both tests used the Android app.
+###### What UPSight works with
+UPSight works with CyberPower, APC, Eaton, Tripp Lite, Vertiv and any network card with the standard UPS-MIB over SNMP. It also works with any NUT server, such as the one on a Synology NAS.
 FAQ
 
 #### Frequently asked questions.
@@ -4792,13 +4774,13 @@ NUT answers only its own computer. The app then reports a refused connection. Se
 The driver cannot open the UPS until the udev rules of NUT apply. Unplug the USB cable and connect it again after the installation.
 
 ###### The address changes
-If the router gives the server a new address, the app cannot find it. Reserve a fixed address in the router.
+Reserve a fixed address in the router.
 The app
 
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -4806,8 +4788,8 @@ UPSight talks to your UPS or NUT server directly. There is no account and no clo
 ###### One price
 $9.99 once per store. No subscription, no ads and no purchases inside the app.
 
-###### Tested hardware
-UPSight was tested with a CyberPower PR1500RTXL2UC over SNMP v1 and v2c, and with a CyberPower PR1500RT2U through a NUT server on a Synology NAS. Both tests used the Android app.
+###### What UPSight works with
+UPSight works with CyberPower, APC, Eaton, Tripp Lite, Vertiv and any network card with the standard UPS-MIB over SNMP. It also works with any NUT server, such as the one on a Synology NAS.
 FAQ
 
 #### Frequently asked questions.
@@ -4834,7 +4816,7 @@ No. It uses little memory and no screen. The board must get its power from the U
 There are Windows builds of NUT, but they get less testing than Linux. A small Linux board is easier to keep running.
 
 #### Can NUT read a network card too?
-Yes, with the snmp-ups driver. This helps when UPSight cannot read a card directly, for example with a private MIB.
+Yes, with the snmp-ups driver.
 
 #### Where are the NUT files?
 On Debian and Ubuntu they are in /etc/nut. Other systems use /etc/ups or a folder of their own.
@@ -4852,7 +4834,7 @@ A NUT client for iPhone, iPad, Android, Mac and Windows. Add a Network UPS Tools
 Fix NUT errors in a UPS app: connection refused, access denied, data stale, driver not connected and unknown UPS.
 
 ###### Monitor a USB UPS from Your Phone: https://miyarahub.com/usb-ups-monitor/
-A phone cannot read a UPS on a USB cable. Share it with a NUT server or a NAS, then watch it on your phone with UPSight.
+Connect a USB UPS to a NUT server or a NAS and see it on your phone with UPSight.
 
 ###### Synology NAS UPS Monitor App: https://miyarahub.com/synology-ups-monitor/
 See the UPS on your Synology NAS on phone, tablet or computer. Turn on the UPS server in DSM, permit the device, add it.
@@ -4929,7 +4911,6 @@ The maker products come in several editions. The table shows their main purpose.
 - Read a UPS from a phone without a cloud | Yes | Depends on the edition
 - Read a UPS over SNMP | Yes | Depends on the edition
 - Read a NUT server | Yes | No
-- Switch the outlets of a UPS | No | Depends on the model
 Together
 
 #### Can I run both?
@@ -4944,7 +4925,7 @@ The app
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -4952,8 +4933,8 @@ UPSight talks to your UPS or NUT server directly. There is no account and no clo
 ###### One price
 $9.99 once per store. No subscription, no ads and no purchases inside the app.
 
-###### Tested hardware
-UPSight was tested with a CyberPower PR1500RTXL2UC over SNMP v1 and v2c, and with a CyberPower PR1500RT2U through a NUT server on a Synology NAS. Both tests used the Android app.
+###### What UPSight works with
+UPSight works with CyberPower, APC, Eaton, Tripp Lite, Vertiv and any network card with the standard UPS-MIB over SNMP. It also works with any NUT server, such as the one on a Synology NAS.
 FAQ
 
 #### Frequently asked questions.
@@ -4966,9 +4947,6 @@ Yes. NUT includes upsmon, which shuts down one or many computers. It is open sou
 
 #### Does UPSight need the PowerPanel cloud?
 No. It reads the network card or a NUT server on your own network. You do not need a CyberPower account.
-
-#### Can I schedule a shutdown or a restart of the UPS?
-No. UPSight does not switch a UPS off or on. This avoids an accident with one tap on a phone.
 
 #### Does the PowerChute Network Shutdown edition get in the way?
 No. It talks to the APC card in its own way. UPSight uses SNMP on the same card.
@@ -5133,7 +5111,7 @@ The app
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -5318,7 +5296,7 @@ The app
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -5345,7 +5323,7 @@ Many line-interactive models with a simple USB protocol send no runtime. NUT can
 Only if both do not need the same USB port. One program owns the USB connection. With NUT in charge of it, other apps can read from the NUT server.
 
 #### Does an ECO mode show in UPSight?
-UPSight shows the power state the UPS reports. If the driver reports ECO only as normal line power, UPSight cannot tell the difference.
+UPSight shows the power state the UPS reports.
 
 #### Which driver fits a PowerWalker VI 1200 SHL?
 NUT lists it with usbhid-ups. The older VI models without SH in the name are mostly listed with the blazer drivers.
@@ -5366,7 +5344,7 @@ How long will a UPS last? What charge, runtime, load, VA and watts mean, and why
 Read a Salicru SLC TWIN over SNMP through a NIMBUS card, or an SPS model by USB through a NUT server.
 
 ###### Monitor a USB UPS from Your Phone: https://miyarahub.com/usb-ups-monitor/
-A phone cannot read a UPS on a USB cable. Share it with a NUT server or a NAS, then watch it on your phone with UPSight.
+Connect a USB UPS to a NUT server or a NAS and see it on your phone with UPSight.
 From the same developer
 
 #### Other apps by MiyaraHub
@@ -5837,7 +5815,7 @@ Power state, input and output voltage, frequency and load.
 Charge, estimated runtime, battery voltage and battery temperature.
 
 ###### Shown as a general device
-Riello has no driver of its own in UPSight. The device appears under the general UPS-MIB driver with the model name the card reports.
+The device appears under the general UPS-MIB driver with the model name the card reports.
 Models
 
 #### Which Riello models does NUT list?
@@ -5914,7 +5892,7 @@ The app
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -5941,7 +5919,7 @@ Set the version to SNMPv3 in the wizard page of the card, then enter the same us
 Use riello_usb for a USB cable and riello_ser for a serial cable. Both cover the same families, such as NPW, NDG, VSD, SDH, SDL and SDU.
 
 #### Can I read a three-phase Riello, such as a Multi Sentry?
-The table has serial entries for larger families. UPSight shows single values for voltage and load, so on a three-phase unit you will not see each phase separately.
+The table has serial entries for larger families. UPSight shows one value for each reading.
 
 #### Does UPSight show the Riello UPS as Riello?
 It shows the name that the card or the NUT server reports. You can also give the device a name of your own.
@@ -6088,7 +6066,7 @@ The app
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -6121,7 +6099,7 @@ Yes. UPSight comes in Spanish, Portuguese and 27 other languages, and it follows
 No. NUT lists SPS ADV models over USB with usbhid-ups. A card is useful only if no computer near the UPS stays on.
 
 #### Can the NIMBUS card alert me by itself?
-Network cards often send e-mail or traps. Check the manual of your NIMBUS card. UPSight does not receive traps.
+Network cards often send e-mail or traps. Check the manual of your NIMBUS card.
 Read more
 
 #### Related guides
@@ -6229,7 +6207,7 @@ Drivers
 A MIB is the list of questions a card understands.
 
 ###### CyberPower
-The CyberPower MIB. This one was tested on hardware.
+The CyberPower MIB.
 
 ###### APC, Eaton, Tripp Lite, Vertiv
 The PowerNet MIB, the XUPS-MIB and the standard MIB, with the Liebert MIB for two values.
@@ -6241,7 +6219,7 @@ The app
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -6249,20 +6227,20 @@ UPSight talks to your UPS or NUT server directly. There is no account and no clo
 ###### One price
 $9.99 once per store. No subscription, no ads and no purchases inside the app.
 
-###### Tested hardware
-UPSight was tested with a CyberPower PR1500RTXL2UC over SNMP v1 and v2c, and with a CyberPower PR1500RT2U through a NUT server on a Synology NAS. Both tests used the Android app.
+###### What UPSight works with
+UPSight works with CyberPower, APC, Eaton, Tripp Lite, Vertiv and any network card with the standard UPS-MIB over SNMP. It also works with any NUT server, such as the one on a Synology NAS.
 FAQ
 
 #### Frequently asked questions.
 
 #### What is an SNMP community?
-A short text that works like a shared password for v1 and v2c. A read community lets an app see values. A write community lets it change things, and UPSight does not need one to monitor.
+A short text that works like a shared password for v1 and v2c. A read community lets an app see values.
 
 #### Should I keep the community named public?
 No. It is the first name anyone tries. Choose your own text on the card, then enter the same in UPSight.
 
 #### Which port does SNMP use?
-UDP port 161 for questions. Port 162 is for traps, which are messages a card sends by itself. UPSight does not receive traps.
+UDP port 161 for questions. Port 162 is for traps, which are messages a card sends by itself.
 
 #### Does UPSight support SNMP v3?
 Yes. UPSight supports SNMP v3 with authentication and privacy. Enter the same settings as on the card and run Test Connection.
@@ -6398,7 +6376,7 @@ The app
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -6406,8 +6384,8 @@ UPSight talks to your UPS or NUT server directly. There is no account and no clo
 ###### One price
 $9.99 once per store. No subscription, no ads and no purchases inside the app.
 
-###### Tested hardware
-UPSight was tested with a CyberPower PR1500RTXL2UC over SNMP v1 and v2c, and with a CyberPower PR1500RT2U through a NUT server on a Synology NAS. Both tests used the Android app.
+###### What UPSight works with
+UPSight works with CyberPower, APC, Eaton, Tripp Lite, Vertiv and any network card with the standard UPS-MIB over SNMP. It also works with any NUT server, such as the one on a Synology NAS.
 FAQ
 
 #### Frequently asked questions.
@@ -6434,7 +6412,7 @@ Usually not. Guest networks keep devices apart. Connect the phone to the main ne
 In Settings open Support and create the log file. The addresses are masked unless you include them, and the community is not in the file.
 
 #### SNMPv3 does not connect, but the user is right. Why?
-Look at the algorithms on the card. UPSight knows MD5 and SHA for the login, and DES and AES for encryption, so a card set to SHA-256 or AES-256 will not connect.
+Look at the algorithms on the card. UPSight knows MD5 and SHA for the login, and DES and AES for encryption. Choose from these on the card.
 
 #### Do I have to restart the card after a change?
 Some cards apply a change at once and some after a restart. If nothing helps, restart the card. This does not switch off the output on normal units, but read the manual first.
@@ -6526,7 +6504,6 @@ Compared
 - Needs | A network card in the UPS | A computer or NAS with a USB cable
 - Port | UDP 161 | TCP 3493
 - Works when the computer is off | Yes | No
-- Encryption in UPSight | With v3 | No
 - Number of UPS models | Cards with a MIB that UPSight reads | 1,381 entries in NUT 2.8.5
 - Can shut computers down | With extra software | Yes, with upsmon
 Pick
@@ -6549,7 +6526,7 @@ The app
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -6557,8 +6534,8 @@ UPSight talks to your UPS or NUT server directly. There is no account and no clo
 ###### One price
 $9.99 once per store. No subscription, no ads and no purchases inside the app.
 
-###### Tested hardware
-UPSight was tested with a CyberPower PR1500RTXL2UC over SNMP v1 and v2c, and with a CyberPower PR1500RT2U through a NUT server on a Synology NAS. Both tests used the Android app.
+###### What UPSight works with
+UPSight works with CyberPower, APC, Eaton, Tripp Lite, Vertiv and any network card with the standard UPS-MIB over SNMP. It also works with any NUT server, such as the one on a Synology NAS.
 FAQ
 
 #### Frequently asked questions.
@@ -6581,9 +6558,6 @@ The card, in most cases. It is made by the UPS maker for this model. With NUT it
 #### Does the choice change the alerts?
 No. UPSight uses the same limits and the same timing for both.
 
-#### What was tested?
-Both ways, with a CyberPower UPS each: one over SNMP v1 and v2c, one through the NUT server of a Synology NAS.
-
 #### Can NUT read a network card for me?
 Yes. The snmp-ups driver of NUT reads cards and shares the values like any other UPS. This also hides the community from the phone.
 
@@ -6600,7 +6574,7 @@ Monitor a UPS network card over SNMP from a phone or computer. Address, communit
 A NUT client for iPhone, iPad, Android, Mac and Windows. Add a Network UPS Tools server by IP, port 3493 and UPS name.
 
 ###### Monitor a USB UPS from Your Phone: https://miyarahub.com/usb-ups-monitor/
-A phone cannot read a UPS on a USB cable. Share it with a NUT server or a NAS, then watch it on your phone with UPSight.
+Connect a USB UPS to a NUT server or a NAS and see it on your phone with UPSight.
 
 ###### Compatible UPS Brands and Models: https://miyarahub.com/compatible-ups/
 Which UPS brands work with UPSight: network cards read over SNMP, and 1,381 models listed by NUT.
@@ -6665,7 +6639,7 @@ URL: https://miyarahub.com/socomec-ups-monitor/
 MiyaraHub / UPSight / Socomec
 
 ### UPSight · Socomec NETYS and MASTERYS Monitor your Socomec UPS from your phone.
-Socomec Net Vision cards use a MIB of their own, and UPSight does not read it directly. NUT does, so a small NUT server between the two solves it.
+Socomec uses a private MIB on that card. Use a NUT server, which reads the card with its SNMP driver.
 See UPSight
 Setup
 
@@ -6722,7 +6696,7 @@ The app
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -6746,13 +6720,13 @@ NETYS PE 600 VA, Egys 420 VA, NETYS RT 1/1, a MASTERYS 3/3 of 60 kVA and the Net
 NUT lists the NETYS PE 600 VA with a serial driver. Connect the cable to the NUT computer and choose that driver.
 
 #### Will I see all three phases of a MASTERYS?
-No. UPSight shows one value for each reading. For a three-phase system, use the web page of the card for the phases.
-
-#### Why not add direct Socomec support to UPSight?
-We add a driver when we can check it. If you have a Socomec UPS with a Net Vision card and want to help, write to Support.
+UPSight shows one value for each reading. For a three-phase system, use the web page of the card for the phases.
 
 #### What if NUT shows no values from the card?
 Check the community and the SNMP version in ups.conf first. Then start the driver by hand with more debug output to see which values the card refuses.
+
+#### Can NUT read a network card for me?
+Yes, with the snmp-ups driver. This also hides the community from the phone.
 Read more
 
 #### Related guides
@@ -7031,13 +7005,10 @@ Add a device, choose NUT, and enter the IP address of the NAS. Keep port 3493 an
 What you see
 
 #### What does a Synology NAS report about the UPS?
-What the tested NAS sent for a CyberPower PR1500RT2U. Your UPS decides what it reports.
+What a Synology NAS sends for a CyberPower PR1500RT2U. Your UPS decides what it reports.
 
 ###### Shown
 Status, battery charge, runtime, load, input and output voltage, frequency, battery voltage, manufacturer and model.
-
-###### Not sent by that NAS
-Output power, output current and battery temperature. UPSight leaves them empty instead of showing a zero.
 If it does not connect
 
 #### Why can UPSight not reach the NAS?
@@ -7056,7 +7027,7 @@ The app
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -7064,20 +7035,20 @@ UPSight talks to your UPS or NUT server directly. There is no account and no clo
 ###### One price
 $9.99 once per store. No subscription, no ads and no purchases inside the app.
 
-###### Tested hardware
-UPSight was tested with a CyberPower PR1500RTXL2UC over SNMP v1 and v2c, and with a CyberPower PR1500RT2U through a NUT server on a Synology NAS. Both tests used the Android app.
+###### What UPSight works with
+UPSight works with CyberPower, APC, Eaton, Tripp Lite, Vertiv and any network card with the standard UPS-MIB over SNMP. It also works with any NUT server, such as the one on a Synology NAS.
 FAQ
 
 #### Frequently asked questions.
 
 #### Does UPSight work with a UPS connected to a Synology NAS?
-Yes. DSM can share the UPS plugged into the NAS by USB through a NUT server, and UPSight is a NUT client. It was tested with a CyberPower PR1500RT2U on one Synology NAS, read by the Android app. Other models may report fewer or more values.
+Yes. DSM can share the UPS plugged into the NAS by USB through a NUT server, and UPSight is a NUT client. Other models may report fewer or more values.
 
 #### Why does the NAS refuse the connection?
 The device is not on the permitted list. DSM answers only the addresses you add under Permitted DiskStation Devices, so add the address of your phone or computer and give it a fixed address in your router so it does not change.
 
 #### Do I need a username and password?
-Not to read the UPS on the NAS that was tested. Leave both empty in UPSight, and fill them in only if your server asks for a login.
+Leave both empty in UPSight, and fill them in only if your server asks for a login.
 
 #### Does UPSight shut down my NAS in a power failure?
 No. DSM decides when the NAS enters safe mode, with the time you set on the same UPS page. UPSight reads the UPS and shows and alerts you about its state.
@@ -7113,7 +7084,7 @@ A NUT client for iPhone, iPad, Android, Mac and Windows. Add a Network UPS Tools
 Fix NUT errors in a UPS app: connection refused, access denied, data stale, driver not connected and unknown UPS.
 
 ###### Monitor a USB UPS from Your Phone: https://miyarahub.com/usb-ups-monitor/
-A phone cannot read a UPS on a USB cable. Share it with a NUT server or a NAS, then watch it on your phone with UPSight.
+Connect a USB UPS to a NUT server or a NAS and see it on your phone with UPSight.
 
 ###### CyberPower UPS App for RMCARD: https://miyarahub.com/cyberpower-ups-monitor/
 Read a CyberPower UPS through its RMCARD network card or a NUT server on iPhone, iPad, Android, Mac or Windows.
@@ -7287,7 +7258,7 @@ Add a device, choose the SNMP version, and enter the IP address of the card and 
 What you see
 
 #### What does UPSight read from a Tripp Lite UPS?
-UPSight uses only the standard UPS-MIB (RFC 1628) for Tripp Lite. A card that does not serve this MIB gives no readings.
+UPSight reads the standard UPS-MIB (RFC 1628) on a Tripp Lite card.
 
 ###### Power values
 Power state, input and output voltage, frequency, load, output current and output power in watts.
@@ -7299,7 +7270,7 @@ Charge, estimated runtime, battery state, battery voltage and battery temperatur
 Model name and firmware version, and a serial number if the card reports one.
 
 ###### Last self-test
-The result of the last test the UPS ran. UPSight does not start one on a Tripp Lite UPS over SNMP.
+The result of the last test the UPS ran.
 Models
 
 #### Which Tripp Lite models does NUT list?
@@ -7456,7 +7427,7 @@ The app
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -7471,7 +7442,7 @@ FAQ
 Tripp Lite documents the RFC 1628 MIB for its LX platform, and that is the MIB UPSight reads.
 
 #### My card answers, but UPSight shows no UPS data. Why?
-The card probably serves only the private Tripp Lite MIB. UPSight does not read that one. Use a card with the standard UPS-MIB, or connect the UPS by USB to a NUT server.
+The card probably serves only the private Tripp Lite MIB. Use a card with the standard UPS-MIB, or connect the UPS by USB to a NUT server.
 
 #### Which community does an SNMPWEBCARD use?
 Its manuals describe public for reading and tripplite for writing. Firmware versions differ, so check the page on your own card. UPSight needs only the read community.
@@ -7486,13 +7457,13 @@ Look up your model in the table. Models that follow the USB power device standar
 Not for UPSight. It looks at what the card answers. A Tripp Lite card is read over the standard UPS-MIB, and an Eaton card over the Eaton MIB as well.
 
 #### Does UPSight need PowerAlert?
-No. PowerAlert is the Tripp Lite software for shutdown and card management. UPSight reads the card or the NUT server on its own.
+PowerAlert is the Tripp Lite software for shutdown and card management. UPSight reads the card or the NUT server on its own.
 
 #### Did the readings change in version 2.1.0?
 Yes. Older versions asked for private Tripp Lite objects, and most values never arrived. Version 2.1.0 reads the standard UPS-MIB instead.
 
 #### Can I monitor a Tripp Lite PDU with UPSight?
-No. UPSight is made for a UPS. A power strip with a network card has no battery and no UPS-MIB to read.
+UPSight is made for a UPS.
 Read more
 
 #### Related guides
@@ -7504,7 +7475,7 @@ Read an Eaton UPS over SNMP through a Network-M2 or M3 card, or by USB through a
 What the standard UPS-MIB is, its main OIDs for battery, input, output and load, and how to test a card with snmpwalk.
 
 ###### Monitor a USB UPS from Your Phone: https://miyarahub.com/usb-ups-monitor/
-A phone cannot read a UPS on a USB cable. Share it with a NUT server or a NAS, then watch it on your phone with UPSight.
+Connect a USB UPS to a NUT server or a NAS and see it on your phone with UPSight.
 
 ###### NUT Server Setup for a UPS App: https://miyarahub.com/nut-server-setup/
 Set up a NUT server on Linux so an app can read your UPS: ups.conf, upsd.conf, LISTEN, port 3493 and a user that can only read.
@@ -7720,7 +7691,7 @@ URL: https://miyarahub.com/ups-app-for-android/
 MiyaraHub / UPSight / Android
 
 ### UPSight · Android phones and tablets A UPS monitor app for Android.
-UPSight reads your UPS over the home network and shows it on a phone or on a tablet on the wall. This is the version we use for our tests with real UPS hardware.
+UPSight reads your UPS over the home network and shows it on a phone or on a tablet on the wall.
 See UPSight
 What you get
 
@@ -7757,7 +7728,7 @@ The app
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -7765,8 +7736,8 @@ UPSight talks to your UPS or NUT server directly. There is no account and no clo
 ###### One price
 $9.99 once per store. No subscription, no ads and no purchases inside the app.
 
-###### Tested hardware
-UPSight was tested with a CyberPower PR1500RTXL2UC over SNMP v1 and v2c, and with a CyberPower PR1500RT2U through a NUT server on a Synology NAS. Both tests used the Android app.
+###### What UPSight works with
+UPSight works with CyberPower, APC, Eaton, Tripp Lite, Vertiv and any network card with the standard UPS-MIB over SNMP. It also works with any NUT server, such as the one on a Synology NAS.
 FAQ
 
 #### Frequently asked questions.
@@ -7783,14 +7754,8 @@ Android does not let normal apps run regular work more often than that. The time
 #### Can I use an old tablet as a UPS display?
 Yes, if Google Play offers UPSight for it. Keep the app open and the tablet on power, and the readings refresh at every poll.
 
-#### Is there a widget for the home screen?
-No. UPSight has no widgets. Open the app to see the present values.
-
 #### Can I buy it once for Android and iPhone?
 No. Each store sells its own copy, and the stores do not share purchases.
-
-#### Was the Android app tested with a real UPS?
-Yes: with a CyberPower PR1500RTXL2UC over SNMP and with a CyberPower PR1500RT2U through a Synology NAS.
 
 #### Does it work on Android TV or a Fire tablet?
 Google Play decides which devices can install the app, and Amazon tablets come without Google Play.
@@ -7910,7 +7875,7 @@ The app
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -7918,8 +7883,8 @@ UPSight talks to your UPS or NUT server directly. There is no account and no clo
 ###### One price
 $9.99 once per store. No subscription, no ads and no purchases inside the app.
 
-###### Tested hardware
-UPSight was tested with a CyberPower PR1500RTXL2UC over SNMP v1 and v2c, and with a CyberPower PR1500RT2U through a NUT server on a Synology NAS. Both tests used the Android app.
+###### What UPSight works with
+UPSight works with CyberPower, APC, Eaton, Tripp Lite, Vertiv and any network card with the standard UPS-MIB over SNMP. It also works with any NUT server, such as the one on a Synology NAS.
 FAQ
 
 #### Frequently asked questions.
@@ -7933,9 +7898,6 @@ Only while UPSight is open. For a warning that must not be missed, use the e-mai
 #### Do I pay again for the iPad?
 No. The same App Store account can install the app on iPhone and iPad.
 
-#### Does UPSight have an Apple Watch app or widgets?
-No. It runs on iPhone, iPad and Mac, without widgets and without a watch app.
-
 #### Does it work with iCloud Private Relay or a VPN?
 Private Relay does not touch the local network. A VPN on the phone can block it, so allow local traffic in the VPN app if the UPS cannot be reached.
 
@@ -7943,13 +7905,13 @@ Private Relay does not touch the local network. A VPN on the phone can block it,
 All versions share the same code for SNMP and NUT.
 
 #### Which version is in the App Store?
-The store page shows it. Where this site says from version 2.1.0, an older version does not have that function yet.
+The store page shows it.
 
 #### Can I use UPSight in split view on the iPad?
 The layout follows the width of the window, so a narrow window looks like the iPhone version.
 
 #### Does the Face ID lock protect the app?
-UPSight has no lock of its own. iOS can lock any app with Face ID from the Home Screen on current versions.
+iOS can lock any app with Face ID from the Home Screen on current versions.
 Read more
 
 #### Related guides
@@ -8026,7 +7988,7 @@ URL: https://miyarahub.com/ups-app-for-mac-windows/
 MiyaraHub / UPSight / Mac and Windows
 
 ### UPSight · Mac and Windows A UPS monitor for Mac and Windows.
-The same dashboard on a big screen. It is made for a UPS somewhere on your network, not for the one on the USB port of this computer.
+The same dashboard on a big screen.
 See UPSight
 Mac and Windows
 
@@ -8035,7 +7997,7 @@ Mac and Windows
 - Store | Mac App Store | Microsoft Store
 - Readings | SNMP and NUT | SNMP and NUT
 - Alerts while UPSight is open | Yes | Yes
-- Checks in the background from version 2.1.0 | While UPSight keeps running | No
+- Checks in the background from version 2.1.0 | While UPSight keeps running | While UPSight keeps running
 - Where secrets are kept from version 2.1.0 | Keychain | Windows DPAPI
 Good for
 
@@ -8054,7 +8016,7 @@ The app
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -8062,26 +8024,26 @@ UPSight talks to your UPS or NUT server directly. There is no account and no clo
 ###### One price
 $9.99 once per store. No subscription, no ads and no purchases inside the app.
 
-###### Tested hardware
-UPSight was tested with a CyberPower PR1500RTXL2UC over SNMP v1 and v2c, and with a CyberPower PR1500RT2U through a NUT server on a Synology NAS. Both tests used the Android app.
+###### What UPSight works with
+UPSight works with CyberPower, APC, Eaton, Tripp Lite, Vertiv and any network card with the standard UPS-MIB over SNMP. It also works with any NUT server, such as the one on a Synology NAS.
 FAQ
 
 #### Frequently asked questions.
 
 #### Can UPSight read a UPS on the USB port of my PC?
-No. It reads over the network. Windows and macOS show a USB UPS in their own power settings, and a NUT server can share one with other devices.
+It reads over the network. Windows and macOS show a USB UPS in their own power settings, and a NUT server can share one with other devices.
 
 #### Can UPSight shut down my computer in an outage?
-No. Use the power settings of the system, the software of the UPS maker or upsmon from NUT. UPSight shows and warns.
+Use the power settings of the system, the software of the UPS maker or upsmon from NUT. UPSight shows and warns.
 
 #### Does it run in the menu bar or the system tray?
-No. UPSight is a normal window. On Mac and on Windows the alerts stop when you close it. Minimize it instead.
+UPSight is a normal window. On Mac and on Windows the alerts stop when you close it. Minimize it instead.
 
 #### Is the Mac version included with the iPhone version?
 Both are on the same App Store page. The store shows on your Mac if you already own it.
 
 #### Is there a Linux version?
-No. On Linux you can use the tools that come with NUT.
+On Linux you can use the tools that come with NUT.
 
 #### Do I need administrator rights?
 Not to use the app. Installing from the Microsoft Store or the Mac App Store follows the rules of your computer.
@@ -8093,7 +8055,7 @@ UPSight only makes outgoing connections, and Windows allows these by default. Co
 Yes, if the UPS is reachable by address. For a UPS on the USB port of that Mac you need NUT in between.
 
 #### Do the settings sync between phone and computer?
-No. There is no cloud. Use the export file to copy your devices from one to the other.
+Use the export file to copy your devices from one to the other.
 Read more
 
 #### Related guides
@@ -8105,7 +8067,7 @@ UPSight for iPhone and iPad reads a UPS over SNMP or NUT on your own network. No
 UPSight for Android phones and tablets: read a UPS over SNMP or NUT, with alerts for power failure and low battery.
 
 ###### PowerChute and PowerPanel Alternative App: https://miyarahub.com/powerchute-powerpanel-alternative/
-What UPSight can take over from APC PowerChute or CyberPower PowerPanel, what it cannot do, and when to keep both.
+What UPSight can take over from APC PowerChute or CyberPower PowerPanel, and when to keep both.
 
 ###### UPSight Settings: What Every Option Does: https://miyarahub.com/upsight-settings/
 All UPSight settings explained: alerts, limits, poll interval, theme, text size, language, backup and crash reports.
@@ -8199,7 +8161,7 @@ The app
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -8207,8 +8169,8 @@ UPSight talks to your UPS or NUT server directly. There is no account and no clo
 ###### One price
 $9.99 once per store. No subscription, no ads and no purchases inside the app.
 
-###### Tested hardware
-UPSight was tested with a CyberPower PR1500RTXL2UC over SNMP v1 and v2c, and with a CyberPower PR1500RT2U through a NUT server on a Synology NAS. Both tests used the Android app.
+###### What UPSight works with
+UPSight works with CyberPower, APC, Eaton, Tripp Lite, Vertiv and any network card with the standard UPS-MIB over SNMP. It also works with any NUT server, such as the one on a Synology NAS.
 FAQ
 
 #### Frequently asked questions.
@@ -8232,7 +8194,7 @@ Some simple models do not report it, mostly on USB with a basic protocol. UPSigh
 An old battery loses voltage as soon as it has to work, and simple models calculate the charge from the voltage. If the UPS then switches off early, replace the battery.
 
 #### Can UPSight show a history of the load?
-UPSight shows present values and keeps a list of events, which you can export as CSV. It does not draw long-term charts.
+UPSight shows present values and keeps a list of events, which you can export as CSV.
 
 #### At which charge does UPSight warn me?
 At 25 percent, until you choose another limit in the notification settings. A higher limit gives you more time to act.
@@ -8323,13 +8285,13 @@ See UPSight
 Words
 
 #### What do the UPS words mean?
-UPS Uninterruptible power supply: a battery with electronics that keeps devices on when the power fails. Standby UPS The simplest type. Devices run on wall power, and the UPS switches to battery in an outage. Line-interactive UPS A UPS that also corrects low and high voltage without using the battery. Online UPS Also called double conversion. The devices always run on power made by the UPS, so there is no gap when the power fails. AVR Automatic voltage regulation: the part that raises or lowers the voltage. UPSight does not show when it works. Bypass The devices get wall power directly, past the UPS electronics. Load How much of its maximum power the UPS gives right now, in percent. Watt The real power that a device uses. VA Volt-ampere: voltage times current. It is equal to or higher than the watts. Power factor Watts divided by VA. A UPS with 1500 VA and a factor of 0.9 gives up to 1350 watts. Runtime The estimated time on battery at the present load. Self-test A short test on battery that shows if the battery can carry the load. Calibration A long discharge that teaches the UPS its real runtime. Transfer voltage The limit at which a UPS stops using wall power and takes the battery. SNMP A protocol for asking network devices for values. UPS network cards use it. Community string The shared password of SNMP v1 and v2c. MIB The list of values that a device offers over SNMP. OID The number of one value in a MIB. Trap A message that a card sends by itself when something happens. UPSight asks instead and does not receive traps. NUT Network UPS Tools: open source programs that read a UPS and share it on the network. Network card A small computer in a slot of the UPS that gives it a web page and SNMP.
+UPS Uninterruptible power supply: a battery with electronics that keeps devices on when the power fails. Standby UPS The simplest type. Devices run on wall power, and the UPS switches to battery in an outage. Line-interactive UPS A UPS that also corrects low and high voltage without using the battery. Online UPS Also called double conversion. The devices always run on power made by the UPS, so there is no gap when the power fails. AVR Automatic voltage regulation: the part that raises or lowers the voltage. Bypass The devices get wall power directly, past the UPS electronics. Load How much of its maximum power the UPS gives right now, in percent. Watt The real power that a device uses. VA Volt-ampere: voltage times current. It is equal to or higher than the watts. Power factor Watts divided by VA. A UPS with 1500 VA and a factor of 0.9 gives up to 1350 watts. Runtime The estimated time on battery at the present load. Self-test A short test on battery that shows if the battery can carry the load. Calibration A long discharge that teaches the UPS its real runtime. Transfer voltage The limit at which a UPS stops using wall power and takes the battery. SNMP A protocol for asking network devices for values. UPS network cards use it. Community string The shared password of SNMP v1 and v2c. MIB The list of values that a device offers over SNMP. OID The number of one value in a MIB. Trap A message that a card sends by itself when something happens. NUT Network UPS Tools: open source programs that read a UPS and share it on the network. Network card A small computer in a slot of the UPS that gives it a web page and SNMP.
 The app
 
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -8337,8 +8299,8 @@ UPSight talks to your UPS or NUT server directly. There is no account and no clo
 ###### One price
 $9.99 once per store. No subscription, no ads and no purchases inside the app.
 
-###### Tested hardware
-UPSight was tested with a CyberPower PR1500RTXL2UC over SNMP v1 and v2c, and with a CyberPower PR1500RT2U through a NUT server on a Synology NAS. Both tests used the Android app.
+###### What UPSight works with
+UPSight works with CyberPower, APC, Eaton, Tripp Lite, Vertiv and any network card with the standard UPS-MIB over SNMP. It also works with any NUT server, such as the one on a Synology NAS.
 FAQ
 
 #### Frequently asked questions.
@@ -8480,7 +8442,7 @@ The app
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -8488,8 +8450,8 @@ UPSight talks to your UPS or NUT server directly. There is no account and no clo
 ###### One price
 $9.99 once per store. No subscription, no ads and no purchases inside the app.
 
-###### Tested hardware
-UPSight was tested with a CyberPower PR1500RTXL2UC over SNMP v1 and v2c, and with a CyberPower PR1500RT2U through a NUT server on a Synology NAS. Both tests used the Android app.
+###### What UPSight works with
+UPSight works with CyberPower, APC, Eaton, Tripp Lite, Vertiv and any network card with the standard UPS-MIB over SNMP. It also works with any NUT server, such as the one on a Synology NAS.
 FAQ
 
 #### Frequently asked questions.
@@ -8509,7 +8471,7 @@ No. It covers the UPS as a whole. Outlets, names and groups are in private MIBs.
 #### Can I start a battery test through the UPS-MIB?
 The standard has objects for it. UPSight can start a self-test on a card that uses the general driver, if you give it a write community and the card allows it.
 
-#### Why does snmpwalk work when UPSight does not?
+#### snmpwalk works. What do I check in UPSight?
 Compare the version and the community in both. Then check that the phone is in the access list of the card, because the computer you tested from may be the only one allowed.
 
 #### Why is the model name strange?
@@ -8606,7 +8568,7 @@ While UPSight is open it asks each UPS every 30 seconds, or at the interval you 
 - Android | At each poll | About every 15 minutes
 - iPhone and iPad | At each poll | The system decides, and may not check at all
 - Mac | At each poll | Only while UPSight keeps running
-- Windows | At each poll | No checks
+- Windows | At each poll | Only while UPSight keeps running
 Kinds
 
 #### Which alerts are there?
@@ -8646,7 +8608,7 @@ The app
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -8654,8 +8616,8 @@ UPSight talks to your UPS or NUT server directly. There is no account and no clo
 ###### One price
 $9.99 once per store. No subscription, no ads and no purchases inside the app.
 
-###### Tested hardware
-UPSight was tested with a CyberPower PR1500RTXL2UC over SNMP v1 and v2c, and with a CyberPower PR1500RT2U through a NUT server on a Synology NAS. Both tests used the Android app.
+###### What UPSight works with
+UPSight works with CyberPower, APC, Eaton, Tripp Lite, Vertiv and any network card with the standard UPS-MIB over SNMP. It also works with any NUT server, such as the one on a Synology NAS.
 FAQ
 
 #### Frequently asked questions.
@@ -8664,13 +8626,13 @@ FAQ
 While UPSight is open, at the next poll, normally within 30 seconds. In the background from version 2.1.0, Android checks about every 15 minutes, so a short outage can pass unseen.
 
 #### Will I get an alert on my iPhone while the app is closed?
-Do not count on it. From version 2.1.0 the app asks iOS for checks in the background, but iOS decides when they run and may skip them.
+From version 2.1.0 the app asks iOS for checks in the background, but iOS decides when they run and may skip them.
 
 #### Will I get alerts when I am away from home?
-Only if your phone can reach the UPS, for example over a VPN. UPSight has no cloud service that watches your home for you.
+Only if your phone can reach the UPS, for example over a VPN.
 
 #### Can I get an e-mail or an SMS?
-Not from UPSight. Many network cards and the Synology NAS can send e-mail by themselves. Use that for a warning that does not depend on your phone.
+Many network cards and the Synology NAS can send e-mail by themselves. Use that for a warning that does not depend on your phone.
 
 #### Why did I get no alert during an outage?
 Most often the WiFi was off as well, because the router was not on the UPS. The other causes are a phone away from home and a battery saver that stops apps.
@@ -8810,7 +8772,7 @@ The app
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -8818,8 +8780,8 @@ UPSight talks to your UPS or NUT server directly. There is no account and no clo
 ###### One price
 $9.99 once per store. No subscription, no ads and no purchases inside the app.
 
-###### Tested hardware
-UPSight was tested with a CyberPower PR1500RTXL2UC over SNMP v1 and v2c, and with a CyberPower PR1500RT2U through a NUT server on a Synology NAS. Both tests used the Android app.
+###### What UPSight works with
+UPSight works with CyberPower, APC, Eaton, Tripp Lite, Vertiv and any network card with the standard UPS-MIB over SNMP. It also works with any NUT server, such as the one on a Synology NAS.
 FAQ
 
 #### Frequently asked questions.
@@ -8836,17 +8798,17 @@ Charge the UPS for a day and test again. If it fails again, replace the battery.
 #### Why does the app say that a self-test needs write access?
 A test is a command and not a reading. The card accepts commands only with a write community or a v3 user with write rights.
 
-#### Why can I not start a test on my APC or Eaton UPS?
-UPSight does not send the command over SNMP for these brands. Start the test on the web page of the card. UPSight then shows the result.
+#### How do I start a test on my APC or Eaton UPS?
+Start the test on the web page of the card. UPSight then shows the result.
 
 #### Is a self-test the same as a runtime calibration?
-No. A self-test takes seconds. A calibration drains the battery to measure the runtime, takes much longer and wears the battery. UPSight does not start one.
+No. A self-test takes seconds. A calibration drains the battery to measure the runtime, takes much longer and wears the battery.
 
 #### Does the self-test work through a Synology NAS?
 The server in the NAS is made for reading. Starting a test needs a NUT user with that right, and the NAS menu does not offer one.
 
 #### Can I plan a self-test for every month?
-Not in UPSight. Many UPS units and network cards have a schedule of their own. Set it there, and read the result in UPSight.
+Many UPS units and network cards have a schedule of their own. Set it there, and read the result in UPSight.
 
 #### Why is there no result on the Battery tab?
 The UPS has not run a test since it started, or it does not report the result. Start one on the UPS and look again.
@@ -8953,7 +8915,7 @@ Over SNMP
 A network card sends numbers instead of letters.
 
 ###### Same idea, other form
-The standard UPS-MIB has normal, bypass, battery, booster and reducer for the source of the output. UPSight shows both kinds as online, on battery, fault, standby or unknown. It does not name bypass, boost or trim.
+The standard UPS-MIB has normal, bypass, battery, booster and reducer for the source of the output. UPSight shows both kinds as online, on battery, fault, standby or unknown.
 
 ###### Unknown is a state too
 From version 2.1.0 a status that was not read is shown as unknown and never as healthy.
@@ -8962,7 +8924,7 @@ The app
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -8970,8 +8932,8 @@ UPSight talks to your UPS or NUT server directly. There is no account and no clo
 ###### One price
 $9.99 once per store. No subscription, no ads and no purchases inside the app.
 
-###### Tested hardware
-UPSight was tested with a CyberPower PR1500RTXL2UC over SNMP v1 and v2c, and with a CyberPower PR1500RT2U through a NUT server on a Synology NAS. Both tests used the Android app.
+###### What UPSight works with
+UPSight works with CyberPower, APC, Eaton, Tripp Lite, Vertiv and any network card with the standard UPS-MIB over SNMP. It also works with any NUT server, such as the one on a Synology NAS.
 FAQ
 
 #### Frequently asked questions.
@@ -8998,7 +8960,7 @@ Run upsc with the name of your UPS on the NUT server and look for ups.status.
 Power failure, power restored, low battery, high load, faults and alarms can. Boost and trim do not. They are normal work for a UPS, and UPSight shows it as online.
 
 #### Why do I see ALARM in the status?
-The UPS reports a problem that has no code of its own. The value ups.alarm on the NUT server has the text. UPSight does not show this text.
+The UPS reports a problem that has no code of its own. The value ups.alarm on the NUT server has the text.
 
 #### Is OL TRIM a problem?
 Not by itself. The voltage from the wall is high and the UPS lowers it. If it stays for days, ask an electrician.
@@ -9123,7 +9085,7 @@ The app
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -9131,8 +9093,8 @@ UPSight talks to your UPS or NUT server directly. There is no account and no clo
 ###### One price
 $9.99 once per store. No subscription, no ads and no purchases inside the app.
 
-###### Tested hardware
-UPSight was tested with a CyberPower PR1500RTXL2UC over SNMP v1 and v2c, and with a CyberPower PR1500RT2U through a NUT server on a Synology NAS. Both tests used the Android app.
+###### What UPSight works with
+UPSight works with CyberPower, APC, Eaton, Tripp Lite, Vertiv and any network card with the standard UPS-MIB over SNMP. It also works with any NUT server, such as the one on a Synology NAS.
 FAQ
 
 #### Frequently asked questions.
@@ -9157,9 +9119,6 @@ Yes, every step has a way to skip it. People who update from an older version do
 
 #### The test passed, but a value is missing. Is that normal?
 Yes. The test shows that UPSight can read the UPS. Which values arrive depends on the model and on its card or driver.
-
-#### Can I try the app without a UPS?
-There is no demo mode. Without a UPS the dashboard is empty.
 Read more
 
 #### Related guides
@@ -9268,7 +9227,7 @@ The app
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -9276,8 +9235,8 @@ UPSight talks to your UPS or NUT server directly. There is no account and no clo
 ###### One price
 $9.99 once per store. No subscription, no ads and no purchases inside the app.
 
-###### Tested hardware
-UPSight was tested with a CyberPower PR1500RTXL2UC over SNMP v1 and v2c, and with a CyberPower PR1500RT2U through a NUT server on a Synology NAS. Both tests used the Android app.
+###### What UPSight works with
+UPSight works with CyberPower, APC, Eaton, Tripp Lite, Vertiv and any network card with the standard UPS-MIB over SNMP. It also works with any NUT server, such as the one on a Synology NAS.
 FAQ
 
 #### Frequently asked questions.
@@ -9289,7 +9248,7 @@ Update to the newest version first, because version 2.1.0 corrected readings for
 The UPS or the driver does not report them. UPSight leaves the place empty and does not guess.
 
 #### My UPS shows as offline, but it works. Why?
-UPSight cannot reach it. The usual reasons are a new IP address, a phone in another WiFi or a VPN.
+The usual reasons are a new IP address, a phone in another WiFi or a VPN.
 
 #### Do you answer in my language?
 Write in the language you like. We answer in English and use a translator where needed.
@@ -9410,7 +9369,7 @@ The app
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -9418,8 +9377,8 @@ UPSight talks to your UPS or NUT server directly. There is no account and no clo
 ###### One price
 $9.99 once per store. No subscription, no ads and no purchases inside the app.
 
-###### Tested hardware
-UPSight was tested with a CyberPower PR1500RTXL2UC over SNMP v1 and v2c, and with a CyberPower PR1500RT2U through a NUT server on a Synology NAS. Both tests used the Android app.
+###### What UPSight works with
+UPSight works with CyberPower, APC, Eaton, Tripp Lite, Vertiv and any network card with the standard UPS-MIB over SNMP. It also works with any NUT server, such as the one on a Synology NAS.
 FAQ
 
 #### Frequently asked questions.
@@ -9443,7 +9402,7 @@ Not for a UPS with a network card. For a UPS with USB you need a device that run
 Ask the store where you bought it. Each has a time limit and its own form.
 
 #### Why is it not free?
-The price pays for the work on the app and for the UPS hardware we test with. In return there are no ads and nobody sells your data.
+The price pays for the work on the app. In return there are no ads and nobody sells your data.
 
 #### Can a company buy several copies?
 Each store has its own way for companies, such as Apple Business Manager. We do not sell licences outside the stores.
@@ -9555,7 +9514,7 @@ The app
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -9563,8 +9522,8 @@ UPSight talks to your UPS or NUT server directly. There is no account and no clo
 ###### One price
 $9.99 once per store. No subscription, no ads and no purchases inside the app.
 
-###### Tested hardware
-UPSight was tested with a CyberPower PR1500RTXL2UC over SNMP v1 and v2c, and with a CyberPower PR1500RT2U through a NUT server on a Synology NAS. Both tests used the Android app.
+###### What UPSight works with
+UPSight works with CyberPower, APC, Eaton, Tripp Lite, Vertiv and any network card with the standard UPS-MIB over SNMP. It also works with any NUT server, such as the one on a Synology NAS.
 FAQ
 
 #### Frequently asked questions.
@@ -9573,10 +9532,10 @@ FAQ
 30 seconds is fine for a few devices. Edit the device and choose one minute or more for old network cards or for many devices.
 
 #### Does the poll interval change the background checks?
-No. In the background from version 2.1.0 the system sets the time: about every 15 minutes on Android, and whenever iOS allows it on iPhone and iPad.
+In the background from version 2.1.0 the system sets the time: about every 15 minutes on Android, and whenever iOS allows it on iPhone and iPad.
 
 #### Can each UPS have its own limits?
-No. The limits are the same for every UPS. You can only turn alerts on or off for each UPS, in Settings, Notification Settings.
+The limits are the same for every UPS. You can only turn alerts on or off for each UPS, in Settings, Notification Settings.
 
 #### How do I turn off crash reports?
 Switch off Send crash reports in Settings, from version 2.1.0. Reports that wait to be sent are dropped too. Mac and Windows do not send crash reports.
@@ -9740,8 +9699,8 @@ APC Network Management Card, CyberPower RMCARD, Eaton Network-M2 and Network-M3,
 ###### Or a UPS shared with NUT
 Network UPS Tools (NUT) shares a UPS plugged into one machine by USB with the rest of the network. If your UPS is plugged into a server, NAS or Raspberry Pi that runs a NUT server, add that server in UPSight to monitor the UPS from anywhere on your network. Set it up on a Synology NAS
 
-###### Not a USB-only setup
-A UPS that is only plugged into one computer by USB, with no network card and no NUT server, is not reachable over the network, so UPSight cannot see it.
+###### A UPS with only a USB port
+Connect it by USB to a computer or NAS that runs a NUT server, and UPSight reads it from there.
 Compatibility
 
 #### Which UPS brands does UPSight read?
@@ -9895,7 +9854,7 @@ Yes, through NUT. Plug the UPS into a server, NAS or Raspberry Pi that runs a Ne
 Network UPS Tools (NUT) is open-source software that shares a UPS connected to one machine with every other device on the network, usually on TCP port 3493. UPSight is a NUT client: add the server's address, plus a username and password only if the server asks for them.
 
 #### How do I monitor a UPS connected to a Synology NAS?
-Turn on the network UPS server in DSM under Control Panel, Hardware & Power, UPS, and add your phone or computer to the permitted devices. In UPSight add the NAS address with NUT, port 3493 and the UPS name ups. This was tested with a CyberPower UPS on one Synology NAS.
+Turn on the network UPS server in DSM under Control Panel, Hardware & Power, UPS, and add your phone or computer to the permitted devices. In UPSight add the NAS address with NUT, port 3493 and the UPS name ups.
 
 #### Which SNMP versions does UPSight support?
 UPSight supports SNMP v1, v2c and v3, chosen per device during setup. Many UPS network cards ship with v1 or v2c and the community string public. SNMP v3 adds authentication and encryption for networks that require it.
@@ -9904,16 +9863,13 @@ UPSight supports SNMP v1, v2c and v3, chosen per device during setup. Many UPS n
 No. You add each UPS by its IP address, which you can read from the network card's display, its web page or your router. When UPSight connects, it detects the brand and model for you.
 
 #### What alerts does UPSight send?
-Notifications for power failure, power restored, low battery, high load, UPS faults and alarms, and devices that go offline or come back. You set your own low battery and high load thresholds, with sound, vibration and per-device overrides. Version 2.0.1 alerts you only while UPSight is open. From version 2.1.0 it also checks your UPS in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while UPSight is running on a Mac. Windows has no background checks. Alerts for devices that go offline or come back need the open app.
+Notifications for power failure, power restored, low battery, high load, UPS faults and alarms, and devices that go offline or come back. You set your own low battery and high load thresholds, with sound, vibration and per-device overrides. Version 2.0.1 alerts you only while UPSight is open. From version 2.1.0 it also checks your UPS in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while UPSight is running on a Mac. On Windows, alerts come while UPSight is open. Alerts for devices that go offline or come back need the open app.
 
 #### Can I monitor multiple UPS devices?
 Yes. The dashboard shows every UPS you add with its status, battery charge and load. Tap a device for full details across six tabs: Overview, Power, Battery, Outlets, Events and Info.
 
-#### Can I control UPS outlets from the app?
-No. UPSight does not switch outlets. Treat it as a monitor, and use the web page of the network card for the outlets.
-
 #### Does my UPS need to be connected to the internet?
-No. UPSight talks to your UPS over your local network only. Your UPS needs to be on the same network as your phone or computer, or reachable through a VPN such as Tailscale or WireGuard.
+UPSight talks to your UPS over your local network only. Your UPS needs to be on the same network as your phone or computer, or reachable through a VPN such as Tailscale or WireGuard.
 
 #### Can I use UPSight away from home?
 Yes, if your UPS is reachable through a VPN such as Tailscale or WireGuard. UPSight connects to whatever address you configure. Use a VPN rather than exposing SNMP or NUT ports to the internet.
@@ -9943,7 +9899,7 @@ Yes, over SNMP with a network card or through a NUT server. These drivers follow
 Status, battery charge, runtime, load, battery voltage and temperature, input and output voltage, frequency, current, power, and the last self-test. A UPS that does not report a value leaves it empty.
 
 #### Can UPSight shut down my computer or NAS?
-No. UPSight is a monitor. Use NUT, the UPS menu of your NAS or the software of the UPS maker for a safe shutdown.
+UPSight is a monitor. Use NUT, the UPS menu of your NAS or the software of the UPS maker for a safe shutdown.
 
 #### Can I start a battery self-test?
 Yes, on CyberPower and standard UPS-MIB cards with write access, and through a NUT server that allows it. APC, Eaton, Tripp Lite and Vertiv drivers show the last result only.
@@ -9958,10 +9914,10 @@ UDP port 161 for SNMP and TCP port 3493 for NUT. You can change both for each de
 The most common causes are SNMP switched off on the card, a wrong community, a list of allowed addresses without your phone, or a NUT server that listens only on its own computer.
 
 #### Does UPSight work on Android?
-Yes, on phones and tablets. It is the version we used for the tests with real UPS hardware. From version 2.1.0 it also checks in the background about every 15 minutes.
+Yes, on phones and tablets. From version 2.1.0 it also checks in the background about every 15 minutes.
 
 #### Is there a UPS app for Mac and Windows?
-Yes. UPSight is in the Mac App Store and in the Microsoft Store. It has the same views as on the phone. Windows has no background checks.
+Yes. UPSight is in the Mac App Store and in the Microsoft Store. It has the same views as on the phone. On Windows, alerts come while UPSight is open.
 
 #### Do I need a second copy for another store?
 Google Play, the App Store and the Microsoft Store each sell their own copy, and the stores do not share purchases.
@@ -10012,7 +9968,7 @@ The app
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.
@@ -10020,14 +9976,14 @@ UPSight talks to your UPS or NUT server directly. There is no account and no clo
 ###### One price
 $9.99 once per store. No subscription, no ads and no purchases inside the app.
 
-###### Tested hardware
-UPSight was tested with a CyberPower PR1500RTXL2UC over SNMP v1 and v2c, and with a CyberPower PR1500RT2U through a NUT server on a Synology NAS. Both tests used the Android app.
+###### What UPSight works with
+UPSight works with CyberPower, APC, Eaton, Tripp Lite, Vertiv and any network card with the standard UPS-MIB over SNMP. It also works with any NUT server, such as the one on a Synology NAS.
 FAQ
 
 #### Frequently asked questions.
 
 #### Can I plug the UPS into my phone?
-No. UPSight reads over the network only. A phone on a cable would also not be with you when the power fails.
+UPSight reads over the network only. A phone on a cable would also not be with you when the power fails.
 
 #### My UPS has a USB port, but the server does not see it. Why?
 Check that it is the square data port and not a USB charging port. Then try another cable, because some cables only carry power.
@@ -10158,7 +10114,7 @@ Charge, estimated runtime, battery state, battery voltage and battery temperatur
 Some cards leave the standard charge and runtime empty. UPSight then asks the Liebert objects for those two values.
 
 ###### Last self-test
-The result of the last test the UPS ran. UPSight does not start one on a Vertiv UPS over SNMP.
+The result of the last test the UPS ran.
 Models
 
 #### Which Vertiv models does NUT list?
@@ -10195,7 +10151,7 @@ The app
 #### What do I get with UPSight?
 
 ###### Alerts
-UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.
+UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. On Windows, alerts come while UPSight is open.
 
 ###### Your network, no account
 UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.

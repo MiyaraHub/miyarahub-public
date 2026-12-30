@@ -103,5 +103,6 @@
 
 ## Optional
 
+- [Full text of every English page](https://miyarahub.com/llms-full.txt)
 - Localized pages: every English page above is also published in 29 languages, at the same path behind a lowercase language prefix (ar, cs, da, de, el, es, fi, fr, he, hi, hu, id, it, ja, ko, nb, nl, pl, pt, pt-br, ro, ru, sv, th, tr, uk, vi, zh-hans, zh-hant). The English URLs above are canonical.
 - [Raz Chalak Memorial (Web · Custom)](https://razchalak.com): A memorial site honoring Raz Chalak - a life timeline, photo galleries, voice memories, and a guestbook, on a lightweight admin system.

@@ -41,7 +41,7 @@
 - [APC UPS Monitor App for Smart-UPS - UPSight](https://miyarahub.com/apc-ups-monitor/): Read an APC Smart-UPS network card over SNMP, or a USB Back-UPS through a NUT server, on phone, tablet and computer.
 - [Belkin UPS Monitor App for old UPS - UPSight](https://miyarahub.com/belkin-ups-monitor/): A NUT server can still read many old Belkin UPS units. See their state on your phone, tablet or computer.
 - [Best UPS Monitoring App? A Fair Comparison](https://miyarahub.com/best-ups-monitoring-app/): UPSight, UPSnut Pro, UPS Power Monitor, PowerPanel and NUT tools compared: devices, SNMP, NUT, price model and limits.
-- [Compatible UPS Brands and Models - UPSight](https://miyarahub.com/compatible-ups/): Which UPS brands work with UPSight: tested models, network cards read over SNMP, and 1,381 models listed by NUT.
+- [Compatible UPS Brands and Models - UPSight](https://miyarahub.com/compatible-ups/): Which UPS brands work with UPSight: network cards read over SNMP, and 1,381 models listed by NUT.
 - [CyberPower UPS App for RMCARD - UPSight](https://miyarahub.com/cyberpower-ups-monitor/): Read a CyberPower UPS through its RMCARD network card or a NUT server on iPhone, iPad, Android, Mac or Windows.
 - [Dell UPS Monitor App: Tower and Rack - UPSight](https://miyarahub.com/dell-ups-monitor/): Read a Dell tower or rack UPS on your phone through a NUT server, over USB, serial or its network card.
 - [Eaton UPS Monitor App: 5P, 9PX, 9SX - UPSight](https://miyarahub.com/eaton-ups-monitor/): Read an Eaton UPS over SNMP through a Network-M2 or M3 card, or by USB through a NUT server. Phone, tablet and computer.

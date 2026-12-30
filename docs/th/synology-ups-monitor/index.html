@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ดู UPS บน Synology NAS ด้วย iPhone และ Android - UPSight</title>
+    <meta name="description" content="ดู UPS ที่เสียบกับ Synology NAS บน iPhone, iPad, Android, Mac หรือ Windows วิธีตั้งค่า: เปิดเซิร์ฟเวอร์ UPS ใน DSM อนุญาตอุปกรณ์ แล้วเพิ่มผ่าน NUT">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="th_TH">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="ดู UPS บน Synology NAS ด้วย iPhone และ Android - UPSight">
+    <meta property="og:description" content="ดู UPS ที่เสียบกับ Synology NAS บน iPhone, iPad, Android, Mac หรือ Windows วิธีตั้งค่า: เปิดเซิร์ฟเวอร์ UPS ใน DSM อนุญาตอุปกรณ์ แล้วเพิ่มผ่าน NUT">
+    <meta property="og:url" content="https://miyarahub.com/th/synology-ups-monitor/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ดู UPS บน Synology NAS ด้วย iPhone และ Android - UPSight">
+    <meta name="twitter:description" content="ดู UPS ที่เสียบกับ Synology NAS บน iPhone, iPad, Android, Mac หรือ Windows วิธีตั้งค่า: เปิดเซิร์ฟเวอร์ UPS ใน DSM อนุญาตอุปกรณ์ แล้วเพิ่มผ่าน NUT">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="Synology UPS monitor, Synology UPS iPhone, Synology UPS Android, Synology NUT server, DSM network UPS server, NUT client Synology">
+    <link rel="canonical" href="https://miyarahub.com/th/synology-ups-monitor/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/synology-ups-monitor/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/synology-ups-monitor/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/synology-ups-monitor/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/synology-ups-monitor/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/synology-ups-monitor/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/synology-ups-monitor/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/synology-ups-monitor/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/synology-ups-monitor/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/synology-ups-monitor/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/synology-ups-monitor/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/synology-ups-monitor/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/synology-ups-monitor/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/synology-ups-monitor/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/synology-ups-monitor/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/synology-ups-monitor/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/synology-ups-monitor/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/synology-ups-monitor/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/synology-ups-monitor/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/synology-ups-monitor/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/synology-ups-monitor/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/synology-ups-monitor/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/synology-ups-monitor/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/synology-ups-monitor/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/synology-ups-monitor/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/synology-ups-monitor/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/synology-ups-monitor/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/synology-ups-monitor/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/synology-ups-monitor/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/synology-ups-monitor/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/synology-ups-monitor/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/synology-ups-monitor/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "สตูดิโอซอฟต์แวร์อิสระขนาดเล็กที่สร้างแอปเนทีฟ แพลตฟอร์มเว็บและอีคอมเมิร์ซแบบฟูลสแตก เครื่องมือระบบและการมอนิเตอร์ การเชื่อมต่ออุปกรณ์ และไปป์ไลน์ DevOps", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "th", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/synology-ups-monitor/#webpage", "url": "https://miyarahub.com/synology-ups-monitor/", "name": "ดู UPS บน Synology NAS ด้วย iPhone และ Android - UPSight", "description": "ดู UPS ที่เสียบกับ Synology NAS บน iPhone, iPad, Android, Mac หรือ Windows วิธีตั้งค่า: เปิดเซิร์ฟเวอร์ UPS ใน DSM อนุญาตอุปกรณ์ แล้วเพิ่มผ่าน NUT", "inLanguage": "th", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/synology-ups-monitor/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/synology-ups-monitor/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/synology-ups-monitor/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "หน้าแรก", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "UPS บน Synology NAS", "item": "https://miyarahub.com/synology-ups-monitor/"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/synology-ups-monitor/#faq", "url": "https://miyarahub.com/synology-ups-monitor/", "mainEntity": [{"@type": "Question", "name": "UPSight ใช้งานกับ UPS ที่ต่อกับ Synology NAS ได้ไหม", "acceptedAnswer": {"@type": "Answer", "text": "ได้ DSM สามารถแชร์ UPS ที่เสียบกับ NAS ผ่าน USB ด้วยเซิร์ฟเวอร์ NUT และ UPSight เป็นไคลเอนต์ NUT โดยได้ทดสอบกับ CyberPower PR1500RT2U บน Synology NAS หนึ่งเครื่อง และอ่านค่าด้วยแอป Android รุ่นอื่นอาจรายงานค่าน้อยกว่าหรือมากกว่านี้"}}, {"@type": "Question", "name": "ทำไม NAS จึงปฏิเสธการเชื่อมต่อ", "acceptedAnswer": {"@type": "Answer", "text": "อุปกรณ์ไม่อยู่ในรายการที่ได้รับอนุญาต DSM จะตอบเฉพาะที่อยู่ที่คุณเพิ่มไว้ในอุปกรณ์ DiskStation ที่อนุญาต (Permitted DiskStation Devices) ดังนั้นให้เพิ่มที่อยู่ของโทรศัพท์หรือคอมพิวเตอร์ของคุณ และกำหนดที่อยู่แบบคงที่ในเราเตอร์เพื่อไม่ให้เปลี่ยน"}}, {"@type": "Question", "name": "ต้องใช้ชื่อผู้ใช้และรหัสผ่านไหม", "acceptedAnswer": {"@type": "Answer", "text": "ไม่ต้อง สำหรับการอ่าน UPS บน NAS ที่ทดสอบ ให้เว้นว่างทั้งสองช่องใน UPSight และกรอกเฉพาะเมื่อเซิร์ฟเวอร์ของคุณขอให้เข้าสู่ระบบ"}}, {"@type": "Question", "name": "UPSight จะปิด NAS ของฉันเมื่อไฟดับไหม", "acceptedAnswer": {"@type": "Answer", "text": "ไม่ DSM เป็นผู้ตัดสินว่า NAS จะเข้าสู่เซฟโหมดเมื่อใด ตามเวลาที่คุณตั้งไว้ในหน้า UPS เดียวกัน ส่วน UPSight อ่านค่า UPS แสดงสถานะ และแจ้งเตือนคุณเกี่ยวกับสถานะนั้น"}}, {"@type": "Question", "name": "แอปแจ้งเตือนเมื่อปิดอยู่ไหม", "acceptedAnswer": {"@type": "Answer", "text": "เวอร์ชัน 2.0.1 จะแจ้งเตือนคุณเฉพาะขณะที่ UPSight เปิดอยู่เท่านั้น ตั้งแต่เวอร์ชัน 2.1.0 แอปจะตรวจสอบ UPS ของคุณในเบื้องหลังด้วย: ประมาณทุก 15 นาทีบน Android เมื่อระบบอนุญาตบน iPhone และ iPad และขณะที่ UPSight ทำงานอยู่บน Mac ส่วน Windows ไม่มีการตรวจสอบในเบื้องหลัง การแจ้งเตือนอุปกรณ์ที่ออฟไลน์หรือกลับมาออนไลน์ต้องเปิดแอปไว้"}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/th/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="โลโก้ MiyaraHub"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="เมนู"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="ภาษา">
+            <li><a href="/th/" onclick="closeNav()">หน้าแรก</a></li>
+            <li><a href="/th/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#setup" onclick="closeNav()">การตั้งค่า</a></li>
+            <li><a href="#faq" onclick="closeNav()">คำถามที่พบบ่อย</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/th/">MiyaraHub</a> / <a href="/th/upsight/">UPSight</a> / UPS บน Synology NAS</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight &middot; Synology NAS และ NUT</span><span class="h1t">ตรวจสอบ UPS บน Synology NAS ของคุณ<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">UPS ที่เสียบกับ Synology NAS ผ่าน USB สามารถอ่านค่าได้จากโทรศัพท์ แท็บเล็ต หรือคอมพิวเตอร์ของคุณ DSM จะแชร์ UPS เป็นเซิร์ฟเวอร์ Network UPS Tools (NUT) และ UPSight อ่านเซิร์ฟเวอร์นั้นโดยตรงผ่านเครือข่ายของคุณ โดยไม่มีบัญชีคลาวด์คั่นกลาง</p>
+            <div class="store-row"><a class="btn primary" href="/th/upsight/">ดู UPSight</a></div>
+        </div>
+    </header>
+
+    <section id="setup" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">การตั้งค่า</div><h2 class="sec-title">จะอ่านค่า UPS ของ Synology ใน UPSight ได้อย่างไร</h2><p class="sec-desc">ตั้งค่าสองอย่างใน DSM แล้วเพิ่มอุปกรณ์หนึ่งรายการในแอป</p></div>
+            <div class="steps">
+                <div class="step fade"><div class="n">1</div><h3>เปิดเซิร์ฟเวอร์ UPS ผ่านเครือข่าย</h3><p>ใน DSM ให้เปิดแผงควบคุม (Control Panel) ฮาร์ดแวร์และพลังงาน (Hardware &amp; Power) แล้วเลือก UPS เปิดการรองรับ UPS สำหรับ UPS แบบ USB จากนั้นเปิดเซิร์ฟเวอร์ UPS ผ่านเครือข่าย ซึ่งปิดอยู่ตามค่าเริ่มต้น</p></div>
+                <div class="step fade"><div class="n">2</div><h3>อนุญาตอุปกรณ์ของคุณ</h3><p>ในหน้าเดียวกัน ให้เปิดอุปกรณ์ DiskStation ที่อนุญาต (Permitted DiskStation Devices) แล้วเพิ่มที่อยู่ IP ของโทรศัพท์ แท็บเล็ต หรือคอมพิวเตอร์ทุกเครื่องที่จะใช้ UPSight จากนั้นนำการเปลี่ยนแปลงไปใช้</p></div>
+                <div class="step fade"><div class="n">3</div><h3>เพิ่ม NAS ใน UPSight</h3><p>เพิ่มอุปกรณ์ เลือก NUT แล้วป้อนที่อยู่ IP ของ NAS คงพอร์ต 3493 และชื่อ UPS ups ไว้ กดทดสอบการเชื่อมต่อ แล้วบันทึก</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="values">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">สิ่งที่คุณเห็น</div><h2 class="sec-title">Synology NAS รายงานอะไรเกี่ยวกับ UPS</h2><p class="sec-desc">ค่าที่ NAS ที่ทดสอบส่งมาสำหรับ CyberPower PR1500RT2U ทั้งนี้ UPS ของคุณเป็นตัวกำหนดว่าจะรายงานอะไร</p></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>ที่แสดง</h4><p>สถานะ ประจุแบตเตอรี่ เวลาสำรองไฟ โหลด แรงดันไฟขาเข้าและขาออก ความถี่ แรงดันแบตเตอรี่ ผู้ผลิต และรุ่น</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>สิ่งที่ NAS เครื่องนั้นไม่ได้ส่ง</h4><p>กำลังไฟขาออก กระแสขาออก และอุณหภูมิแบตเตอรี่ UPSight จะเว้นว่างไว้แทนการแสดงเลขศูนย์</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="trouble" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">หากเชื่อมต่อไม่ได้</div><h2 class="sec-title">ทำไม UPSight จึงเข้าถึง NAS ไม่ได้</h2><p class="sec-desc">มีสามอย่างที่ควรตรวจสอบ</p></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9888;</span><div><h4>การเข้าถึงถูกปฏิเสธ</h4><p>NAS ตอบกลับแต่ปฏิเสธ ที่อยู่ของอุปกรณ์คุณไม่อยู่ในรายการที่ได้รับอนุญาต หรือเปลี่ยนไปหลังจากที่คุณเพิ่มไว้</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>ไม่มีการตอบกลับที่พอร์ต 3493</h4><p>เซิร์ฟเวอร์ UPS ผ่านเครือข่ายปิดอยู่ หรือมีกฎไฟร์วอลล์บน NAS ที่บล็อกพอร์ตนี้</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>ไม่พบ UPS</h4><p>ชื่อ UPS ใน UPSight ต้องเป็น ups ตัวพิมพ์เล็ก DSM แชร์ UPS ด้วยชื่อนี้</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">คำถามที่พบบ่อย</div><h2 class="sec-title">คำถามที่พบบ่อย</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">UPSight ใช้งานกับ UPS ที่ต่อกับ Synology NAS ได้ไหม <span class="arw">+</span></div><div class="a"><div class="a-in">ได้ DSM สามารถแชร์ UPS ที่เสียบกับ NAS ผ่าน USB ด้วยเซิร์ฟเวอร์ NUT และ UPSight เป็นไคลเอนต์ NUT โดยได้ทดสอบกับ CyberPower PR1500RT2U บน Synology NAS หนึ่งเครื่อง และอ่านค่าด้วยแอป Android รุ่นอื่นอาจรายงานค่าน้อยกว่าหรือมากกว่านี้</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">ทำไม NAS จึงปฏิเสธการเชื่อมต่อ <span class="arw">+</span></div><div class="a"><div class="a-in">อุปกรณ์ไม่อยู่ในรายการที่ได้รับอนุญาต DSM จะตอบเฉพาะที่อยู่ที่คุณเพิ่มไว้ในอุปกรณ์ DiskStation ที่อนุญาต (Permitted DiskStation Devices) ดังนั้นให้เพิ่มที่อยู่ของโทรศัพท์หรือคอมพิวเตอร์ของคุณ และกำหนดที่อยู่แบบคงที่ในเราเตอร์เพื่อไม่ให้เปลี่ยน</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">ต้องใช้ชื่อผู้ใช้และรหัสผ่านไหม <span class="arw">+</span></div><div class="a"><div class="a-in">ไม่ต้อง สำหรับการอ่าน UPS บน NAS ที่ทดสอบ ให้เว้นว่างทั้งสองช่องใน UPSight และกรอกเฉพาะเมื่อเซิร์ฟเวอร์ของคุณขอให้เข้าสู่ระบบ</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">UPSight จะปิด NAS ของฉันเมื่อไฟดับไหม <span class="arw">+</span></div><div class="a"><div class="a-in">ไม่ DSM เป็นผู้ตัดสินว่า NAS จะเข้าสู่เซฟโหมดเมื่อใด ตามเวลาที่คุณตั้งไว้ในหน้า UPS เดียวกัน ส่วน UPSight อ่านค่า UPS แสดงสถานะ และแจ้งเตือนคุณเกี่ยวกับสถานะนั้น</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">แอปแจ้งเตือนเมื่อปิดอยู่ไหม <span class="arw">+</span></div><div class="a"><div class="a-in">เวอร์ชัน 2.0.1 จะแจ้งเตือนคุณเฉพาะขณะที่ UPSight เปิดอยู่เท่านั้น ตั้งแต่เวอร์ชัน 2.1.0 แอปจะตรวจสอบ UPS ของคุณในเบื้องหลังด้วย: ประมาณทุก 15 นาทีบน Android เมื่อระบบอนุญาตบน iPhone และ iPad และขณะที่ UPSight ทำงานอยู่บน Mac ส่วน Windows ไม่มีการตรวจสอบในเบื้องหลัง การแจ้งเตือนอุปกรณ์ที่ออฟไลน์หรือกลับมาออนไลน์ต้องเปิดแอปไว้</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>ประกาศทางกฎหมาย &amp; เครื่องหมายการค้า</h3>
+            <p>UPSight เป็นแอปพลิเคชันอิสระของบุคคลที่สามที่พัฒนาและเผยแพร่โดย MiyaraHub Technologies LLC ไม่ได้สร้างโดย ไม่มีส่วนเกี่ยวข้องกับ ไม่ได้รับการรับรองจาก ไม่ได้รับการสนับสนุนจาก หรือมีความเชื่อมโยงอย่างเป็นทางการกับ CyberPower, Eaton, APC, Schneider Electric, Tripp Lite, Vertiv, Synology หรือผู้ผลิตรายอื่นใด</p>
+            <p>"CyberPower," "Eaton," "APC," "Back-UPS," "Smart-UPS," "Tripp Lite," "Vertiv," "Liebert," "Synology," "DiskStation" และชื่อผลิตภัณฑ์และโลโก้ที่เกี่ยวข้องทั้งหมดเป็นเครื่องหมายการค้าหรือเครื่องหมายการค้าจดทะเบียนของเจ้าของแต่ละราย ใช้ในที่นี้เพื่อระบุตัวตนและความเข้ากันได้เท่านั้น</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>พร้อมจับตาดูไฟของคุณหรือยัง</h2>
+            <p>รับ UPSight บนแพลตฟอร์มที่คุณเลือก ซื้อครั้งเดียวในราคา $9.99 ไม่มีค่าสมาชิก</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dsynology-ups-monitor" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX สงวนลิขสิทธิ์</div>
+            <ul>
+                <li><a href="/th/">หน้าแรก</a></li>
+                <li><a href="/th/support/">ฝ่ายสนับสนุน</a></li>
+                <li><a href="/th/privacy.html">ความเป็นส่วนตัว</a></li>
+                <li><a href="/th/terms.html">ข้อกำหนด</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="แอปของ MiyaraHub"><span class="fa-h">แอป</span><a href="/th/avr-maestro/">AVR Maestro</a><a href="/th/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/th/synology-manager/">Syno Manager</a><a href="/th/upsight/">UPSight</a><a href="/th/fury-path/">FuryPath</a><a href="/th/uc-remote/">UC Remote</a><a href="/th/almanox/">Almanox</a><a href="/th/nexus-deck/">NexusDeck</a><a href="/th/avr-maestro-mc/">AVR Maestro MC</a><a href="/th/network-deck/">Network Deck</a><a href="/th/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/th/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/th/elan-audio-lab/">Elan Audio Lab</a><a href="/th/support/">ฝ่ายสนับสนุน</a></div>
+    <p class="foot-tm">แอปของ MiyaraHub เป็นอิสระและไม่มีความเกี่ยวข้อง ไม่ได้รับการรับรอง และไม่ได้รับการสนับสนุนจากผู้ผลิตฮาร์ดแวร์และบริการที่แอปเหล่านี้ทำงานร่วมด้วย เครื่องหมายการค้าทั้งหมดเป็นของเจ้าของที่เกี่ยวข้อง <a href="/th/#legal">ประกาศเครื่องหมายการค้า</a> &middot; <a href="/th/accessibility.html">การเข้าถึง</a> &middot; <a href="/th/legal-notice.html">ประกาศทางกฎหมาย</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

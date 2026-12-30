@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>在 iPhone 和 Android 上监控 Synology NAS 的 UPS - UPSight</title>
-    <meta name="description" content="在 iPhone、iPad、Android、Mac 或 Windows 上查看连接到 Synology NAS 的 UPS。设置方法：在 DSM 中开启 UPS 服务器，允许你的设备，再通过 NUT 添加。">
+    <title>Synology NAS UPS 监控应用 - UPSight</title>
+    <meta name="description" content="在手机、平板电脑或电脑上查看 Synology NAS 上的 UPS。在 DSM 中开启 UPS 服务器，允许该设备，然后添加。">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta property="og:site_name" content="MiyaraHub">
     <meta property="og:type" content="website">
@@ -38,8 +38,8 @@
 <meta property="og:locale:alternate" content="uk_UA" />
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-    <meta property="og:title" content="在 iPhone 和 Android 上监控 Synology NAS 的 UPS - UPSight">
-    <meta property="og:description" content="在 iPhone、iPad、Android、Mac 或 Windows 上查看连接到 Synology NAS 的 UPS。设置方法：在 DSM 中开启 UPS 服务器，允许你的设备，再通过 NUT 添加。">
+    <meta property="og:title" content="Synology NAS UPS 监控应用 - UPSight">
+    <meta property="og:description" content="在手机、平板电脑或电脑上查看 Synology NAS 上的 UPS。在 DSM 中开启 UPS 服务器，允许该设备，然后添加。">
     <meta property="og:url" content="https://miyarahub.com/zh-hans/synology-ups-monitor/">
     <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
     <meta property="og:image:type" content="image/png">
@@ -47,11 +47,11 @@
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="在 iPhone 和 Android 上监控 Synology NAS 的 UPS - UPSight">
-    <meta name="twitter:description" content="在 iPhone、iPad、Android、Mac 或 Windows 上查看连接到 Synology NAS 的 UPS。设置方法：在 DSM 中开启 UPS 服务器，允许你的设备，再通过 NUT 添加。">
+    <meta name="twitter:title" content="Synology NAS UPS 监控应用 - UPSight">
+    <meta name="twitter:description" content="在手机、平板电脑或电脑上查看 Synology NAS 上的 UPS。在 DSM 中开启 UPS 服务器，允许该设备，然后添加。">
     <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
     <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
-    <meta name="keywords" content="Synology UPS monitor, Synology UPS iPhone, Synology UPS Android, Synology NUT server, DSM network UPS server, NUT client Synology">
+    <meta name="keywords" content="Synology UPS app, monitor UPS Synology, Synology NUT server, Synology network UPS server, Permitted DiskStation Devices, DSM UPS app">
     <link rel="canonical" href="https://miyarahub.com/zh-hans/synology-ups-monitor/">
 <!--hreflang-->
 <link rel="alternate" hreflang="en" href="https://miyarahub.com/synology-ups-monitor/" />
@@ -118,8 +118,17 @@
         .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
         .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
         .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
     </style>
-    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "一家小而独立的软件工作室，专注原生应用、全栈网站与电商平台、系统与监控工具、设备集成以及 DevOps 流水线。", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "zh-Hans", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/synology-ups-monitor/#webpage", "url": "https://miyarahub.com/synology-ups-monitor/", "name": "在 iPhone 和 Android 上监控 Synology NAS 的 UPS - UPSight", "description": "在 iPhone、iPad、Android、Mac 或 Windows 上查看连接到 Synology NAS 的 UPS。设置方法：在 DSM 中开启 UPS 服务器，允许你的设备，再通过 NUT 添加。", "inLanguage": "zh-Hans", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/synology-ups-monitor/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/synology-ups-monitor/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/synology-ups-monitor/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "主页", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "连接到 Synology NAS 的 UPS", "item": "https://miyarahub.com/synology-ups-monitor/"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/synology-ups-monitor/#faq", "url": "https://miyarahub.com/synology-ups-monitor/", "mainEntity": [{"@type": "Question", "name": "UPSight 能否配合连接到 Synology NAS 的 UPS 使用？", "acceptedAnswer": {"@type": "Answer", "text": "可以。DSM 可以通过 NUT 服务器共享以 USB 连接到 NAS 的 UPS，而 UPSight 是 NUT 客户端。我们用一台 Synology NAS 上的 CyberPower PR1500RT2U 做过测试，由 Android 应用读取。其他型号报告的数值可能更少或更多。"}}, {"@type": "Question", "name": "为什么 NAS 拒绝连接？", "acceptedAnswer": {"@type": "Answer", "text": "因为该设备不在允许列表中。DSM 只响应你在“允许的 DiskStation 设备”(Permitted DiskStation Devices) 中添加的地址，因此请添加手机或电脑的地址，并在路由器中为其设置固定地址，使其不会变化。"}}, {"@type": "Question", "name": "需要用户名和密码吗？", "acceptedAnswer": {"@type": "Answer", "text": "在测试过的 NAS 上，读取 UPS 不需要。在 UPSight 中将两项留空即可，只有当你的服务器要求登录时才填写。"}}, {"@type": "Question", "name": "停电时 UPSight 会关闭我的 NAS 吗？", "acceptedAnswer": {"@type": "Answer", "text": "不会。NAS 何时进入安全模式由 DSM 决定，依据是你在同一个 UPS 页面上设置的时间。UPSight 读取 UPS，显示其状态并就状态向你发出提醒。"}}, {"@type": "Question", "name": "应用关闭时会提醒我吗？", "acceptedAnswer": {"@type": "Answer", "text": "2.0.1 版仅在 UPSight 打开时提醒你。从 2.1.0 版起，它还会在后台检查你的 UPS：在 Android 上大约每 15 分钟一次，在 iPhone 和 iPad 上于系统允许时进行，在 Mac 上于 UPSight 运行期间进行。Windows 没有后台检查。设备离线或重新上线的提醒需要应用处于打开状态。"}}]}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "一家小而独立的软件工作室，专注原生应用、全栈网站与电商平台、系统与监控工具、设备集成以及 DevOps 流水线。", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "zh-Hans", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/synology-ups-monitor/#webpage", "url": "https://miyarahub.com/synology-ups-monitor/", "name": "Synology NAS UPS 监控应用 - UPSight", "description": "在手机、平板电脑或电脑上查看 Synology NAS 上的 UPS。在 DSM 中开启 UPS 服务器，允许该设备，然后添加。", "inLanguage": "zh-Hans", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/synology-ups-monitor/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/synology-ups-monitor/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/nut-client-app/", "https://miyarahub.com/nut-connection-refused/", "https://miyarahub.com/usb-ups-monitor/", "https://miyarahub.com/cyberpower-ups-monitor/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/synology-ups-monitor/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "主页", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "连接到 Synology NAS 的 UPS", "item": "https://miyarahub.com/synology-ups-monitor/"}]}, {"@type": "HowTo", "@id": "https://miyarahub.com/synology-ups-monitor/#howto", "name": "如何在 UPSight 中读取我的 Synology UPS？", "step": [{"@type": "HowToStep", "position": 1, "name": "开启网络 UPS 服务器", "text": "在 DSM 中打开 Control Panel、Hardware & Power、UPS。为 USB UPS 开启 UPS 支持，然后开启网络 UPS 服务器。它默认是关闭的。", "url": "https://miyarahub.com/synology-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 2, "name": "允许你的设备", "text": "在同一页面打开“允许的 DiskStation 设备”(Permitted DiskStation Devices)，添加每一台将运行 UPSight 的手机、平板电脑或电脑的 IP 地址，然后应用更改。", "url": "https://miyarahub.com/synology-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 3, "name": "在 UPSight 中添加 NAS", "text": "添加设备，选择 NUT，并输入 NAS 的 IP 地址。保留端口 3493 和 UPS 名称 ups。运行“测试联机”，然后保存。", "url": "https://miyarahub.com/synology-ups-monitor/#setup"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/synology-ups-monitor/#faq", "url": "https://miyarahub.com/synology-ups-monitor/", "mainEntity": [{"@type": "Question", "name": "UPSight 能否配合连接到 Synology NAS 的 UPS 使用？", "acceptedAnswer": {"@type": "Answer", "text": "可以。DSM 可以通过 NUT 服务器共享以 USB 连接到 NAS 的 UPS，而 UPSight 是 NUT 客户端。我们用一台 Synology NAS 上的 CyberPower PR1500RT2U 做过测试，由 Android 应用读取。其他型号报告的数值可能更少或更多。"}}, {"@type": "Question", "name": "为什么 NAS 拒绝连接？", "acceptedAnswer": {"@type": "Answer", "text": "因为该设备不在允许列表中。DSM 只响应你在“允许的 DiskStation 设备”(Permitted DiskStation Devices) 中添加的地址，因此请添加手机或电脑的地址，并在路由器中为其设置固定地址，使其不会变化。"}}, {"@type": "Question", "name": "需要用户名和密码吗？", "acceptedAnswer": {"@type": "Answer", "text": "在测试过的 NAS 上，读取 UPS 不需要。在 UPSight 中将两项留空即可，只有当你的服务器要求登录时才填写。"}}, {"@type": "Question", "name": "停电时 UPSight 会关闭我的 NAS 吗？", "acceptedAnswer": {"@type": "Answer", "text": "不会。NAS 何时进入安全模式由 DSM 决定，依据是你在同一个 UPS 页面上设置的时间。UPSight 读取 UPS，显示其状态并就状态向你发出提醒。"}}, {"@type": "Question", "name": "Synology NAS 上的 UPS 名称是什么？", "acceptedAnswer": {"@type": "Answer", "text": "是小写的 ups。DSM 对所有型号都用这个名称，所以你不必查找。"}}, {"@type": "Question", "name": "其他服务器可以从 NAS 读取同一台 UPS 吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以。另一台 Synology NAS 或任何带 NUT 客户端的电脑都能读取它并自行关机。将每台的地址添加到允许列表。"}}, {"@type": "Question", "name": "哪些 UPS 品牌能配合 Synology NAS 使用？", "acceptedAnswer": {"@type": "Answer", "text": "Synology 在其网站上维护 UPS 兼容性列表。NAS 内部使用 NUT 驱动，因此 APC、CyberPower 和 Eaton 的常见 USB 型号通常能被识别。"}}, {"@type": "Question", "name": "NAS 能读取带网络卡的 UPS 吗？", "acceptedAnswer": {"@type": "Answer", "text": "DSM 有针对 SNMP UPS 的设置。如果你的 UPS 有网络卡，UPSight 也可以不经 NAS 直接查询网络卡。"}}, {"@type": "Question", "name": "能配合 QNAP 或其他 NAS 使用吗？", "acceptedAnswer": {"@type": "Answer", "text": "任何提供 NUT 服务器的 NAS 应该以相同方式工作。UPS 名称和登录信息可能不同。我们只测试过 Synology NAS。"}}, {"@type": "Question", "name": "UPSight 和 Syno Manager 有什么区别？", "acceptedAnswer": {"@type": "Answer", "text": "UPSight 监看 UPS。Syno Manager 是我们针对 NAS 本身的应用，涵盖存储、系统健康和文件。"}}, {"@type": "Question", "name": "NAS 会发送自己的警告吗？", "acceptedAnswer": {"@type": "Answer", "text": "会，DSM 可以发送关于 UPS 的电子邮件或推送消息。在 DSM 通知设置中开启它们，作为得知停电的第二条途径。"}}]}]}</script>
 </head>
 <body>
 
@@ -137,7 +146,7 @@
     <header class="hero">
         <div class="wrap">
             <div class="crumb"><a href="/zh-hans/">MiyaraHub</a> / <a href="/zh-hans/upsight/">UPSight</a> / 连接到 Synology NAS 的 UPS</div>
-            <h1 class="hk"><span class="kicker h1k">UPSight &middot; Synology NAS 与 NUT</span><span class="h1t">监控 Synology NAS 上的 UPS。<span class="stargl">&#10022;</span></span></h1>
+            <h1 class="hk"><span class="kicker h1k">UPSight · Synology NAS 和 NUT</span><span class="h1t">监控 Synology NAS 上的 UPS。<span class="stargl">&#10022;</span></span></h1>
             <p class="hero-sub" style="margin-top:1.4rem">通过 USB 连接到 Synology NAS 的 UPS，可以用手机、平板电脑或电脑读取。DSM 将其作为 Network UPS Tools (NUT) 服务器共享，UPSight 通过你的网络直接读取该服务器，中间无需任何云账户。</p>
             <div class="store-row"><a class="btn primary" href="/zh-hans/upsight/">查看 UPSight</a></div>
         </div>
@@ -168,14 +177,26 @@
         <div class="wrap">
             <div class="sec-head"><div class="kicker">如果无法连接</div><h2 class="sec-title">为什么 UPSight 无法连接到 NAS？</h2><p class="sec-desc">需要检查三件事。</p></div>
             <div class="priv">
-                <div class="p"><span class="g">&#9888;</span><div><h4>访问被拒绝</h4><p>NAS 有响应但拒绝了请求。你的设备地址不在允许列表中，或在添加之后发生了变化。</p></div></div>
-                <div class="p"><span class="g">&#9678;</span><div><h4>端口 3493 无响应</h4><p>网络 UPS 服务器已关闭，或 NAS 上的防火墙规则阻止了该端口。</p></div></div>
-                <div class="p"><span class="g">&#9634;</span><div><h4>找不到 UPS</h4><p>UPSight 中的 UPS 名称必须是小写的 ups。DSM 以该名称共享 UPS。</p></div></div>
+                <div class="p"><span class="g">&#9673;</span><div><h4>访问被拒绝</h4><p>NAS 有响应但拒绝了请求。你的设备地址不在允许列表中，或在添加之后发生了变化。</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>端口 3493 无响应</h4><p>网络 UPS 服务器已关闭，或 NAS 上的防火墙规则阻止了该端口。</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>找不到 UPS</h4><p>UPSight 中的 UPS 名称必须是小写的 ups。DSM 以该名称共享 UPS。</p></div></div>
             </div>
         </div>
     </section>
 
-    <section id="faq">
+    <section id="app">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">应用</div><h2 class="sec-title">UPSight 能为我提供什么？</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>提醒</h4><p>应用打开时，UPSight 会就电源故障、电量不足、高负载和故障向你发出提醒。从版本 2.1.0 起，它还会在后台检查：在 Android 上大约每 15 分钟一次，在 iPhone 和 iPad 上于系统允许时进行，在 Mac 上于应用运行期间进行。Windows 没有后台检查。</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>你自己的网络，无需账户</h4><p>UPSight 直接与你的 UPS 或 NUT 服务器通信。两者之间没有账户，也没有云端。如需从外部访问，请使用 VPN。</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>一次定价</h4><p>每个应用商店一次性支付 $9.99。无订阅、无广告，应用内也没有任何购买项目。</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>经过实机测试的硬件</h4><p>UPSight 曾通过 SNMP v1 和 v2c 测试过 CyberPower PR1500RTXL2UC，并通过 Synology NAS 上的 NUT 服务器测试过 CyberPower PR1500RT2U。两项测试均使用 Android 应用。</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="sec-band">
         <div class="wrap">
             <div class="sec-head"><div class="kicker">常见问题</div><h2 class="sec-title">常见问题。</h2></div>
             <div class="faq">
@@ -183,7 +204,36 @@
                 <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">为什么 NAS 拒绝连接？ <span class="arw">+</span></div><div class="a"><div class="a-in">因为该设备不在允许列表中。DSM 只响应你在“允许的 DiskStation 设备”(Permitted DiskStation Devices) 中添加的地址，因此请添加手机或电脑的地址，并在路由器中为其设置固定地址，使其不会变化。</div></div></div>
                 <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">需要用户名和密码吗？ <span class="arw">+</span></div><div class="a"><div class="a-in">在测试过的 NAS 上，读取 UPS 不需要。在 UPSight 中将两项留空即可，只有当你的服务器要求登录时才填写。</div></div></div>
                 <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">停电时 UPSight 会关闭我的 NAS 吗？ <span class="arw">+</span></div><div class="a"><div class="a-in">不会。NAS 何时进入安全模式由 DSM 决定，依据是你在同一个 UPS 页面上设置的时间。UPSight 读取 UPS，显示其状态并就状态向你发出提醒。</div></div></div>
-                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">应用关闭时会提醒我吗？ <span class="arw">+</span></div><div class="a"><div class="a-in">2.0.1 版仅在 UPSight 打开时提醒你。从 2.1.0 版起，它还会在后台检查你的 UPS：在 Android 上大约每 15 分钟一次，在 iPhone 和 iPad 上于系统允许时进行，在 Mac 上于 UPSight 运行期间进行。Windows 没有后台检查。设备离线或重新上线的提醒需要应用处于打开状态。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Synology NAS 上的 UPS 名称是什么？ <span class="arw">+</span></div><div class="a"><div class="a-in">是小写的 ups。DSM 对所有型号都用这个名称，所以你不必查找。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">其他服务器可以从 NAS 读取同一台 UPS 吗？ <span class="arw">+</span></div><div class="a"><div class="a-in">可以。另一台 Synology NAS 或任何带 NUT 客户端的电脑都能读取它并自行关机。将每台的地址添加到允许列表。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">哪些 UPS 品牌能配合 Synology NAS 使用？ <span class="arw">+</span></div><div class="a"><div class="a-in">Synology 在其网站上维护 UPS 兼容性列表。NAS 内部使用 NUT 驱动，因此 APC、CyberPower 和 Eaton 的常见 USB 型号通常能被识别。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">NAS 能读取带网络卡的 UPS 吗？ <span class="arw">+</span></div><div class="a"><div class="a-in">DSM 有针对 SNMP UPS 的设置。如果你的 UPS 有网络卡，UPSight 也可以不经 NAS 直接查询网络卡。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">能配合 QNAP 或其他 NAS 使用吗？ <span class="arw">+</span></div><div class="a"><div class="a-in">任何提供 NUT 服务器的 NAS 应该以相同方式工作。UPS 名称和登录信息可能不同。我们只测试过 Synology NAS。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">UPSight 和 Syno Manager 有什么区别？ <span class="arw">+</span></div><div class="a"><div class="a-in">UPSight 监看 UPS。Syno Manager 是我们针对 NAS 本身的应用，涵盖存储、系统健康和文件。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">NAS 会发送自己的警告吗？ <span class="arw">+</span></div><div class="a"><div class="a-in">会，DSM 可以发送关于 UPS 的电子邮件或推送消息。在 DSM 通知设置中开启它们，作为得知停电的第二条途径。</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">了解更多</div><h2 class="sec-title">相关指南</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/zh-hans/nut-client-app/">适用于手机和电脑的 NUT 客户端应用</a></h4><p>适用于 iPhone、iPad、Android、Mac 和 Windows 的 NUT 客户端。通过 IP、端口 3493 和 UPS 名称添加 Network UPS Tools 服务器。</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/zh-hans/nut-connection-refused/">NUT 连接被拒绝：解决方法</a></h4><p>解决 UPS 应用中的 NUT 错误：连接被拒绝、访问被拒、数据过期、驱动未连接和未知 UPS。</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/zh-hans/usb-ups-monitor/">用手机监控 USB UPS</a></h4><p>手机无法读取 USB 线连接的 UPS。用 NUT 服务器或 NAS 共享它，再用 UPSight 在手机上查看。</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/zh-hans/cyberpower-ups-monitor/">适用于 RMCARD 的 CyberPower UPS 应用</a></h4><p>在 iPhone、iPad、Android、Mac 或 Windows 上，通过 RMCARD 网络卡或 NUT 服务器读取 CyberPower UPS。</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">来自同一开发者</div><h2 class="sec-title">MiyaraHub 的其他应用</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/zh-hans/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>截至 2026 年 12 月，在 Google Play、App Store 和 Microsoft Store 上的评分为 <span class="dev-rate" data-app="avr-maestro">4.8，共 424 条评分</span>。</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/zh-hans/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>截至 2026 年 12 月，在 App Store 和 Microsoft Store 上的评分为 <span class="dev-rate" data-app="projector-pilot">5.0，共 2 条评分</span>。</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/zh-hans/synology-manager/">Syno Manager</a></h4><p>截至 2026 年 12 月，在 App Store 上的评分为 <span class="dev-rate" data-app="synology-manager">4.5，共 14 条评分</span>。</p></div></div>
             </div>
         </div>
     </section>

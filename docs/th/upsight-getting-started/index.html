@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="th" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เริ่มใช้ UPSight: เพิ่ม UPS ของคุณ</title>
+    <meta name="description" content="ตั้งแต่ติดตั้งจนถึงค่าแรก: ต้องมีอะไร เพิ่ม UPS ผ่าน SNMP หรือ NUT อย่างไร และแท็บต่างๆ แสดงอะไร">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="th_TH">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="เริ่มใช้ UPSight: เพิ่ม UPS ของคุณ">
+    <meta property="og:description" content="ตั้งแต่ติดตั้งจนถึงค่าแรก: ต้องมีอะไร เพิ่ม UPS ผ่าน SNMP หรือ NUT อย่างไร และแท็บต่างๆ แสดงอะไร">
+    <meta property="og:url" content="https://miyarahub.com/th/upsight-getting-started/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="เริ่มใช้ UPSight: เพิ่ม UPS ของคุณ">
+    <meta name="twitter:description" content="ตั้งแต่ติดตั้งจนถึงค่าแรก: ต้องมีอะไร เพิ่ม UPS ผ่าน SNMP หรือ NUT อย่างไร และแท็บต่างๆ แสดงอะไร">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="UPSight setup, UPSight getting started, UPSight add device, UPSight guide">
+    <link rel="canonical" href="https://miyarahub.com/th/upsight-getting-started/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/upsight-getting-started/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/upsight-getting-started/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/upsight-getting-started/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/upsight-getting-started/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/upsight-getting-started/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/upsight-getting-started/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/upsight-getting-started/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/upsight-getting-started/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/upsight-getting-started/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/upsight-getting-started/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/upsight-getting-started/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/upsight-getting-started/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/upsight-getting-started/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/upsight-getting-started/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/upsight-getting-started/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/upsight-getting-started/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/upsight-getting-started/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/upsight-getting-started/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/upsight-getting-started/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/upsight-getting-started/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/upsight-getting-started/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/upsight-getting-started/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/upsight-getting-started/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/upsight-getting-started/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/upsight-getting-started/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/upsight-getting-started/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/upsight-getting-started/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/upsight-getting-started/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/upsight-getting-started/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/upsight-getting-started/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/upsight-getting-started/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "สตูดิโอซอฟต์แวร์อิสระขนาดเล็กที่สร้างแอปเนทีฟ แพลตฟอร์มเว็บและอีคอมเมิร์ซแบบฟูลสแตก เครื่องมือระบบและการมอนิเตอร์ การเชื่อมต่ออุปกรณ์ และไปป์ไลน์ DevOps", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "th", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/upsight-getting-started/#webpage", "url": "https://miyarahub.com/upsight-getting-started/", "name": "เริ่มใช้ UPSight: เพิ่ม UPS ของคุณ", "description": "ตั้งแต่ติดตั้งจนถึงค่าแรก: ต้องมีอะไร เพิ่ม UPS ผ่าน SNMP หรือ NUT อย่างไร และแท็บต่างๆ แสดงอะไร", "inLanguage": "th", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/upsight-getting-started/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/upsight-getting-started/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/upsight-settings/", "https://miyarahub.com/upsight-help/", "https://miyarahub.com/compatible-ups/", "https://miyarahub.com/snmp-vs-nut/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/upsight-getting-started/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "หน้าแรก", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "เริ่มต้นใช้งาน", "item": "https://miyarahub.com/upsight-getting-started/"}]}, {"@type": "HowTo", "@id": "https://miyarahub.com/upsight-getting-started/#howto", "name": "จะเพิ่ม UPS เครื่องแรกได้อย่างไร", "step": [{"@type": "HowToStep", "position": 1, "name": "เปิดคู่มือการตั้งค่า", "text": "ตั้งแต่เวอร์ชัน 2.1.0 คู่มือจะเปิดเองเมื่อติดตั้งใหม่ คุณเปิดอีกครั้งได้ในการตั้งค่า", "url": "https://miyarahub.com/upsight-getting-started/#setup"}, {"@type": "HowToStep", "position": 2, "name": "ป้อนที่อยู่", "text": "พิมพ์ที่อยู่ IP แล้วเลือก SNMP หรือ NUT", "url": "https://miyarahub.com/upsight-getting-started/#setup"}, {"@type": "HowToStep", "position": 3, "name": "เรียกใช้ทดสอบการเชื่อมต่อ", "text": "UPSight หายี่ห้อและเลือกไดรเวอร์ หากทดสอบไม่ผ่าน ข้อความจะบอกว่าควรตรวจอะไร", "url": "https://miyarahub.com/upsight-getting-started/#setup"}, {"@type": "HowToStep", "position": 4, "name": "บันทึกอุปกรณ์", "text": "ตั้งชื่อที่คุณจำได้ เช่น Rack หรือ Office", "url": "https://miyarahub.com/upsight-getting-started/#setup"}, {"@type": "HowToStep", "position": 5, "name": "ตั้งการแจ้งเตือน", "text": "อนุญาตการแจ้งเตือน และตรวจเกณฑ์สำหรับแบตเตอรี่ต่ำและโหลดสูง", "url": "https://miyarahub.com/upsight-getting-started/#setup"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/upsight-getting-started/#faq", "url": "https://miyarahub.com/upsight-getting-started/", "mainEntity": [{"@type": "Question", "name": "จะหาที่อยู่ IP ของ UPS ได้อย่างไร", "acceptedAnswer": {"@type": "Answer", "text": "ดูในรายการอุปกรณ์ของเราเตอร์ การ์ดเครือข่ายมักปรากฏด้วยชื่อผู้ผลิต UPS บางรุ่นแสดงที่อยู่บนจอแสดงผล"}}, {"@type": "Question", "name": "SNMP หรือ NUT: ควรเลือกแบบไหน", "acceptedAnswer": {"@type": "Answer", "text": "เลือก SNMP หากตัว UPS มีช่องเสียบเครือข่าย เลือก NUT หาก UPS ต่อสาย USB อยู่กับ NAS หรือคอมพิวเตอร์"}}, {"@type": "Question", "name": "ควรเลือกไดรเวอร์ใด", "acceptedAnswer": {"@type": "Answer", "text": "ไม่ต้องเลือก ทดสอบการเชื่อมต่อจะหายี่ห้อและเลือกไดรเวอร์ให้ แท็บข้อมูลของอุปกรณ์แสดงว่าใช้ตัวใด"}}, {"@type": "Question", "name": "เพิ่ม UPS ได้กี่เครื่อง", "acceptedAnswer": {"@type": "Answer", "text": "UPSight ไม่จำกัดจำนวน เมื่อมีอุปกรณ์หลายเครื่อง ให้เลือกช่วงเวลาโพลล์ที่นานขึ้น เพื่อให้เครือข่ายและโทรศัพท์ทำงานน้อยลง"}}, {"@type": "Question", "name": "จะย้ายอุปกรณ์ไปยังโทรศัพท์เครื่องใหม่ได้อย่างไร", "acceptedAnswer": {"@type": "Answer", "text": "ส่งออกการกำหนดค่าในการตั้งค่าแล้วนำเข้าบนโทรศัพท์เครื่องใหม่ ตั้งแต่เวอร์ชัน 2.1.0 ไฟล์ไม่มีรหัสผ่านและคอมมิวนิตี จึงต้องป้อนใหม่"}}, {"@type": "Question", "name": "ข้ามคู่มือการตั้งค่าได้ไหม", "acceptedAnswer": {"@type": "Answer", "text": "ได้ ทุกขั้นตอนมีวิธีข้าม ผู้ที่อัปเดตจากเวอร์ชันเก่าจะไม่เห็นคู่มือเลย"}}, {"@type": "Question", "name": "ทดสอบผ่านแล้วแต่มีค่าบางอย่างหายไป เป็นเรื่องปกติไหม", "acceptedAnswer": {"@type": "Answer", "text": "ปกติ การทดสอบแสดงว่า UPSight อ่าน UPS ได้ ส่วนค่าใดจะมาถึงขึ้นอยู่กับรุ่น และการ์ดหรือไดรเวอร์ของรุ่นนั้น"}}, {"@type": "Question", "name": "ลองใช้แอปโดยไม่มี UPS ได้ไหม", "acceptedAnswer": {"@type": "Answer", "text": "ไม่มีโหมดสาธิต หากไม่มี UPS แดชบอร์ดจะว่าง"}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/th/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="โลโก้ MiyaraHub"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="เมนู"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="ภาษา">
+            <li><a href="/th/" onclick="closeNav()">หน้าแรก</a></li>
+            <li><a href="/th/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#need" onclick="closeNav()">ก่อนเริ่มต้น</a></li>
+            <li><a href="#faq" onclick="closeNav()">คำถามที่พบบ่อย</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/th/">MiyaraHub</a> / <a href="/th/upsight/">UPSight</a> / เริ่มต้นใช้งาน</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · ก้าวแรก</span><span class="h1t">เริ่มใช้ UPSight: เพิ่ม UPS เครื่องแรกของคุณ<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">คุณต้องมีที่อยู่หนึ่งรายการ และชื่อหรือคอมมิวนิตีหนึ่งรายการ เมื่อมีข้อมูลเหล่านี้แล้ว การอ่านค่าแรกใช้เวลาไม่กี่นาที</p>
+            <div class="store-row"><a class="btn primary" href="/th/upsight/">ดู UPSight</a></div>
+        </div>
+    </header>
+
+    <section id="need" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">ก่อนเริ่มต้น</div><h2 class="sec-title">ต้องมีอะไรบ้าง</h2><p class="sec-desc">รายการใดรายการหนึ่งจากสองรายการก็พอ</p></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>สำหรับ UPS ที่มีการ์ดเครือข่าย</h4><p>ที่อยู่ IP ของการ์ด เวอร์ชัน SNMP และคอมมิวนิตีสำหรับอ่าน ต้องเปิด SNMP อยู่</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>สำหรับ UPS ที่ต่อสาย USB</h4><p>ที่อยู่ IP ของเซิร์ฟเวอร์ NUT และชื่อ UPS บนเซิร์ฟเวอร์นั้น บน Synology NAS ชื่อคือ ups</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="setup">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">ก้าวแรก</div><h2 class="sec-title">จะเพิ่ม UPS เครื่องแรกได้อย่างไร</h2></div>
+            <div class="steps">
+                <div class="step fade"><div class="n">1</div><h3>เปิดคู่มือการตั้งค่า</h3><p>ตั้งแต่เวอร์ชัน 2.1.0 คู่มือจะเปิดเองเมื่อติดตั้งใหม่ คุณเปิดอีกครั้งได้ในการตั้งค่า</p></div>
+                <div class="step fade"><div class="n">2</div><h3>ป้อนที่อยู่</h3><p>พิมพ์ที่อยู่ IP แล้วเลือก SNMP หรือ NUT</p></div>
+                <div class="step fade"><div class="n">3</div><h3>เรียกใช้ทดสอบการเชื่อมต่อ</h3><p>UPSight หายี่ห้อและเลือกไดรเวอร์ หากทดสอบไม่ผ่าน ข้อความจะบอกว่าควรตรวจอะไร</p></div>
+                <div class="step fade"><div class="n">4</div><h3>บันทึกอุปกรณ์</h3><p>ตั้งชื่อที่คุณจำได้ เช่น Rack หรือ Office</p></div>
+                <div class="step fade"><div class="n">5</div><h3>ตั้งการแจ้งเตือน</h3><p>อนุญาตการแจ้งเตือน และตรวจเกณฑ์สำหรับแบตเตอรี่ต่ำและโหลดสูง</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tabs" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">แท็บต่างๆ</div><h2 class="sec-title">แต่ละแท็บของ UPS มีอะไร</h2></div>
+            <div class="tbl"><table>
+                <thead><tr><th>แท็บ</th><th>เนื้อหา</th></tr></thead>
+                <tbody>
+                <tr><td>ภาพรวม</td><td>การไหลของไฟ ประจุไฟ เวลาที่เหลือ และโหลด</td></tr>
+                <tr><td>กำลังไฟ</td><td>แรงดันไฟขาเข้าและขาออก ความถี่ กระแส และกำลังไฟ</td></tr>
+                <tr><td>แบตเตอรี่</td><td>ประจุไฟ เวลาที่เหลือ แรงดันไฟ อุณหภูมิ และการทดสอบตัวเองครั้งล่าสุด</td></tr>
+                <tr><td>เต้ารับ</td><td>เต้ารับที่ UPS ระบุรายการไว้ ถ้ามี</td></tr>
+                <tr><td>เหตุการณ์</td><td>เกิดอะไรขึ้นกับ UPS เครื่องนี้และเมื่อใด</td></tr>
+                <tr><td>ข้อมูล</td><td>รุ่น หมายเลขซีเรียล เฟิร์มแวร์ และการเชื่อมต่อ</td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="app">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">แอป</div><h2 class="sec-title">UPSight ให้อะไรบ้าง</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>การแจ้งเตือน</h4><p>UPSight แจ้งเตือนเมื่อไฟดับ แบตเตอรี่ต่ำ โหลดสูง และเกิดความผิดปกติ ขณะที่แอปเปิดอยู่ ตั้งแต่เวอร์ชัน 2.1.0 แอปยังตรวจสอบในเบื้องหลังด้วย คือประมาณทุก 15 นาทีบน Android เมื่อระบบอนุญาตบน iPhone และ iPad และขณะที่แอปทำงานอยู่บน Mac ส่วน Windows ไม่มีการตรวจสอบในเบื้องหลัง</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>เครือข่ายของคุณ ไม่ต้องมีบัญชี</h4><p>UPSight คุยกับ UPS หรือเซิร์ฟเวอร์ NUT ของคุณโดยตรง ไม่มีบัญชีและไม่มีคลาวด์คั่นกลาง หากต้องการเข้าถึงจากภายนอก ให้ใช้ VPN</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>ราคาเดียว</h4><p>$9.99 จ่ายครั้งเดียวต่อสโตร์ ไม่มีค่าสมัครสมาชิก ไม่มีโฆษณา และไม่มีการซื้อในแอป</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>ฮาร์ดแวร์ที่ทดสอบ</h4><p>UPSight ได้รับการทดสอบกับ CyberPower PR1500RTXL2UC ผ่าน SNMP v1 และ v2c และกับ CyberPower PR1500RT2U ผ่านเซิร์ฟเวอร์ NUT บน Synology NAS การทดสอบทั้งสองใช้แอป Android</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">คำถามที่พบบ่อย</div><h2 class="sec-title">คำถามที่พบบ่อย</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">จะหาที่อยู่ IP ของ UPS ได้อย่างไร <span class="arw">+</span></div><div class="a"><div class="a-in">ดูในรายการอุปกรณ์ของเราเตอร์ การ์ดเครือข่ายมักปรากฏด้วยชื่อผู้ผลิต UPS บางรุ่นแสดงที่อยู่บนจอแสดงผล</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">SNMP หรือ NUT: ควรเลือกแบบไหน <span class="arw">+</span></div><div class="a"><div class="a-in">เลือก SNMP หากตัว UPS มีช่องเสียบเครือข่าย เลือก NUT หาก UPS ต่อสาย USB อยู่กับ NAS หรือคอมพิวเตอร์</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">ควรเลือกไดรเวอร์ใด <span class="arw">+</span></div><div class="a"><div class="a-in">ไม่ต้องเลือก ทดสอบการเชื่อมต่อจะหายี่ห้อและเลือกไดรเวอร์ให้ แท็บข้อมูลของอุปกรณ์แสดงว่าใช้ตัวใด</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">เพิ่ม UPS ได้กี่เครื่อง <span class="arw">+</span></div><div class="a"><div class="a-in">UPSight ไม่จำกัดจำนวน เมื่อมีอุปกรณ์หลายเครื่อง ให้เลือกช่วงเวลาโพลล์ที่นานขึ้น เพื่อให้เครือข่ายและโทรศัพท์ทำงานน้อยลง</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">จะย้ายอุปกรณ์ไปยังโทรศัพท์เครื่องใหม่ได้อย่างไร <span class="arw">+</span></div><div class="a"><div class="a-in">ส่งออกการกำหนดค่าในการตั้งค่าแล้วนำเข้าบนโทรศัพท์เครื่องใหม่ ตั้งแต่เวอร์ชัน 2.1.0 ไฟล์ไม่มีรหัสผ่านและคอมมิวนิตี จึงต้องป้อนใหม่</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">ข้ามคู่มือการตั้งค่าได้ไหม <span class="arw">+</span></div><div class="a"><div class="a-in">ได้ ทุกขั้นตอนมีวิธีข้าม ผู้ที่อัปเดตจากเวอร์ชันเก่าจะไม่เห็นคู่มือเลย</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">ทดสอบผ่านแล้วแต่มีค่าบางอย่างหายไป เป็นเรื่องปกติไหม <span class="arw">+</span></div><div class="a"><div class="a-in">ปกติ การทดสอบแสดงว่า UPSight อ่าน UPS ได้ ส่วนค่าใดจะมาถึงขึ้นอยู่กับรุ่น และการ์ดหรือไดรเวอร์ของรุ่นนั้น</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">ลองใช้แอปโดยไม่มี UPS ได้ไหม <span class="arw">+</span></div><div class="a"><div class="a-in">ไม่มีโหมดสาธิต หากไม่มี UPS แดชบอร์ดจะว่าง</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">อ่านเพิ่มเติม</div><h2 class="sec-title">คู่มือที่เกี่ยวข้อง</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/th/upsight-settings/">การตั้งค่า UPSight: แต่ละตัวเลือกทำอะไร</a></h4><p>อธิบายการตั้งค่าทั้งหมดของ UPSight: การแจ้งเตือน เกณฑ์ ช่วงเวลาโพลล์ ธีม ขนาดตัวอักษร ภาษา การสำรองข้อมูล และรายงานข้อขัดข้อง</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/th/upsight-help/">ช่วยเหลือ UPSight: ข้อความและวิธีแก้</a></h4><p>ข้อความใน UPSight หมายถึงอะไร ควรลองอะไรก่อน และวิธีส่งบันทึกให้เราโดยไม่เปิดเผยที่อยู่ของคุณ</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/th/compatible-ups/">ยี่ห้อและรุ่น UPS ที่ใช้งานได้</a></h4><p>UPS ยี่ห้อใดใช้กับ UPSight ได้: รุ่นที่ทดสอบ การ์ดเครือข่ายที่อ่านผ่าน SNMP และ 1,381 รุ่นที่ NUT ระบุ</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/th/snmp-vs-nut/">SNMP หรือ NUT สำหรับตรวจสอบ UPS: เลือกอะไรดี</a></h4><p>SNMP ต้องมีการ์ดเครือข่ายใน UPS ส่วน NUT ต้องมีคอมพิวเตอร์และสาย USB เปรียบเทียบค่าใช้จ่าย ค่าที่อ่าน พอร์ต และความปลอดภัย</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">จากผู้พัฒนาเดียวกัน</div><h2 class="sec-title">แอปอื่นๆ โดย MiyaraHub</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/th/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>ได้คะแนน <span class="dev-rate" data-app="avr-maestro">4.8 จาก 424 การให้คะแนน</span> รวมจาก Google Play, App Store และ Microsoft Store ข้อมูล ณ เดือนธันวาคม 2026</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/th/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>ได้คะแนน <span class="dev-rate" data-app="projector-pilot">5.0 จาก 2 การให้คะแนน</span> รวมจาก App Store และ Microsoft Store ข้อมูล ณ เดือนธันวาคม 2026</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/th/synology-manager/">Syno Manager</a></h4><p>ได้คะแนน <span class="dev-rate" data-app="synology-manager">4.5 จาก 14 การให้คะแนน</span> บน App Store ข้อมูล ณ เดือนธันวาคม 2026</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>ประกาศทางกฎหมาย &amp; เครื่องหมายการค้า</h3>
+            <p>UPSight เป็นแอปพลิเคชันอิสระของบุคคลที่สามที่พัฒนาและเผยแพร่โดย MiyaraHub Technologies LLC ไม่ได้สร้างโดย ไม่มีส่วนเกี่ยวข้องกับ ไม่ได้รับการรับรองจาก ไม่ได้รับการสนับสนุนจาก หรือมีความเชื่อมโยงอย่างเป็นทางการกับ CyberPower, Eaton, APC, Schneider Electric, Tripp Lite, Vertiv, Synology หรือผู้ผลิตรายอื่นใด</p>
+            <p>"CyberPower," "Eaton," "APC," "Back-UPS," "Smart-UPS," "Tripp Lite," "Vertiv," "Liebert," "Synology," "DiskStation" และชื่อผลิตภัณฑ์และโลโก้ที่เกี่ยวข้องทั้งหมดเป็นเครื่องหมายการค้าหรือเครื่องหมายการค้าจดทะเบียนของเจ้าของแต่ละราย ใช้ในที่นี้เพื่อระบุตัวตนและความเข้ากันได้เท่านั้น</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>พร้อมจับตาดูไฟของคุณหรือยัง</h2>
+            <p>รับ UPSight บนแพลตฟอร์มที่คุณเลือก ซื้อครั้งเดียวในราคา $9.99 ไม่มีค่าสมาชิก</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dupsight-getting-started" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX สงวนลิขสิทธิ์</div>
+            <ul>
+                <li><a href="/th/">หน้าแรก</a></li>
+                <li><a href="/th/support/">ฝ่ายสนับสนุน</a></li>
+                <li><a href="/th/privacy.html">ความเป็นส่วนตัว</a></li>
+                <li><a href="/th/terms.html">ข้อกำหนด</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="แอปของ MiyaraHub"><span class="fa-h">แอป</span><a href="/th/avr-maestro/">AVR Maestro</a><a href="/th/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/th/synology-manager/">Syno Manager</a><a href="/th/upsight/">UPSight</a><a href="/th/fury-path/">FuryPath</a><a href="/th/uc-remote/">UC Remote</a><a href="/th/almanox/">Almanox</a><a href="/th/nexus-deck/">NexusDeck</a><a href="/th/avr-maestro-mc/">AVR Maestro MC</a><a href="/th/network-deck/">Network Deck</a><a href="/th/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/th/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/th/elan-audio-lab/">Elan Audio Lab</a><a href="/th/support/">ฝ่ายสนับสนุน</a></div>
+    <p class="foot-tm">แอปของ MiyaraHub เป็นอิสระและไม่มีความเกี่ยวข้อง ไม่ได้รับการรับรอง และไม่ได้รับการสนับสนุนจากผู้ผลิตฮาร์ดแวร์และบริการที่แอปเหล่านี้ทำงานร่วมด้วย เครื่องหมายการค้าทั้งหมดเป็นของเจ้าของที่เกี่ยวข้อง <a href="/th/#legal">ประกาศเครื่องหมายการค้า</a> &middot; <a href="/th/accessibility.html">การเข้าถึง</a> &middot; <a href="/th/legal-notice.html">ประกาศทางกฎหมาย</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

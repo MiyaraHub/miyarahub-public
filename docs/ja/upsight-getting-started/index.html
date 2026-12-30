@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UPSightを使い始める: UPSの追加</title>
+    <meta name="description" content="インストールから最初の読み取りまで: 必要なもの、SNMPやNUTでのUPSの追加方法、各タブの内容。">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="UPSightを使い始める: UPSの追加">
+    <meta property="og:description" content="インストールから最初の読み取りまで: 必要なもの、SNMPやNUTでのUPSの追加方法、各タブの内容。">
+    <meta property="og:url" content="https://miyarahub.com/ja/upsight-getting-started/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="UPSightを使い始める: UPSの追加">
+    <meta name="twitter:description" content="インストールから最初の読み取りまで: 必要なもの、SNMPやNUTでのUPSの追加方法、各タブの内容。">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="UPSight setup, UPSight getting started, UPSight add device, UPSight guide">
+    <link rel="canonical" href="https://miyarahub.com/ja/upsight-getting-started/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/upsight-getting-started/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/upsight-getting-started/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/upsight-getting-started/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/upsight-getting-started/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/upsight-getting-started/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/upsight-getting-started/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/upsight-getting-started/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/upsight-getting-started/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/upsight-getting-started/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/upsight-getting-started/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/upsight-getting-started/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/upsight-getting-started/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/upsight-getting-started/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/upsight-getting-started/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/upsight-getting-started/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/upsight-getting-started/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/upsight-getting-started/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/upsight-getting-started/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/upsight-getting-started/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/upsight-getting-started/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/upsight-getting-started/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/upsight-getting-started/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/upsight-getting-started/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/upsight-getting-started/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/upsight-getting-started/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/upsight-getting-started/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/upsight-getting-started/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/upsight-getting-started/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/upsight-getting-started/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/upsight-getting-started/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/upsight-getting-started/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "ネイティブアプリ、フルスタックのWebおよびEコマースプラットフォーム、システム・監視ツール、デバイス連携、DevOpsパイプラインを手がける、小さな独立系ソフトウェアスタジオです。", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "ja", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/upsight-getting-started/#webpage", "url": "https://miyarahub.com/upsight-getting-started/", "name": "UPSightを使い始める: UPSの追加", "description": "インストールから最初の読み取りまで: 必要なもの、SNMPやNUTでのUPSの追加方法、各タブの内容。", "inLanguage": "ja", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/upsight-getting-started/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/upsight-getting-started/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/upsight-settings/", "https://miyarahub.com/upsight-help/", "https://miyarahub.com/compatible-ups/", "https://miyarahub.com/snmp-vs-nut/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/upsight-getting-started/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "はじめに", "item": "https://miyarahub.com/upsight-getting-started/"}]}, {"@type": "HowTo", "@id": "https://miyarahub.com/upsight-getting-started/#howto", "name": "最初のUPSはどう追加しますか？", "step": [{"@type": "HowToStep", "position": 1, "name": "セットアップガイドを開く", "text": "バージョン2.1.0からは、新規インストール時に自動的に開きます。「設定」でもう一度開けます。", "url": "https://miyarahub.com/upsight-getting-started/#setup"}, {"@type": "HowToStep", "position": 2, "name": "アドレスを入力する", "text": "IPアドレスを入力し、SNMPかNUTを選びます。", "url": "https://miyarahub.com/upsight-getting-started/#setup"}, {"@type": "HowToStep", "position": 3, "name": "「テスト接続」を実行する", "text": "UPSightがメーカーを判定し、ドライバーを選びます。テストが失敗した場合は、確認すべき点がメッセージに表示されます。", "url": "https://miyarahub.com/upsight-getting-started/#setup"}, {"@type": "HowToStep", "position": 4, "name": "デバイスを保存する", "text": "「ラック」や「オフィス」など、分かりやすい名前を付けます。", "url": "https://miyarahub.com/upsight-getting-started/#setup"}, {"@type": "HowToStep", "position": 5, "name": "アラートを設定する", "text": "通知を許可し、バッテリー残量低下と高負荷のしきい値を確認します。", "url": "https://miyarahub.com/upsight-getting-started/#setup"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/upsight-getting-started/#faq", "url": "https://miyarahub.com/upsight-getting-started/", "mainEntity": [{"@type": "Question", "name": "UPSのIPアドレスを調べるには？", "acceptedAnswer": {"@type": "Answer", "text": "ルーターのデバイス一覧を確認してください。ネットワークカードは、メーカー名で表示されることがよくあります。ディスプレイにアドレスを表示するUPSもあります。"}}, {"@type": "Question", "name": "SNMPとNUT、どちらを選べばよいですか？", "acceptedAnswer": {"@type": "Answer", "text": "UPS本体にネットワーク端子があればSNMP。UPSがNASやコンピューターにUSBケーブルで接続されていればNUTです。"}}, {"@type": "Question", "name": "どのドライバーを選べばよいですか？", "acceptedAnswer": {"@type": "Answer", "text": "選ぶ必要はありません。「テスト接続」がメーカーを判定し、ドライバーを選びます。デバイスの「情報」タブに使用中のドライバーが表示されます。"}}, {"@type": "Question", "name": "UPSは何台追加できますか？", "acceptedAnswer": {"@type": "Answer", "text": "UPSightに上限はありません。デバイスが多い場合はポーリング間隔を長くすると、ネットワークとスマホの負担が減ります。"}}, {"@type": "Question", "name": "デバイスを新しいスマホに移すには？", "acceptedAnswer": {"@type": "Answer", "text": "「設定」で設定をエクスポートし、新しいスマホでインポートします。バージョン2.1.0からは、ファイルにパスワードとコミュニティが含まれないため、もう一度入力してください。"}}, {"@type": "Question", "name": "セットアップガイドはスキップできますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい、各ステップにスキップする方法があります。旧バージョンから更新したユーザーには表示されません。"}}, {"@type": "Question", "name": "テストは成功したのに値がありません。正常ですか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。テストはUPSightがUPSを読み取れることを示します。どの値が届くかは、機種とそのカードまたはドライバーによります。"}}, {"@type": "Question", "name": "UPSがなくてもアプリを試せますか？", "acceptedAnswer": {"@type": "Answer", "text": "デモモードはありません。UPSがないとダッシュボードは空です。"}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/ja/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="MiyaraHubのロゴ"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="メニュー"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="言語">
+            <li><a href="/ja/" onclick="closeNav()">ホーム</a></li>
+            <li><a href="/ja/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#need" onclick="closeNav()">始める前に</a></li>
+            <li><a href="#faq" onclick="closeNav()">よくある質問</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/ja/">MiyaraHub</a> / <a href="/ja/upsight/">UPSight</a> / はじめに</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · 最初のステップ</span><span class="h1t">UPSightを始める: 最初のUPSを追加。<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">必要なのは、アドレス1つと、名前かコミュニティ1つです。手元にあれば、最初の読み取りは数分で完了します。</p>
+            <div class="store-row"><a class="btn primary" href="/ja/upsight/">UPSightを見る</a></div>
+        </div>
+    </header>
+
+    <section id="need" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">始める前に</div><h2 class="sec-title">何が必要ですか？</h2><p class="sec-desc">2つのリストのうち片方があれば十分です。</p></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>ネットワークカード付きのUPSの場合</h4><p>カードのIPアドレス、SNMPのバージョン、読み取り用コミュニティ。SNMPがオンである必要があります。</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>USBケーブル接続のUPSの場合</h4><p>NUTサーバーのIPアドレスと、サーバー上のUPS名。Synology NASでは名前はupsです。</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="setup">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">最初のステップ</div><h2 class="sec-title">最初のUPSはどう追加しますか？</h2></div>
+            <div class="steps">
+                <div class="step fade"><div class="n">1</div><h3>セットアップガイドを開く</h3><p>バージョン2.1.0からは、新規インストール時に自動的に開きます。「設定」でもう一度開けます。</p></div>
+                <div class="step fade"><div class="n">2</div><h3>アドレスを入力する</h3><p>IPアドレスを入力し、SNMPかNUTを選びます。</p></div>
+                <div class="step fade"><div class="n">3</div><h3>「テスト接続」を実行する</h3><p>UPSightがメーカーを判定し、ドライバーを選びます。テストが失敗した場合は、確認すべき点がメッセージに表示されます。</p></div>
+                <div class="step fade"><div class="n">4</div><h3>デバイスを保存する</h3><p>「ラック」や「オフィス」など、分かりやすい名前を付けます。</p></div>
+                <div class="step fade"><div class="n">5</div><h3>アラートを設定する</h3><p>通知を許可し、バッテリー残量低下と高負荷のしきい値を確認します。</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tabs" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">タブ</div><h2 class="sec-title">UPSの各タブには何がありますか？</h2></div>
+            <div class="tbl"><table>
+                <thead><tr><th>タブ</th><th>内容</th></tr></thead>
+                <tbody>
+                <tr><td>概要</td><td>電力の流れ、充電残量、駆動時間、負荷</td></tr>
+                <tr><td>電力</td><td>入力と出力の電圧、周波数、電流、電力</td></tr>
+                <tr><td>バッテリー</td><td>充電残量、駆動時間、電圧、温度、前回のセルフテスト</td></tr>
+                <tr><td>アウトレット</td><td>UPSが一覧に出すアウトレット (ある場合)</td></tr>
+                <tr><td>イベント</td><td>このUPSで何がいつ起きたか</td></tr>
+                <tr><td>情報</td><td>モデル、シリアル番号、ファームウェア、接続</td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="app">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">アプリ</div><h2 class="sec-title">UPSightでは何ができますか？</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>アラート</h4><p>UPSightは、アプリを開いている間、停電、バッテリー残量低下、高負荷、故障を通知します。バージョン2.1.0からはバックグラウンドでも確認します。Androidでは約15分ごと、iPhoneとiPadではシステムが許可したとき、Macではアプリの実行中です。Windowsにはバックグラウンドでの確認機能はありません。</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>使うのは自分のネットワーク、アカウント不要</h4><p>UPSightは、UPSまたはNUTサーバーと直接通信します。間にアカウントもクラウドもありません。外出先からアクセスするには、VPNを使ってください。</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>価格は1つだけ</h4><p>ストアごとに$9.99の買い切りです。サブスクリプションも広告もアプリ内購入もありません。</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>テスト済みのハードウェア</h4><p>UPSightは、CyberPower PR1500RTXL2UCをSNMP v1とv2cで、CyberPower PR1500RT2UをSynology NAS上のNUTサーバー経由でテストしました。どちらのテストもAndroidアプリを使用しました。</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">よくある質問</div><h2 class="sec-title">よくある質問</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">UPSのIPアドレスを調べるには？ <span class="arw">+</span></div><div class="a"><div class="a-in">ルーターのデバイス一覧を確認してください。ネットワークカードは、メーカー名で表示されることがよくあります。ディスプレイにアドレスを表示するUPSもあります。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">SNMPとNUT、どちらを選べばよいですか？ <span class="arw">+</span></div><div class="a"><div class="a-in">UPS本体にネットワーク端子があればSNMP。UPSがNASやコンピューターにUSBケーブルで接続されていればNUTです。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">どのドライバーを選べばよいですか？ <span class="arw">+</span></div><div class="a"><div class="a-in">選ぶ必要はありません。「テスト接続」がメーカーを判定し、ドライバーを選びます。デバイスの「情報」タブに使用中のドライバーが表示されます。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">UPSは何台追加できますか？ <span class="arw">+</span></div><div class="a"><div class="a-in">UPSightに上限はありません。デバイスが多い場合はポーリング間隔を長くすると、ネットワークとスマホの負担が減ります。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">デバイスを新しいスマホに移すには？ <span class="arw">+</span></div><div class="a"><div class="a-in">「設定」で設定をエクスポートし、新しいスマホでインポートします。バージョン2.1.0からは、ファイルにパスワードとコミュニティが含まれないため、もう一度入力してください。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">セットアップガイドはスキップできますか？ <span class="arw">+</span></div><div class="a"><div class="a-in">はい、各ステップにスキップする方法があります。旧バージョンから更新したユーザーには表示されません。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">テストは成功したのに値がありません。正常ですか？ <span class="arw">+</span></div><div class="a"><div class="a-in">はい。テストはUPSightがUPSを読み取れることを示します。どの値が届くかは、機種とそのカードまたはドライバーによります。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">UPSがなくてもアプリを試せますか？ <span class="arw">+</span></div><div class="a"><div class="a-in">デモモードはありません。UPSがないとダッシュボードは空です。</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">詳しく見る</div><h2 class="sec-title">関連ガイド</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/ja/upsight-settings/">UPSightの設定: 各項目の働き</a></h4><p>UPSightの全設定を解説: アラート、しきい値、ポーリング間隔、テーマ、文字サイズ、言語、バックアップ、クラッシュレポート。</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/ja/upsight-help/">UPSightヘルプ: メッセージと対処法</a></h4><p>UPSightのメッセージの意味、まず試すこと、アドレスを見せずにログを送る方法を説明します。</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/ja/compatible-ups/">対応UPSメーカーとモデル</a></h4><p>UPSightで使えるUPSメーカー: テスト済みモデル、SNMPで読むネットワークカード、NUT掲載の1,381モデル。</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/ja/snmp-vs-nut/">UPS監視はSNMPとNUTのどちら？</a></h4><p>SNMPはUPSのネットワークカードが、NUTはコンピューターとUSBケーブルが必要です。費用、値、ポート、安全性を比較。</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">同じ開発元のアプリ</div><h2 class="sec-title">MiyaraHubのその他のアプリ</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/ja/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>2026年12月時点で、Google Play、App Store、Microsoft Storeの合計の評価は<span class="dev-rate" data-app="avr-maestro">424件で4.8</span>です。</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/ja/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>2026年12月時点で、App StoreとMicrosoft Storeの合計の評価は<span class="dev-rate" data-app="projector-pilot">2件で5.0</span>です。</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/ja/synology-manager/">Syno Manager</a></h4><p>2026年12月時点で、App Storeの評価は<span class="dev-rate" data-app="synology-manager">14件で4.5</span>です。</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>法的事項 &amp; 商標について</h3>
+            <p>UPSightは、MiyaraHub Technologies LLCが開発・公開する独立したサードパーティ製アプリケーションです。CyberPower、Eaton、APC、Schneider Electric、Tripp Lite、Vertiv、Synology、その他のメーカーによって作成されたものではなく、提携、承認、後援、または公式な関係もありません。</p>
+            <p>「CyberPower」「Eaton」「APC」「Back-UPS」「Smart-UPS」「Tripp Lite」「Vertiv」「Liebert」「Synology」「DiskStation」および関連するすべての製品名とロゴは、それぞれの所有者の商標または登録商標であり、ここでは識別と互換性の説明の目的のみで使用しています。</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>電源を見守る準備はできましたか？</h2>
+            <p>お好みのプラットフォームでUPSightを入手できます。$9.99の買い切りで、サブスクリプションはありません。</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dupsight-getting-started" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. 全著作権所有。</div>
+            <ul>
+                <li><a href="/ja/">ホーム</a></li>
+                <li><a href="/ja/support/">サポート</a></li>
+                <li><a href="/ja/privacy.html">プライバシー</a></li>
+                <li><a href="/ja/terms.html">利用規約</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="MiyaraHubのアプリ"><span class="fa-h">アプリ</span><a href="/ja/avr-maestro/">AVR Maestro</a><a href="/ja/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/ja/synology-manager/">Syno Manager</a><a href="/ja/upsight/">UPSight</a><a href="/ja/fury-path/">FuryPath</a><a href="/ja/uc-remote/">UC Remote</a><a href="/ja/almanox/">Almanox</a><a href="/ja/nexus-deck/">NexusDeck</a><a href="/ja/avr-maestro-mc/">AVR Maestro MC</a><a href="/ja/network-deck/">Network Deck</a><a href="/ja/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/ja/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/ja/elan-audio-lab/">Elan Audio Lab</a><a href="/ja/support/">サポート</a></div>
+    <p class="foot-tm">MiyaraHubのアプリは独立したものであり、連携先のハードウェアやサービスの製造元と提携しておらず、その承認やスポンサーを受けていません。すべての商標はそれぞれの所有者に帰属します。<a href="/ja/#legal">商標について</a> &middot; <a href="/ja/accessibility.html">アクセシビリティ</a> &middot; <a href="/ja/legal-notice.html">法的通知</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

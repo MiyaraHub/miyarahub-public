@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="nl" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APC UPS-monitor app voor Smart-UPS - UPSight</title>
+    <meta name="description" content="Lees een APC Smart-UPS-netwerkkaart uit via SNMP, of een USB Back-UPS via een NUT-server, op telefoon, tablet en computer.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="nl_NL">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="APC UPS-monitor app voor Smart-UPS - UPSight">
+    <meta property="og:description" content="Lees een APC Smart-UPS-netwerkkaart uit via SNMP, of een USB Back-UPS via een NUT-server, op telefoon, tablet en computer.">
+    <meta property="og:url" content="https://miyarahub.com/nl/apc-ups-monitor/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="APC UPS-monitor app voor Smart-UPS - UPSight">
+    <meta name="twitter:description" content="Lees een APC Smart-UPS-netwerkkaart uit via SNMP, of een USB Back-UPS via een NUT-server, op telefoon, tablet en computer.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="APC UPS monitor app, APC Smart-UPS app, Back-UPS monitor, AP9640 SNMP, AP9630, PowerNet MIB, apcupsd alternative">
+    <link rel="canonical" href="https://miyarahub.com/nl/apc-ups-monitor/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/apc-ups-monitor/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/apc-ups-monitor/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/apc-ups-monitor/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/apc-ups-monitor/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/apc-ups-monitor/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/apc-ups-monitor/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/apc-ups-monitor/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/apc-ups-monitor/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/apc-ups-monitor/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/apc-ups-monitor/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/apc-ups-monitor/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/apc-ups-monitor/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/apc-ups-monitor/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/apc-ups-monitor/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/apc-ups-monitor/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/apc-ups-monitor/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/apc-ups-monitor/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/apc-ups-monitor/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/apc-ups-monitor/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/apc-ups-monitor/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/apc-ups-monitor/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/apc-ups-monitor/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/apc-ups-monitor/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/apc-ups-monitor/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/apc-ups-monitor/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/apc-ups-monitor/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/apc-ups-monitor/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/apc-ups-monitor/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/apc-ups-monitor/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/apc-ups-monitor/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/apc-ups-monitor/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Kleine, onafhankelijke softwarestudio die native apps, full-stack web- en e-commerceplatforms, systeem- en monitoringtools, apparaatintegraties en DevOps-pipelines bouwt.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "nl", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/apc-ups-monitor/#webpage", "url": "https://miyarahub.com/apc-ups-monitor/", "name": "APC UPS-monitor app voor Smart-UPS - UPSight", "description": "Lees een APC Smart-UPS-netwerkkaart uit via SNMP, of een USB Back-UPS via een NUT-server, op telefoon, tablet en computer.", "inLanguage": "nl", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/apc-ups-monitor/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/apc-ups-monitor/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/snmp-ups-monitor/", "https://miyarahub.com/snmp-ups-not-responding/", "https://miyarahub.com/powerchute-powerpanel-alternative/", "https://miyarahub.com/usb-ups-monitor/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/apc-ups-monitor/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "APC", "item": "https://miyarahub.com/apc-ups-monitor/"}]}, {"@type": "HowTo", "@id": "https://miyarahub.com/apc-ups-monitor/#howto", "name": "Hoe verbind ik UPSight met een APC-netwerkkaart?", "step": [{"@type": "HowToStep", "position": 1, "name": "Zet SNMP-toegang open op de kaart", "text": "Log in op de webpagina van de kaart en open Configuration, Network, SNMPv1, Access Control. Klik op een community-naam om die te bewerken.", "url": "https://miyarahub.com/apc-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 2, "name": "Stel een lees-community in", "text": "Kies een eigen community-naam van maximaal 15 tekens, stel het toegangstype in op Read en vul in het veld NMS het adres van je telefoon of computer in. Klik op Apply.", "url": "https://miyarahub.com/apc-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 3, "name": "Voeg de kaart toe in UPSight", "text": "Voeg een apparaat toe, kies de SNMP-versie en voer het IP-adres van de kaart en de lees-community in. Voer Test de verbinding uit en sla daarna op.", "url": "https://miyarahub.com/apc-ups-monitor/#setup"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/apc-ups-monitor/#faq", "url": "https://miyarahub.com/apc-ups-monitor/", "mainEntity": [{"@type": "Question", "name": "Werkt UPSight met een APC Smart-UPS?", "acceptedAnswer": {"@type": "Answer", "text": "UPSight leest de PowerNet MIB die APC-netwerkkaarten aanbieden. Vanaf versie 2.1.0 zijn de meetwaarden gecontroleerd tegen de gepubliceerde MIB en openbare apparaatopnames, maar niet op een APC-UPS in ons eigen lab. Voer Test de verbinding uit om te zien wat jouw UPS meldt."}}, {"@type": "Question", "name": "Welke APC-netwerkkaarten kan ik gebruiken?", "acceptedAnswer": {"@type": "Answer", "text": "UPSight heeft een kaart nodig die SNMP beantwoordt met de PowerNet MIB. APC verkoopt die als UPS Network Management Cards, bijvoorbeeld AP9630, AP9631, AP9640 en AP9641. We hebben niet elke kaart getest."}}, {"@type": "Question", "name": "Kan ik een Back-UPS bewaken die alleen USB heeft?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, met één extra onderdeel. Sluit de Back-UPS via USB aan op een computer of NAS waarop NUT draait en voeg die server toe in UPSight. De telefoon kan de USB-kabel zelf niet uitlezen."}}, {"@type": "Question", "name": "Waar staat de SNMP-community op een APC-kaart?", "acceptedAnswer": {"@type": "Answer", "text": "Bij actuele firmware staat die onder Configuration, Network, SNMPv1, Access Control. De kaart bewaart maximaal vier community's, elk met een eigen toegangstype en toegestaan adres."}}, {"@type": "Question", "name": "Waarom negeert mijn APC-kaart UPSight?", "acceptedAnswer": {"@type": "Answer", "text": "De gebruikelijke oorzaak is het NMS-adres van de community. Als daar één computer staat, blijft de kaart stil voor elk ander apparaat. Vul het adres van je telefoon in of een bereik waar die in valt."}}, {"@type": "Question", "name": "Werkt UPSight met een server waarop apcupsd draait?", "acceptedAnswer": {"@type": "Answer", "text": "Nee. UPSight spreekt SNMP en het NUT-protocol. Het programma apcupsd gebruikt een eigen netwerkprotocol, dus draai in plaats daarvan NUT op die computer."}}, {"@type": "Question", "name": "Heb ik PowerChute nodig om UPSight te gebruiken?", "acceptedAnswer": {"@type": "Answer", "text": "Nee. UPSight praat met de netwerkkaart of met de NUT-server. PowerChute kan geïnstalleerd blijven voor waar het goed in is: een computer veilig afsluiten."}}, {"@type": "Question", "name": "Werken nieuwere Smart-UPS-modellen met SmartConnect?", "acceptedAnswer": {"@type": "Answer", "text": "SmartConnect is een clouddienst van APC en UPSight gebruikt die niet. Dezelfde UPS heeft een netwerkkaart in het slot nodig of een USB-kabel naar een NUT-server."}}, {"@type": "Question", "name": "Welke meldingen krijg ik voor een APC-UPS?", "acceptedAnswer": {"@type": "Answer", "text": "Dezelfde als voor elk merk: stroomuitval, stroom hersteld, lage accu, hoge belasting, storingen en alarmen. De grenswaarden stel je zelf in."}}, {"@type": "Question", "name": "Waarom toonde een APC-waarde 255 graden in een oudere versie?", "acceptedAnswer": {"@type": "Answer", "text": "Sommige APC-units sturen een opvulwaarde voor een waarde die ze niet hebben. Vanaf versie 2.1.0 toont UPSight zo'n waarde als onbekend."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/nl/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="MiyaraHub-logo"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="Menu"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="Taal">
+            <li><a href="/nl/" onclick="closeNav()">Start</a></li>
+            <li><a href="/nl/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#setup" onclick="closeNav()">Installatie</a></li>
+            <li><a href="#faq" onclick="closeNav()">FAQ</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/nl/">MiyaraHub</a> / <a href="/nl/upsight/">UPSight</a> / APC</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · APC Smart-UPS en Back-UPS</span><span class="h1t">Bewaak je APC UPS vanaf je telefoon.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">Een APC-UPS met een Network Management Card antwoordt via SNMP. Een Back-UPS aan een USB-kabel kun je uitlezen via een NUT-server. UPSight ondersteunt beide manieren.</p>
+            <div class="store-row"><a class="btn primary" href="/nl/upsight/">Bekijk UPSight</a></div>
+        </div>
+    </header>
+
+    <section id="setup" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Installatie</div><h2 class="sec-title">Hoe verbind ik UPSight met een APC-netwerkkaart?</h2><p class="sec-desc">De menunamen komen uit handleidingen van Schneider Electric voor de UPS Network Management Card. Oudere firmware zet dezelfde pagina onder Administration.</p></div>
+            <div class="steps">
+                <div class="step fade"><div class="n">1</div><h3>Zet SNMP-toegang open op de kaart</h3><p>Log in op de webpagina van de kaart en open Configuration, Network, SNMPv1, Access Control. Klik op een community-naam om die te bewerken.</p></div>
+                <div class="step fade"><div class="n">2</div><h3>Stel een lees-community in</h3><p>Kies een eigen community-naam van maximaal 15 tekens, stel het toegangstype in op Read en vul in het veld NMS het adres van je telefoon of computer in. Klik op Apply.</p></div>
+                <div class="step fade"><div class="n">3</div><h3>Voeg de kaart toe in UPSight</h3><p>Voeg een apparaat toe, kies de SNMP-versie en voer het IP-adres van de kaart en de lees-community in. Voer Test de verbinding uit en sla daarna op.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="values">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Wat je ziet</div><h2 class="sec-title">Wat leest UPSight uit een APC-UPS?</h2><p class="sec-desc">UPSight leest de APC PowerNet MIB. Dit zijn de waarden die het aan de kaart vraagt. Meldt een model een waarde niet, dan wordt die als ontbrekend getoond.</p></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Stroomwaarden</h4><p>Voedingsstatus, ingangs- en uitgangsspanning, ingangs- en uitgangsfrequentie, uitgangsstroom en belasting.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Accu</h4><p>Lading, geschatte looptijd, accustatus, accutemperatuur en het resultaat van de laatste zelftest.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Identiteit</h4><p>Modelnaam, serienummer en firmwareversie.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>Niet getoond via SNMP</h4><p>Accuspanning en uitgangsvermogen in watt. UPSight start geen zelftest op een APC-UPS via SNMP.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="models" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Modellen</div><h2 class="sec-title">Welke APC-modellen staan in de lijst van NUT?</h2><p class="sec-desc">Elke rij is een APC-vermelding in de hardwarelijst van NUT. Deze modellen worden via een NUT-server uitgelezen, de meeste over USB.</p></div>
+            <div class="tbl long"><table data-nut-models="46">
+                <thead><tr><th>Model</th><th>Verbinding</th><th>NUT-driver</th></tr></thead>
+                <tbody>
+                <tr><td><code>APC AP9584 Serial-to-USB kit</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Back-UPS 1200BR (Microsol)</code></td><td>Serieel</td><td><code>solis</code></td></tr>
+                <tr><td><code>Back-UPS BZ2200BI-BR (Microsol)</code></td><td>Serieel</td><td><code>solis</code></td></tr>
+                <tr><td><code>Back-UPS Pro</code></td><td>Serieel</td><td><code>apcsmart</code></td></tr>
+                <tr><td><code>Matrix-UPS</code></td><td>Serieel</td><td><code>apcsmart</code></td></tr>
+                <tr><td><code>Smart-UPS</code></td><td>Serieel</td><td><code>apcsmart</code></td></tr>
+                <tr><td><code>Smart-UPS SMT/SMX/SURTD</code></td><td>Serieel</td><td><code>apcsmart</code></td></tr>
+                <tr><td><code>Back-UPS Pro USB</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Back-UPS BK650M2-CH</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Back-UPS (USB)</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Back-UPS CS USB</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Back-UPS RS USB</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Back-UPS LS USB</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Back-UPS ES/CyberFort 350</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Back-UPS ES 850G2</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Back-UPS BF500</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>BACK-UPS XS LCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Back-UPS XS 1000M (Back-UPS Pro 1000, Model BX1000M)</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Back-UPS BK****M2-CH Series (may need tweaks since 2023)</code></td><td>USB</td><td><code>usbhid-ups lbrb_log_delay_sec=N lbrb_log_delay_without_calibrating onlinedischarge_calibration</code></td></tr>
+                <tr><td><code>Back-UPS BX****MI Series (may need tweaks since 2023)</code></td><td>USB</td><td><code>usbhid-ups lbrb_log_delay_sec=N lbrb_log_delay_without_calibrating onlinedischarge_calibration</code></td></tr>
+                <tr><td><code>Back-UPS BVK****M2 Series (may need tweaks)</code></td><td>USB</td><td><code>usbhid-ups lbrb_log_delay_sec=N lbrb_log_delay_without_calibrating onlinedischarge_calibration</code></td></tr>
+                <tr><td><code>SMC2200BI-BR</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Smart-UPS (USB)</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Smart-UPS 750 (SMT750I, USB)</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Smart-UPS 1500 (SMT1500I, USB)</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Smart-UPS X 750 (SMX750I, USB)</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Smart-UPS X 1500 (SMX1500I, USB)</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMC2200BI-BR</code></td><td>USB</td><td><code>apc_modbus</code></td></tr>
+                <tr><td><code>Smart-UPS (USB)</code></td><td>USB</td><td><code>apc_modbus</code></td></tr>
+                <tr><td><code>Smart-UPS 750 (SMT750I, USB)</code></td><td>USB</td><td><code>apc_modbus</code></td></tr>
+                <tr><td><code>Smart-UPS 1500 (SMT1500I, USB)</code></td><td>USB</td><td><code>apc_modbus</code></td></tr>
+                <tr><td><code>Smart-UPS X 750 (SMX750I, USB)</code></td><td>USB</td><td><code>apc_modbus</code></td></tr>
+                <tr><td><code>Smart-UPS X 1500 (SMX1500I, USB)</code></td><td>USB</td><td><code>apc_modbus</code></td></tr>
+                <tr><td><code>CS500</code></td><td>USB</td><td><code>usbhid-ups (limited data available)</code></td></tr>
+                <tr><td><code>Back-UPS</code></td><td>Serieel</td><td><code>genericups upstype=1</code></td></tr>
+                <tr><td><code>Back-UPS</code></td><td>Serieel</td><td><code>genericups upstype=2</code></td></tr>
+                <tr><td><code>Back-UPS</code></td><td>Serieel</td><td><code>genericups upstype=9</code></td></tr>
+                <tr><td><code>Back-UPS Office</code></td><td>Serieel</td><td><code>genericups upstype=12</code></td></tr>
+                <tr><td><code>Back-UPS RS 500</code></td><td>USB</td><td><code>genericups upstype=20</code></td></tr>
+                <tr><td><code>Smart-UPS SUA 1000</code></td><td>Netwerkkaart</td><td><code>snmp-ups</code></td></tr>
+                <tr><td><code>Smart-UPS 3000</code></td><td>Netwerkkaart</td><td><code>snmp-ups</code></td></tr>
+                <tr><td><code>Smart-UPS 5000 RM (SUA5000RMI5U)</code></td><td>Netwerkkaart</td><td><code>snmp-ups</code></td></tr>
+                <tr><td><code>Smart-UPS RT XL</code></td><td>Netwerkkaart</td><td><code>snmp-ups</code></td></tr>
+                <tr><td><code>(various)</code></td><td>Netwerkkaart</td><td><code>snmp-ups</code></td></tr>
+                <tr><td><code>(various)</code></td><td>Netwerkkaart</td><td><code>snmp-ups privProtocol=AES</code></td></tr>
+                <tr><td><code>(various)</code></td><td>Niet vermeld</td><td><code>apcupsd-ups</code></td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="nut-config">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">NUT-bestanden</div><h2 class="sec-title">Hoe ziet de vermelding in ups.conf eruit?</h2><p class="sec-desc">Voor een USB Back-UPS of Smart-UPS is de vermelding in ups.conf kort.</p></div>
+            <pre class="conf">[apc]
+    driver = usbhid-ups
+    port = auto
+    desc = "APC Back-UPS"</pre>
+        </div>
+    </section>
+
+    <section id="proof" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Hoe zeker is dit?</div><h2 class="sec-title">Wat hebben we getest, en wat niet?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Onderbouwing voor dit merk</h4><p>UPSight leest de MIB van dit merk. Het is niet getest op een UPS van dit merk.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Wat we hebben aangesloten</h4><p>UPSight is getest met een CyberPower PR1500RTXL2UC via SNMP v1 en v2c, en met een CyberPower PR1500RT2U via een NUT-server op een Synology NAS. Beide tests gebruikten de Android-app.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Waar de modellenlijst vandaan komt</h4><p>De lijst op deze pagina is overgenomen uit de driverlijst van NUT 2.8.5. Ze zegt welke driver je met NUT gebruikt. Het is geen lijst van modellen die we hebben geprobeerd.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="app">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">De app</div><h2 class="sec-title">Wat krijg ik met UPSight?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Meldingen</h4><p>UPSight waarschuwt je bij stroomuitval, een lage accu, een hoge belasting en storingen zolang de app open is. Vanaf versie 2.1.0 controleert het ook op de achtergrond: ongeveer om de 15 minuten op Android, op iPhone en iPad wanneer het systeem dat toestaat, en op een Mac zolang de app draait. Windows heeft geen controles op de achtergrond.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Je eigen netwerk, geen account</h4><p>UPSight praat rechtstreeks met je UPS of NUT-server. Er zit geen account en geen cloud tussen. Gebruik voor toegang van buitenaf een VPN.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Eén prijs</h4><p>$9.99 eenmalig per winkel. Geen abonnement, geen advertenties en geen aankopen in de app.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">FAQ</div><h2 class="sec-title">Veelgestelde vragen.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Werkt UPSight met een APC Smart-UPS? <span class="arw">+</span></div><div class="a"><div class="a-in">UPSight leest de PowerNet MIB die APC-netwerkkaarten aanbieden. Vanaf versie 2.1.0 zijn de meetwaarden gecontroleerd tegen de gepubliceerde MIB en openbare apparaatopnames, maar niet op een APC-UPS in ons eigen lab. Voer Test de verbinding uit om te zien wat jouw UPS meldt.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Welke APC-netwerkkaarten kan ik gebruiken? <span class="arw">+</span></div><div class="a"><div class="a-in">UPSight heeft een kaart nodig die SNMP beantwoordt met de PowerNet MIB. APC verkoopt die als UPS Network Management Cards, bijvoorbeeld AP9630, AP9631, AP9640 en AP9641. We hebben niet elke kaart getest.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Kan ik een Back-UPS bewaken die alleen USB heeft? <span class="arw">+</span></div><div class="a"><div class="a-in">Ja, met één extra onderdeel. Sluit de Back-UPS via USB aan op een computer of NAS waarop NUT draait en voeg die server toe in UPSight. De telefoon kan de USB-kabel zelf niet uitlezen.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Waar staat de SNMP-community op een APC-kaart? <span class="arw">+</span></div><div class="a"><div class="a-in">Bij actuele firmware staat die onder Configuration, Network, SNMPv1, Access Control. De kaart bewaart maximaal vier community's, elk met een eigen toegangstype en toegestaan adres.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Waarom negeert mijn APC-kaart UPSight? <span class="arw">+</span></div><div class="a"><div class="a-in">De gebruikelijke oorzaak is het NMS-adres van de community. Als daar één computer staat, blijft de kaart stil voor elk ander apparaat. Vul het adres van je telefoon in of een bereik waar die in valt.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Werkt UPSight met een server waarop apcupsd draait? <span class="arw">+</span></div><div class="a"><div class="a-in">Nee. UPSight spreekt SNMP en het NUT-protocol. Het programma apcupsd gebruikt een eigen netwerkprotocol, dus draai in plaats daarvan NUT op die computer.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Heb ik PowerChute nodig om UPSight te gebruiken? <span class="arw">+</span></div><div class="a"><div class="a-in">Nee. UPSight praat met de netwerkkaart of met de NUT-server. PowerChute kan geïnstalleerd blijven voor waar het goed in is: een computer veilig afsluiten.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Werken nieuwere Smart-UPS-modellen met SmartConnect? <span class="arw">+</span></div><div class="a"><div class="a-in">SmartConnect is een clouddienst van APC en UPSight gebruikt die niet. Dezelfde UPS heeft een netwerkkaart in het slot nodig of een USB-kabel naar een NUT-server.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Welke meldingen krijg ik voor een APC-UPS? <span class="arw">+</span></div><div class="a"><div class="a-in">Dezelfde als voor elk merk: stroomuitval, stroom hersteld, lage accu, hoge belasting, storingen en alarmen. De grenswaarden stel je zelf in.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Waarom toonde een APC-waarde 255 graden in een oudere versie? <span class="arw">+</span></div><div class="a"><div class="a-in">Sommige APC-units sturen een opvulwaarde voor een waarde die ze niet hebben. Vanaf versie 2.1.0 toont UPSight zo'n waarde als onbekend.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Meer lezen</div><h2 class="sec-title">Gerelateerde gidsen</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/nl/snmp-ups-monitor/">SNMP UPS-monitor app: v1, v2c, v3</a></h4><p>Bewaak een UPS-netwerkkaart via SNMP vanaf telefoon of computer. Adres, community, UDP-poort 161 en versies uitgelegd.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/nl/snmp-ups-not-responding/">SNMP UPS reageert niet: stap voor stap oplossen</a></h4><p>Je UPS-kaart opent in de browser maar geeft geen SNMP-antwoord? Controleer SNMP-toegang, community, adreslijst, poort en netwerk.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/nl/powerchute-powerpanel-alternative/">Alternatieve app voor PowerChute en PowerPanel</a></h4><p>Wat UPSight kan overnemen van APC PowerChute of CyberPower PowerPanel, wat het niet kan en wanneer je beide houdt.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/nl/usb-ups-monitor/">Een USB-UPS bewaken vanaf je telefoon</a></h4><p>Een telefoon kan geen UPS aan een USB-kabel uitlezen. Deel hem met een NUT-server of NAS en volg hem op je telefoon met UPSight.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Van dezelfde ontwikkelaar</div><h2 class="sec-title">Andere apps van MiyaraHub</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/nl/avr-maestro/">AVR Maestro voor Denon Marantz</a></h4><p>Beoordeeld met <span class="dev-rate" data-app="avr-maestro">4.8 uit 424 beoordelingen</span> op Google Play, de App Store en de Microsoft Store samen, stand december 2026.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/nl/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>Beoordeeld met <span class="dev-rate" data-app="projector-pilot">5.0 uit 2 beoordelingen</span> op de App Store en de Microsoft Store samen, stand december 2026.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/nl/synology-manager/">Syno Manager</a></h4><p>Beoordeeld met <span class="dev-rate" data-app="synology-manager">4.5 uit 14 beoordelingen</span> in de App Store, stand december 2026.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>Juridische kennisgeving &amp; handelsmerken</h3>
+            <p>UPSight is een onafhankelijke app van derden, ontwikkeld en uitgebracht door MiyaraHub Technologies LLC. De app is niet gemaakt door, gelieerd aan, goedgekeurd door, gesponsord door of officieel verbonden met CyberPower, Eaton, APC, Schneider Electric, Tripp Lite, Vertiv, Synology of enige andere fabrikant.</p>
+            <p>“CyberPower”, “Eaton”, “APC”, “Back-UPS”, “Smart-UPS”, “Tripp Lite”, “Vertiv”, “Liebert”, “Synology”, “DiskStation” en alle verwante productnamen en logo's zijn handelsmerken of gedeponeerde handelsmerken van hun respectieve eigenaren en worden hier uitsluitend ter identificatie en voor compatibiliteit gebruikt.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>Klaar om je stroom in de gaten te houden?</h2>
+            <p>Haal UPSight op het platform van je keuze - een eenmalige aankoop van $9.99, geen abonnement.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dapc-ups-monitor" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. Alle rechten voorbehouden.</div>
+            <ul>
+                <li><a href="/nl/">Start</a></li>
+                <li><a href="/nl/support/">Support</a></li>
+                <li><a href="/nl/privacy.html">Privacy</a></li>
+                <li><a href="/nl/terms.html">Voorwaarden</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="MiyaraHub-apps"><span class="fa-h">Apps</span><a href="/nl/avr-maestro/">AVR Maestro</a><a href="/nl/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/nl/synology-manager/">Syno Manager</a><a href="/nl/upsight/">UPSight</a><a href="/nl/fury-path/">FuryPath</a><a href="/nl/uc-remote/">UC Remote</a><a href="/nl/almanox/">Almanox</a><a href="/nl/nexus-deck/">NexusDeck</a><a href="/nl/avr-maestro-mc/">AVR Maestro MC</a><a href="/nl/network-deck/">Network Deck</a><a href="/nl/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/nl/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/nl/elan-audio-lab/">Elan Audio Lab</a><a href="/nl/support/">Support</a></div>
+    <p class="foot-tm">MiyaraHub-apps zijn onafhankelijk en zijn niet gelieerd aan, goedgekeurd door of gesponsord door de makers van de hardware en diensten waarmee ze werken. Alle handelsmerken zijn eigendom van hun respectieve eigenaren. <a href="/nl/#legal">Handelsmerkvermelding</a> &middot; <a href="/nl/accessibility.html">Toegankelijkheid</a> &middot; <a href="/nl/legal-notice.html">Juridische kennisgeving</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

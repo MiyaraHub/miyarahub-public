@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="sv" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NUT connection refused: så löser du det</title>
+    <meta name="description" content="Åtgärda NUT-fel i en UPS-app: connection refused, access denied, data stale, driver not connected och okänd UPS.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="sv_SE">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="NUT connection refused: så löser du det">
+    <meta property="og:description" content="Åtgärda NUT-fel i en UPS-app: connection refused, access denied, data stale, driver not connected och okänd UPS.">
+    <meta property="og:url" content="https://miyarahub.com/sv/nut-connection-refused/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="NUT connection refused: så löser du det">
+    <meta name="twitter:description" content="Åtgärda NUT-fel i en UPS-app: connection refused, access denied, data stale, driver not connected och okänd UPS.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="NUT connection refused, NUT data stale, driver not connected, ERR ACCESS-DENIED, ERR UNKNOWN-UPS, upsd LISTEN">
+    <link rel="canonical" href="https://miyarahub.com/sv/nut-connection-refused/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/nut-connection-refused/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/nut-connection-refused/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/nut-connection-refused/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/nut-connection-refused/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/nut-connection-refused/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/nut-connection-refused/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/nut-connection-refused/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/nut-connection-refused/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/nut-connection-refused/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/nut-connection-refused/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/nut-connection-refused/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/nut-connection-refused/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/nut-connection-refused/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/nut-connection-refused/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/nut-connection-refused/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/nut-connection-refused/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/nut-connection-refused/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/nut-connection-refused/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/nut-connection-refused/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/nut-connection-refused/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/nut-connection-refused/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/nut-connection-refused/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/nut-connection-refused/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/nut-connection-refused/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/nut-connection-refused/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/nut-connection-refused/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/nut-connection-refused/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/nut-connection-refused/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/nut-connection-refused/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/nut-connection-refused/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/nut-connection-refused/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Liten, oberoende mjukvarustudio som bygger inbyggda appar, fullstack-webb och e-handelsplattformar, system- och övervakningsverktyg, enhetsintegrationer och DevOps-pipelines.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "sv", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/nut-connection-refused/#webpage", "url": "https://miyarahub.com/nut-connection-refused/", "name": "NUT connection refused: så löser du det", "description": "Åtgärda NUT-fel i en UPS-app: connection refused, access denied, data stale, driver not connected och okänd UPS.", "inLanguage": "sv", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/nut-connection-refused/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/nut-connection-refused/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/nut-server-setup/", "https://miyarahub.com/synology-ups-monitor/", "https://miyarahub.com/snmp-ups-not-responding/", "https://miyarahub.com/nut-client-app/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/nut-connection-refused/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Hem", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "NUT-fel", "item": "https://miyarahub.com/nut-connection-refused/"}]}, {"@type": "HowTo", "@id": "https://miyarahub.com/nut-connection-refused/#howto", "name": "Hur åtgärdar jag en nekad anslutning?", "step": [{"@type": "HowToStep", "position": 1, "name": "Kontrollera att servern körs", "text": "Kör upsc ups@localhost på servern med ditt UPS-namn. Om det misslyckas ligger problemet på servern och inte i nätverket.", "url": "https://miyarahub.com/nut-connection-refused/#fix"}, {"@type": "HowToStep", "position": 2, "name": "Kontrollera LISTEN-raden", "text": "Öppna upsd.conf. Filen måste ha en LISTEN-rad med serverns nätverksadress och inte bara 127.0.0.1. Starta om servern efter en ändring.", "url": "https://miyarahub.com/nut-connection-refused/#fix"}, {"@type": "HowToStep", "position": 3, "name": "Kontrollera brandväggen", "text": "TCP-port 3493 måste vara öppen på servern för ditt hemnätverk.", "url": "https://miyarahub.com/nut-connection-refused/#fix"}, {"@type": "HowToStep", "position": 4, "name": "Kontrollera telefonen", "text": "Telefonen måste vara på samma nätverk. Gäst-WiFi och vissa VPN-profiler håller den borta från servern.", "url": "https://miyarahub.com/nut-connection-refused/#fix"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/nut-connection-refused/#faq", "url": "https://miyarahub.com/nut-connection-refused/", "mainEntity": [{"@type": "Question", "name": "Varför fungerar det på servern men inte i min telefon?", "acceptedAnswer": {"@type": "Answer", "text": "NUT lyssnar bara på sin egen dator tills du lägger till en LISTEN-rad med dess nätverksadress. Det är den vanligaste orsaken till en nekad anslutning."}}, {"@type": "Question", "name": "Vad betyder data stale?", "acceptedAnswer": {"@type": "Answer", "text": "Servern körs, men drivrutinen har inte skickat färska värden. En glappande USB-kabel, en UPS som har gått i viloläge eller en kraschad drivrutin kan orsaka det. Sätt i kabeln igen och starta om drivrutinen."}}, {"@type": "Question", "name": "Vad betyder driver not connected?", "acceptedAnswer": {"@type": "Answer", "text": "Programmet som pratar med UPS:en körs inte. Starta det med upsdrvctl start och läs meddelandet det skriver ut."}}, {"@type": "Question", "name": "Varför får jag access denied på en Synology NAS?", "acceptedAnswer": {"@type": "Answer", "text": "NAS:en svarar bara adresserna i sin lista. Lägg till telefonens adress under Permitted DiskStation Devices och reservera den adressen i routern."}}, {"@type": "Question", "name": "Appen säger att det inte finns någon UPS med det här namnet. Var hittar jag det?", "acceptedAnswer": {"@type": "Answer", "text": "Kör upsc -l på servern. Namnet är också texten inom hakparentes i ups.conf. På en Synology NAS är det ups."}}, {"@type": "Question", "name": "Connection timed out eller connection refused: är det någon skillnad?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Refused betyder att datorn svarade och att inget lyssnar på den porten. En timeout betyder att det inte kom något svar alls, så titta på adressen, brandväggen eller nätverket."}}, {"@type": "Question", "name": "Hur testar jag port 3493 från en annan dator?", "acceptedAnswer": {"@type": "Answer", "text": "Kör nc -vz med serverns adress och 3493. Om anslutningen går igenom fungerar nätverksdelen, och problemet är namnet eller åtkomstlistan."}}, {"@type": "Question", "name": "Visas ett felaktigt lösenord som access denied?", "acceptedAnswer": {"@type": "Answer", "text": "Det kan hända. NUT har också separata meddelanden för saknat användarnamn eller lösenord. Ange inloggningen igen i enhetens inställningar i UPSight, eller lämna fälten tomma om servern inte kräver någon."}}, {"@type": "Question", "name": "Felet kom efter en omstart av servern. Varför?", "acceptedAnswer": {"@type": "Answer", "text": "NUT-tjänsten kan ha startat innan nätverket var klart, och då kunde den inte öppna sin adress. Starta om tjänsten och kontrollera loggen."}}, {"@type": "Question", "name": "Försöker UPSight igen av sig självt?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Så länge UPSight är öppen frågar den igen vid varje polling, så enheten kommer tillbaka av sig själv när servern svarar."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/sv/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="MiyaraHub-logotyp"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="Meny"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="Språk">
+            <li><a href="/sv/" onclick="closeNav()">Hem</a></li>
+            <li><a href="/sv/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#errors" onclick="closeNav()">Meddelanden</a></li>
+            <li><a href="#faq" onclick="closeNav()">Vanliga frågor</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/sv/">MiyaraHub</a> / <a href="/sv/upsight/">UPSight</a> / NUT-fel</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · Felsökning av NUT</span><span class="h1t">NUT connection refused och andra fel.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">Varje NUT-fel pekar ut en del av kedjan: nätverket, servern, drivrutinen eller kabeln. Leta upp ditt meddelande i tabellen och börja där.</p>
+            <div class="store-row"><a class="btn primary" href="/sv/upsight/">Se UPSight</a></div>
+        </div>
+    </header>
+
+    <section id="errors" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Meddelanden</div><h2 class="sec-title">Vad betyder varje NUT-fel?</h2><p class="sec-desc">Vänster kolumn är vad NUT säger. Mittenkolumnen är vad UPSight säger från version 2.1.0.</p></div>
+            <div class="tbl"><table>
+                <thead><tr><th>NUT-meddelande</th><th>I UPSight</th><th>Var du ska titta</th></tr></thead>
+                <tbody>
+                <tr><td><code>Connection refused</code></td><td>Connection failed, eller Could not connect to device</td><td>LISTEN-raden, porten eller en stoppad server</td></tr>
+                <tr><td><code>ERR ACCESS-DENIED</code></td><td>NUT-servern nekade den här enheten</td><td>Listan över tillåtna enheter på servern</td></tr>
+                <tr><td><code>ERR UNKNOWN-UPS</code></td><td>NUT-servern har ingen UPS med det här namnet</td><td>UPS-namnet, med samma bokstäver som i ups.conf</td></tr>
+                <tr><td><code>ERR DATA-STALE</code></td><td>Servern har tappat kontakten med UPS:en</td><td>Drivrutinen eller USB-kabeln</td></tr>
+                <tr><td><code>ERR DRIVER-NOT-CONNECTED</code></td><td>Servern har tappat kontakten med UPS:en</td><td>Drivrutinen körs inte</td></tr>
+                <tr><td>Inget NUT-svar</td><td>Den här adressen svarade inte som en NUT-server</td><td>Ett annat program använder porten, eller så är adressen fel</td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="fix">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Lösning</div><h2 class="sec-title">Hur åtgärdar jag en nekad anslutning?</h2><p class="sec-desc">Börja vid servern och arbeta utåt.</p></div>
+            <div class="steps">
+                <div class="step fade"><div class="n">1</div><h3>Kontrollera att servern körs</h3><p>Kör upsc ups@localhost på servern med ditt UPS-namn. Om det misslyckas ligger problemet på servern och inte i nätverket.</p></div>
+                <div class="step fade"><div class="n">2</div><h3>Kontrollera LISTEN-raden</h3><p>Öppna upsd.conf. Filen måste ha en LISTEN-rad med serverns nätverksadress och inte bara 127.0.0.1. Starta om servern efter en ändring.</p></div>
+                <div class="step fade"><div class="n">3</div><h3>Kontrollera brandväggen</h3><p>TCP-port 3493 måste vara öppen på servern för ditt hemnätverk.</p></div>
+                <div class="step fade"><div class="n">4</div><h3>Kontrollera telefonen</h3><p>Telefonen måste vara på samma nätverk. Gäst-WiFi och vissa VPN-profiler håller den borta från servern.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="app" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Appen</div><h2 class="sec-title">Vad får jag med UPSight?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Aviseringar</h4><p>UPSight varnar dig vid strömavbrott, låg batterinivå, hög belastning och fel medan appen är öppen. Från version 2.1.0 kontrollerar den också i bakgrunden: ungefär var 15:e minut på Android, när systemet tillåter det på iPhone och iPad, och medan appen körs på en Mac. Windows har inga bakgrundskontroller.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Ditt nätverk, inget konto</h4><p>UPSight pratar direkt med din UPS eller NUT-server. Det finns inget konto och inget moln mellan dem. Använd ett VPN för åtkomst utifrån.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Ett pris</h4><p>$9.99 en gång per butik. Ingen prenumeration, inga annonser och inga köp i appen.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>Testad hårdvara</h4><p>UPSight har testats med en CyberPower PR1500RTXL2UC via SNMP v1 och v2c, och med en CyberPower PR1500RT2U via en NUT-server på en Synology NAS. Båda testerna gjordes med Android-appen.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Vanliga frågor</div><h2 class="sec-title">Vanliga frågor.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Varför fungerar det på servern men inte i min telefon? <span class="arw">+</span></div><div class="a"><div class="a-in">NUT lyssnar bara på sin egen dator tills du lägger till en LISTEN-rad med dess nätverksadress. Det är den vanligaste orsaken till en nekad anslutning.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Vad betyder data stale? <span class="arw">+</span></div><div class="a"><div class="a-in">Servern körs, men drivrutinen har inte skickat färska värden. En glappande USB-kabel, en UPS som har gått i viloläge eller en kraschad drivrutin kan orsaka det. Sätt i kabeln igen och starta om drivrutinen.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Vad betyder driver not connected? <span class="arw">+</span></div><div class="a"><div class="a-in">Programmet som pratar med UPS:en körs inte. Starta det med upsdrvctl start och läs meddelandet det skriver ut.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Varför får jag access denied på en Synology NAS? <span class="arw">+</span></div><div class="a"><div class="a-in">NAS:en svarar bara adresserna i sin lista. Lägg till telefonens adress under Permitted DiskStation Devices och reservera den adressen i routern.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Appen säger att det inte finns någon UPS med det här namnet. Var hittar jag det? <span class="arw">+</span></div><div class="a"><div class="a-in">Kör upsc -l på servern. Namnet är också texten inom hakparentes i ups.conf. På en Synology NAS är det ups.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Connection timed out eller connection refused: är det någon skillnad? <span class="arw">+</span></div><div class="a"><div class="a-in">Ja. Refused betyder att datorn svarade och att inget lyssnar på den porten. En timeout betyder att det inte kom något svar alls, så titta på adressen, brandväggen eller nätverket.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Hur testar jag port 3493 från en annan dator? <span class="arw">+</span></div><div class="a"><div class="a-in">Kör nc -vz med serverns adress och 3493. Om anslutningen går igenom fungerar nätverksdelen, och problemet är namnet eller åtkomstlistan.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Visas ett felaktigt lösenord som access denied? <span class="arw">+</span></div><div class="a"><div class="a-in">Det kan hända. NUT har också separata meddelanden för saknat användarnamn eller lösenord. Ange inloggningen igen i enhetens inställningar i UPSight, eller lämna fälten tomma om servern inte kräver någon.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Felet kom efter en omstart av servern. Varför? <span class="arw">+</span></div><div class="a"><div class="a-in">NUT-tjänsten kan ha startat innan nätverket var klart, och då kunde den inte öppna sin adress. Starta om tjänsten och kontrollera loggen.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Försöker UPSight igen av sig självt? <span class="arw">+</span></div><div class="a"><div class="a-in">Ja. Så länge UPSight är öppen frågar den igen vid varje polling, så enheten kommer tillbaka av sig själv när servern svarar.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Läs mer</div><h2 class="sec-title">Relaterade guider</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/sv/nut-server-setup/">Ställ in en NUT-server för en UPS-app</a></h4><p>Ställ in en NUT-server i Linux så att en app kan läsa din UPS: ups.conf, upsd.conf, LISTEN, port 3493 och en läsanvändare.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/sv/synology-ups-monitor/">Synology NAS UPS-övervakningsapp</a></h4><p>Se UPS:en på din Synology NAS i telefon, surfplatta eller dator. Slå på UPS-servern i DSM, tillåt enheten och lägg till den.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/sv/snmp-ups-not-responding/">UPS svarar inte på SNMP: felsök steg för steg</a></h4><p>UPS-kortet öppnas i webbläsaren men svarar inte på SNMP? Kontrollera SNMP-åtkomst, community, adresslista, port och nätverk.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/sv/nut-client-app/">NUT-klientapp för telefon och dator</a></h4><p>En NUT-klient för iPhone, iPad, Android, Mac och Windows. Lägg till en Network UPS Tools-server med IP, port 3493 och UPS-namn.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Från samma utvecklare</div><h2 class="sec-title">Andra appar från MiyaraHub</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/sv/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>Betyg <span class="dev-rate" data-app="avr-maestro">4,8 av 424 omdömen</span> i Google Play, App Store och Microsoft Store, per december 2026.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/sv/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>Betyg <span class="dev-rate" data-app="projector-pilot">5,0 av 2 omdömen</span> i App Store och Microsoft Store, per december 2026.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/sv/synology-manager/">Syno Manager</a></h4><p>Betyg <span class="dev-rate" data-app="synology-manager">4,5 av 14 omdömen</span> i App Store, per december 2026.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>Juridisk information &amp; varumärkesmeddelande</h3>
+            <p>UPSight är en oberoende app från tredje part som utvecklas och publiceras av MiyaraHub Technologies LLC. Den är inte skapad av, knuten till, godkänd av, sponsrad av eller officiellt ansluten till CyberPower, Eaton, APC, Schneider Electric, Tripp Lite, Vertiv, Synology eller någon annan tillverkare.</p>
+            <p>”CyberPower”, ”Eaton”, ”APC”, ”Back-UPS”, ”Smart-UPS”, ”Tripp Lite”, ”Vertiv”, ”Liebert”, ”Synology”, ”DiskStation” och alla relaterade produktnamn och logotyper är varumärken eller registrerade varumärken som tillhör respektive ägare, och används här endast för identifiering och kompatibilitet.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>Redo att hålla koll på din ström?</h2>
+            <p>Skaffa UPSight på din plattform - ett engångsköp på $9.99, ingen prenumeration.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dnut-connection-refused" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. Alla rättigheter förbehållna.</div>
+            <ul>
+                <li><a href="/sv/">Hem</a></li>
+                <li><a href="/sv/support/">Support</a></li>
+                <li><a href="/sv/privacy.html">Integritet</a></li>
+                <li><a href="/sv/terms.html">Villkor</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="MiyaraHub-appar"><span class="fa-h">Appar</span><a href="/sv/avr-maestro/">AVR Maestro</a><a href="/sv/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/sv/synology-manager/">Syno Manager</a><a href="/sv/upsight/">UPSight</a><a href="/sv/fury-path/">FuryPath</a><a href="/sv/uc-remote/">UC Remote</a><a href="/sv/almanox/">Almanox</a><a href="/sv/nexus-deck/">NexusDeck</a><a href="/sv/avr-maestro-mc/">AVR Maestro MC</a><a href="/sv/network-deck/">Network Deck</a><a href="/sv/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/sv/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/sv/elan-audio-lab/">Elan Audio Lab</a><a href="/sv/support/">Support</a></div>
+    <p class="foot-tm">MiyaraHub-apparna är oberoende och är inte anknutna till, godkända av eller sponsrade av tillverkarna av den hårdvara och de tjänster de fungerar med. Alla varumärken tillhör sina respektive ägare. <a href="/sv/#legal">Varumärkesmeddelande</a> &middot; <a href="/sv/accessibility.html">Tillgänglighet</a> &middot; <a href="/sv/legal-notice.html">Juridisk information</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

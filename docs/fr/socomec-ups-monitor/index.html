@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App onduleur Socomec : NETYS via NUT - UPSight</title>
+    <meta name="description" content="Lisez un onduleur Socomec NETYS ou MASTERYS via un serveur NUT qui dialogue avec sa carte Net Vision ou son port série.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="App onduleur Socomec : NETYS via NUT - UPSight">
+    <meta property="og:description" content="Lisez un onduleur Socomec NETYS ou MASTERYS via un serveur NUT qui dialogue avec sa carte Net Vision ou son port série.">
+    <meta property="og:url" content="https://miyarahub.com/fr/socomec-ups-monitor/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="App onduleur Socomec : NETYS via NUT - UPSight">
+    <meta name="twitter:description" content="Lisez un onduleur Socomec NETYS ou MASTERYS via un serveur NUT qui dialogue avec sa carte Net Vision ou son port série.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="Socomec UPS monitor app, Socomec NETYS, MASTERYS, Net Vision card, Socomec SNMP">
+    <link rel="canonical" href="https://miyarahub.com/fr/socomec-ups-monitor/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/socomec-ups-monitor/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/socomec-ups-monitor/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/socomec-ups-monitor/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/socomec-ups-monitor/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/socomec-ups-monitor/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/socomec-ups-monitor/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/socomec-ups-monitor/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/socomec-ups-monitor/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/socomec-ups-monitor/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/socomec-ups-monitor/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/socomec-ups-monitor/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/socomec-ups-monitor/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/socomec-ups-monitor/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/socomec-ups-monitor/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/socomec-ups-monitor/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/socomec-ups-monitor/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/socomec-ups-monitor/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/socomec-ups-monitor/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/socomec-ups-monitor/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/socomec-ups-monitor/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/socomec-ups-monitor/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/socomec-ups-monitor/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/socomec-ups-monitor/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/socomec-ups-monitor/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/socomec-ups-monitor/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/socomec-ups-monitor/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/socomec-ups-monitor/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/socomec-ups-monitor/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/socomec-ups-monitor/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/socomec-ups-monitor/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/socomec-ups-monitor/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Petit studio de logiciels indépendant qui conçoit des applications natives, des plateformes web et e-commerce complètes, des outils système et de supervision, des intégrations d'appareils et des pipelines DevOps.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "fr", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/socomec-ups-monitor/#webpage", "url": "https://miyarahub.com/socomec-ups-monitor/", "name": "App onduleur Socomec : NETYS via NUT - UPSight", "description": "Lisez un onduleur Socomec NETYS ou MASTERYS via un serveur NUT qui dialogue avec sa carte Net Vision ou son port série.", "inLanguage": "fr", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/socomec-ups-monitor/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/socomec-ups-monitor/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/nut-server-setup/", "https://miyarahub.com/snmp-vs-nut/", "https://miyarahub.com/legrand-ups-monitor/", "https://miyarahub.com/nut-client-app/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/socomec-ups-monitor/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "Socomec", "item": "https://miyarahub.com/socomec-ups-monitor/"}]}, {"@type": "HowTo", "@id": "https://miyarahub.com/socomec-ups-monitor/#howto", "name": "Comment connecter un onduleur Socomec à UPSight ?", "step": [{"@type": "HowToStep", "position": 1, "name": "Activez SNMP sur la carte Net Vision", "text": "Connectez-vous à la carte et notez son adresse IP et la communauté en lecture.", "url": "https://miyarahub.com/socomec-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 2, "name": "Dirigez NUT vers la carte", "text": "Installez NUT sur un ordinateur ou un NAS et ajoutez la carte à ups.conf avec le pilote snmp-ups, comme dans l'exemple ci-dessous.", "url": "https://miyarahub.com/socomec-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 3, "name": "Ouvrez l'accès à votre réseau", "text": "Ajoutez une ligne LISTEN à upsd.conf et ouvrez le port TCP 3493 sur l'ordinateur NUT.", "url": "https://miyarahub.com/socomec-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 4, "name": "Ajoutez le serveur NUT dans UPSight", "text": "Ajoutez un appareil, choisissez NUT et saisissez l'adresse IP de l'ordinateur NUT, le port 3493 et le nom indiqué dans ups.conf. Lancez « Tester la connexion », puis enregistrez.", "url": "https://miyarahub.com/socomec-ups-monitor/#setup"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/socomec-ups-monitor/#faq", "url": "https://miyarahub.com/socomec-ups-monitor/", "mainEntity": [{"@type": "Question", "name": "UPSight peut-il lire directement une carte Net Vision ?", "acceptedAnswer": {"@type": "Answer", "text": "Nous ne l'affirmons pas. Socomec utilise une MIB privée, et nous n'avons trouvé aucun document qui confirme la UPS-MIB standard sur la carte. Utilisez NUT, ou lancez « Tester la connexion » pour voir si la vôtre répond."}}, {"@type": "Question", "name": "Me faut-il un second ordinateur pour cela ?", "acceptedAnswer": {"@type": "Answer", "text": "Il vous faut quelque chose qui reste allumé et peut exécuter NUT. Une petite carte Linux ou un NAS suffit. Il n'a pas besoin d'être près de l'onduleur, car il atteint la carte via le réseau."}}, {"@type": "Question", "name": "Quels modèles Socomec NUT répertorie-t-il ?", "acceptedAnswer": {"@type": "Answer", "text": "NETYS PE 600 VA, Egys 420 VA, NETYS RT 1/1, un MASTERYS 3/3 de 60 kVA et la carte Net Vision en général."}}, {"@type": "Question", "name": "Comment brancher un NETYS PE sans carte ?", "acceptedAnswer": {"@type": "Answer", "text": "NUT répertorie le NETYS PE 600 VA avec un pilote série. Reliez le câble à l'ordinateur NUT et choisissez ce pilote."}}, {"@type": "Question", "name": "Verrai-je les trois phases d'un MASTERYS ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. UPSight affiche une seule valeur par mesure. Pour un système triphasé, utilisez la page web de la carte pour les phases."}}, {"@type": "Question", "name": "UPSight est-il testé avec Socomec ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Nous n'avons pas d'onduleur Socomec. Ce que nous affirmons sur cette page vient de la liste de matériel NUT et de la façon dont UPSight lit les serveurs NUT."}}, {"@type": "Question", "name": "Pourquoi ne pas ajouter à UPSight la prise en charge directe de Socomec ?", "acceptedAnswer": {"@type": "Answer", "text": "Nous ajoutons un pilote quand nous pouvons le vérifier. Si vous avez un onduleur Socomec avec une carte Net Vision et voulez aider, écrivez à l'assistance."}}, {"@type": "Question", "name": "Et si NUT n'affiche aucune valeur de la carte ?", "acceptedAnswer": {"@type": "Answer", "text": "Vérifiez d'abord la communauté et la version SNMP dans ups.conf. Puis démarrez le pilote à la main avec plus de messages de débogage pour voir quelles valeurs la carte refuse."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/fr/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="Logo MiyaraHub"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="Menu"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="Langue">
+            <li><a href="/fr/" onclick="closeNav()">Accueil</a></li>
+            <li><a href="/fr/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#setup" onclick="closeNav()">Configuration</a></li>
+            <li><a href="#faq" onclick="closeNav()">FAQ</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/fr/">MiyaraHub</a> / <a href="/fr/upsight/">UPSight</a> / Socomec</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · Socomec NETYS et MASTERYS</span><span class="h1t">Surveillez votre onduleur Socomec depuis votre téléphone.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">Les cartes Socomec Net Vision utilisent leur propre MIB, et UPSight ne la lit pas directement. NUT, lui, la lit : un petit serveur NUT entre les deux règle le problème.</p>
+            <div class="store-row"><a class="btn primary" href="/fr/upsight/">Découvrir UPSight</a></div>
+        </div>
+    </header>
+
+    <section id="setup" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Configuration</div><h2 class="sec-title">Comment connecter un onduleur Socomec à UPSight ?</h2><p class="sec-desc">La carte Net Vision dialogue avec NUT en SNMP, et NUT dialogue avec UPSight.</p></div>
+            <div class="steps">
+                <div class="step fade"><div class="n">1</div><h3>Activez SNMP sur la carte Net Vision</h3><p>Connectez-vous à la carte et notez son adresse IP et la communauté en lecture.</p></div>
+                <div class="step fade"><div class="n">2</div><h3>Dirigez NUT vers la carte</h3><p>Installez NUT sur un ordinateur ou un NAS et ajoutez la carte à ups.conf avec le pilote snmp-ups, comme dans l'exemple ci-dessous.</p></div>
+                <div class="step fade"><div class="n">3</div><h3>Ouvrez l'accès à votre réseau</h3><p>Ajoutez une ligne LISTEN à upsd.conf et ouvrez le port TCP 3493 sur l'ordinateur NUT.</p></div>
+                <div class="step fade"><div class="n">4</div><h3>Ajoutez le serveur NUT dans UPSight</h3><p>Ajoutez un appareil, choisissez NUT et saisissez l'adresse IP de l'ordinateur NUT, le port 3493 et le nom indiqué dans ups.conf. Lancez « Tester la connexion », puis enregistrez.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="values">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Ce que vous voyez</div><h2 class="sec-title">Qu'affiche UPSight pour un onduleur Socomec ?</h2><p class="sec-desc">Seulement ce que le pilote NUT transmet.</p></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Valeurs habituelles</h4><p>État de l'alimentation, niveau de batterie, autonomie, charge, tension d'entrée et de sortie, fréquence et tension de batterie, si la carte les remonte.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Marqué « experimental »</h4><p>Le projet NUT marque sa prise en charge SNMP de Socomec comme « experimental ». Comparez les valeurs avec la page web de la carte.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="models" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Modèles</div><h2 class="sec-title">Quels modèles Socomec NUT répertorie-t-il ?</h2><p class="sec-desc">Une liste courte, mais qui couvre la carte et pas seulement des modèles isolés.</p></div>
+            <div class="tbl"><table data-nut-models="5">
+                <thead><tr><th>Modèle</th><th>Connexion</th><th>Pilote NUT</th></tr></thead>
+                <tbody>
+                <tr><td><code>NeTYS-PE 600VA</code></td><td>Série</td><td><code>blazer_ser</code></td></tr>
+                <tr><td><code>Egys</code></td><td>Série</td><td><code>powercom</code></td></tr>
+                <tr><td><code>MASTERYS 3/3 SYSTEM 60 kVA</code></td><td>Carte réseau</td><td><code>snmp-ups (experimental)</code></td></tr>
+                <tr><td><code>NETYS RT 1/1</code></td><td>Carte réseau</td><td><code>snmp-ups (experimental)</code></td></tr>
+                <tr><td><code>Netvision</code></td><td>Carte réseau</td><td><code>snmp-ups (experimental)</code></td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="nut-config">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Fichiers NUT</div><h2 class="sec-title">À quoi ressemble l'entrée dans ups.conf ?</h2><p class="sec-desc">Remplacez l'adresse et la communauté par les vôtres.</p></div>
+            <pre class="conf">[socomec]
+    driver = snmp-ups
+    port = 192.0.2.20
+    community = your-read-community
+    snmp_version = v1
+    desc = "Socomec NETYS RT"</pre>
+        </div>
+    </section>
+
+    <section id="proof" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Quel est le degré de certitude ?</div><h2 class="sec-title">Qu'avons-nous testé, et qu'avons-nous laissé de côté ?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Éléments de preuve pour cette marque</h4><p>UPSight lit cette marque via un serveur NUT. Il n'est pas testé sur un onduleur de cette marque.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Ce que nous avons connecté</h4><p>UPSight a été testé avec un CyberPower PR1500RTXL2UC via SNMP v1 et v2c, et avec un CyberPower PR1500RT2U via un serveur NUT sur un NAS Synology. Les deux tests ont utilisé l'application Android.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>D'où vient la liste des modèles</h4><p>La liste de cette page est copiée de la liste des pilotes de NUT 2.8.5. Elle indique quel pilote utiliser avec NUT. Ce n'est pas une liste de modèles que nous avons essayés.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="app">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">L'application</div><h2 class="sec-title">Qu'est-ce que j'obtiens avec UPSight ?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Alertes</h4><p>UPSight vous alerte en cas de coupure de courant, de batterie faible, de charge élevée et de défauts tant que l'application est ouverte. À partir de la version 2.1.0, il vérifie aussi en arrière-plan : environ toutes les 15 minutes sur Android, quand le système le permet sur iPhone et iPad, et tant que l'application tourne sur un Mac. Windows n'a pas de vérification en arrière-plan.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Votre réseau, aucun compte</h4><p>UPSight dialogue directement avec votre onduleur ou votre serveur NUT. Il n'y a ni compte ni cloud entre eux. Pour un accès depuis l'extérieur, utilisez un VPN.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Un seul prix</h4><p>$9.99 une seule fois par boutique. Pas d'abonnement, pas de publicité et aucun achat dans l'application.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">FAQ</div><h2 class="sec-title">Questions fréquentes.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">UPSight peut-il lire directement une carte Net Vision ? <span class="arw">+</span></div><div class="a"><div class="a-in">Nous ne l'affirmons pas. Socomec utilise une MIB privée, et nous n'avons trouvé aucun document qui confirme la UPS-MIB standard sur la carte. Utilisez NUT, ou lancez « Tester la connexion » pour voir si la vôtre répond.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Me faut-il un second ordinateur pour cela ? <span class="arw">+</span></div><div class="a"><div class="a-in">Il vous faut quelque chose qui reste allumé et peut exécuter NUT. Une petite carte Linux ou un NAS suffit. Il n'a pas besoin d'être près de l'onduleur, car il atteint la carte via le réseau.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Quels modèles Socomec NUT répertorie-t-il ? <span class="arw">+</span></div><div class="a"><div class="a-in">NETYS PE 600 VA, Egys 420 VA, NETYS RT 1/1, un MASTERYS 3/3 de 60 kVA et la carte Net Vision en général.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Comment brancher un NETYS PE sans carte ? <span class="arw">+</span></div><div class="a"><div class="a-in">NUT répertorie le NETYS PE 600 VA avec un pilote série. Reliez le câble à l'ordinateur NUT et choisissez ce pilote.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Verrai-je les trois phases d'un MASTERYS ? <span class="arw">+</span></div><div class="a"><div class="a-in">Non. UPSight affiche une seule valeur par mesure. Pour un système triphasé, utilisez la page web de la carte pour les phases.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">UPSight est-il testé avec Socomec ? <span class="arw">+</span></div><div class="a"><div class="a-in">Non. Nous n'avons pas d'onduleur Socomec. Ce que nous affirmons sur cette page vient de la liste de matériel NUT et de la façon dont UPSight lit les serveurs NUT.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Pourquoi ne pas ajouter à UPSight la prise en charge directe de Socomec ? <span class="arw">+</span></div><div class="a"><div class="a-in">Nous ajoutons un pilote quand nous pouvons le vérifier. Si vous avez un onduleur Socomec avec une carte Net Vision et voulez aider, écrivez à l'assistance.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Et si NUT n'affiche aucune valeur de la carte ? <span class="arw">+</span></div><div class="a"><div class="a-in">Vérifiez d'abord la communauté et la version SNMP dans ups.conf. Puis démarrez le pilote à la main avec plus de messages de débogage pour voir quelles valeurs la carte refuse.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">En savoir plus</div><h2 class="sec-title">Guides associés</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/fr/nut-server-setup/">Configurer un serveur NUT pour une app onduleur</a></h4><p>Configurez un serveur NUT sous Linux pour qu'une app lise votre onduleur : ups.conf, upsd.conf, LISTEN, port 3493 et utilisateur en lecture seule.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/fr/snmp-vs-nut/">SNMP ou NUT pour surveiller un onduleur ?</a></h4><p>SNMP exige une carte réseau dans l'onduleur. NUT exige un ordinateur et un câble USB. Coût, valeurs, ports et sécurité comparés.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/fr/legrand-ups-monitor/">App onduleur Legrand : Keor, Daker</a></h4><p>Lisez un onduleur Legrand Keor ou Daker en SNMP via une carte CS102, ou en USB et série via un serveur NUT.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/fr/nut-client-app/">App client NUT pour téléphone et PC</a></h4><p>Un client NUT pour iPhone, iPad, Android, Mac et Windows. Ajoutez un serveur Network UPS Tools par IP, port 3493 et nom d'onduleur.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Du même développeur</div><h2 class="sec-title">Autres applications de MiyaraHub</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/fr/avr-maestro/">AVR Maestro pour Denon Marantz</a></h4><p>Note de <span class="dev-rate" data-app="avr-maestro">4,8 sur 424 évaluations</span> sur Google Play, l'App Store et le Microsoft Store, en décembre 2026.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/fr/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>Note de <span class="dev-rate" data-app="projector-pilot">5,0 sur 2 évaluations</span> sur l'App Store et le Microsoft Store, en décembre 2026.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/fr/synology-manager/">Syno Manager</a></h4><p>Note de <span class="dev-rate" data-app="synology-manager">4,5 sur 14 évaluations</span> sur l'App Store, en décembre 2026.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>Mentions légales &amp; marques</h3>
+            <p>UPSight est une application tierce indépendante, développée et publiée par MiyaraHub Technologies LLC. Elle n'est ni créée par Socomec, CyberPower, Eaton, APC, Schneider Electric, Tripp Lite, Vertiv, Synology ou tout autre fabricant, ni affiliée à ces entreprises, ni approuvée, sponsorisée ou officiellement liée par elles.</p>
+            <p>« Socomec », « Net Vision », « CyberPower », « Eaton », « APC », « Back-UPS », « Smart-UPS », « Tripp Lite », « Vertiv », « Liebert », « Synology », « DiskStation » et tous les noms de produits et logos associés sont des marques commerciales ou des marques déposées de leurs propriétaires respectifs, utilisées ici uniquement à des fins d'identification et de compatibilité.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>Prêt à surveiller votre alimentation ?</h2>
+            <p>Procurez-vous UPSight sur la plateforme de votre choix - un achat unique de $9.99, sans abonnement.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dsocomec-ups-monitor" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. Tous droits réservés.</div>
+            <ul>
+                <li><a href="/fr/">Accueil</a></li>
+                <li><a href="/fr/support/">Assistance</a></li>
+                <li><a href="/fr/privacy.html">Confidentialité</a></li>
+                <li><a href="/fr/terms.html">Conditions</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="Applications MiyaraHub"><span class="fa-h">Applications</span><a href="/fr/avr-maestro/">AVR Maestro</a><a href="/fr/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/fr/synology-manager/">Syno Manager</a><a href="/fr/upsight/">UPSight</a><a href="/fr/fury-path/">FuryPath</a><a href="/fr/uc-remote/">UC Remote</a><a href="/fr/almanox/">Almanox</a><a href="/fr/nexus-deck/">NexusDeck</a><a href="/fr/avr-maestro-mc/">AVR Maestro MC</a><a href="/fr/network-deck/">Network Deck</a><a href="/fr/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/fr/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/fr/elan-audio-lab/">Elan Audio Lab</a><a href="/fr/support/">Assistance</a></div>
+    <p class="foot-tm">Les applications MiyaraHub sont indépendantes et ne sont ni affiliées, ni approuvées, ni parrainées par les fabricants du matériel et des services avec lesquels elles fonctionnent. Toutes les marques appartiennent à leurs propriétaires respectifs. <a href="/fr/#legal">Mentions relatives aux marques</a> &middot; <a href="/fr/accessibility.html">Accessibilité</a> &middot; <a href="/fr/legal-notice.html">Mentions légales</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

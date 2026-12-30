@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>UPS CyberPower z RMCARD na iPhone i Android - UPSight</title>
-    <meta name="description" content="Odczytuj UPS CyberPower z kartą sieciową RMCARD na iPhone, iPad, Android, Mac i Windows. Włącz SNMP na karcie i dodaj jej adres IP w UPSight.">
+    <title>Aplikacja do UPS CyberPower z RMCARD - UPSight</title>
+    <meta name="description" content="Odczytuj UPS CyberPower przez kartę RMCARD lub serwer NUT na iPhonie, iPadzie, Androidzie, Macu lub Windows.">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta property="og:site_name" content="MiyaraHub">
     <meta property="og:type" content="website">
@@ -38,8 +38,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-    <meta property="og:title" content="UPS CyberPower z RMCARD na iPhone i Android - UPSight">
-    <meta property="og:description" content="Odczytuj UPS CyberPower z kartą sieciową RMCARD na iPhone, iPad, Android, Mac i Windows. Włącz SNMP na karcie i dodaj jej adres IP w UPSight.">
+    <meta property="og:title" content="Aplikacja do UPS CyberPower z RMCARD - UPSight">
+    <meta property="og:description" content="Odczytuj UPS CyberPower przez kartę RMCARD lub serwer NUT na iPhonie, iPadzie, Androidzie, Macu lub Windows.">
     <meta property="og:url" content="https://miyarahub.com/pl/cyberpower-ups-monitor/">
     <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
     <meta property="og:image:type" content="image/png">
@@ -47,11 +47,11 @@
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="UPS CyberPower z RMCARD na iPhone i Android - UPSight">
-    <meta name="twitter:description" content="Odczytuj UPS CyberPower z kartą sieciową RMCARD na iPhone, iPad, Android, Mac i Windows. Włącz SNMP na karcie i dodaj jej adres IP w UPSight.">
+    <meta name="twitter:title" content="Aplikacja do UPS CyberPower z RMCARD - UPSight">
+    <meta name="twitter:description" content="Odczytuj UPS CyberPower przez kartę RMCARD lub serwer NUT na iPhonie, iPadzie, Androidzie, Macu lub Windows.">
     <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
     <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
-    <meta name="keywords" content="CyberPower UPS app, CyberPower RMCARD app, RMCARD205, CyberPower UPS iPhone, CyberPower UPS Android, CyberPower SNMP monitor, UPS monitor app">
+    <meta name="keywords" content="CyberPower UPS app, CyberPower RMCARD app, RMCARD205, RMCARD305, CyberPower UPS iPhone, CyberPower UPS Android, CyberPower SNMP monitor, PR1500RTXL2UC, OR1500LCDRT2U, CP1500">
     <link rel="canonical" href="https://miyarahub.com/pl/cyberpower-ups-monitor/">
 <!--hreflang-->
 <link rel="alternate" hreflang="en" href="https://miyarahub.com/cyberpower-ups-monitor/" />
@@ -118,8 +118,17 @@
         .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
         .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
         .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
     </style>
-    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Mała, niezależna pracownia programistyczna tworząca natywne aplikacje, kompletne platformy webowe i e-commerce, narzędzia systemowe i monitorujące, integracje z urządzeniami oraz potoki DevOps.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "pl", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/cyberpower-ups-monitor/#webpage", "url": "https://miyarahub.com/cyberpower-ups-monitor/", "name": "UPS CyberPower z RMCARD na iPhone i Android - UPSight", "description": "Odczytuj UPS CyberPower z kartą sieciową RMCARD na iPhone, iPad, Android, Mac i Windows. Włącz SNMP na karcie i dodaj jej adres IP w UPSight.", "inLanguage": "pl", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/cyberpower-ups-monitor/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/cyberpower-ups-monitor/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/cyberpower-ups-monitor/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Strona główna", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "CyberPower RMCARD", "item": "https://miyarahub.com/cyberpower-ups-monitor/"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/cyberpower-ups-monitor/#faq", "url": "https://miyarahub.com/cyberpower-ups-monitor/", "mainEntity": [{"@type": "Question", "name": "Czy UPSight działa z kartą CyberPower RMCARD?", "acceptedAnswer": {"@type": "Answer", "text": "Tak. UPSight odczytuje dane UPS CyberPower, które karta udostępnia przez SNMP. Sprawdzono to z CyberPower PR1500RTXL2UC, z odczytem przez aplikację na Android przez SNMP v1 i v2c. Karta sieciowa w tym UPS przedstawia się tylko jako UPS SNMP Card, firmware 1.6.0, więc nie możemy powiedzieć, który to model RMCARD. Inne karty mogą zgłaszać mniej lub więcej wartości."}}, {"@type": "Question", "name": "Dlaczego karta nie odpowiada?", "acceptedAnswer": {"@type": "Answer", "text": "SNMP jest wyłączone na karcie, community w UPSight nie jest tym ustawionym na karcie albo karta dopuszcza tylko inne adresy IP. Sprawdź wszystkie trzy rzeczy w sekcji System, Network Service, SNMPv1 Service."}}, {"@type": "Question", "name": "Czy mogę włączać i wyłączać gniazda?", "acceptedAnswer": {"@type": "Answer", "text": "UPSight może przełączać gniazda w urządzeniach CyberPower przez SNMP lub przez serwer NUT, który na to pozwala. Potrzebuje community z typem dostępu Write/Read oraz UPS z gniazdami, które można przełączać. W testowanym UPS działało wyświetlanie listy gniazd i zmiana ich nazw. Wyłączania gniazd nie próbowano, ponieważ ten UPS zasila działający sprzęt."}}, {"@type": "Question", "name": "Czy UPSight obsługuje SNMPv3 na karcie?", "acceptedAnswer": {"@type": "Answer", "text": "UPSight obsługuje SNMP v1, v2c i v3. Z prawdziwym UPS CyberPower sprawdzono tylko v1 i v2c, więc przetestuj połączenie, zanim zaczniesz polegać na v3."}}, {"@type": "Question", "name": "Czy UPSight może odczytać UPS CyberPower bez karty sieciowej?", "acceptedAnswer": {"@type": "Answer", "text": "Tak, przez NUT. Podłącz UPS przez USB do serwera, NAS lub Raspberry Pi z serwerem Network UPS Tools (NUT) i dodaj ten serwer w UPSight."}}, {"@type": "Question", "name": "Czy powiadomi mnie, gdy aplikacja jest zamknięta?", "acceptedAnswer": {"@type": "Answer", "text": "Wersja 2.0.1 powiadamia tylko wtedy, gdy UPSight jest otwarty. Od wersji 2.1.0 sprawdza też Twój UPS w tle: na Android mniej więcej co 15 minut, na iPhone i iPad wtedy, gdy pozwala na to system, a na Mac, dopóki UPSight działa. Na Windows nie ma sprawdzania w tle. Alerty o urządzeniach, które przechodzą w tryb offline lub wracają, wymagają otwartej aplikacji."}}]}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Mała, niezależna pracownia programistyczna tworząca natywne aplikacje, kompletne platformy webowe i e-commerce, narzędzia systemowe i monitorujące, integracje z urządzeniami oraz potoki DevOps.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "pl", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/cyberpower-ups-monitor/#webpage", "url": "https://miyarahub.com/cyberpower-ups-monitor/", "name": "Aplikacja do UPS CyberPower z RMCARD - UPSight", "description": "Odczytuj UPS CyberPower przez kartę RMCARD lub serwer NUT na iPhonie, iPadzie, Androidzie, Macu lub Windows.", "inLanguage": "pl", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/cyberpower-ups-monitor/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/cyberpower-ups-monitor/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/enable-snmp-cyberpower-rmcard/", "https://miyarahub.com/snmp-ups-not-responding/", "https://miyarahub.com/powerchute-powerpanel-alternative/", "https://miyarahub.com/synology-ups-monitor/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/cyberpower-ups-monitor/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Strona główna", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "CyberPower RMCARD", "item": "https://miyarahub.com/cyberpower-ups-monitor/"}]}, {"@type": "HowTo", "@id": "https://miyarahub.com/cyberpower-ups-monitor/#howto", "name": "Jak połączyć UPSight z kartą CyberPower RMCARD?", "step": [{"@type": "HowToStep", "position": 1, "name": "Włącz SNMP na karcie", "text": "Otwórz adres IP karty w przeglądarce i zaloguj się. Przejdź do System, Network Service, SNMPv1 Service i ustaw Allow Access na Enable.", "url": "https://miyarahub.com/cyberpower-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 2, "name": "Sprawdź community", "text": "Na tej samej stronie zanotuj community z typem dostępu Read Only. Jeśli wpis ma adres IP, musi on obejmować Twój telefon lub komputer. Użyj własnej nazwy community, a nie popularnej.", "url": "https://miyarahub.com/cyberpower-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 3, "name": "Dodaj kartę w UPSight", "text": "Dodaj urządzenie, wybierz SNMP v2c lub v1 i wpisz adres IP karty oraz community. Uruchom „Testuj połączenie”, a potem zapisz. UPSight rozpozna markę i model.", "url": "https://miyarahub.com/cyberpower-ups-monitor/#setup"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/cyberpower-ups-monitor/#faq", "url": "https://miyarahub.com/cyberpower-ups-monitor/", "mainEntity": [{"@type": "Question", "name": "Czy UPSight działa z kartą CyberPower RMCARD?", "acceptedAnswer": {"@type": "Answer", "text": "Tak. UPSight odczytuje dane UPS CyberPower, które karta udostępnia przez SNMP. Sprawdzono to z CyberPower PR1500RTXL2UC, z odczytem przez aplikację na Android przez SNMP v1 i v2c. Karta sieciowa w tym UPS przedstawia się tylko jako UPS SNMP Card, firmware 1.6.0, więc nie możemy powiedzieć, który to model RMCARD. Inne karty mogą zgłaszać mniej lub więcej wartości."}}, {"@type": "Question", "name": "Dlaczego karta nie odpowiada?", "acceptedAnswer": {"@type": "Answer", "text": "SNMP jest wyłączone na karcie, community w UPSight nie jest tym ustawionym na karcie albo karta dopuszcza tylko inne adresy IP. Sprawdź wszystkie trzy rzeczy w sekcji System, Network Service, SNMPv1 Service."}}, {"@type": "Question", "name": "Czy mogę włączać i wyłączać gniazda?", "acceptedAnswer": {"@type": "Answer", "text": "Nie. UPSight nie przełącza gniazd. Użyj do tego strony internetowej karty sieciowej, a nazwy gniazd odczytuj w UPSight."}}, {"@type": "Question", "name": "Czy UPSight obsługuje SNMPv3 na karcie?", "acceptedAnswer": {"@type": "Answer", "text": "UPSight obsługuje SNMP v1, v2c i v3. Z prawdziwym UPS CyberPower sprawdzono tylko v1 i v2c, więc przetestuj połączenie, zanim zaczniesz polegać na v3."}}, {"@type": "Question", "name": "Czy UPSight może odczytać UPS CyberPower bez karty sieciowej?", "acceptedAnswer": {"@type": "Answer", "text": "Tak, przez NUT. Podłącz UPS przez USB do serwera, NAS lub Raspberry Pi z serwerem Network UPS Tools (NUT) i dodaj ten serwer w UPSight."}}, {"@type": "Question", "name": "Które serie CyberPower przyjmują kartę sieciową?", "acceptedAnswer": {"@type": "Answer", "text": "Głównie modele rack i tower dla firm, takie jak serie PR, OL i OR. Poszukaj z tyłu gniazda na kartę i sprawdź w karcie katalogowej, jaką kartę przyjmuje."}}, {"@type": "Question", "name": "Czy mogę monitorować domowy CP1500 lub CP1350?", "acceptedAnswer": {"@type": "Answer", "text": "Mają one USB i nie mają gniazda na kartę. Użyj serwera NUT lub NAS-a. Tabela na tej stronie pokazuje sterownik dla każdego modelu z listy NUT."}}, {"@type": "Question", "name": "Co było nie tak z temperaturą baterii w wersji 2.0.1?", "acceptedAnswer": {"@type": "Answer", "text": "Zamiast temperatury pokazywała znamionowe napięcie baterii. Wersja 2.1.0 to poprawia, a także fałszywą usterkę, gdy UPS podnosił zbyt niskie napięcie."}}, {"@type": "Question", "name": "Które modele UPS podłączyliście?", "acceptedAnswer": {"@type": "Answer", "text": "PR1500RTXL2UC z kartą sieciową i PR1500RT2U na porcie USB Synology NAS. Inne modele CyberPower powinny działać tak samo, ale ich nie próbowaliśmy."}}, {"@type": "Question", "name": "Czy potrzebuję konta PowerPanel?", "acceptedAnswer": {"@type": "Answer", "text": "Nie. UPSight odczytuje kartę w Twojej własnej sieci. PowerPanel to osobne oprogramowanie CyberPower."}}, {"@type": "Question", "name": "Czy UPSight stworzyła firma CyberPower?", "acceptedAnswer": {"@type": "Answer", "text": "Nie. To niezależna aplikacja. CyberPower to znak towarowy swojego właściciela, a nazwy używamy tylko po to, by wskazać, który UPS aplikacja odczytuje."}}]}]}</script>
 </head>
 <body>
 
@@ -137,7 +146,7 @@
     <header class="hero">
         <div class="wrap">
             <div class="crumb"><a href="/pl/">MiyaraHub</a> / <a href="/pl/upsight/">UPSight</a> / CyberPower RMCARD</div>
-            <h1 class="hk"><span class="kicker h1k">UPSight &middot; CyberPower RMCARD i SNMP</span><span class="h1t">Monitoruj swój UPS CyberPower z telefonu.<span class="stargl">&#10022;</span></span></h1>
+            <h1 class="hk"><span class="kicker h1k">UPSight · CyberPower RMCARD i SNMP</span><span class="h1t">Monitoruj swój UPS CyberPower z telefonu.<span class="stargl">&#10022;</span></span></h1>
             <p class="hero-sub" style="margin-top:1.4rem">UPS CyberPower z kartą sieciową można odczytać z telefonu, tabletu lub komputera. Karta odpowiada przez SNMP, a UPSight odczytuje ją bezpośrednio w Twojej sieci, bez konta w chmurze po drodze.</p>
             <div class="store-row"><a class="btn primary" href="/pl/upsight/">Zobacz UPSight</a></div>
         </div>
@@ -159,7 +168,9 @@
             <div class="sec-head"><div class="kicker">Co widzisz</div><h2 class="sec-title">Co zgłasza UPS CyberPower?</h2><p class="sec-desc">To, co przesłał testowany CyberPower PR1500RTXL2UC. O tym, co jest zgłaszane, decyduje Twój UPS i jego karta.</p></div>
             <div class="priv">
                 <div class="p"><span class="g">&#9673;</span><div><h4>Zasilanie i bateria</h4><p>Status, naładowanie baterii, czas pracy, napięcie i temperatura baterii, napięcie wejściowe i wyjściowe, częstotliwość, obciążenie, prąd i moc wyjściowa.</p></div></div>
-                <div class="p"><span class="g">&#9635;</span><div><h4>Gniazda i identyfikacja</h4><p>Nazwy i stany jego 15 gniazd, model, numer seryjny i wersja firmware.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Identyfikacja</h4><p>Model, numer seryjny i wersja oprogramowania układowego.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Ostatni autotest</h4><p>Wynik ostatniego testu baterii. Możesz też uruchomić test, jeśli podasz UPSight community z dostępem do zapisu.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>Lista gniazd</h4><p>Nazwy gniazd wymienionych przez kartę. UPSight nie włącza ani nie wyłącza gniazd.</p></div></div>
             </div>
         </div>
     </section>
@@ -168,23 +179,142 @@
         <div class="wrap">
             <div class="sec-head"><div class="kicker">Jeśli nie można się połączyć</div><h2 class="sec-title">Dlaczego UPSight nie może odczytać karty?</h2><p class="sec-desc">Sprawdź trzy rzeczy.</p></div>
             <div class="priv">
-                <div class="p"><span class="g">&#9888;</span><div><h4>SNMP jest wyłączone</h4><p>Strona internetowa karty się otwiera, ale karta nie odpowiada aplikacji UPSight. W sekcji SNMPv1 Service ustaw Allow Access na Enable.</p></div></div>
-                <div class="p"><span class="g">&#9678;</span><div><h4>Community się nie zgadza</h4><p>Karta nie informuje, że community jest błędne. Po prostu milczy, więc porównaj oba wpisy litera po literze.</p></div></div>
-                <div class="p"><span class="g">&#9634;</span><div><h4>Inna sieć</h4><p>SNMP korzysta z portu UDP 161. Sieć dla gości lub zapora między telefonem a kartą może go blokować.</p></div></div>
+                <div class="p"><span class="g">&#9673;</span><div><h4>SNMP jest wyłączone</h4><p>Strona internetowa karty się otwiera, ale karta nie odpowiada aplikacji UPSight. W sekcji SNMPv1 Service ustaw Allow Access na Enable.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Community się nie zgadza</h4><p>Karta nie informuje, że community jest błędne. Po prostu milczy, więc porównaj oba wpisy litera po literze.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Inna sieć</h4><p>SNMP korzysta z portu UDP 161. Sieć dla gości lub zapora między telefonem a kartą może go blokować.</p></div></div>
             </div>
         </div>
     </section>
 
-    <section id="faq">
+    <section id="models">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Modele</div><h2 class="sec-title">Jakie modele CyberPower wymienia NUT?</h2><p class="sec-desc">Modele CyberPower z portem USB można odczytać przez serwer NUT. NUT umieszcza tę markę pod nazwą Cyber Power Systems.</p></div>
+            <div class="tbl long"><table data-nut-models="58">
+                <thead><tr><th>Model</th><th>Połączenie</th><th>Sterownik NUT</th></tr></thead>
+                <tbody>
+                <tr><td><code>550SL</code></td><td>Port szeregowy</td><td><code>genericups upstype=7</code></td></tr>
+                <tr><td><code>725SL</code></td><td>Port szeregowy</td><td><code>genericups upstype=7</code></td></tr>
+                <tr><td><code>CPS1100AVR</code></td><td>Nie podano</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>CPS1200AVR</code></td><td>Nie podano</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>CPS1250AVR</code></td><td>Nie podano</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>CPS1500AVR</code></td><td>Nie podano</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>CPS1500AVR-HO</code></td><td>Nie podano</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>CPS320AVR</code></td><td>Nie podano</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>CPS500AVR</code></td><td>Nie podano</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>CPS650AVR</code></td><td>Nie podano</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>CPS700AVR</code></td><td>Nie podano</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>CPS800AVR</code></td><td>Nie podano</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>CPS825VA</code></td><td>Nie podano</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>CPS850AVR</code></td><td>Nie podano</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>CPS900AVR</code></td><td>Nie podano</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>PR2200</code></td><td>Nie podano</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>Power99</code></td><td>Port szeregowy</td><td><code>genericups upstype=7</code></td></tr>
+                <tr><td><code>AE550</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>BL1250U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>BR1000ELCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CP1350AVRLCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CP1500AVRLCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CP850PFCLCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CP1350PFCLCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CP1350EPFCLCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CP1500PFCLCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CPJ500</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CP900AVR</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CPS685AVR</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CPS800AVR</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>OL3000RMXL2U</code></td><td>Nie podano</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>PR3000E</code></td><td>Nie podano</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>Value 1500ELCD-RU</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Value 400E</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Value 600E</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Value 800E</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>VP1200ELCD (ValueII_1200E)</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CP 1500C</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CP1000PFCLCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CP1500EPFCLCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CP825AVR-G / LE825G</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>EC350G</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>EC750G</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>EC850LCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>OR1500ERM1U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>OR2200LCDRM2U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>OR700LCDRM1U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>OR500LCDRM1U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>RT650EI</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>UT2200E</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>PR1500RT2U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>PR6000LCDRTXL5U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>PR2200LCDRT2U</code></td><td>Karta sieciowa</td><td><code>snmp-ups</code></td></tr>
+                <tr><td><code>RMCARD100</code></td><td>Karta sieciowa</td><td><code>snmp-ups</code></td></tr>
+                <tr><td><code>RMCARD201</code></td><td>Karta sieciowa</td><td><code>snmp-ups</code></td></tr>
+                <tr><td><code>RMCARD202</code></td><td>Karta sieciowa</td><td><code>snmp-ups</code></td></tr>
+                <tr><td><code>RMCARD205</code></td><td>Karta sieciowa</td><td><code>snmp-ups</code></td></tr>
+                <tr><td><code>RMCARD301</code></td><td>Karta sieciowa</td><td><code>snmp-ups</code></td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="proof" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Jak bardzo to pewne?</div><h2 class="sec-title">Co przetestowaliśmy, a czego nie?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Podstawy informacji o tej marce</h4><p>Przetestowano z UPS-em CyberPower przez SNMP v1 i v2c oraz przez serwer NUT.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Co podłączyliśmy</h4><p>UPSight przetestowano z CyberPower PR1500RTXL2UC przez SNMP v1 i v2c oraz z CyberPower PR1500RT2U przez serwer NUT na Synology NAS. W obu testach używano aplikacji na Androida.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Skąd pochodzi lista modeli</h4><p>Lista na tej stronie jest skopiowana z listy sterowników NUT 2.8.5. Mówi, którego sterownika użyć w NUT. Nie jest to lista modeli, które wypróbowaliśmy.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="app">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Aplikacja</div><h2 class="sec-title">Co daje UPSight?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Alerty</h4><p>UPSight powiadamia o awarii zasilania, niskim poziomie baterii, wysokim obciążeniu i usterkach, gdy aplikacja jest otwarta. Od wersji 2.1.0 sprawdza też stan w tle: mniej więcej co 15 minut na Androidzie, na iPhonie i iPadzie wtedy, gdy pozwoli na to system, a na Macu, dopóki aplikacja działa. W Windows nie ma sprawdzania w tle.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Twoja sieć, bez konta</h4><p>UPSight komunikuje się bezpośrednio z Twoim UPS-em lub serwerem NUT. Między nimi nie ma konta ani chmury. Do dostępu z zewnątrz użyj VPN.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Jedna cena</h4><p>$9.99 jednorazowo w każdym sklepie. Bez subskrypcji, bez reklam i bez zakupów w aplikacji.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="sec-band">
         <div class="wrap">
             <div class="sec-head"><div class="kicker">FAQ</div><h2 class="sec-title">Najczęściej zadawane pytania.</h2></div>
             <div class="faq">
                 <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Czy UPSight działa z kartą CyberPower RMCARD? <span class="arw">+</span></div><div class="a"><div class="a-in">Tak. UPSight odczytuje dane UPS CyberPower, które karta udostępnia przez SNMP. Sprawdzono to z CyberPower PR1500RTXL2UC, z odczytem przez aplikację na Android przez SNMP v1 i v2c. Karta sieciowa w tym UPS przedstawia się tylko jako UPS SNMP Card, firmware 1.6.0, więc nie możemy powiedzieć, który to model RMCARD. Inne karty mogą zgłaszać mniej lub więcej wartości.</div></div></div>
                 <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Dlaczego karta nie odpowiada? <span class="arw">+</span></div><div class="a"><div class="a-in">SNMP jest wyłączone na karcie, community w UPSight nie jest tym ustawionym na karcie albo karta dopuszcza tylko inne adresy IP. Sprawdź wszystkie trzy rzeczy w sekcji System, Network Service, SNMPv1 Service.</div></div></div>
-                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Czy mogę włączać i wyłączać gniazda? <span class="arw">+</span></div><div class="a"><div class="a-in">UPSight może przełączać gniazda w urządzeniach CyberPower przez SNMP lub przez serwer NUT, który na to pozwala. Potrzebuje community z typem dostępu Write/Read oraz UPS z gniazdami, które można przełączać. W testowanym UPS działało wyświetlanie listy gniazd i zmiana ich nazw. Wyłączania gniazd nie próbowano, ponieważ ten UPS zasila działający sprzęt.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Czy mogę włączać i wyłączać gniazda? <span class="arw">+</span></div><div class="a"><div class="a-in">Nie. UPSight nie przełącza gniazd. Użyj do tego strony internetowej karty sieciowej, a nazwy gniazd odczytuj w UPSight.</div></div></div>
                 <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Czy UPSight obsługuje SNMPv3 na karcie? <span class="arw">+</span></div><div class="a"><div class="a-in">UPSight obsługuje SNMP v1, v2c i v3. Z prawdziwym UPS CyberPower sprawdzono tylko v1 i v2c, więc przetestuj połączenie, zanim zaczniesz polegać na v3.</div></div></div>
                 <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Czy UPSight może odczytać UPS CyberPower bez karty sieciowej? <span class="arw">+</span></div><div class="a"><div class="a-in">Tak, przez NUT. Podłącz UPS przez USB do serwera, NAS lub Raspberry Pi z serwerem Network UPS Tools (NUT) i dodaj ten serwer w UPSight.</div></div></div>
-                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Czy powiadomi mnie, gdy aplikacja jest zamknięta? <span class="arw">+</span></div><div class="a"><div class="a-in">Wersja 2.0.1 powiadamia tylko wtedy, gdy UPSight jest otwarty. Od wersji 2.1.0 sprawdza też Twój UPS w tle: na Android mniej więcej co 15 minut, na iPhone i iPad wtedy, gdy pozwala na to system, a na Mac, dopóki UPSight działa. Na Windows nie ma sprawdzania w tle. Alerty o urządzeniach, które przechodzą w tryb offline lub wracają, wymagają otwartej aplikacji.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Które serie CyberPower przyjmują kartę sieciową? <span class="arw">+</span></div><div class="a"><div class="a-in">Głównie modele rack i tower dla firm, takie jak serie PR, OL i OR. Poszukaj z tyłu gniazda na kartę i sprawdź w karcie katalogowej, jaką kartę przyjmuje.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Czy mogę monitorować domowy CP1500 lub CP1350? <span class="arw">+</span></div><div class="a"><div class="a-in">Mają one USB i nie mają gniazda na kartę. Użyj serwera NUT lub NAS-a. Tabela na tej stronie pokazuje sterownik dla każdego modelu z listy NUT.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Co było nie tak z temperaturą baterii w wersji 2.0.1? <span class="arw">+</span></div><div class="a"><div class="a-in">Zamiast temperatury pokazywała znamionowe napięcie baterii. Wersja 2.1.0 to poprawia, a także fałszywą usterkę, gdy UPS podnosił zbyt niskie napięcie.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Które modele UPS podłączyliście? <span class="arw">+</span></div><div class="a"><div class="a-in">PR1500RTXL2UC z kartą sieciową i PR1500RT2U na porcie USB Synology NAS. Inne modele CyberPower powinny działać tak samo, ale ich nie próbowaliśmy.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Czy potrzebuję konta PowerPanel? <span class="arw">+</span></div><div class="a"><div class="a-in">Nie. UPSight odczytuje kartę w Twojej własnej sieci. PowerPanel to osobne oprogramowanie CyberPower.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Czy UPSight stworzyła firma CyberPower? <span class="arw">+</span></div><div class="a"><div class="a-in">Nie. To niezależna aplikacja. CyberPower to znak towarowy swojego właściciela, a nazwy używamy tylko po to, by wskazać, który UPS aplikacja odczytuje.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Czytaj dalej</div><h2 class="sec-title">Powiązane przewodniki</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/pl/enable-snmp-cyberpower-rmcard/">Włącz SNMP na karcie CyberPower RMCARD</a></h4><p>Krok po kroku: włącz SNMP v1, v2c lub v3 na CyberPower RMCARD205 lub RMCARD305 i ustaw bezpieczne community tylko do odczytu.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/pl/snmp-ups-not-responding/">UPS nie odpowiada przez SNMP: naprawa krok po kroku</a></h4><p>Karta UPS otwiera się w przeglądarce, ale nie odpowiada przez SNMP? Sprawdź dostęp SNMP, community, listę adresów, port i sieć.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/pl/powerchute-powerpanel-alternative/">Alternatywa dla PowerChute i PowerPanel</a></h4><p>Co UPSight może przejąć po APC PowerChute lub CyberPower PowerPanel, czego nie potrafi i kiedy zostawić oba.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/pl/synology-ups-monitor/">Monitor UPS przy Synology NAS</a></h4><p>Zobacz UPS przy Synology NAS na telefonie, tablecie lub komputerze. Włącz serwer UPS w DSM, dopuść urządzenie i dodaj je.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Od tego samego twórcy</div><h2 class="sec-title">Inne aplikacje MiyaraHub</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/pl/avr-maestro/">AVR Maestro dla Denon Marantz</a></h4><p>Ocena <span class="dev-rate" data-app="avr-maestro">4.8 na podstawie 424 ocen</span> w Google Play, App Store i Microsoft Store, stan na grudzień 2026.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/pl/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>Ocena <span class="dev-rate" data-app="projector-pilot">5.0 na podstawie 2 ocen</span> w App Store i Microsoft Store, stan na grudzień 2026.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/pl/synology-manager/">Syno Manager</a></h4><p>Ocena <span class="dev-rate" data-app="synology-manager">4.5 na podstawie 14 ocen</span> w App Store, stan na grudzień 2026.</p></div></div>
             </div>
         </div>
     </section>

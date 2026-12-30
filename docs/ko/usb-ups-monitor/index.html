@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>휴대폰에서 USB UPS 모니터링 - UPSight</title>
+    <meta name="description" content="휴대폰은 USB 케이블에 연결된 UPS를 읽을 수 없습니다. NUT 서버나 NAS로 공유한 다음 휴대폰의 UPSight로 확인하세요.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="휴대폰에서 USB UPS 모니터링 - UPSight">
+    <meta property="og:description" content="휴대폰은 USB 케이블에 연결된 UPS를 읽을 수 없습니다. NUT 서버나 NAS로 공유한 다음 휴대폰의 UPSight로 확인하세요.">
+    <meta property="og:url" content="https://miyarahub.com/ko/usb-ups-monitor/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="휴대폰에서 USB UPS 모니터링 - UPSight">
+    <meta name="twitter:description" content="휴대폰은 USB 케이블에 연결된 UPS를 읽을 수 없습니다. NUT 서버나 NAS로 공유한 다음 휴대폰의 UPSight로 확인하세요.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="USB UPS monitor, USB UPS phone, UPS without network card, HID UPS, USB UPS NAS, usbhid-ups">
+    <link rel="canonical" href="https://miyarahub.com/ko/usb-ups-monitor/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/usb-ups-monitor/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/usb-ups-monitor/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/usb-ups-monitor/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/usb-ups-monitor/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/usb-ups-monitor/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/usb-ups-monitor/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/usb-ups-monitor/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/usb-ups-monitor/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/usb-ups-monitor/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/usb-ups-monitor/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/usb-ups-monitor/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/usb-ups-monitor/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/usb-ups-monitor/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/usb-ups-monitor/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/usb-ups-monitor/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/usb-ups-monitor/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/usb-ups-monitor/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/usb-ups-monitor/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/usb-ups-monitor/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/usb-ups-monitor/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/usb-ups-monitor/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/usb-ups-monitor/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/usb-ups-monitor/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/usb-ups-monitor/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/usb-ups-monitor/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/usb-ups-monitor/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/usb-ups-monitor/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/usb-ups-monitor/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/usb-ups-monitor/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/usb-ups-monitor/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/usb-ups-monitor/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "네이티브 앱, 풀스택 웹과 이커머스 플랫폼, 시스템 및 모니터링 도구, 기기 연동, DevOps 파이프라인을 만드는 작고 독립적인 소프트웨어 스튜디오입니다.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "ko", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/usb-ups-monitor/#webpage", "url": "https://miyarahub.com/usb-ups-monitor/", "name": "휴대폰에서 USB UPS 모니터링 - UPSight", "description": "휴대폰은 USB 케이블에 연결된 UPS를 읽을 수 없습니다. NUT 서버나 NAS로 공유한 다음 휴대폰의 UPSight로 확인하세요.", "inLanguage": "ko", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/usb-ups-monitor/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/usb-ups-monitor/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/nut-server-setup/", "https://miyarahub.com/synology-ups-monitor/", "https://miyarahub.com/compatible-ups/", "https://miyarahub.com/nut-client-app/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/usb-ups-monitor/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "USB 연결 UPS", "item": "https://miyarahub.com/usb-ups-monitor/"}]}, {"@type": "HowTo", "@id": "https://miyarahub.com/usb-ups-monitor/#howto", "name": "어떻게 설정하나요?", "step": [{"@type": "HowToStep", "position": 1, "name": "USB 케이블 연결", "text": "UPS의 데이터 포트를 NAS나 컴퓨터에 연결하세요. UPS의 충전 포트는 데이터를 전달하지 않습니다.", "url": "https://miyarahub.com/usb-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 2, "name": "서버 시작", "text": "Synology NAS에서는 UPS와 네트워크 서버를 켜세요. Linux에서는 NUT를 설치하세요. 자세한 내용은 Synology 및 Linux 안내에 있습니다.", "url": "https://miyarahub.com/usb-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 3, "name": "UPSight에 추가", "text": "기기를 추가하고 NUT를 선택한 다음 주소, 포트 3493, UPS 이름을 입력하세요.", "url": "https://miyarahub.com/usb-ups-monitor/#setup"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/usb-ups-monitor/#faq", "url": "https://miyarahub.com/usb-ups-monitor/", "mainEntity": [{"@type": "Question", "name": "UPS를 휴대폰에 꽂아도 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. UPSight는 네트워크를 통해서만 읽습니다. 케이블에 연결된 휴대폰은 정전 때 곁에 있지도 않을 것입니다."}}, {"@type": "Question", "name": "UPS에 USB 포트가 있는데 서버가 인식하지 못합니다. 왜 그런가요?", "acceptedAnswer": {"@type": "Answer", "text": "USB 충전 포트가 아니라 네모난 데이터 포트인지 확인하세요. 그런 다음 다른 케이블을 써 보세요. 일부 케이블은 전원만 전달합니다."}}, {"@type": "Question", "name": "네트워크 카드에 비해 잃는 것이 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "카드는 다른 컴퓨터 없이 작동하며 더 많은 값을 보고하는 경우가 많습니다. NUT를 통한 USB는 알려진 브랜드의 대부분 모델에서 충전량, 부하, 런타임, 전압을 보고합니다."}}, {"@type": "Question", "name": "서버의 전원이 끊기면 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "그러면 측정값이 멈춥니다. 서버와 공유기도 UPS에 연결해, 배터리를 지켜보는 동안 네트워크가 유지되게 하세요."}}, {"@type": "Question", "name": "NAS는 여전히 스스로 종료할 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. UPS를 공유해도 NAS의 종료 설정은 바뀌지 않습니다. UPSight는 읽기만 합니다."}}, {"@type": "Question", "name": "USB 네트워크 어댑터나 USB over IP를 써도 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "이런 장치는 USB 신호를 다른 컴퓨터로 보냅니다. 그 컴퓨터에도 여전히 NUT가 필요합니다. NUT를 돌리는 소형 보드가 더 간단합니다."}}, {"@type": "Question", "name": "어떤 USB UPS 모델이 작동하나요?", "acceptedAnswer": {"@type": "Answer", "text": "NUT에 드라이버가 있는 모델입니다. 호환 UPS 브랜드 페이지의 제조사 목록이나 해당 브랜드 페이지의 모델 표를 확인하세요."}}, {"@type": "Question", "name": "Raspberry Pi로 충분한가요?", "acceptedAnswer": {"@type": "Answer", "text": "네. NUT는 성능이 거의 필요 없습니다. 좋은 전원 어댑터를 사용하고 UPS에 연결해 정전 때도 계속 작동하게 하세요."}}, {"@type": "Question", "name": "공유기를 NUT 서버로 쓸 수 있나요?", "acceptedAnswer": {"@type": "Answer", "text": "OpenWrt와 USB 포트가 있는 일부 공유기는 NUT를 실행할 수 있습니다. 일반 가정용 공유기 제조사는 이 기능을 거의 제공하지 않습니다."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/ko/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="MiyaraHub 로고"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="메뉴"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="언어">
+            <li><a href="/ko/" onclick="closeNav()">홈</a></li>
+            <li><a href="/ko/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#options" onclick="closeNav()">옵션</a></li>
+            <li><a href="#faq" onclick="closeNav()">FAQ</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/ko/">MiyaraHub</a> / <a href="/ko/upsight/">UPSight</a> / USB 연결 UPS</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · 네트워크 카드가 없는 UPS</span><span class="h1t">휴대폰에서 USB UPS를 모니터링하세요.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">대부분의 가정용 UPS에는 USB 포트가 있고 네트워크 단자는 없습니다. UPS와 휴대폰 사이의 작은 서버가 이 간격을 메워 주며, 이미 갖고 있을 수도 있습니다.</p>
+            <div class="store-row"><a class="btn primary" href="/ko/upsight/">UPSight 보기</a></div>
+        </div>
+    </header>
+
+    <section id="options" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">옵션</div><h2 class="sec-title">무엇으로 USB UPS를 공유할 수 있나요?</h2><p class="sec-desc">다음은 모두 USB 케이블을 연결해 측정값을 네트워크에 제공합니다.</p></div>
+            <div class="tbl"><table>
+                <thead><tr><th>장치</th><th>준비물</th><th>작업량</th></tr></thead>
+                <tbody>
+                <tr><td>Synology NAS</td><td>제어판의 설정 하나</td><td>낮음</td></tr>
+                <tr><td>소형 Linux 보드</td><td>NUT와 짧은 파일 네 개</td><td>중간</td></tr>
+                <tr><td>항상 켜져 있는 Linux PC 또는 서버</td><td>NUT와 짧은 파일 네 개</td><td>중간</td></tr>
+                <tr><td>UPS용 네트워크 카드</td><td>UPS의 슬롯과 맞는 카드</td><td>낮지만 비용이 듦</td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="setup">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">설정</div><h2 class="sec-title">어떻게 설정하나요?</h2><p class="sec-desc">구성 요소는 모든 브랜드에서 같습니다.</p></div>
+            <div class="steps">
+                <div class="step fade"><div class="n">1</div><h3>USB 케이블 연결</h3><p>UPS의 데이터 포트를 NAS나 컴퓨터에 연결하세요. UPS의 충전 포트는 데이터를 전달하지 않습니다.</p></div>
+                <div class="step fade"><div class="n">2</div><h3>서버 시작</h3><p>Synology NAS에서는 UPS와 네트워크 서버를 켜세요. Linux에서는 NUT를 설치하세요. 자세한 내용은 <a href="/ko/synology-ups-monitor/">Synology</a> 및 <a href="/ko/nut-server-setup/">Linux</a> 안내에 있습니다.</p></div>
+                <div class="step fade"><div class="n">3</div><h3>UPSight에 추가</h3><p>기기를 추가하고 NUT를 선택한 다음 주소, 포트 3493, UPS 이름을 입력하세요.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="app" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">앱</div><h2 class="sec-title">UPSight로 무엇을 할 수 있나요?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>알림</h4><p>UPSight는 앱이 열려 있는 동안 정전, 배터리 부족, 높은 부하, 고장을 알려 줍니다. 버전 2.1.0부터는 백그라운드에서도 확인합니다. Android에서는 약 15분마다, iPhone과 iPad에서는 시스템이 허용할 때, Mac에서는 앱이 실행되는 동안 확인합니다. Windows에는 백그라운드 확인 기능이 없습니다.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>내 네트워크에서, 계정 없이</h4><p>UPSight는 UPS 또는 NUT 서버와 직접 통신합니다. 그 사이에는 계정도 클라우드도 없습니다. 외부에서 접속하려면 VPN을 사용하세요.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>한 번의 결제</h4><p>스토어별로 $9.99를 한 번만 결제합니다. 구독도, 광고도, 인앱 구매도 없습니다.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>테스트한 하드웨어</h4><p>UPSight는 CyberPower PR1500RTXL2UC를 SNMP v1 및 v2c로, CyberPower PR1500RT2U를 Synology NAS의 NUT 서버를 통해 테스트했습니다. 두 테스트 모두 Android 앱을 사용했습니다.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">FAQ</div><h2 class="sec-title">자주 묻는 질문.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">UPS를 휴대폰에 꽂아도 되나요? <span class="arw">+</span></div><div class="a"><div class="a-in">아니요. UPSight는 네트워크를 통해서만 읽습니다. 케이블에 연결된 휴대폰은 정전 때 곁에 있지도 않을 것입니다.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">UPS에 USB 포트가 있는데 서버가 인식하지 못합니다. 왜 그런가요? <span class="arw">+</span></div><div class="a"><div class="a-in">USB 충전 포트가 아니라 네모난 데이터 포트인지 확인하세요. 그런 다음 다른 케이블을 써 보세요. 일부 케이블은 전원만 전달합니다.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">네트워크 카드에 비해 잃는 것이 있나요? <span class="arw">+</span></div><div class="a"><div class="a-in">카드는 다른 컴퓨터 없이 작동하며 더 많은 값을 보고하는 경우가 많습니다. NUT를 통한 USB는 알려진 브랜드의 대부분 모델에서 충전량, 부하, 런타임, 전압을 보고합니다.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">서버의 전원이 끊기면 어떻게 되나요? <span class="arw">+</span></div><div class="a"><div class="a-in">그러면 측정값이 멈춥니다. 서버와 공유기도 UPS에 연결해, 배터리를 지켜보는 동안 네트워크가 유지되게 하세요.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">NAS는 여전히 스스로 종료할 수 있나요? <span class="arw">+</span></div><div class="a"><div class="a-in">네. UPS를 공유해도 NAS의 종료 설정은 바뀌지 않습니다. UPSight는 읽기만 합니다.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">USB 네트워크 어댑터나 USB over IP를 써도 되나요? <span class="arw">+</span></div><div class="a"><div class="a-in">이런 장치는 USB 신호를 다른 컴퓨터로 보냅니다. 그 컴퓨터에도 여전히 NUT가 필요합니다. NUT를 돌리는 소형 보드가 더 간단합니다.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">어떤 USB UPS 모델이 작동하나요? <span class="arw">+</span></div><div class="a"><div class="a-in">NUT에 드라이버가 있는 모델입니다. 호환 UPS 브랜드 페이지의 제조사 목록이나 해당 브랜드 페이지의 모델 표를 확인하세요.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Raspberry Pi로 충분한가요? <span class="arw">+</span></div><div class="a"><div class="a-in">네. NUT는 성능이 거의 필요 없습니다. 좋은 전원 어댑터를 사용하고 UPS에 연결해 정전 때도 계속 작동하게 하세요.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">공유기를 NUT 서버로 쓸 수 있나요? <span class="arw">+</span></div><div class="a"><div class="a-in">OpenWrt와 USB 포트가 있는 일부 공유기는 NUT를 실행할 수 있습니다. 일반 가정용 공유기 제조사는 이 기능을 거의 제공하지 않습니다.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">더 알아보기</div><h2 class="sec-title">관련 가이드</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/ko/nut-server-setup/">UPS 앱을 위한 NUT 서버 설정</a></h4><p>앱이 UPS를 읽을 수 있도록 Linux에 NUT 서버를 설정하세요: ups.conf, upsd.conf, LISTEN, 포트 3493, 읽기 전용 사용자.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/ko/synology-ups-monitor/">Synology NAS UPS 모니터 앱</a></h4><p>휴대폰, 태블릿, 컴퓨터에서 Synology NAS의 UPS를 확인하세요. DSM에서 UPS 서버를 켜고 기기를 허용한 뒤 추가합니다.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/ko/compatible-ups/">호환되는 UPS 브랜드 및 모델</a></h4><p>UPSight에서 작동하는 UPS 브랜드: 테스트한 모델, SNMP로 읽는 네트워크 카드, NUT에 등록된 1,381개 모델.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/ko/nut-client-app/">휴대폰과 PC용 NUT 클라이언트 앱</a></h4><p>iPhone, iPad, Android, Mac, Windows용 NUT 클라이언트. Network UPS Tools 서버를 IP, 포트 3493, UPS 이름으로 추가하세요.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">같은 개발사의 앱</div><h2 class="sec-title">MiyaraHub의 다른 앱</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/ko/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>2026년 12월 기준 Google Play, App Store, Microsoft Store 합산 <span class="dev-rate" data-app="avr-maestro">평점 4.8 (424개)</span>.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/ko/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>2026년 12월 기준 App Store, Microsoft Store 합산 <span class="dev-rate" data-app="projector-pilot">평점 5.0 (2개)</span>.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/ko/synology-manager/">Syno Manager</a></h4><p>2026년 12월 기준 App Store <span class="dev-rate" data-app="synology-manager">평점 4.5 (14개)</span>.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>법적 고지 &amp; 상표 안내</h3>
+            <p>UPSight는 MiyaraHub Technologies LLC가 개발하고 배포하는 독립적인 서드파티 애플리케이션입니다. CyberPower, Eaton, APC, Schneider Electric, Tripp Lite, Vertiv, Synology 또는 기타 어떤 제조사도 이 앱을 만들거나 제휴, 보증, 후원하지 않으며 공식적인 관계가 없습니다.</p>
+            <p>"CyberPower," "Eaton," "APC," "Back-UPS," "Smart-UPS," "Tripp Lite," "Vertiv," "Liebert," "Synology," "DiskStation" 및 관련 제품명과 로고는 각 소유자의 상표 또는 등록 상표이며, 여기서는 식별 및 호환성 설명 목적으로만 사용됩니다.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>전원을 지켜볼 준비되셨나요?</h2>
+            <p>원하는 플랫폼에서 UPSight를 만나 보세요. $9.99의 일회성 구매이며 구독은 없습니다.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dusb-ups-monitor" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. 모든 권리 보유.</div>
+            <ul>
+                <li><a href="/ko/">홈</a></li>
+                <li><a href="/ko/support/">지원</a></li>
+                <li><a href="/ko/privacy.html">개인정보 보호</a></li>
+                <li><a href="/ko/terms.html">이용약관</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="MiyaraHub 앱"><span class="fa-h">앱</span><a href="/ko/avr-maestro/">AVR Maestro</a><a href="/ko/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/ko/synology-manager/">Syno Manager</a><a href="/ko/upsight/">UPSight</a><a href="/ko/fury-path/">FuryPath</a><a href="/ko/uc-remote/">UC Remote</a><a href="/ko/almanox/">Almanox</a><a href="/ko/nexus-deck/">NexusDeck</a><a href="/ko/avr-maestro-mc/">AVR Maestro MC</a><a href="/ko/network-deck/">Network Deck</a><a href="/ko/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/ko/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/ko/elan-audio-lab/">Elan Audio Lab</a><a href="/ko/support/">지원</a></div>
+    <p class="foot-tm">MiyaraHub 앱은 독립적이며, 연동되는 하드웨어 및 서비스 제작사와 제휴, 보증 또는 후원 관계가 없습니다. 모든 상표는 해당 소유자에게 귀속됩니다. <a href="/ko/#legal">상표 고지</a> &middot; <a href="/ko/accessibility.html">접근성</a> &middot; <a href="/ko/legal-notice.html">법적 고지</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

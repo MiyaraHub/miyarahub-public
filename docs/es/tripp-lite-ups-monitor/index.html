@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App monitor de SAI Tripp Lite: SNMP, USB - UPSight</title>
+    <meta name="description" content="Lee un SAI Tripp Lite con WEBCARDLX o SNMPWEBCARD por SNMP, o un modelo USB SMART a través de un servidor NUT.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="App monitor de SAI Tripp Lite: SNMP, USB - UPSight">
+    <meta property="og:description" content="Lee un SAI Tripp Lite con WEBCARDLX o SNMPWEBCARD por SNMP, o un modelo USB SMART a través de un servidor NUT.">
+    <meta property="og:url" content="https://miyarahub.com/es/tripp-lite-ups-monitor/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="App monitor de SAI Tripp Lite: SNMP, USB - UPSight">
+    <meta name="twitter:description" content="Lee un SAI Tripp Lite con WEBCARDLX o SNMPWEBCARD por SNMP, o un modelo USB SMART a través de un servidor NUT.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="Tripp Lite UPS monitor app, WEBCARDLX, SNMPWEBCARD, SMART1500LCD, Tripp Lite SNMP, PowerAlert alternative">
+    <link rel="canonical" href="https://miyarahub.com/es/tripp-lite-ups-monitor/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/tripp-lite-ups-monitor/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/tripp-lite-ups-monitor/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/tripp-lite-ups-monitor/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/tripp-lite-ups-monitor/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/tripp-lite-ups-monitor/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/tripp-lite-ups-monitor/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/tripp-lite-ups-monitor/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/tripp-lite-ups-monitor/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/tripp-lite-ups-monitor/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/tripp-lite-ups-monitor/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/tripp-lite-ups-monitor/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/tripp-lite-ups-monitor/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/tripp-lite-ups-monitor/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/tripp-lite-ups-monitor/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/tripp-lite-ups-monitor/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/tripp-lite-ups-monitor/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/tripp-lite-ups-monitor/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/tripp-lite-ups-monitor/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/tripp-lite-ups-monitor/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/tripp-lite-ups-monitor/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/tripp-lite-ups-monitor/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/tripp-lite-ups-monitor/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/tripp-lite-ups-monitor/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/tripp-lite-ups-monitor/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/tripp-lite-ups-monitor/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/tripp-lite-ups-monitor/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/tripp-lite-ups-monitor/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/tripp-lite-ups-monitor/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/tripp-lite-ups-monitor/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/tripp-lite-ups-monitor/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/tripp-lite-ups-monitor/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Estudio de software pequeño e independiente que crea apps nativas, plataformas web y de comercio electrónico full-stack, herramientas de sistemas y monitorización, integraciones de dispositivos y pipelines de DevOps.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "es", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/tripp-lite-ups-monitor/#webpage", "url": "https://miyarahub.com/tripp-lite-ups-monitor/", "name": "App monitor de SAI Tripp Lite: SNMP, USB - UPSight", "description": "Lee un SAI Tripp Lite con WEBCARDLX o SNMPWEBCARD por SNMP, o un modelo USB SMART a través de un servidor NUT.", "inLanguage": "es", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/tripp-lite-ups-monitor/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/tripp-lite-ups-monitor/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/eaton-ups-monitor/", "https://miyarahub.com/ups-mib-rfc-1628/", "https://miyarahub.com/usb-ups-monitor/", "https://miyarahub.com/nut-server-setup/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/tripp-lite-ups-monitor/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "Tripp Lite", "item": "https://miyarahub.com/tripp-lite-ups-monitor/"}]}, {"@type": "HowTo", "@id": "https://miyarahub.com/tripp-lite-ups-monitor/#howto", "name": "¿Cómo conecto UPSight a una tarjeta web Tripp Lite?", "step": [{"@type": "HowToStep", "position": 1, "name": "Comprueba el acceso SNMP", "text": "Abre la dirección IP de la tarjeta en un navegador e inicia sesión. Busca los ajustes de SNMP y asegúrate de que el acceso SNMP v1 o v2c está activado.", "url": "https://miyarahub.com/tripp-lite-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 2, "name": "Busca la comunidad de solo lectura", "text": "Los manuales antiguos de la SNMPWEBCARD indican una comunidad de solo lectura llamada public. Cámbiala por un nombre propio, guarda y reinicia la tarjeta si lo pide.", "url": "https://miyarahub.com/tripp-lite-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 3, "name": "Añade la tarjeta en UPSight", "text": "Añade un dispositivo, elige la versión de SNMP e introduce la dirección IP de la tarjeta y la comunidad de lectura. Pulsa Probar conexión y guarda.", "url": "https://miyarahub.com/tripp-lite-ups-monitor/#setup"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/tripp-lite-ups-monitor/#faq", "url": "https://miyarahub.com/tripp-lite-ups-monitor/", "mainEntity": [{"@type": "Question", "name": "¿Funciona UPSight con una Tripp Lite WEBCARDLX?", "acceptedAnswer": {"@type": "Answer", "text": "Tripp Lite documenta el MIB RFC 1628 para su plataforma LX, y ese es el MIB que lee UPSight. No lo hemos probado en un SAI Tripp Lite."}}, {"@type": "Question", "name": "Mi tarjeta responde, pero UPSight no muestra datos del SAI. ¿Por qué?", "acceptedAnswer": {"@type": "Answer", "text": "Probablemente la tarjeta solo sirve el MIB privado de Tripp Lite. UPSight no lo lee. Usa una tarjeta con el UPS-MIB estándar, o conecta el SAI por USB a un servidor NUT."}}, {"@type": "Question", "name": "¿Qué comunidad usa una SNMPWEBCARD?", "acceptedAnswer": {"@type": "Answer", "text": "Sus manuales describen public para lectura y tripplite para escritura. Las versiones de firmware varían, así que revisa la página de tu propia tarjeta. UPSight solo necesita la comunidad de lectura."}}, {"@type": "Question", "name": "¿Puedo monitorizar un SMART1500LCD?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, a través de NUT. El SMART1500LCD tiene USB y no tiene tarjeta de red, y NUT lo incluye. Conéctalo a un ordenador o NAS que ejecute un servidor NUT."}}, {"@type": "Question", "name": "¿Cómo elijo entre usbhid-ups y tripplite_usb?", "acceptedAnswer": {"@type": "Answer", "text": "Busca tu modelo en la tabla. Los modelos que siguen el estándar de dispositivos de alimentación USB usan usbhid-ups. Los modelos antiguos con un protocolo USB privado usan tripplite_usb."}}, {"@type": "Question", "name": "Tripp Lite pertenece ahora a Eaton. ¿Cambia algo?", "acceptedAnswer": {"@type": "Answer", "text": "Para UPSight, no. Mira lo que responde la tarjeta. Una tarjeta Tripp Lite se lee con el UPS-MIB estándar, y una tarjeta Eaton, además, con el MIB de Eaton."}}, {"@type": "Question", "name": "¿Necesita UPSight PowerAlert?", "acceptedAnswer": {"@type": "Answer", "text": "No. PowerAlert es el software de Tripp Lite para apagado y gestión de tarjetas. UPSight lee la tarjeta o el servidor NUT por sí sola."}}, {"@type": "Question", "name": "¿Cambiaron las lecturas en la versión 2.1.0?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Las versiones anteriores pedían objetos privados de Tripp Lite y la mayoría de los valores nunca llegaban. La versión 2.1.0 lee en su lugar el UPS-MIB estándar."}}, {"@type": "Question", "name": "¿Puedo monitorizar una PDU Tripp Lite con UPSight?", "acceptedAnswer": {"@type": "Answer", "text": "No. UPSight está pensada para un SAI. Una regleta con tarjeta de red no tiene batería ni UPS-MIB que leer."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/es/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="Logotipo de MiyaraHub"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="Menú"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="Idioma">
+            <li><a href="/es/" onclick="closeNav()">Inicio</a></li>
+            <li><a href="/es/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#setup" onclick="closeNav()">Configuración</a></li>
+            <li><a href="#faq" onclick="closeNav()">Preguntas frecuentes</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/es/">MiyaraHub</a> / <a href="/es/upsight/">UPSight</a> / Tripp Lite</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · Tripp Lite SmartPro y SmartOnline</span><span class="h1t">Monitoriza tu SAI Tripp Lite desde el teléfono.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">Las tarjetas web de Tripp Lite incluyen el UPS-MIB estándar, y eso es lo que lee UPSight. Los modelos SMART y OMNI solo con USB se pueden leer a través de un servidor NUT.</p>
+            <div class="store-row"><a class="btn primary" href="/es/upsight/">Ver UPSight</a></div>
+        </div>
+    </header>
+
+    <section id="setup" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Configuración</div><h2 class="sec-title">¿Cómo conecto UPSight a una tarjeta web Tripp Lite?</h2><p class="sec-desc">Los menús difieren entre la antigua SNMPWEBCARD y la plataforma LX, más nueva. Los dos ajustes que necesitas son los mismos.</p></div>
+            <div class="steps">
+                <div class="step fade"><div class="n">1</div><h3>Comprueba el acceso SNMP</h3><p>Abre la dirección IP de la tarjeta en un navegador e inicia sesión. Busca los ajustes de SNMP y asegúrate de que el acceso SNMP v1 o v2c está activado.</p></div>
+                <div class="step fade"><div class="n">2</div><h3>Busca la comunidad de solo lectura</h3><p>Los manuales antiguos de la SNMPWEBCARD indican una comunidad de solo lectura llamada public. Cámbiala por un nombre propio, guarda y reinicia la tarjeta si lo pide.</p></div>
+                <div class="step fade"><div class="n">3</div><h3>Añade la tarjeta en UPSight</h3><p>Añade un dispositivo, elige la versión de SNMP e introduce la dirección IP de la tarjeta y la comunidad de lectura. Pulsa Probar conexión y guarda.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="values">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Lo que ves</div><h2 class="sec-title">¿Qué lee UPSight de un SAI Tripp Lite?</h2><p class="sec-desc">UPSight usa solo el UPS-MIB estándar (RFC 1628) para Tripp Lite. Una tarjeta que no sirva este MIB no da lecturas.</p></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Potencia</h4><p>Estado de la alimentación, voltaje de entrada y salida, frecuencia, carga, corriente de salida y potencia de salida en vatios.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Batería</h4><p>Nivel de carga, autonomía estimada, estado de la batería, voltaje de la batería y temperatura de la batería.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Identificación</h4><p>Nombre del modelo y versión de firmware, y un número de serie si la tarjeta lo informa.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>Último autodiagnóstico</h4><p>El resultado de la última prueba que ejecutó el SAI. UPSight no inicia ninguna en un SAI Tripp Lite por SNMP.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="models" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Modelos</div><h2 class="sec-title">¿Qué modelos Tripp Lite incluye la lista de NUT?</h2><p class="sec-desc">Tripp Lite tiene una de las listas más largas de NUT. Casi todas las filas son modelos USB.</p></div>
+            <div class="tbl long"><table data-nut-models="132">
+                <thead><tr><th>Modelo</th><th>Conexión</th><th>Driver de NUT</th></tr></thead>
+                <tbody>
+                <tr><td><code>(various)</code></td><td>Serie</td><td><code>genericups upstype=5</code></td></tr>
+                <tr><td><code>1500 LCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>AVR550U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>AVR700U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>AVR750U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>AVR900U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>AVR900UTAA</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>AVRX550U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>AVRX550UD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>AVRX750U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>AVRX750UD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>AVRX750UF</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>BC600SINE</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>BCPERS450</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>BCPRO600</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>ECO350UPS</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>ECO550UPS</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>ECO650LCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>ECO750UPS</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>ECO850LCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>HT850UPS</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>HTR05-1U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>HTR10-2U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>INTERNET350U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>INTERNET550U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>INTERNET600U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>INTERNET750U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>INTERNET900U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>INTERNETOFFICE500</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>INTERNETOFFICE700</code></td><td>USB</td><td><code>tripplite_usb</code></td></tr>
+                <tr><td><code>INTERNETOFFICE700</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>OMNI650LCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>OMNI900LCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>OMNI1000LCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>OMNISMART300PNP</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>OMNISMART500</code></td><td>USB</td><td><code>tripplite_usb</code></td></tr>
+                <tr><td><code>OMNISMART500</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>OMNISMART700</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>OMNIVSINT800</code></td><td>USB</td><td><code>tripplite_usb</code></td></tr>
+                <tr><td><code>OMNIVS800</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>OMNIVS1000</code></td><td>USB</td><td><code>tripplite_usb</code></td></tr>
+                <tr><td><code>OMNIVS1000</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>OMNIVS1500XL</code></td><td>USB</td><td><code>tripplite_usb</code></td></tr>
+                <tr><td><code>POS500</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SM2200RMDVTAA</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SmartUPS</code></td><td>Serie</td><td><code>tripplite</code></td></tr>
+                <tr><td><code>SmartOnline</code></td><td>Serie</td><td><code>tripplitesu</code></td></tr>
+                <tr><td><code>SMART550USB</code></td><td>USB</td><td><code>tripplite_usb</code></td></tr>
+                <tr><td><code>SMART550USB</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMART550USBWD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMART700USB</code></td><td>USB</td><td><code>tripplite_usb</code></td></tr>
+                <tr><td><code>SMART750RMXL2U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMART750SLT</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMART750USB</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMART750XLA</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMART1000LCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMART1000RM2U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMART1000RMXL2U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMART1050SLT</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMART1050SLTAA</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMART1200LCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMART1500RM2U</code></td><td>USB</td><td><code>tripplite_usb</code></td></tr>
+                <tr><td><code>SMART1500CRMXL</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMART1500LCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMART1500LCDXL</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMART1500RM2U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMART1500RM2UN</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMART1500RMXL2UA</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMART1500RMXLN</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMART1500SLT</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMART2200CRMXL</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMART2200RM2U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMART2200RM2UN</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMART2200RMXL2U</code></td><td>USB</td><td><code>tripplite_usb (experimental)</code></td></tr>
+                <tr><td><code>SMART2200RMXL2U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMART2200RMXL2UP</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMART2200RMXLN</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMART2200SLT</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMART2200SLTAA</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMART2500XLHG</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMART2600RM2U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMART3000CRMXL</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMART3000RM2U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMART3000RM2UN</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMART3000RMOD2U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMART3000RMXL2U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMART3000RMXLN</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMART3000SLT</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMART500RT1U</code></td><td>USB</td><td><code>tripplite_usb</code></td></tr>
+                <tr><td><code>SMART500RT1U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMC15002URM</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMX1200XLHG</code></td><td>USB</td><td><code>tripplite_usb, may need upsid=65535</code></td></tr>
+                <tr><td><code>SMX1000LCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMX1000RT2U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMX1050SLT</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMX1500LCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMX1500SLT</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMX1500XLRT2U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMX2200XLRT2U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMX3000RT2UTAA</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMX3000XLRT2U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMX3000XLRT2UA</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMX500RT1U</code></td><td>USB</td><td><code>tripplite_usb</code></td></tr>
+                <tr><td><code>SMX500RT1U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SMX750SLT</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SU750RTXL2U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SU750RTXLCD2U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SU750XL</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SU1000RTXL2UA</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SU1000RTXLCD2U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SU1000XLA</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SU1000XLCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SU1500RTXL2UA (SmartOnline)</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SU1500RTXLCD2U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SU1500XL</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SU1500XLCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SU2200RTXL2UA</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SU2200RTXLCD2U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SU2200XLA</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SU2200XLCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SU3000RTXL2U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SU3000RTXL3U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SU3000RTXLCD3U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SU3000RTXR3U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SU3000RTXR3UHW</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SU3000XL</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SU3000XLCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SUINT1000RTXL2UA</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SUINT1500RTXL2UA</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SUINT1500RTXL2UA</code></td><td>Serie</td><td><code>tripplitesu</code></td></tr>
+                <tr><td><code>SUINT2200RTXL2UA</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>SUINT3000RTXL2U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="nut-config">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Archivos de NUT</div><h2 class="sec-title">¿Cómo es la entrada en ups.conf?</h2><p class="sec-desc">Muchos modelos SMART usan usbhid-ups. Algunos antiguos necesitan tripplite_usb, como muestra la tabla.</p></div>
+            <pre class="conf">[tripplite]
+    driver = usbhid-ups
+    port = auto
+    desc = "Tripp Lite SMART1500LCD"</pre>
+        </div>
+    </section>
+
+    <section id="proof" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">¿Qué grado de certeza hay?</div><h2 class="sec-title">¿Qué hemos probado y qué no?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Pruebas para esta marca</h4><p>UPSight lee el MIB de esta marca. No se ha probado en un SAI de esta marca.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Qué conectamos</h4><p>UPSight se probó con un CyberPower PR1500RTXL2UC por SNMP v1 y v2c, y con un CyberPower PR1500RT2U a través de un servidor NUT en un NAS Synology. Ambas pruebas usaron la app de Android.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>De dónde procede la lista de modelos</h4><p>La lista de esta página está copiada de la lista de drivers de NUT 2.8.5. Indica qué driver usar con NUT. No es una lista de modelos que hayamos probado.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="app">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">La app</div><h2 class="sec-title">¿Qué obtengo con UPSight?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Alertas</h4><p>UPSight te avisa de un corte de corriente, batería baja, carga alta y fallos mientras la app está abierta. Desde la versión 2.1.0 también comprueba en segundo plano: aproximadamente cada 15 minutos en Android, cuando el sistema lo permite en iPhone y iPad, y mientras la app está en ejecución en un Mac. Windows no tiene comprobaciones en segundo plano.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Tu red, sin cuenta</h4><p>UPSight habla directamente con tu SAI o servidor NUT. No hay cuenta ni nube entre ellos. Para acceder desde fuera, usa una VPN.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Un solo precio</h4><p>$9.99 una vez por tienda. Sin suscripción, sin anuncios y sin compras dentro de la app.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Preguntas frecuentes</div><h2 class="sec-title">Preguntas frecuentes.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">¿Funciona UPSight con una Tripp Lite WEBCARDLX? <span class="arw">+</span></div><div class="a"><div class="a-in">Tripp Lite documenta el MIB RFC 1628 para su plataforma LX, y ese es el MIB que lee UPSight. No lo hemos probado en un SAI Tripp Lite.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Mi tarjeta responde, pero UPSight no muestra datos del SAI. ¿Por qué? <span class="arw">+</span></div><div class="a"><div class="a-in">Probablemente la tarjeta solo sirve el MIB privado de Tripp Lite. UPSight no lo lee. Usa una tarjeta con el UPS-MIB estándar, o conecta el SAI por USB a un servidor NUT.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">¿Qué comunidad usa una SNMPWEBCARD? <span class="arw">+</span></div><div class="a"><div class="a-in">Sus manuales describen public para lectura y tripplite para escritura. Las versiones de firmware varían, así que revisa la página de tu propia tarjeta. UPSight solo necesita la comunidad de lectura.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">¿Puedo monitorizar un SMART1500LCD? <span class="arw">+</span></div><div class="a"><div class="a-in">Sí, a través de NUT. El SMART1500LCD tiene USB y no tiene tarjeta de red, y NUT lo incluye. Conéctalo a un ordenador o NAS que ejecute un servidor NUT.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">¿Cómo elijo entre usbhid-ups y tripplite_usb? <span class="arw">+</span></div><div class="a"><div class="a-in">Busca tu modelo en la tabla. Los modelos que siguen el estándar de dispositivos de alimentación USB usan usbhid-ups. Los modelos antiguos con un protocolo USB privado usan tripplite_usb.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Tripp Lite pertenece ahora a Eaton. ¿Cambia algo? <span class="arw">+</span></div><div class="a"><div class="a-in">Para UPSight, no. Mira lo que responde la tarjeta. Una tarjeta Tripp Lite se lee con el UPS-MIB estándar, y una tarjeta Eaton, además, con el MIB de Eaton.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">¿Necesita UPSight PowerAlert? <span class="arw">+</span></div><div class="a"><div class="a-in">No. PowerAlert es el software de Tripp Lite para apagado y gestión de tarjetas. UPSight lee la tarjeta o el servidor NUT por sí sola.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">¿Cambiaron las lecturas en la versión 2.1.0? <span class="arw">+</span></div><div class="a"><div class="a-in">Sí. Las versiones anteriores pedían objetos privados de Tripp Lite y la mayoría de los valores nunca llegaban. La versión 2.1.0 lee en su lugar el UPS-MIB estándar.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">¿Puedo monitorizar una PDU Tripp Lite con UPSight? <span class="arw">+</span></div><div class="a"><div class="a-in">No. UPSight está pensada para un SAI. Una regleta con tarjeta de red no tiene batería ni UPS-MIB que leer.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Leer más</div><h2 class="sec-title">Guías relacionadas</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/es/eaton-ups-monitor/">App monitor de SAI Eaton: 5P, 9PX, 9SX</a></h4><p>Lee un SAI Eaton por SNMP con una tarjeta Network-M2 o M3, o por USB con un servidor NUT. Móvil, tableta y ordenador.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/es/ups-mib-rfc-1628/">UPS-MIB (RFC 1628) explicado con OIDs</a></h4><p>Qué es el UPS-MIB estándar, sus OIDs principales de batería, entrada, salida y carga, y cómo probar una tarjeta con snmpwalk.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/es/usb-ups-monitor/">Monitoriza un SAI USB desde tu móvil</a></h4><p>Un móvil no lee un SAI con cable USB. Compártelo con un servidor NUT o un NAS y vigílalo en el móvil con UPSight.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/es/nut-server-setup/">Configurar un servidor NUT para una app de SAI</a></h4><p>Monta un servidor NUT en Linux para que una app lea tu SAI: ups.conf, upsd.conf, LISTEN, puerto 3493 y usuario de solo lectura.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Del mismo desarrollador</div><h2 class="sec-title">Otras apps de MiyaraHub</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/es/avr-maestro/">AVR Maestro para Denon Marantz</a></h4><p>Valoración de <span class="dev-rate" data-app="avr-maestro">4.8 sobre 424 opiniones</span> entre Google Play, App Store y Microsoft Store, a diciembre de 2026.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/es/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>Valoración de <span class="dev-rate" data-app="projector-pilot">5.0 sobre 2 opiniones</span> entre App Store y Microsoft Store, a diciembre de 2026.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/es/synology-manager/">Syno Manager</a></h4><p>Valoración de <span class="dev-rate" data-app="synology-manager">4.5 sobre 14 opiniones</span> en App Store, a diciembre de 2026.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>Aviso legal &amp; de marcas</h3>
+            <p>UPSight es una aplicación independiente de terceros desarrollada y publicada por MiyaraHub Technologies LLC. No ha sido creada por CyberPower, Eaton, APC, Schneider Electric, Tripp Lite, Vertiv, Synology ni ningún otro fabricante, ni está afiliada, respaldada, patrocinada u oficialmente conectada con ellos.</p>
+            <p>«CyberPower», «Eaton», «APC», «Back-UPS», «Smart-UPS», «Tripp Lite», «Vertiv», «Liebert», «Synology», «DiskStation» y todos los nombres de productos y logotipos relacionados son marcas comerciales o marcas registradas de sus respectivos propietarios, usadas aquí únicamente con fines de identificación y compatibilidad.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>¿Listo para vigilar tu energía?</h2>
+            <p>Consigue UPSight en la plataforma que prefieras - una compra única de $9.99, sin suscripción.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dtripp-lite-ups-monitor" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. Todos los derechos reservados.</div>
+            <ul>
+                <li><a href="/es/">Inicio</a></li>
+                <li><a href="/es/support/">Soporte</a></li>
+                <li><a href="/es/privacy.html">Privacidad</a></li>
+                <li><a href="/es/terms.html">Términos</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="Apps de MiyaraHub"><span class="fa-h">Apps</span><a href="/es/avr-maestro/">AVR Maestro</a><a href="/es/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/es/synology-manager/">Syno Manager</a><a href="/es/upsight/">UPSight</a><a href="/es/fury-path/">FuryPath</a><a href="/es/uc-remote/">UC Remote</a><a href="/es/almanox/">Almanox</a><a href="/es/nexus-deck/">NexusDeck</a><a href="/es/avr-maestro-mc/">AVR Maestro MC</a><a href="/es/network-deck/">Network Deck</a><a href="/es/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/es/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/es/elan-audio-lab/">Elan Audio Lab</a><a href="/es/support/">Soporte</a></div>
+    <p class="foot-tm">Las apps de MiyaraHub son independientes y no están afiliadas, respaldadas ni patrocinadas por los fabricantes del hardware y de los servicios con los que funcionan. Todas las marcas comerciales pertenecen a sus respectivos propietarios. <a href="/es/#legal">Aviso de marcas comerciales</a> &middot; <a href="/es/accessibility.html">Accesibilidad</a> &middot; <a href="/es/legal-notice.html">Aviso legal</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

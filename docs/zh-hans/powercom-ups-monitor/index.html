@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Powercom UPS 监控应用：USB、NUT - UPSight</title>
+    <meta name="description" content="通过 NUT 服务器在手机上读取 Powercom Black Knight、Imperial、Raptor 或 Smart King UPS。">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="Powercom UPS 监控应用：USB、NUT - UPSight">
+    <meta property="og:description" content="通过 NUT 服务器在手机上读取 Powercom Black Knight、Imperial、Raptor 或 Smart King UPS。">
+    <meta property="og:url" content="https://miyarahub.com/zh-hans/powercom-ups-monitor/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Powercom UPS 监控应用：USB、NUT - UPSight">
+    <meta name="twitter:description" content="通过 NUT 服务器在手机上读取 Powercom Black Knight、Imperial、Raptor 或 Smart King UPS。">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="Powercom UPS monitor app, Powercom Black Knight Pro, Powercom Imperial, Powercom Raptor, Smart King Pro, UPSMON">
+    <link rel="canonical" href="https://miyarahub.com/zh-hans/powercom-ups-monitor/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/powercom-ups-monitor/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/powercom-ups-monitor/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/powercom-ups-monitor/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/powercom-ups-monitor/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/powercom-ups-monitor/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/powercom-ups-monitor/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/powercom-ups-monitor/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/powercom-ups-monitor/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/powercom-ups-monitor/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/powercom-ups-monitor/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/powercom-ups-monitor/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/powercom-ups-monitor/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/powercom-ups-monitor/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/powercom-ups-monitor/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/powercom-ups-monitor/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/powercom-ups-monitor/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/powercom-ups-monitor/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/powercom-ups-monitor/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/powercom-ups-monitor/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/powercom-ups-monitor/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/powercom-ups-monitor/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/powercom-ups-monitor/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/powercom-ups-monitor/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/powercom-ups-monitor/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/powercom-ups-monitor/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/powercom-ups-monitor/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/powercom-ups-monitor/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/powercom-ups-monitor/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/powercom-ups-monitor/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/powercom-ups-monitor/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/powercom-ups-monitor/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "一家小而独立的软件工作室，专注原生应用、全栈网站与电商平台、系统与监控工具、设备集成以及 DevOps 流水线。", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "zh-Hans", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/powercom-ups-monitor/#webpage", "url": "https://miyarahub.com/powercom-ups-monitor/", "name": "Powercom UPS 监控应用：USB、NUT - UPSight", "description": "通过 NUT 服务器在手机上读取 Powercom Black Knight、Imperial、Raptor 或 Smart King UPS。", "inLanguage": "zh-Hans", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/powercom-ups-monitor/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/powercom-ups-monitor/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/ippon-ups-monitor/", "https://miyarahub.com/nut-connection-refused/", "https://miyarahub.com/ups-status-codes/", "https://miyarahub.com/nut-server-setup/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/powercom-ups-monitor/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "主页", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "Powercom", "item": "https://miyarahub.com/powercom-ups-monitor/"}]}, {"@type": "HowTo", "@id": "https://miyarahub.com/powercom-ups-monitor/#howto", "name": "如何将 Powercom UPS 连接到 UPSight？", "step": [{"@type": "HowToStep", "position": 1, "name": "将 UPS 连接到 NUT 服务器", "text": "用你的型号所使用的线缆将 UPS 接到电脑、NAS 或小型 Linux 开发板上，并在其上安装 Network UPS Tools (NUT)。", "url": "https://miyarahub.com/powercom-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 2, "name": "设置驱动", "text": "按照本页表格中的驱动，将 UPS 添加到 ups.conf 文件，然后启动 NUT 驱动和服务器。", "url": "https://miyarahub.com/powercom-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 3, "name": "允许你的网络访问", "text": "NUT 起初只在其所在电脑上监听。在 upsd.conf 中添加一行 LISTEN，并在该电脑上开放 TCP 端口 3493。", "url": "https://miyarahub.com/powercom-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 4, "name": "在 UPSight 中添加服务器", "text": "添加设备，选择 NUT，输入服务器的 IP 地址、端口 3493 以及 ups.conf 中的 UPS 名称。运行“测试联机”，然后保存。", "url": "https://miyarahub.com/powercom-ups-monitor/#setup"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/powercom-ups-monitor/#faq", "url": "https://miyarahub.com/powercom-ups-monitor/", "mainEntity": [{"@type": "Question", "name": "UPSight 支持 Powercom 吗？", "acceptedAnswer": {"@type": "Answer", "text": "仅通过 NUT 支持。UPSight 没有自己的 Powercom 驱动，我们也尚未测试过 Powercom UPS。"}}, {"@type": "Question", "name": "我的 Powercom 有 USB 端口，但 NUT 找不到它，为什么？", "acceptedAnswer": {"@type": "Answer", "text": "一些较旧型号的 USB 插口实际上是串口适配器。电脑看到的是串口，例如 /dev/ttyUSB0，需要用 powercom 驱动并指定该端口。"}}, {"@type": "Question", "name": "type 设置是什么意思？", "acceptedAnswer": {"@type": "Answer", "text": "powercom 驱动支持多个系列，例如 Trust、KP625AP、KIN、IMP 和 BNT。类型选错会得到奇怪的数值或没有数值。"}}, {"@type": "Question", "name": "它能读取 Imperial 和 Raptor 吗？", "acceptedAnswer": {"@type": "Answer", "text": "这两个名称都在 NUT 列表中。设置驱动前，请查看与你的额定功率和线缆对应的行。"}}, {"@type": "Question", "name": "带 NetAgent 卡的 Powercom 可以读取吗？", "acceptedAnswer": {"@type": "Answer", "text": "NetAgent 是另一家厂商的网络卡。如果它以标准 UPS-MIB 响应，UPSight 可以直接尝试读取。对于 Powercom 设备，我们没有得到验证。"}}, {"@type": "Question", "name": "UPSMON 和 NUT 的 upsmon 是一回事吗？", "acceptedAnswer": {"@type": "Answer", "text": "不是。UPSMON 是 Powercom 的软件。NUT 的 upsmon 程序名称相同，但是另一种工具，它在电池电量不足时关闭电脑。"}}, {"@type": "Question", "name": "对我的 Powercom 来说，experimental 是什么意思？", "acceptedAnswer": {"@type": "Answer", "text": "NUT 对许多 Powercom 型号的 USB 支持如此标注。它测试得很少，因此请将数值与 UPS 的显示屏进行对比。"}}, {"@type": "Question", "name": "串口 Powercom 需要哪根线？", "acceptedAnswer": {"@type": "Answer", "text": "UPS 随附的那根。UPS 线缆的接线可能与普通串口线不同。"}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/zh-hans/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="MiyaraHub 标志"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="菜单"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="语言">
+            <li><a href="/zh-hans/" onclick="closeNav()">主页</a></li>
+            <li><a href="/zh-hans/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#setup" onclick="closeNav()">设置</a></li>
+            <li><a href="#faq" onclick="closeNav()">常见问题</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/zh-hans/">MiyaraHub</a> / <a href="/zh-hans/upsight/">UPSight</a> / Powercom</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · Powercom Imperial、Raptor、Smart King</span><span class="h1t">用手机监控你的 Powercom UPS。<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">NUT 有一个专为串口 Powercom 编写的驱动，较新的 USB 型号遵循 USB 标准。无论哪种方式，读数都经由 NUT 服务器到达 UPSight。</p>
+            <div class="store-row"><a class="btn primary" href="/zh-hans/upsight/">查看 UPSight</a></div>
+        </div>
+    </header>
+
+    <section id="setup" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">设置</div><h2 class="sec-title">如何将 Powercom UPS 连接到 UPSight？</h2><p class="sec-desc">请先在表中查找你的型号，因为线缆决定使用哪个驱动。</p></div>
+            <div class="steps">
+                <div class="step fade"><div class="n">1</div><h3>将 UPS 连接到 NUT 服务器</h3><p>用你的型号所使用的线缆将 UPS 接到电脑、NAS 或小型 Linux 开发板上，并在其上安装 Network UPS Tools (NUT)。</p></div>
+                <div class="step fade"><div class="n">2</div><h3>设置驱动</h3><p>按照本页表格中的驱动，将 UPS 添加到 ups.conf 文件，然后启动 NUT 驱动和服务器。</p></div>
+                <div class="step fade"><div class="n">3</div><h3>允许你的网络访问</h3><p>NUT 起初只在其所在电脑上监听。在 upsd.conf 中添加一行 LISTEN，并在该电脑上开放 TCP 端口 3493。</p></div>
+                <div class="step fade"><div class="n">4</div><h3>在 UPSight 中添加服务器</h3><p>添加设备，选择 NUT，输入服务器的 IP 地址、端口 3493 以及 ups.conf 中的 UPS 名称。运行“测试联机”，然后保存。</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="values">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">你看到的内容</div><h2 class="sec-title">Powercom UPS 会报告什么？</h2><p class="sec-desc">UPSight 显示驱动传递的内容，其余留空。</p></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>USB 连接</h4><p>电源状态、电量、负载、输入和输出电压，以及会发送续航时间的型号的续航时间。</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>串口连接</h4><p>powercom 驱动报告电压、频率、负载和电量。某些系列必须在 ups.conf 中添加 UPS 的类型。</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="models" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">机型</div><h2 class="sec-title">NUT 列出了哪些 Powercom 型号？</h2><p class="sec-desc">同一系列可能有串口版和 USB 版，使用不同的驱动。</p></div>
+            <div class="tbl"><table data-nut-models="21">
+                <thead><tr><th>型号</th><th>连接</th><th>NUT 驱动</th></tr></thead>
+                <tbody>
+                <tr><td><code>SMK</code></td><td>串口</td><td><code>blazer_ser</code></td></tr>
+                <tr><td><code>SXL</code></td><td>串口</td><td><code>blazer_ser</code></td></tr>
+                <tr><td><code>ULT</code></td><td>串口</td><td><code>blazer_ser</code></td></tr>
+                <tr><td><code>Trust 425/625</code></td><td>串口</td><td><code>powercom</code></td></tr>
+                <tr><td><code>Advice Partner/King Pr750</code></td><td>串口</td><td><code>powercom</code></td></tr>
+                <tr><td><code>Black Knight PRO</code></td><td>串口</td><td><code>powercom</code></td></tr>
+                <tr><td><code>Black Knight PRO</code></td><td>USB</td><td><code>usbhid-ups (experimental)</code></td></tr>
+                <tr><td><code>Smart KING Pro (all Smart series)</code></td><td>串口</td><td><code>powercom</code></td></tr>
+                <tr><td><code>Smart KING Pro (all Smart series)</code></td><td>USB</td><td><code>usbhid-ups (experimental)</code></td></tr>
+                <tr><td><code>Imperial</code></td><td>串口</td><td><code>powercom</code></td></tr>
+                <tr><td><code>Imperial</code></td><td>USB</td><td><code>usbhid-ups (experimental)</code></td></tr>
+                <tr><td><code>Vanguard</code></td><td>串口</td><td><code>blazer_ser</code></td></tr>
+                <tr><td><code>Vanguard</code></td><td>USB</td><td><code>usbhid-ups (experimental)</code></td></tr>
+                <tr><td><code>WOW</code></td><td>USB</td><td><code>powercom (requires 'usbserial' kernel module)</code></td></tr>
+                <tr><td><code>WOW</code></td><td>USB</td><td><code>usbhid-ups (experimental)</code></td></tr>
+                <tr><td><code>(various)</code></td><td>USB</td><td><code>powercom (requires 'usbserial' kernel module)</code></td></tr>
+                <tr><td><code>(various)</code></td><td>USB</td><td><code>usbhid-ups (experimental)</code></td></tr>
+                <tr><td><code>BNT-xxxAP</code></td><td>USB</td><td><code>usbhid-ups (experimental)</code></td></tr>
+                <tr><td><code>BNT-xxxAP</code></td><td>USB</td><td><code>usbhid-ups (experimental)</code></td></tr>
+                <tr><td><code>RPT-600AP</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Raptor 2000</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="nut-config">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">NUT 文件</div><h2 class="sec-title">ups.conf 中的条目是什么样的？</h2><p class="sec-desc">串口型号使用 powercom 驱动。type 值取决于系列。</p></div>
+            <pre class="conf">[powercom]
+    driver = powercom
+    port = /dev/ttyS0
+    type = KIN
+    desc = "Powercom Smart King Pro"</pre>
+        </div>
+    </section>
+
+    <section id="proof" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">这一点有多确定？</div><h2 class="sec-title">我们测试了什么，没有测试什么？</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>该品牌的验证依据</h4><p>UPSight 通过 NUT 服务器读取该品牌。尚未在该品牌的 UPS 上测试。</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>我们连接过的设备</h4><p>UPSight 曾通过 SNMP v1 和 v2c 测试过 CyberPower PR1500RTXL2UC，并通过 Synology NAS 上的 NUT 服务器测试过 CyberPower PR1500RT2U。两项测试均使用 Android 应用。</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>型号列表的来源</h4><p>本页列表摘自 NUT 2.8.5 的驱动列表。它说明配合 NUT 应使用哪个驱动，并不是我们试用过的型号清单。</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="app">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">应用</div><h2 class="sec-title">UPSight 能为我提供什么？</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>提醒</h4><p>应用打开时，UPSight 会就电源故障、电量不足、高负载和故障向你发出提醒。从版本 2.1.0 起，它还会在后台检查：在 Android 上大约每 15 分钟一次，在 iPhone 和 iPad 上于系统允许时进行，在 Mac 上于应用运行期间进行。Windows 没有后台检查。</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>你自己的网络，无需账户</h4><p>UPSight 直接与你的 UPS 或 NUT 服务器通信。两者之间没有账户，也没有云端。如需从外部访问，请使用 VPN。</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>一次定价</h4><p>每个应用商店一次性支付 $9.99。无订阅、无广告，应用内也没有任何购买项目。</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">常见问题</div><h2 class="sec-title">常见问题。</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">UPSight 支持 Powercom 吗？ <span class="arw">+</span></div><div class="a"><div class="a-in">仅通过 NUT 支持。UPSight 没有自己的 Powercom 驱动，我们也尚未测试过 Powercom UPS。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">我的 Powercom 有 USB 端口，但 NUT 找不到它，为什么？ <span class="arw">+</span></div><div class="a"><div class="a-in">一些较旧型号的 USB 插口实际上是串口适配器。电脑看到的是串口，例如 /dev/ttyUSB0，需要用 powercom 驱动并指定该端口。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">type 设置是什么意思？ <span class="arw">+</span></div><div class="a"><div class="a-in">powercom 驱动支持多个系列，例如 Trust、KP625AP、KIN、IMP 和 BNT。类型选错会得到奇怪的数值或没有数值。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">它能读取 Imperial 和 Raptor 吗？ <span class="arw">+</span></div><div class="a"><div class="a-in">这两个名称都在 NUT 列表中。设置驱动前，请查看与你的额定功率和线缆对应的行。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">带 NetAgent 卡的 Powercom 可以读取吗？ <span class="arw">+</span></div><div class="a"><div class="a-in">NetAgent 是另一家厂商的网络卡。如果它以标准 UPS-MIB 响应，UPSight 可以直接尝试读取。对于 Powercom 设备，我们没有得到验证。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">UPSMON 和 NUT 的 upsmon 是一回事吗？ <span class="arw">+</span></div><div class="a"><div class="a-in">不是。UPSMON 是 Powercom 的软件。NUT 的 upsmon 程序名称相同，但是另一种工具，它在电池电量不足时关闭电脑。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">对我的 Powercom 来说，experimental 是什么意思？ <span class="arw">+</span></div><div class="a"><div class="a-in">NUT 对许多 Powercom 型号的 USB 支持如此标注。它测试得很少，因此请将数值与 UPS 的显示屏进行对比。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">串口 Powercom 需要哪根线？ <span class="arw">+</span></div><div class="a"><div class="a-in">UPS 随附的那根。UPS 线缆的接线可能与普通串口线不同。</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">了解更多</div><h2 class="sec-title">相关指南</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/zh-hans/ippon-ups-monitor/">Ippon UPS 监控应用：Innova、Back</a></h4><p>通过 NUT 服务器在手机上读取 Ippon Back Power Pro、Smart Power Pro 或 Innova UPS。</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/zh-hans/nut-connection-refused/">NUT 连接被拒绝：解决方法</a></h4><p>解决 UPS 应用中的 NUT 错误：连接被拒绝、访问被拒、数据过期、驱动未连接和未知 UPS。</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/zh-hans/ups-status-codes/">UPS 状态码详解：OL、OB、LB、RB</a></h4><p>OL、OB、LB、RB、CHRG、BYPASS 及其他 NUT UPS 状态码的含义，以及每种情况该怎么处理。</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/zh-hans/nut-server-setup/">为 UPS 应用搭建 NUT 服务器</a></h4><p>在 Linux 上搭建 NUT 服务器，让应用读取你的 UPS：ups.conf、upsd.conf、LISTEN、端口 3493 和只读用户。</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">来自同一开发者</div><h2 class="sec-title">MiyaraHub 的其他应用</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/zh-hans/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>截至 2026 年 12 月，在 Google Play、App Store 和 Microsoft Store 上的评分为 <span class="dev-rate" data-app="avr-maestro">4.8，共 424 条评分</span>。</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/zh-hans/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>截至 2026 年 12 月，在 App Store 和 Microsoft Store 上的评分为 <span class="dev-rate" data-app="projector-pilot">5.0，共 2 条评分</span>。</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/zh-hans/synology-manager/">Syno Manager</a></h4><p>截至 2026 年 12 月，在 App Store 上的评分为 <span class="dev-rate" data-app="synology-manager">4.5，共 14 条评分</span>。</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>法律 &amp; 商标声明</h3>
+            <p>UPSight 是由 MiyaraHub Technologies LLC 开发并发布的独立第三方应用。它并非由 Powercom、CyberPower、Eaton、APC、Schneider Electric、Tripp Lite、Vertiv、Synology 或任何其他制造商创建，与它们没有关联，未获其认可或赞助，也没有任何官方联系。</p>
+            <p>“Powercom”“CyberPower”“Eaton”“APC”“Back-UPS”“Smart-UPS”“Tripp Lite”“Vertiv”“Liebert”“Synology”“DiskStation”以及所有相关产品名称和徽标，均为其各自所有者的商标或注册商标，在此仅用于识别和说明兼容性。</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>准备好守护你的电力了吗？</h2>
+            <p>在您选择的平台上获取 UPSight：一次性购买 $9.99，无需订阅。</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dpowercom-ups-monitor" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX。保留所有权利。</div>
+            <ul>
+                <li><a href="/zh-hans/">主页</a></li>
+                <li><a href="/zh-hans/support/">支持</a></li>
+                <li><a href="/zh-hans/privacy.html">隐私</a></li>
+                <li><a href="/zh-hans/terms.html">条款</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="MiyaraHub 应用"><span class="fa-h">应用</span><a href="/zh-hans/avr-maestro/">AVR Maestro</a><a href="/zh-hans/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/zh-hans/synology-manager/">Syno Manager</a><a href="/zh-hans/upsight/">UPSight</a><a href="/zh-hans/fury-path/">FuryPath</a><a href="/zh-hans/uc-remote/">UC Remote</a><a href="/zh-hans/almanox/">Almanox</a><a href="/zh-hans/nexus-deck/">NexusDeck</a><a href="/zh-hans/avr-maestro-mc/">AVR Maestro MC</a><a href="/zh-hans/network-deck/">Network Deck</a><a href="/zh-hans/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/zh-hans/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/zh-hans/elan-audio-lab/">Elan Audio Lab</a><a href="/zh-hans/support/">支持</a></div>
+    <p class="foot-tm">MiyaraHub 应用是独立的，与其所配合使用的硬件和服务的制造商没有任何关联，也未获其认可或赞助。所有商标均归其各自所有者所有。<a href="/zh-hans/#legal">商标声明</a> &middot; <a href="/zh-hans/accessibility.html">无障碍</a> &middot; <a href="/zh-hans/legal-notice.html">法律声明</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

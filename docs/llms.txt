@@ -36,6 +36,49 @@
 - [NexusDeck (for Audyssey calibration files)](https://miyarahub.com/nexus-deck/): Keep .ady, .oca, Dirac Live and MultEQ-X files in one library. Edit and send .ady and .oca curves to Denon or Marantz; replay your own Dirac Live sends. Status: not in any store yet; the site marks it "Pre-release". Dedicated site: <https://nexusdeck.app>.
 - [Network Deck (for UniFi network controllers)](https://miyarahub.com/network-deck/): Network Deck is an independent app for UniFi controllers: live dashboards, clients, WiFi, VLANs, firewall, multi-site. Coming to iOS, Android, Mac and Windows. Status: not in any store yet; the site marks it "In development".
 
+## UPSight guides
+
+- [APC UPS Monitor App for Smart-UPS - UPSight](https://miyarahub.com/apc-ups-monitor/): Read an APC Smart-UPS network card over SNMP, or a USB Back-UPS through a NUT server, on phone, tablet and computer.
+- [Belkin UPS Monitor App for old UPS - UPSight](https://miyarahub.com/belkin-ups-monitor/): A NUT server can still read many old Belkin UPS units. See their state on your phone, tablet or computer.
+- [Best UPS Monitoring App? A Fair Comparison](https://miyarahub.com/best-ups-monitoring-app/): UPSight, UPSnut Pro, UPS Power Monitor, PowerPanel and NUT tools compared: devices, SNMP, NUT, price model and limits.
+- [Compatible UPS Brands and Models - UPSight](https://miyarahub.com/compatible-ups/): Which UPS brands work with UPSight: tested models, network cards read over SNMP, and 1,381 models listed by NUT.
+- [CyberPower UPS App for RMCARD - UPSight](https://miyarahub.com/cyberpower-ups-monitor/): Read a CyberPower UPS through its RMCARD network card or a NUT server on iPhone, iPad, Android, Mac or Windows.
+- [Dell UPS Monitor App: Tower and Rack - UPSight](https://miyarahub.com/dell-ups-monitor/): Read a Dell tower or rack UPS on your phone through a NUT server, over USB, serial or its network card.
+- [Eaton UPS Monitor App: 5P, 9PX, 9SX - UPSight](https://miyarahub.com/eaton-ups-monitor/): Read an Eaton UPS over SNMP through a Network-M2 or M3 card, or by USB through a NUT server. Phone, tablet and computer.
+- [Enable SNMP on a CyberPower RMCARD](https://miyarahub.com/enable-snmp-cyberpower-rmcard/): Step by step: turn on SNMP v1, v2c or v3 on a CyberPower RMCARD205 or RMCARD305 and set a safe community that can only read.
+- [HP and HPE UPS Monitor App: R, T - UPSight](https://miyarahub.com/hp-ups-monitor/): Read an HP or HPE T750, T1500, R1500 or R3000 UPS on your phone through a NUT server over USB or serial.
+- [Ippon UPS Monitor App: Innova, Back - UPSight](https://miyarahub.com/ippon-ups-monitor/): Read an Ippon Back Power Pro, Smart Power Pro or Innova UPS on your phone through a NUT server.
+- [Legrand UPS Monitor App: Keor, Daker - UPSight](https://miyarahub.com/legrand-ups-monitor/): Read a Legrand Keor or Daker UPS over SNMP through a CS102 card, or by USB and serial through a NUT server.
+- [NUT Client App for Phone and PC - UPSight](https://miyarahub.com/nut-client-app/): A NUT client for iPhone, iPad, Android, Mac and Windows. Add a Network UPS Tools server by IP, port 3493 and UPS name.
+- [NUT Connection Refused: How to Fix It](https://miyarahub.com/nut-connection-refused/): Fix NUT errors in a UPS app: connection refused, access denied, data stale, driver not connected and unknown UPS.
+- [NUT Server Setup for a UPS App - UPSight](https://miyarahub.com/nut-server-setup/): Set up a NUT server on Linux so an app can read your UPS: ups.conf, upsd.conf, LISTEN, port 3493 and a user that can only read.
+- [PowerChute and PowerPanel Alternative App](https://miyarahub.com/powerchute-powerpanel-alternative/): What UPSight can take over from APC PowerChute or CyberPower PowerPanel, what it cannot do, and when to keep both.
+- [Powercom UPS Monitor App: USB, NUT - UPSight](https://miyarahub.com/powercom-ups-monitor/): Read a Powercom Black Knight, Imperial, Raptor or Smart King UPS on your phone through a NUT server.
+- [PowerWalker UPS Monitor App: VI, VFI - UPSight](https://miyarahub.com/powerwalker-ups-monitor/): Read a PowerWalker UPS over SNMP through an NMC card, or a VI or VFI model by USB through a NUT server.
+- [Riello UPS Monitor App with NetMan 204 - UPSight](https://miyarahub.com/riello-ups-monitor/): Read a Riello UPS over SNMP through a NetMan 204 card, or by USB and serial through a NUT server.
+- [Salicru UPS Monitor App: SPS, SLC TWIN - UPSight](https://miyarahub.com/salicru-ups-monitor/): Read a Salicru SLC TWIN over SNMP through a NIMBUS card, or an SPS model by USB through a NUT server.
+- [SNMP UPS Monitor App: v1, v2c, v3 - UPSight](https://miyarahub.com/snmp-ups-monitor/): Monitor a UPS network card over SNMP from a phone or computer. Address, community, UDP port 161 and versions explained.
+- [SNMP UPS Not Responding: Fix It Step by Step](https://miyarahub.com/snmp-ups-not-responding/): Your UPS card opens in a browser but gives no SNMP response? Check SNMP access, community, address list, port and network.
+- [SNMP vs NUT for UPS Monitoring: Which One?](https://miyarahub.com/snmp-vs-nut/): SNMP needs a network card in the UPS. NUT needs a computer and a USB cable. Cost, values, ports and safety compared.
+- [Socomec UPS Monitor App: NETYS via NUT - UPSight](https://miyarahub.com/socomec-ups-monitor/): Read a Socomec NETYS or MASTERYS UPS through a NUT server that talks to its Net Vision card or serial port.
+- [Synology NAS UPS Monitor App - UPSight](https://miyarahub.com/synology-ups-monitor/): See the UPS on your Synology NAS on phone, tablet or computer. Turn on the UPS server in DSM, permit the device, add it.
+- [Tripp Lite UPS Monitor App: SNMP, USB - UPSight](https://miyarahub.com/tripp-lite-ups-monitor/): Read a Tripp Lite UPS with a WEBCARDLX or SNMPWEBCARD over SNMP, or a USB SMART model through a NUT server.
+- [UPS Monitor App for Android - UPSight](https://miyarahub.com/ups-app-for-android/): UPSight for Android phones and tablets: read a UPS over SNMP or NUT, with alerts for power failure and low battery.
+- [UPS Monitor App for iPhone and iPad - UPSight](https://miyarahub.com/ups-app-for-iphone/): UPSight for iPhone and iPad reads a UPS over SNMP or NUT on your own network. No account and no subscription.
+- [UPS Monitor for Mac and Windows - UPSight](https://miyarahub.com/ups-app-for-mac-windows/): Watch a network UPS or a NUT server from a Mac or a Windows PC. UPSight comes from the Mac App Store and Microsoft Store.
+- [UPS Runtime, Load and Battery Explained](https://miyarahub.com/ups-battery-runtime-and-load/): How long will a UPS last? What charge, runtime, load, VA and watts mean, and why the runtime number jumps.
+- [UPS Glossary: VA, AVR, Runtime and More](https://miyarahub.com/ups-glossary/): Short definitions of UPS words: VA, watts, AVR, line-interactive, double conversion, runtime, MIB, OID, NUT and more.
+- [UPS-MIB (RFC 1628) Explained with OIDs](https://miyarahub.com/ups-mib-rfc-1628/): What the standard UPS-MIB is, its main OIDs for battery, input, output and load, and how to test a card with snmpwalk.
+- [UPS Power Failure Alerts on Your Phone - UPSight](https://miyarahub.com/ups-power-failure-alerts/): Which UPS alerts UPSight sends, when they arrive on Android, iPhone, Mac and Windows, and how to set the limits.
+- [UPS Self-Test: Run It and Read the Result](https://miyarahub.com/ups-self-test/): What a UPS battery self-test does, how to start one from an app, which UPS allows it, and what passed or failed means.
+- [UPS Status Codes: OL, OB, LB, RB Explained](https://miyarahub.com/ups-status-codes/): What OL, OB, LB, RB, CHRG, BYPASS and other NUT UPS status codes mean, and what to do about each of them.
+- [Getting Started with UPSight: Add Your UPS](https://miyarahub.com/upsight-getting-started/): From installation to the first reading: what you need, how to add a UPS over SNMP or NUT, and what the tabs show.
+- [UPSight Help: Messages and Fixes](https://miyarahub.com/upsight-help/): What the messages in UPSight mean, what to try first, and how to send us logs without showing your addresses.
+- [UPSight Price: One Payment, No Subscription](https://miyarahub.com/upsight-pricing/): UPSight costs $9.99 once per store. No subscription, no ads, no account. What is included and how stores handle it.
+- [UPSight Settings: What Every Option Does](https://miyarahub.com/upsight-settings/): All UPSight settings explained: alerts, limits, poll interval, theme, text size, language, backup and crash reports.
+- [Monitor a USB UPS from Your Phone - UPSight](https://miyarahub.com/usb-ups-monitor/): A phone cannot read a UPS on a USB cable. Share it with a NUT server or a NAS, then watch it on your phone with UPSight.
+- [Vertiv Liebert UPS Monitor App - UPSight](https://miyarahub.com/vertiv-liebert-ups-monitor/): Read a Vertiv Liebert UPS over SNMP through a Unity card, or by USB through a NUT server. Phone, tablet and computer.
+
 ## Almanox manual
 
 - [The Dark-Sky Finder - Find Certified Dark Skies | Almanox](https://miyarahub.com/almanox/dark-sky-finder/): Where do you drive to escape the light? Almanox ranks the nearest certified International Dark-Sky Places by distance, direction and Bortle class. Offline.
@@ -52,9 +95,7 @@
 ## Company and legal
 
 - [Home Theater, NAS and Network Apps](https://miyarahub.com/): MiyaraHub Technologies is an independent studio in Van Alstyne, Texas, making native apps for AV receivers, NAS, UPS, HDMI processors and networks.
-- [CyberPower UPS App for RMCARD: iPhone and Android - UPSight](https://miyarahub.com/cyberpower-ups-monitor/): Read a CyberPower UPS with an RMCARD network card on iPhone, iPad, Android, Mac or Windows. Turn on SNMP on the card, then add its IP address in UPSight.
 - [App Support and Contact](https://miyarahub.com/support/): Get help with MiyaraHub apps such as AVR Maestro, Syno Manager, UPSight and FuryPath: email and Discord contact, what to include, refunds and common fixes.
-- [Monitor a Synology NAS UPS on iPhone and Android - UPSight](https://miyarahub.com/synology-ups-monitor/): See the UPS plugged into your Synology NAS on iPhone, iPad, Android, Mac or Windows. Setup: turn on the UPS server in DSM, permit the device, add it over NUT.
 - [Accessibility Statement](https://miyarahub.com/accessibility.html): How accessible miyarahub.com is today: our WCAG 2.2 AA aim, what we measured, the known limitations, and how to tell us about a barrier.
 - [Legal Notice](https://miyarahub.com/legal-notice.html): Legal notice for miyarahub.com: the company behind the site, its legal form, managing member, location and contact email.
 - [Privacy Policy](https://miyarahub.com/privacy.html): What MiyaraHub apps and the Elan Audio Lab store collect, why, who receives it, how long it is kept, your rights, and the details for each app.

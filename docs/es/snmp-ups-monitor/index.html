@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App monitor de SAI por SNMP: v1, v2c, v3 - UPSight</title>
+    <meta name="description" content="Monitoriza por SNMP la tarjeta de red de un SAI desde el móvil o el ordenador. Dirección, comunidad, puerto UDP 161 y versiones.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="App monitor de SAI por SNMP: v1, v2c, v3 - UPSight">
+    <meta property="og:description" content="Monitoriza por SNMP la tarjeta de red de un SAI desde el móvil o el ordenador. Dirección, comunidad, puerto UDP 161 y versiones.">
+    <meta property="og:url" content="https://miyarahub.com/es/snmp-ups-monitor/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="App monitor de SAI por SNMP: v1, v2c, v3 - UPSight">
+    <meta name="twitter:description" content="Monitoriza por SNMP la tarjeta de red de un SAI desde el móvil o el ordenador. Dirección, comunidad, puerto UDP 161 y versiones.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="SNMP UPS monitor, UPS SNMP app, SNMP v3 UPS, UPS community string, UDP 161, UPS network card">
+    <link rel="canonical" href="https://miyarahub.com/es/snmp-ups-monitor/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/snmp-ups-monitor/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Estudio de software pequeño e independiente que crea apps nativas, plataformas web y de comercio electrónico full-stack, herramientas de sistemas y monitorización, integraciones de dispositivos y pipelines de DevOps.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "es", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/snmp-ups-monitor/#webpage", "url": "https://miyarahub.com/snmp-ups-monitor/", "name": "App monitor de SAI por SNMP: v1, v2c, v3 - UPSight", "description": "Monitoriza por SNMP la tarjeta de red de un SAI desde el móvil o el ordenador. Dirección, comunidad, puerto UDP 161 y versiones.", "inLanguage": "es", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/snmp-ups-monitor/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/snmp-ups-monitor/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/ups-mib-rfc-1628/", "https://miyarahub.com/snmp-ups-not-responding/", "https://miyarahub.com/enable-snmp-cyberpower-rmcard/", "https://miyarahub.com/snmp-vs-nut/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/snmp-ups-monitor/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "SNMP", "item": "https://miyarahub.com/snmp-ups-monitor/"}]}, {"@type": "HowTo", "@id": "https://miyarahub.com/snmp-ups-monitor/#howto", "name": "¿Cómo añado un SAI por SNMP?", "step": [{"@type": "HowToStep", "position": 1, "name": "Activa SNMP en la tarjeta", "text": "Muchas tarjetas salen de fábrica con SNMP desactivado o solo permiten las direcciones indicadas. Abre la página web de la tarjeta y activa el acceso de lectura.", "url": "https://miyarahub.com/snmp-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 2, "name": "Anota tres cosas", "text": "Necesitas la dirección IP de la tarjeta, la versión de SNMP y la comunidad de lectura. Para v3 necesitas el usuario y sus claves en lugar de una comunidad.", "url": "https://miyarahub.com/snmp-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 3, "name": "Añade el dispositivo", "text": "En UPSight añade un dispositivo, elige la versión e introduce los valores. Deja el puerto en 161 salvo que lo hayas cambiado en la tarjeta.", "url": "https://miyarahub.com/snmp-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 4, "name": "Probar y guardar", "text": "Probar conexión encuentra la marca y elige el driver. Guarda y el SAI aparece en el panel.", "url": "https://miyarahub.com/snmp-ups-monitor/#setup"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/snmp-ups-monitor/#faq", "url": "https://miyarahub.com/snmp-ups-monitor/", "mainEntity": [{"@type": "Question", "name": "¿Qué es una comunidad SNMP?", "acceptedAnswer": {"@type": "Answer", "text": "Un texto corto que funciona como una contraseña compartida para v1 y v2c. Una comunidad de lectura permite a una app ver valores. Una comunidad de escritura le permite cambiar cosas, y UPSight no la necesita para monitorizar."}}, {"@type": "Question", "name": "¿Debo dejar la comunidad llamada public?", "acceptedAnswer": {"@type": "Answer", "text": "No. Es el primer nombre que prueba cualquiera. Elige tu propio texto en la tarjeta e introduce el mismo en UPSight."}}, {"@type": "Question", "name": "¿Qué puerto usa SNMP?", "acceptedAnswer": {"@type": "Answer", "text": "El puerto UDP 161 para las preguntas. El puerto 162 es para los traps, que son mensajes que una tarjeta envía por sí sola. UPSight no recibe traps."}}, {"@type": "Question", "name": "¿Se probó SNMP v3 en un SAI real?", "acceptedAnswer": {"@type": "Answer", "text": "No. UPSight admite v3 y se probó contra software. Nuestras pruebas con SAI usaron v1 y v2c. Comprueba el tuyo con Probar conexión."}}, {"@type": "Question", "name": "¿Cada cuánto consulta UPSight a la tarjeta?", "acceptedAnswer": {"@type": "Answer", "text": "Cada 30 segundos mientras UPSight está abierta, salvo que cambies el intervalo de consulta del dispositivo. Una tarjeta lenta puede funcionar mejor con un intervalo más largo."}}, {"@type": "Question", "name": "¿Pueden las consultas SNMP dañar mi SAI?", "acceptedAnswer": {"@type": "Answer", "text": "No. Leer valores no cambia nada. Las tarjetas muy antiguas pueden volverse lentas si muchos programas preguntan a la vez, así que detén los que no uses."}}, {"@type": "Question", "name": "¿Puede la app encontrar mi SAI por sí sola?", "acceptedAnswer": {"@type": "Answer", "text": "No. Añades cada SAI por su dirección IP. Mira la lista de dispositivos de tu router si no la sabes."}}, {"@type": "Question", "name": "¿Funciona a través de una VPN?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, si la VPN da a tu teléfono acceso a la red de la tarjeta y deja pasar UDP. Nunca abras el puerto 161 a internet."}}, {"@type": "Question", "name": "¿Puedo usar una comunidad de escritura para leer?", "acceptedAnswer": {"@type": "Answer", "text": "Funciona en la mayoría de las tarjetas, pero no es buena idea. Usa la comunidad de lectura, para que nadie pueda modificar el SAI con lo que está guardado en la app."}}, {"@type": "Question", "name": "¿Y si no se detecta la marca?", "acceptedAnswer": {"@type": "Answer", "text": "UPSight usa entonces el driver general de UPS-MIB. Para volver a detectar la marca, pulsa Probar conexión en los ajustes del dispositivo."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/es/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="Logotipo de MiyaraHub"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="Menú"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="Idioma">
+            <li><a href="/es/" onclick="closeNav()">Inicio</a></li>
+            <li><a href="/es/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#setup" onclick="closeNav()">Configuración</a></li>
+            <li><a href="#faq" onclick="closeNav()">Preguntas frecuentes</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/es/">MiyaraHub</a> / <a href="/es/upsight/">UPSight</a> / SNMP</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · Monitorización de SAI por SNMP</span><span class="h1t">Un monitor de SAI por SNMP para tu teléfono y ordenador.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">Un SAI con tarjeta de red es un pequeño servidor que responde preguntas por SNMP. UPSight hace esas preguntas y convierte las respuestas en un panel.</p>
+            <div class="store-row"><a class="btn primary" href="/es/upsight/">Ver UPSight</a></div>
+        </div>
+    </header>
+
+    <section id="setup" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Configuración</div><h2 class="sec-title">¿Cómo añado un SAI por SNMP?</h2><p class="sec-desc">Se tarda unos minutos si puedes iniciar sesión en la tarjeta.</p></div>
+            <div class="steps">
+                <div class="step fade"><div class="n">1</div><h3>Activa SNMP en la tarjeta</h3><p>Muchas tarjetas salen de fábrica con SNMP desactivado o solo permiten las direcciones indicadas. Abre la página web de la tarjeta y activa el acceso de lectura.</p></div>
+                <div class="step fade"><div class="n">2</div><h3>Anota tres cosas</h3><p>Necesitas la dirección IP de la tarjeta, la versión de SNMP y la comunidad de lectura. Para v3 necesitas el usuario y sus claves en lugar de una comunidad.</p></div>
+                <div class="step fade"><div class="n">3</div><h3>Añade el dispositivo</h3><p>En UPSight añade un dispositivo, elige la versión e introduce los valores. Deja el puerto en 161 salvo que lo hayas cambiado en la tarjeta.</p></div>
+                <div class="step fade"><div class="n">4</div><h3>Probar y guardar</h3><p>Probar conexión encuentra la marca y elige el driver. Guarda y el SAI aparece en el panel.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="versions">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Versiones</div><h2 class="sec-title">SNMP v1, v2c o v3: ¿cuál debo usar?</h2></div>
+            <div class="tbl"><table>
+                <thead><tr><th>Versión</th><th>Protección</th><th>Cuándo usarla</th></tr></thead>
+                <tbody>
+                <tr><td>v1</td><td>Ninguna, la comunidad se puede leer en la red</td><td>Tarjetas antiguas</td></tr>
+                <tr><td>v2c</td><td>Ninguna, igual que v1</td><td>La mayoría de las tarjetas en una red doméstica</td></tr>
+                <tr><td>v3</td><td>Usuario, contraseña y cifrado</td><td>Redes compartidas o de empresa</td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="drivers" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Drivers</div><h2 class="sec-title">¿Qué MIB conoce UPSight?</h2><p class="sec-desc">Un MIB es la lista de preguntas que entiende una tarjeta.</p></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>CyberPower</h4><p>El CyberPower MIB. Este se <a href="/es/cyberpower-ups-monitor/">probó en hardware</a>.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>APC, Eaton, Tripp Lite, Vertiv</h4><p>El PowerNet MIB, el XUPS-MIB y el MIB estándar, con el Liebert MIB para dos valores. No probados en hardware.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Todos los demás</h4><p>El <a href="/es/ups-mib-rfc-1628/">UPS-MIB estándar</a>, RFC 1628, para cualquier tarjeta que lo cumpla.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="app">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">La app</div><h2 class="sec-title">¿Qué obtengo con UPSight?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Alertas</h4><p>UPSight te avisa de un corte de corriente, batería baja, carga alta y fallos mientras la app está abierta. Desde la versión 2.1.0 también comprueba en segundo plano: aproximadamente cada 15 minutos en Android, cuando el sistema lo permite en iPhone y iPad, y mientras la app está en ejecución en un Mac. Windows no tiene comprobaciones en segundo plano.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Tu red, sin cuenta</h4><p>UPSight habla directamente con tu SAI o servidor NUT. No hay cuenta ni nube entre ellos. Para acceder desde fuera, usa una VPN.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Un solo precio</h4><p>$9.99 una vez por tienda. Sin suscripción, sin anuncios y sin compras dentro de la app.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>Hardware probado</h4><p>UPSight se probó con un CyberPower PR1500RTXL2UC por SNMP v1 y v2c, y con un CyberPower PR1500RT2U a través de un servidor NUT en un NAS Synology. Ambas pruebas usaron la app de Android.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Preguntas frecuentes</div><h2 class="sec-title">Preguntas frecuentes.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">¿Qué es una comunidad SNMP? <span class="arw">+</span></div><div class="a"><div class="a-in">Un texto corto que funciona como una contraseña compartida para v1 y v2c. Una comunidad de lectura permite a una app ver valores. Una comunidad de escritura le permite cambiar cosas, y UPSight no la necesita para monitorizar.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">¿Debo dejar la comunidad llamada public? <span class="arw">+</span></div><div class="a"><div class="a-in">No. Es el primer nombre que prueba cualquiera. Elige tu propio texto en la tarjeta e introduce el mismo en UPSight.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">¿Qué puerto usa SNMP? <span class="arw">+</span></div><div class="a"><div class="a-in">El puerto UDP 161 para las preguntas. El puerto 162 es para los traps, que son mensajes que una tarjeta envía por sí sola. UPSight no recibe traps.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">¿Se probó SNMP v3 en un SAI real? <span class="arw">+</span></div><div class="a"><div class="a-in">No. UPSight admite v3 y se probó contra software. Nuestras pruebas con SAI usaron v1 y v2c. Comprueba el tuyo con Probar conexión.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">¿Cada cuánto consulta UPSight a la tarjeta? <span class="arw">+</span></div><div class="a"><div class="a-in">Cada 30 segundos mientras UPSight está abierta, salvo que cambies el intervalo de consulta del dispositivo. Una tarjeta lenta puede funcionar mejor con un intervalo más largo.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">¿Pueden las consultas SNMP dañar mi SAI? <span class="arw">+</span></div><div class="a"><div class="a-in">No. Leer valores no cambia nada. Las tarjetas muy antiguas pueden volverse lentas si muchos programas preguntan a la vez, así que detén los que no uses.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">¿Puede la app encontrar mi SAI por sí sola? <span class="arw">+</span></div><div class="a"><div class="a-in">No. Añades cada SAI por su dirección IP. Mira la lista de dispositivos de tu router si no la sabes.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">¿Funciona a través de una VPN? <span class="arw">+</span></div><div class="a"><div class="a-in">Sí, si la VPN da a tu teléfono acceso a la red de la tarjeta y deja pasar UDP. Nunca abras el puerto 161 a internet.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">¿Puedo usar una comunidad de escritura para leer? <span class="arw">+</span></div><div class="a"><div class="a-in">Funciona en la mayoría de las tarjetas, pero no es buena idea. Usa la comunidad de lectura, para que nadie pueda modificar el SAI con lo que está guardado en la app.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">¿Y si no se detecta la marca? <span class="arw">+</span></div><div class="a"><div class="a-in">UPSight usa entonces el driver general de UPS-MIB. Para volver a detectar la marca, pulsa Probar conexión en los ajustes del dispositivo.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Leer más</div><h2 class="sec-title">Guías relacionadas</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/es/ups-mib-rfc-1628/">UPS-MIB (RFC 1628) explicado con OIDs</a></h4><p>Qué es el UPS-MIB estándar, sus OIDs principales de batería, entrada, salida y carga, y cómo probar una tarjeta con snmpwalk.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/es/snmp-ups-not-responding/">El SAI no responde por SNMP: arréglalo paso a paso</a></h4><p>¿La tarjeta del SAI abre en el navegador pero no responde por SNMP? Revisa acceso SNMP, comunidad, lista de direcciones, puerto y red.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/es/enable-snmp-cyberpower-rmcard/">Activar SNMP en una CyberPower RMCARD</a></h4><p>Paso a paso: activa SNMP v1, v2c o v3 en una CyberPower RMCARD205 o RMCARD305 y define una comunidad segura de solo lectura.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/es/snmp-vs-nut/">SNMP o NUT para monitorizar un SAI: ¿cuál elegir?</a></h4><p>SNMP necesita una tarjeta de red en el SAI. NUT, un ordenador y un cable USB. Coste, valores, puertos y seguridad.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Del mismo desarrollador</div><h2 class="sec-title">Otras apps de MiyaraHub</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/es/avr-maestro/">AVR Maestro para Denon Marantz</a></h4><p>Valoración de <span class="dev-rate" data-app="avr-maestro">4.8 sobre 424 opiniones</span> entre Google Play, App Store y Microsoft Store, a diciembre de 2026.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/es/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>Valoración de <span class="dev-rate" data-app="projector-pilot">5.0 sobre 2 opiniones</span> entre App Store y Microsoft Store, a diciembre de 2026.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/es/synology-manager/">Syno Manager</a></h4><p>Valoración de <span class="dev-rate" data-app="synology-manager">4.5 sobre 14 opiniones</span> en App Store, a diciembre de 2026.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>Aviso legal &amp; de marcas</h3>
+            <p>UPSight es una aplicación independiente de terceros desarrollada y publicada por MiyaraHub Technologies LLC. No ha sido creada por CyberPower, Eaton, APC, Schneider Electric, Tripp Lite, Vertiv, Synology ni ningún otro fabricante, ni está afiliada, respaldada, patrocinada u oficialmente conectada con ellos.</p>
+            <p>«CyberPower», «Eaton», «APC», «Back-UPS», «Smart-UPS», «Tripp Lite», «Vertiv», «Liebert», «Synology», «DiskStation» y todos los nombres de productos y logotipos relacionados son marcas comerciales o marcas registradas de sus respectivos propietarios, usadas aquí únicamente con fines de identificación y compatibilidad.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>¿Listo para vigilar tu energía?</h2>
+            <p>Consigue UPSight en la plataforma que prefieras - una compra única de $9.99, sin suscripción.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dsnmp-ups-monitor" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. Todos los derechos reservados.</div>
+            <ul>
+                <li><a href="/es/">Inicio</a></li>
+                <li><a href="/es/support/">Soporte</a></li>
+                <li><a href="/es/privacy.html">Privacidad</a></li>
+                <li><a href="/es/terms.html">Términos</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="Apps de MiyaraHub"><span class="fa-h">Apps</span><a href="/es/avr-maestro/">AVR Maestro</a><a href="/es/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/es/synology-manager/">Syno Manager</a><a href="/es/upsight/">UPSight</a><a href="/es/fury-path/">FuryPath</a><a href="/es/uc-remote/">UC Remote</a><a href="/es/almanox/">Almanox</a><a href="/es/nexus-deck/">NexusDeck</a><a href="/es/avr-maestro-mc/">AVR Maestro MC</a><a href="/es/network-deck/">Network Deck</a><a href="/es/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/es/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/es/elan-audio-lab/">Elan Audio Lab</a><a href="/es/support/">Soporte</a></div>
+    <p class="foot-tm">Las apps de MiyaraHub son independientes y no están afiliadas, respaldadas ni patrocinadas por los fabricantes del hardware y de los servicios con los que funcionan. Todas las marcas comerciales pertenecen a sus respectivos propietarios. <a href="/es/#legal">Aviso de marcas comerciales</a> &middot; <a href="/es/accessibility.html">Accesibilidad</a> &middot; <a href="/es/legal-notice.html">Aviso legal</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

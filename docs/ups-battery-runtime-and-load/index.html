@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UPS Runtime, Load and Battery Explained</title>
+    <meta name="description" content="How long will a UPS last? What charge, runtime, load, VA and watts mean, and why the runtime number jumps.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="UPS Runtime, Load and Battery Explained">
+    <meta property="og:description" content="How long will a UPS last? What charge, runtime, load, VA and watts mean, and why the runtime number jumps.">
+    <meta property="og:url" content="https://miyarahub.com/ups-battery-runtime-and-load/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="UPS Runtime, Load and Battery Explained">
+    <meta name="twitter:description" content="How long will a UPS last? What charge, runtime, load, VA and watts mean, and why the runtime number jumps.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="UPS runtime calculator, UPS load percent, UPS battery charge, VA vs watts, UPS battery temperature, UPS battery life">
+    <link rel="canonical" href="https://miyarahub.com/ups-battery-runtime-and-load/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/ups-battery-runtime-and-load/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://miyarahub.com/#organization","name":"MiyaraHub Technologies LLC","alternateName":"MiyaraHub","url":"https://miyarahub.com/","logo":{"@type":"ImageObject","url":"https://miyarahub.com/assets/logo-square.jpg","width":2048,"height":2048},"image":"https://miyarahub.com/assets/og/miyarahub.png","description":"Small, independent software studio building native apps, full-stack web and e-commerce platforms, systems and monitoring tools, device integrations, and DevOps pipelines.","email":"admin@miyarahub.com","founder":{"@type":"Person","name":"Meir Miyara","sameAs":["https://github.com/mase1981"]},"address":{"@type":"PostalAddress","addressLocality":"Van Alstyne","addressRegion":"TX","addressCountry":"US"},"sameAs":["https://github.com/MiyaraHub","https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892","https://play.google.com/store/apps/dev?id=5430508146048197775"]},{"@type":"WebSite","@id":"https://miyarahub.com/#website","name":"MiyaraHub","alternateName":"MiyaraHub Technologies","url":"https://miyarahub.com/","inLanguage":"en","publisher":{"@id":"https://miyarahub.com/#organization"}},{"@type":"WebPage","@id":"https://miyarahub.com/ups-battery-runtime-and-load/#webpage","url":"https://miyarahub.com/ups-battery-runtime-and-load/","name":"UPS Runtime, Load and Battery Explained","description":"How long will a UPS last? What charge, runtime, load, VA and watts mean, and why the runtime number jumps.","inLanguage":"en","isPartOf":{"@id":"https://miyarahub.com/#website"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://miyarahub.com/assets/og/upsight.png","width":1200,"height":630},"breadcrumb":{"@id":"https://miyarahub.com/ups-battery-runtime-and-load/#breadcrumb"},"mainEntity":{"@id":"https://miyarahub.com/ups-battery-runtime-and-load/#faq"},"about":{"@id":"https://miyarahub.com/upsight/#app"},"publisher":{"@id":"https://miyarahub.com/#organization"},"relatedLink":["https://miyarahub.com/ups-self-test/","https://miyarahub.com/ups-power-failure-alerts/","https://miyarahub.com/ups-status-codes/","https://miyarahub.com/ups-glossary/"]},{"@type":"BreadcrumbList","@id":"https://miyarahub.com/ups-battery-runtime-and-load/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://miyarahub.com/"},{"@type":"ListItem","position":2,"name":"UPSight","item":"https://miyarahub.com/upsight/"},{"@type":"ListItem","position":3,"name":"Runtime and load","item":"https://miyarahub.com/ups-battery-runtime-and-load/"}]},{"@type":"FAQPage","@id":"https://miyarahub.com/ups-battery-runtime-and-load/#faq","url":"https://miyarahub.com/ups-battery-runtime-and-load/","mainEntity":[{"@type":"Question","name":"How long will my UPS last on battery?","acceptedAnswer":{"@type":"Answer","text":"Look at the runtime while your normal devices are on. That number is made for this load. To be sure, unplug the UPS from the wall for a few minutes and watch how fast the charge falls."}},{"@type":"Question","name":"Why does the runtime change all the time?","acceptedAnswer":{"@type":"Answer","text":"It follows the load. When a computer starts to work hard, the load goes up and the estimate goes down."}},{"@type":"Question","name":"What is a good load for a UPS?","acceptedAnswer":{"@type":"Answer","text":"Between 30 and 70 percent is comfortable. Over 80 percent there is little room for a new device, and UPSight can warn you at that point."}},{"@type":"Question","name":"What is the difference between VA and watts?","acceptedAnswer":{"@type":"Answer","text":"Watts are the power your devices use. VA also counts the part that flows back and forth. A UPS has a limit for both, and you must stay under each."}},{"@type":"Question","name":"Why is there no runtime for my UPS?","acceptedAnswer":{"@type":"Answer","text":"Some simple models do not report it, mostly on USB with a basic protocol. UPSight leaves the value empty, because a made-up number is worse than none."}},{"@type":"Question","name":"Why does the charge drop at once in an outage?","acceptedAnswer":{"@type":"Answer","text":"An old battery loses voltage as soon as it has to work, and simple models calculate the charge from the voltage. If the UPS then switches off early, replace the battery."}},{"@type":"Question","name":"Can UPSight show a history of the load?","acceptedAnswer":{"@type":"Answer","text":"UPSight shows present values and keeps a list of events, which you can export as CSV. It does not draw long-term charts."}},{"@type":"Question","name":"At which charge does UPSight warn me?","acceptedAnswer":{"@type":"Answer","text":"At 25 percent, until you choose another limit in the notification settings. A higher limit gives you more time to act."}},{"@type":"Question","name":"When should I replace the battery?","acceptedAnswer":{"@type":"Answer","text":"When the self-test fails, when the runtime has halved at the same load, or when the maker says so. Do not wait for the first real outage."}},{"@type":"Question","name":"How warm may a UPS battery get?","acceptedAnswer":{"@type":"Answer","text":"Lead batteries like about 20 to 25 degrees Celsius. As a rule of thumb, each 10 degrees more halves their life."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="MiyaraHub logo"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="Menu"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="Language">
+            <li><a href="/" onclick="closeNav()">Home</a></li>
+            <li><a href="/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#numbers" onclick="closeNav()">The numbers</a></li>
+            <li><a href="#faq" onclick="closeNav()">FAQ</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/">MiyaraHub</a> / <a href="/upsight/">UPSight</a> / Runtime and load</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · Reading the numbers</span><span class="h1t">UPS runtime, load and battery in plain words.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">The runtime a UPS reports is an estimate, not a promise. It changes with the load, the age of the battery and the temperature.</p>
+            <div class="store-row"><a class="btn primary" href="/upsight/">See UPSight</a></div>
+        </div>
+    </header>
+
+    <section id="numbers" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">The numbers</div><h2 class="sec-title">What does each value mean?</h2></div>
+            <div class="tbl"><table>
+                <thead><tr><th>Value</th><th>Meaning</th><th>Worth a look when</th></tr></thead>
+                <tbody>
+                <tr><td>Charge</td><td>How full the battery is, in percent</td><td>It stays under 100 percent for days</td></tr>
+                <tr><td>Runtime</td><td>Minutes left at the load of this moment</td><td>It is much shorter than last year at the same load</td></tr>
+                <tr><td>Load</td><td>Used share of the power the UPS can give</td><td>It is over 80 percent</td></tr>
+                <tr><td>Battery voltage</td><td>Voltage of the battery pack</td><td>It falls fast as soon as the UPS runs on battery</td></tr>
+                <tr><td>Battery temperature</td><td>Temperature near the battery</td><td>It is far above the temperature of the room</td></tr>
+                <tr><td>Watts and VA</td><td>Real power and apparent power</td><td>Either one gets close to the limit on the label</td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="longer">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Longer runtime</div><h2 class="sec-title">How do I get more minutes?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Take load off</h4><p>Printers, screens and chargers do not need a UPS. Half the load gives more than twice the runtime.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Keep it cool</h4><p>Heat ages lead batteries. Leave space around the UPS.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Replace the battery in time</h4><p>Many lead batteries last three to five years. A failed <a href="/ups-self-test/">self-test</a> is a clear sign.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="app" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">The app</div><h2 class="sec-title">What do I get with UPSight?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Alerts</h4><p>UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Your network, no account</h4><p>UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>One price</h4><p>$9.99 once per store. No subscription, no ads and no purchases inside the app.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>Tested hardware</h4><p>UPSight was tested with a CyberPower PR1500RTXL2UC over SNMP v1 and v2c, and with a CyberPower PR1500RT2U through a NUT server on a Synology NAS. Both tests used the Android app.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">FAQ</div><h2 class="sec-title">Frequently asked questions.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">How long will my UPS last on battery? <span class="arw">+</span></div><div class="a"><div class="a-in">Look at the runtime while your normal devices are on. That number is made for this load. To be sure, unplug the UPS from the wall for a few minutes and watch how fast the charge falls.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Why does the runtime change all the time? <span class="arw">+</span></div><div class="a"><div class="a-in">It follows the load. When a computer starts to work hard, the load goes up and the estimate goes down.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">What is a good load for a UPS? <span class="arw">+</span></div><div class="a"><div class="a-in">Between 30 and 70 percent is comfortable. Over 80 percent there is little room for a new device, and UPSight can warn you at that point.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">What is the difference between VA and watts? <span class="arw">+</span></div><div class="a"><div class="a-in">Watts are the power your devices use. VA also counts the part that flows back and forth. A UPS has a limit for both, and you must stay under each.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Why is there no runtime for my UPS? <span class="arw">+</span></div><div class="a"><div class="a-in">Some simple models do not report it, mostly on USB with a basic protocol. UPSight leaves the value empty, because a made-up number is worse than none.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Why does the charge drop at once in an outage? <span class="arw">+</span></div><div class="a"><div class="a-in">An old battery loses voltage as soon as it has to work, and simple models calculate the charge from the voltage. If the UPS then switches off early, replace the battery.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Can UPSight show a history of the load? <span class="arw">+</span></div><div class="a"><div class="a-in">UPSight shows present values and keeps a list of events, which you can export as CSV. It does not draw long-term charts.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">At which charge does UPSight warn me? <span class="arw">+</span></div><div class="a"><div class="a-in">At 25 percent, until you choose another limit in the notification settings. A higher limit gives you more time to act.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">When should I replace the battery? <span class="arw">+</span></div><div class="a"><div class="a-in">When the self-test fails, when the runtime has halved at the same load, or when the maker says so. Do not wait for the first real outage.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">How warm may a UPS battery get? <span class="arw">+</span></div><div class="a"><div class="a-in">Lead batteries like about 20 to 25 degrees Celsius. As a rule of thumb, each 10 degrees more halves their life.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Read more</div><h2 class="sec-title">Related guides</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/ups-self-test/">UPS Self-Test: Run It and Read the Result</a></h4><p>What a UPS battery self-test does, how to start one from an app, which UPS allows it, and what passed or failed means.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/ups-power-failure-alerts/">UPS Power Failure Alerts on Your Phone</a></h4><p>Which UPS alerts UPSight sends, when they arrive on Android, iPhone, Mac and Windows, and how to set the limits.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/ups-status-codes/">UPS Status Codes: OL, OB, LB, RB Explained</a></h4><p>What OL, OB, LB, RB, CHRG, BYPASS and other NUT UPS status codes mean, and what to do about each of them.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/ups-glossary/">UPS Glossary: VA, AVR, Runtime and More</a></h4><p>Short definitions of UPS words: VA, watts, AVR, line-interactive, double conversion, runtime, MIB, OID, NUT and more.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">From the same developer</div><h2 class="sec-title">Other apps by MiyaraHub</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>Rated <span class="dev-rate" data-app="avr-maestro">4.8 from 424 ratings</span> across Google Play, the App Store and the Microsoft Store, as of December 2026.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>Rated <span class="dev-rate" data-app="projector-pilot">5.0 from 2 ratings</span> across the App Store and the Microsoft Store, as of December 2026.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/synology-manager/">Syno Manager</a></h4><p>Rated <span class="dev-rate" data-app="synology-manager">4.5 from 14 ratings</span> on the App Store, as of December 2026.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>Legal &amp; trademark notice</h3>
+            <p>UPSight is an independent, third-party application developed and published by MiyaraHub Technologies LLC. It is not created by, affiliated with, endorsed by, sponsored by, or officially connected with CyberPower, Eaton, APC, Schneider Electric, Tripp Lite, Vertiv, Synology, or any other manufacturer.</p>
+            <p>"CyberPower," "Eaton," "APC," "Back-UPS," "Smart-UPS," "Tripp Lite," "Vertiv," "Liebert," "Synology," "DiskStation," and all related product names and logos are trademarks or registered trademarks of their respective owners, used here for identification and compatibility purposes only.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>Ready to watch your power?</h2>
+            <p>Get UPSight on your platform of choice - a one-time $9.99 purchase, no subscription.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dups-battery-runtime-and-load" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. All rights reserved.</div>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/support/">Support</a></li>
+                <li><a href="/privacy.html">Privacy</a></li>
+                <li><a href="/terms.html">Terms</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="MiyaraHub apps"><span class="fa-h">Apps</span><a href="/avr-maestro/">AVR Maestro</a><a href="/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/synology-manager/">Syno Manager</a><a href="/upsight/">UPSight</a><a href="/fury-path/">FuryPath</a><a href="/uc-remote/">UC Remote</a><a href="/almanox/">Almanox</a><a href="/nexus-deck/">NexusDeck</a><a href="/avr-maestro-mc/">AVR Maestro MC</a><a href="/network-deck/">Network Deck</a><a href="/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/elan-audio-lab/">Elan Audio Lab</a><a href="/support/">Support</a></div>
+    <p class="foot-tm">MiyaraHub apps are independent and are not affiliated with, endorsed by, or sponsored by the makers of the hardware and services they work with. All trademarks belong to their respective owners. <a href="/#legal">Trademark notice</a> &middot; <a href="/accessibility.html">Accessibility</a> &middot; <a href="/legal-notice.html">Legal notice</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

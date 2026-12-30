@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UPS 상태 코드: OL, OB, LB, RB 설명</title>
+    <meta name="description" content="OL, OB, LB, RB, CHRG, BYPASS 등 NUT UPS 상태 코드의 의미와 각각의 대처 방법.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ko_KR">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="UPS 상태 코드: OL, OB, LB, RB 설명">
+    <meta property="og:description" content="OL, OB, LB, RB, CHRG, BYPASS 등 NUT UPS 상태 코드의 의미와 각각의 대처 방법.">
+    <meta property="og:url" content="https://miyarahub.com/ko/ups-status-codes/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="UPS 상태 코드: OL, OB, LB, RB 설명">
+    <meta name="twitter:description" content="OL, OB, LB, RB, CHRG, BYPASS 등 NUT UPS 상태 코드의 의미와 각각의 대처 방법.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="UPS status OL, UPS status OB, OL CHRG, OB DISCHRG, LB low battery, RB replace battery, NUT ups.status">
+    <link rel="canonical" href="https://miyarahub.com/ko/ups-status-codes/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/ups-status-codes/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/ups-status-codes/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/ups-status-codes/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/ups-status-codes/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/ups-status-codes/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/ups-status-codes/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/ups-status-codes/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/ups-status-codes/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/ups-status-codes/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/ups-status-codes/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/ups-status-codes/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/ups-status-codes/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/ups-status-codes/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/ups-status-codes/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/ups-status-codes/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/ups-status-codes/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/ups-status-codes/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/ups-status-codes/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/ups-status-codes/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/ups-status-codes/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/ups-status-codes/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/ups-status-codes/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/ups-status-codes/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/ups-status-codes/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/ups-status-codes/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/ups-status-codes/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/ups-status-codes/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/ups-status-codes/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/ups-status-codes/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/ups-status-codes/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/ups-status-codes/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "네이티브 앱, 풀스택 웹과 이커머스 플랫폼, 시스템 및 모니터링 도구, 기기 연동, DevOps 파이프라인을 만드는 작고 독립적인 소프트웨어 스튜디오입니다.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "ko", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/ups-status-codes/#webpage", "url": "https://miyarahub.com/ups-status-codes/", "name": "UPS 상태 코드: OL, OB, LB, RB 설명", "description": "OL, OB, LB, RB, CHRG, BYPASS 등 NUT UPS 상태 코드의 의미와 각각의 대처 방법.", "inLanguage": "ko", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/ups-status-codes/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/ups-status-codes/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/ups-glossary/", "https://miyarahub.com/ups-power-failure-alerts/", "https://miyarahub.com/nut-client-app/", "https://miyarahub.com/ups-battery-runtime-and-load/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/ups-status-codes/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "상태 코드", "item": "https://miyarahub.com/ups-status-codes/"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/ups-status-codes/#faq", "url": "https://miyarahub.com/ups-status-codes/", "mainEntity": [{"@type": "Question", "name": "OL CHRG는 무슨 뜻인가요?", "acceptedAnswer": {"@type": "Answer", "text": "UPS가 벽 전원을 받고 있으며 배터리를 충전 중입니다. 정전 후에 볼 수 있습니다. 몇 시간 뒤에는 OL만 표시되어야 합니다."}}, {"@type": "Question", "name": "OB DISCHRG는 무슨 뜻인가요?", "acceptedAnswer": {"@type": "Answer", "text": "UPS가 배터리로 작동하며 배터리가 줄어들고 있습니다. 실제 정전이거나 누군가 플러그를 뽑은 것입니다."}}, {"@type": "Question", "name": "LB와 OB는 어떻게 다른가요?", "acceptedAnswer": {"@type": "Answer", "text": "OB는 UPS가 배터리로 작동한다는 뜻입니다. LB는 배터리가 거의 비었다는 뜻입니다. OB LB가 함께 나오면 시간이 거의 없다는 뜻입니다."}}, {"@type": "Question", "name": "UPS에 RB가 표시되지만 작동합니다. 무시해도 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 전원이 들어와 있어서 작동하는 것입니다. RB는 마지막 테스트에서 약한 배터리가 발견되었다는 뜻이며, 다음 정전 때 UPS가 꺼질 수 있습니다."}}, {"@type": "Question", "name": "UPS에 매일 저녁 BOOST가 표시되는 이유는 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "많은 사람이 전력을 쓰면 지역의 전압이 떨어집니다. UPS는 배터리를 쓰지 않고 전압을 올립니다. 항상 그렇다면 전력 회사에 알리세요."}}, {"@type": "Question", "name": "코드 자체는 어떻게 확인하나요?", "acceptedAnswer": {"@type": "Answer", "text": "NUT 서버에서 UPS 이름으로 upsc를 실행하고 ups.status를 확인하세요."}}, {"@type": "Question", "name": "상태가 바뀌면 알림이 전송되나요?", "acceptedAnswer": {"@type": "Answer", "text": "정전, 전원 복구, 배터리 부족, 높은 부하, 결함 및 경보는 전송될 수 있습니다. boost와 trim은 전송되지 않습니다. UPS의 정상 동작이며, UPSight는 온라인으로 표시합니다."}}, {"@type": "Question", "name": "상태에 ALARM이 표시되는 이유는 무엇인가요?", "acceptedAnswer": {"@type": "Answer", "text": "UPS가 전용 코드가 없는 문제를 보고하는 것입니다. NUT 서버의 ups.alarm 값에 설명 텍스트가 있습니다. UPSight는 이 텍스트를 표시하지 않습니다."}}, {"@type": "Question", "name": "OL TRIM은 문제인가요?", "acceptedAnswer": {"@type": "Answer", "text": "그 자체로는 아닙니다. 벽 전원의 전압이 높아 UPS가 낮추는 것입니다. 며칠씩 계속되면 전기 기술자에게 문의하세요."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/ko/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="MiyaraHub 로고"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="메뉴"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="언어">
+            <li><a href="/ko/" onclick="closeNav()">홈</a></li>
+            <li><a href="/ko/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#codes" onclick="closeNav()">코드</a></li>
+            <li><a href="#faq" onclick="closeNav()">FAQ</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/ko/">MiyaraHub</a> / <a href="/ko/upsight/">UPSight</a> / 상태 코드</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · NUT ups.status</span><span class="h1t">UPS 상태 코드: OL, OB, LB의 의미.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">NUT 서버는 ups.status 값의 짧은 코드로 UPS를 설명합니다. OL CHRG처럼 한 번에 여러 개가 있을 수 있습니다. UPSight는 주요 코드인 OL, OB, LB, RB, CHRG, FSD를 읽습니다.</p>
+            <div class="store-row"><a class="btn primary" href="/ko/upsight/">UPSight 보기</a></div>
+        </div>
+    </header>
+
+    <section id="codes" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">코드</div><h2 class="sec-title">각 코드는 무슨 뜻인가요?</h2><p class="sec-desc">코드는 Network UPS Tools 프로젝트에서 정의합니다.</p></div>
+            <div class="tbl"><table>
+                <thead><tr><th>코드</th><th>의미</th><th>해야 할 일</th></tr></thead>
+                <tbody>
+                <tr><td><code>OL</code></td><td>온라인: UPS가 벽 전원을 받고 있음</td><td>없음</td></tr>
+                <tr><td><code>OB</code></td><td>배터리 작동: 벽 전원이 끊겼거나 불량함</td><td>작업을 저장하고 런타임 지켜보기</td></tr>
+                <tr><td><code>LB</code></td><td>배터리 부족</td><td>지금 기기 종료</td></tr>
+                <tr><td><code>HB</code></td><td>배터리 높음: 충전량이 상한을 넘음</td><td>계속되면 UPS 점검</td></tr>
+                <tr><td><code>RB</code></td><td>배터리 교체</td><td>다시 테스트한 뒤 새 배터리 주문</td></tr>
+                <tr><td><code>CHRG</code></td><td>배터리 충전 중</td><td>없음</td></tr>
+                <tr><td><code>DISCHRG</code></td><td>배터리 방전 중</td><td>OB와 함께면 정상</td></tr>
+                <tr><td><code>BYPASS</code></td><td>전원이 UPS의 전자 회로를 우회하며 보호되지 않음</td><td>직접 켠 것이 아니라면 원인 확인</td></tr>
+                <tr><td><code>CAL</code></td><td>런타임 보정이 실행 중</td><td>끝날 때까지 기다리기</td></tr>
+                <tr><td><code>OVER</code></td><td>과부하</td><td>기기 하나 분리</td></tr>
+                <tr><td><code>TRIM</code></td><td>UPS가 높은 전압을 낮춤</td><td>잠시라면 정상</td></tr>
+                <tr><td><code>BOOST</code></td><td>UPS가 낮은 전압을 올림</td><td>잠시라면 정상</td></tr>
+                <tr><td><code>OFF</code></td><td>UPS의 출력이 꺼져 있음</td><td>UPS에서 켜기</td></tr>
+                <tr><td><code>FSD</code></td><td>강제 종료: 서버가 클라이언트에 중지를 지시함</td><td>없음, 종료가 이미 시작됨</td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="snmp">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">SNMP 연결</div><h2 class="sec-title">이 코드를 사용하지 않는 카드는 어떻게 되나요?</h2><p class="sec-desc">네트워크 카드는 문자 대신 숫자를 보냅니다.</p></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>같은 개념, 다른 형태</h4><p><a href="/ko/ups-mib-rfc-1628/">표준 UPS-MIB</a>에는 출력 전원에 대해 정상, 바이패스, 배터리, 승압, 감압이 있습니다. UPSight는 두 방식 모두를 온라인, 배터리 작동, 결함, 대기 또는 알 수 없음으로 표시합니다. 바이패스, boost, trim은 따로 표시하지 않습니다.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>알 수 없음도 하나의 상태</h4><p>버전 2.1.0부터 읽지 못한 상태는 알 수 없음으로 표시하며, 절대 정상으로 표시하지 않습니다.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="app" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">앱</div><h2 class="sec-title">UPSight로 무엇을 할 수 있나요?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>알림</h4><p>UPSight는 앱이 열려 있는 동안 정전, 배터리 부족, 높은 부하, 고장을 알려 줍니다. 버전 2.1.0부터는 백그라운드에서도 확인합니다. Android에서는 약 15분마다, iPhone과 iPad에서는 시스템이 허용할 때, Mac에서는 앱이 실행되는 동안 확인합니다. Windows에는 백그라운드 확인 기능이 없습니다.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>내 네트워크에서, 계정 없이</h4><p>UPSight는 UPS 또는 NUT 서버와 직접 통신합니다. 그 사이에는 계정도 클라우드도 없습니다. 외부에서 접속하려면 VPN을 사용하세요.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>한 번의 결제</h4><p>스토어별로 $9.99를 한 번만 결제합니다. 구독도, 광고도, 인앱 구매도 없습니다.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>테스트한 하드웨어</h4><p>UPSight는 CyberPower PR1500RTXL2UC를 SNMP v1 및 v2c로, CyberPower PR1500RT2U를 Synology NAS의 NUT 서버를 통해 테스트했습니다. 두 테스트 모두 Android 앱을 사용했습니다.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">FAQ</div><h2 class="sec-title">자주 묻는 질문.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">OL CHRG는 무슨 뜻인가요? <span class="arw">+</span></div><div class="a"><div class="a-in">UPS가 벽 전원을 받고 있으며 배터리를 충전 중입니다. 정전 후에 볼 수 있습니다. 몇 시간 뒤에는 OL만 표시되어야 합니다.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">OB DISCHRG는 무슨 뜻인가요? <span class="arw">+</span></div><div class="a"><div class="a-in">UPS가 배터리로 작동하며 배터리가 줄어들고 있습니다. 실제 정전이거나 누군가 플러그를 뽑은 것입니다.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">LB와 OB는 어떻게 다른가요? <span class="arw">+</span></div><div class="a"><div class="a-in">OB는 UPS가 배터리로 작동한다는 뜻입니다. LB는 배터리가 거의 비었다는 뜻입니다. OB LB가 함께 나오면 시간이 거의 없다는 뜻입니다.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">UPS에 RB가 표시되지만 작동합니다. 무시해도 되나요? <span class="arw">+</span></div><div class="a"><div class="a-in">아니요. 전원이 들어와 있어서 작동하는 것입니다. RB는 마지막 테스트에서 약한 배터리가 발견되었다는 뜻이며, 다음 정전 때 UPS가 꺼질 수 있습니다.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">UPS에 매일 저녁 BOOST가 표시되는 이유는 무엇인가요? <span class="arw">+</span></div><div class="a"><div class="a-in">많은 사람이 전력을 쓰면 지역의 전압이 떨어집니다. UPS는 배터리를 쓰지 않고 전압을 올립니다. 항상 그렇다면 전력 회사에 알리세요.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">코드 자체는 어떻게 확인하나요? <span class="arw">+</span></div><div class="a"><div class="a-in">NUT 서버에서 UPS 이름으로 upsc를 실행하고 ups.status를 확인하세요.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">상태가 바뀌면 알림이 전송되나요? <span class="arw">+</span></div><div class="a"><div class="a-in">정전, 전원 복구, 배터리 부족, 높은 부하, 결함 및 경보는 전송될 수 있습니다. boost와 trim은 전송되지 않습니다. UPS의 정상 동작이며, UPSight는 온라인으로 표시합니다.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">상태에 ALARM이 표시되는 이유는 무엇인가요? <span class="arw">+</span></div><div class="a"><div class="a-in">UPS가 전용 코드가 없는 문제를 보고하는 것입니다. NUT 서버의 ups.alarm 값에 설명 텍스트가 있습니다. UPSight는 이 텍스트를 표시하지 않습니다.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">OL TRIM은 문제인가요? <span class="arw">+</span></div><div class="a"><div class="a-in">그 자체로는 아닙니다. 벽 전원의 전압이 높아 UPS가 낮추는 것입니다. 며칠씩 계속되면 전기 기술자에게 문의하세요.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">더 알아보기</div><h2 class="sec-title">관련 가이드</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/ko/ups-glossary/">UPS 용어집: VA, AVR, 런타임 등</a></h4><p>UPS 용어 간단 정의: VA, 와트, AVR, 라인 인터랙티브, 이중 변환, 런타임, MIB, OID, NUT 등.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/ko/ups-power-failure-alerts/">휴대폰에서 받는 UPS 정전 알림</a></h4><p>UPSight가 보내는 UPS 알림, Android, iPhone, Mac, Windows에서 도착하는 시점, 기준값 설정 방법.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/ko/nut-client-app/">휴대폰과 PC용 NUT 클라이언트 앱</a></h4><p>iPhone, iPad, Android, Mac, Windows용 NUT 클라이언트. Network UPS Tools 서버를 IP, 포트 3493, UPS 이름으로 추가하세요.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/ko/ups-battery-runtime-and-load/">UPS 런타임, 부하, 배터리 설명</a></h4><p>UPS는 얼마나 오래 버틸까요? 충전량, 런타임, 부하, VA, 와트의 뜻과 런타임 숫자가 크게 바뀌는 이유.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">같은 개발사의 앱</div><h2 class="sec-title">MiyaraHub의 다른 앱</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/ko/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>2026년 12월 기준 Google Play, App Store, Microsoft Store 합산 <span class="dev-rate" data-app="avr-maestro">평점 4.8 (424개)</span>.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/ko/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>2026년 12월 기준 App Store, Microsoft Store 합산 <span class="dev-rate" data-app="projector-pilot">평점 5.0 (2개)</span>.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/ko/synology-manager/">Syno Manager</a></h4><p>2026년 12월 기준 App Store <span class="dev-rate" data-app="synology-manager">평점 4.5 (14개)</span>.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>법적 고지 &amp; 상표 안내</h3>
+            <p>UPSight는 MiyaraHub Technologies LLC가 개발하고 배포하는 독립적인 서드파티 애플리케이션입니다. CyberPower, Eaton, APC, Schneider Electric, Tripp Lite, Vertiv, Synology 또는 기타 어떤 제조사도 이 앱을 만들거나 제휴, 보증, 후원하지 않으며 공식적인 관계가 없습니다.</p>
+            <p>"CyberPower," "Eaton," "APC," "Back-UPS," "Smart-UPS," "Tripp Lite," "Vertiv," "Liebert," "Synology," "DiskStation" 및 관련 제품명과 로고는 각 소유자의 상표 또는 등록 상표이며, 여기서는 식별 및 호환성 설명 목적으로만 사용됩니다.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>전원을 지켜볼 준비되셨나요?</h2>
+            <p>원하는 플랫폼에서 UPSight를 만나 보세요. $9.99의 일회성 구매이며 구독은 없습니다.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dups-status-codes" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. 모든 권리 보유.</div>
+            <ul>
+                <li><a href="/ko/">홈</a></li>
+                <li><a href="/ko/support/">지원</a></li>
+                <li><a href="/ko/privacy.html">개인정보 보호</a></li>
+                <li><a href="/ko/terms.html">이용약관</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="MiyaraHub 앱"><span class="fa-h">앱</span><a href="/ko/avr-maestro/">AVR Maestro</a><a href="/ko/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/ko/synology-manager/">Syno Manager</a><a href="/ko/upsight/">UPSight</a><a href="/ko/fury-path/">FuryPath</a><a href="/ko/uc-remote/">UC Remote</a><a href="/ko/almanox/">Almanox</a><a href="/ko/nexus-deck/">NexusDeck</a><a href="/ko/avr-maestro-mc/">AVR Maestro MC</a><a href="/ko/network-deck/">Network Deck</a><a href="/ko/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/ko/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/ko/elan-audio-lab/">Elan Audio Lab</a><a href="/ko/support/">지원</a></div>
+    <p class="foot-tm">MiyaraHub 앱은 독립적이며, 연동되는 하드웨어 및 서비스 제작사와 제휴, 보증 또는 후원 관계가 없습니다. 모든 상표는 해당 소유자에게 귀속됩니다. <a href="/ko/#legal">상표 고지</a> &middot; <a href="/ko/accessibility.html">접근성</a> &middot; <a href="/ko/legal-notice.html">법적 고지</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

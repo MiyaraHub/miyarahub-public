@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Legrand UPS Monitor App: Keor, Daker - UPSight</title>
+    <meta name="description" content="Read a Legrand Keor or Daker UPS over SNMP through a CS102 card, or by USB and serial through a NUT server.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="Legrand UPS Monitor App: Keor, Daker - UPSight">
+    <meta property="og:description" content="Read a Legrand Keor or Daker UPS over SNMP through a CS102 card, or by USB and serial through a NUT server.">
+    <meta property="og:url" content="https://miyarahub.com/legrand-ups-monitor/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Legrand UPS Monitor App: Keor, Daker - UPSight">
+    <meta name="twitter:description" content="Read a Legrand Keor or Daker UPS over SNMP through a CS102 card, or by USB and serial through a NUT server.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="Legrand UPS monitor app, Legrand Keor, Daker DK Plus, CS102 SNMP card, Legrand Megaline, Legrand WHAD">
+    <link rel="canonical" href="https://miyarahub.com/legrand-ups-monitor/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/legrand-ups-monitor/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://miyarahub.com/#organization","name":"MiyaraHub Technologies LLC","alternateName":"MiyaraHub","url":"https://miyarahub.com/","logo":{"@type":"ImageObject","url":"https://miyarahub.com/assets/logo-square.jpg","width":2048,"height":2048},"image":"https://miyarahub.com/assets/og/miyarahub.png","description":"Small, independent software studio building native apps, full-stack web and e-commerce platforms, systems and monitoring tools, device integrations, and DevOps pipelines.","email":"admin@miyarahub.com","founder":{"@type":"Person","name":"Meir Miyara","sameAs":["https://github.com/mase1981"]},"address":{"@type":"PostalAddress","addressLocality":"Van Alstyne","addressRegion":"TX","addressCountry":"US"},"sameAs":["https://github.com/MiyaraHub","https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892","https://play.google.com/store/apps/dev?id=5430508146048197775"]},{"@type":"WebSite","@id":"https://miyarahub.com/#website","name":"MiyaraHub","alternateName":"MiyaraHub Technologies","url":"https://miyarahub.com/","inLanguage":"en","publisher":{"@id":"https://miyarahub.com/#organization"}},{"@type":"WebPage","@id":"https://miyarahub.com/legrand-ups-monitor/#webpage","url":"https://miyarahub.com/legrand-ups-monitor/","name":"Legrand UPS Monitor App: Keor, Daker - UPSight","description":"Read a Legrand Keor or Daker UPS over SNMP through a CS102 card, or by USB and serial through a NUT server.","inLanguage":"en","isPartOf":{"@id":"https://miyarahub.com/#website"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://miyarahub.com/assets/og/upsight.png","width":1200,"height":630},"breadcrumb":{"@id":"https://miyarahub.com/legrand-ups-monitor/#breadcrumb"},"mainEntity":{"@id":"https://miyarahub.com/legrand-ups-monitor/#faq"},"about":{"@id":"https://miyarahub.com/upsight/#app"},"publisher":{"@id":"https://miyarahub.com/#organization"},"relatedLink":["https://miyarahub.com/riello-ups-monitor/","https://miyarahub.com/nut-server-setup/","https://miyarahub.com/ups-battery-runtime-and-load/","https://miyarahub.com/socomec-ups-monitor/"]},{"@type":"BreadcrumbList","@id":"https://miyarahub.com/legrand-ups-monitor/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://miyarahub.com/"},{"@type":"ListItem","position":2,"name":"UPSight","item":"https://miyarahub.com/upsight/"},{"@type":"ListItem","position":3,"name":"Legrand","item":"https://miyarahub.com/legrand-ups-monitor/"}]},{"@type":"HowTo","@id":"https://miyarahub.com/legrand-ups-monitor/#howto","name":"How do I connect UPSight to a Legrand CS102 card?","step":[{"@type":"HowToStep","position":1,"name":"Open the SNMP page","text":"Sign in to the web page of the CS102 and open Network, Protocols, SNMP.","url":"https://miyarahub.com/legrand-ups-monitor/#setup"},{"@type":"HowToStep","position":2,"name":"Set the GET community","text":"Enter a community of your own for GET, which means reading. The access table with server addresses is only for changes, and UPSight does not need it.","url":"https://miyarahub.com/legrand-ups-monitor/#setup"},{"@type":"HowToStep","position":3,"name":"Add the card in UPSight","text":"Add a device, choose the SNMP version, and enter the IP address of the card and the read community. Run Test Connection, then save.","url":"https://miyarahub.com/legrand-ups-monitor/#setup"}]},{"@type":"FAQPage","@id":"https://miyarahub.com/legrand-ups-monitor/#faq","url":"https://miyarahub.com/legrand-ups-monitor/","mainEntity":[{"@type":"Question","name":"Does UPSight work with a Legrand Daker DK Plus?","acceptedAnswer":{"@type":"Answer","text":"Two ways are possible: a CS102 network card, or USB through a NUT server. NUT lists the Daker DK Plus on both USB and serial. We have not tested either."}},{"@type":"Question","name":"What is the CS102 card?","acceptedAnswer":{"@type":"Answer","text":"It is the Legrand card that puts a UPS on the network. The manual lists web access, SNMP, Modbus and support for the standard UPS MIB, RFC 1628. UPSight uses the SNMP part."}},{"@type":"Question","name":"Can I monitor a Keor SP at home?","acceptedAnswer":{"@type":"Answer","text":"The Keor SP has USB and is in the NUT list with the usbhid-ups driver. Connect it to a small computer or a NAS that runs NUT, then add the server in UPSight."}},{"@type":"Question","name":"My Keor Multiplug shows no runtime. Is that a fault?","acceptedAnswer":{"@type":"Answer","text":"Probably not. Small models on the nutdrv_qx driver often do not report a runtime at all. UPSight leaves a value empty when the server does not send it."}},{"@type":"Question","name":"How do I read a Megaline or WHAD?","acceptedAnswer":{"@type":"Answer","text":"Both use a serial cable and the metasys driver of NUT. A computer without a serial port needs a USB to serial adapter."}},{"@type":"Question","name":"Do I have to enter my phone in the CS102 access table?","acceptedAnswer":{"@type":"Answer","text":"Not for reading. The Legrand manual says a computer that is not in the table can still view the UPS status. It only cannot change settings."}},{"@type":"Question","name":"Which community does a CS102 use?","acceptedAnswer":{"@type":"Answer","text":"The one you enter on its SNMP page for GET. Do not use the SET community in UPSight unless you want to start a self-test."}},{"@type":"Question","name":"What is a KEOR SPE and does it work?","acceptedAnswer":{"@type":"Answer","text":"The Keor SPE is a Legrand UPS with a slot for a network card. With a CS102 inside, UPSight can ask it over SNMP. We have not tried it."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="MiyaraHub logo"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="Menu"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="Language">
+            <li><a href="/" onclick="closeNav()">Home</a></li>
+            <li><a href="/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#setup" onclick="closeNav()">Setup</a></li>
+            <li><a href="#faq" onclick="closeNav()">FAQ</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/">MiyaraHub</a> / <a href="/upsight/">UPSight</a> / Legrand</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · Legrand Keor, Daker, Niky</span><span class="h1t">Monitor your Legrand UPS from your phone.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">Legrand sells the CS102 SNMP card for part of its range, and its manual names the standard UPS-MIB. Other models can be read over USB or serial through NUT.</p>
+            <div class="store-row"><a class="btn primary" href="/upsight/">See UPSight</a></div>
+        </div>
+    </header>
+
+    <section id="setup" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Setup</div><h2 class="sec-title">How do I connect UPSight to a Legrand CS102 card?</h2><p class="sec-desc">The path comes from the Legrand manual for the CS102.</p></div>
+            <div class="steps">
+                <div class="step fade"><div class="n">1</div><h3>Open the SNMP page</h3><p>Sign in to the web page of the CS102 and open Network, Protocols, SNMP.</p></div>
+                <div class="step fade"><div class="n">2</div><h3>Set the GET community</h3><p>Enter a community of your own for GET, which means reading. The access table with server addresses is only for changes, and UPSight does not need it.</p></div>
+                <div class="step fade"><div class="n">3</div><h3>Add the card in UPSight</h3><p>Add a device, choose the SNMP version, and enter the IP address of the card and the read community. Run Test Connection, then save.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="values">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">What you see</div><h2 class="sec-title">What can UPSight show for a Legrand UPS?</h2><p class="sec-desc">It depends on the way in.</p></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Through the CS102 card</h4><p>The standard UPS-MIB values: power state, voltage, frequency, load, charge, runtime, battery voltage and temperature, if the UPS fills them.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Through NUT on USB or serial</h4><p>What the NUT driver reports. Many models on the nutdrv_qx driver give voltage, load and battery voltage, and only an estimate of charge.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="models" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Models</div><h2 class="sec-title">Which Legrand models does NUT list?</h2><p class="sec-desc">Keor, Daker and Niky models use nutdrv_qx or usbhid-ups. Megaline and WHAD models use the metasys driver on a serial cable.</p></div>
+            <div class="tbl long"><table data-nut-models="37">
+                <thead><tr><th>UPS model</th><th>Connection</th><th>NUT driver</th></tr></thead>
+                <tbody>
+                <tr><td><code>Daker DK</code></td><td>Serial</td><td><code>nutdrv_qx</code></td></tr>
+                <tr><td><code>Daker DK</code></td><td>USB</td><td><code>nutdrv_qx</code></td></tr>
+                <tr><td><code>Daker DK Plus</code></td><td>Serial</td><td><code>nutdrv_qx</code></td></tr>
+                <tr><td><code>Daker DK Plus</code></td><td>USB</td><td><code>nutdrv_qx</code></td></tr>
+                <tr><td><code>Keor Line RT</code></td><td>Serial</td><td><code>nutdrv_qx</code></td></tr>
+                <tr><td><code>Keor Line RT</code></td><td>USB</td><td><code>nutdrv_qx</code></td></tr>
+                <tr><td><code>Keor LP</code></td><td>Serial</td><td><code>nutdrv_qx</code></td></tr>
+                <tr><td><code>Keor Multiplug</code></td><td>USB</td><td><code>nutdrv_qx</code></td></tr>
+                <tr><td><code>Keor S</code></td><td>Serial</td><td><code>nutdrv_qx</code></td></tr>
+                <tr><td><code>Keor S</code></td><td>USB</td><td><code>nutdrv_qx</code></td></tr>
+                <tr><td><code>Keor PDU</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Keor SP</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Keor SPX</code></td><td>USB</td><td><code>nutdrv_qx</code></td></tr>
+                <tr><td><code>Megaline 1250</code></td><td>Serial</td><td><code>metasys</code></td></tr>
+                <tr><td><code>Megaline 2500</code></td><td>Serial</td><td><code>metasys</code></td></tr>
+                <tr><td><code>Megaline 3750</code></td><td>Serial</td><td><code>metasys</code></td></tr>
+                <tr><td><code>Megaline 5000</code></td><td>Serial</td><td><code>metasys</code></td></tr>
+                <tr><td><code>Megaline 5000 /2</code></td><td>Serial</td><td><code>metasys</code></td></tr>
+                <tr><td><code>Megaline 6250 /2</code></td><td>Serial</td><td><code>metasys</code></td></tr>
+                <tr><td><code>Megaline 7500 /2</code></td><td>Serial</td><td><code>metasys</code></td></tr>
+                <tr><td><code>Megaline 8750 /2</code></td><td>Serial</td><td><code>metasys</code></td></tr>
+                <tr><td><code>Megaline 10000 /2</code></td><td>Serial</td><td><code>metasys</code></td></tr>
+                <tr><td><code>Niky</code></td><td>Serial</td><td><code>nutdrv_qx</code></td></tr>
+                <tr><td><code>Niky</code></td><td>USB</td><td><code>nutdrv_qx</code></td></tr>
+                <tr><td><code>Niky S</code></td><td>Serial</td><td><code>nutdrv_qx</code></td></tr>
+                <tr><td><code>Niky S</code></td><td>USB</td><td><code>nutdrv_qx</code></td></tr>
+                <tr><td><code>WHAD 800</code></td><td>Serial</td><td><code>metasys</code></td></tr>
+                <tr><td><code>WHAD 1000</code></td><td>Serial</td><td><code>metasys</code></td></tr>
+                <tr><td><code>WHAD 1250</code></td><td>Serial</td><td><code>metasys</code></td></tr>
+                <tr><td><code>WHAD 1500</code></td><td>Serial</td><td><code>metasys</code></td></tr>
+                <tr><td><code>WHAD 2000</code></td><td>Serial</td><td><code>metasys</code></td></tr>
+                <tr><td><code>WHAD 2500</code></td><td>Serial</td><td><code>metasys</code></td></tr>
+                <tr><td><code>WHAD CAB 1250</code></td><td>Serial</td><td><code>metasys</code></td></tr>
+                <tr><td><code>WHAD CAB 2500</code></td><td>Serial</td><td><code>metasys</code></td></tr>
+                <tr><td><code>WHAD HE 800</code></td><td>Serial</td><td><code>metasys</code></td></tr>
+                <tr><td><code>WHAD HE 1000</code></td><td>Serial</td><td><code>metasys</code></td></tr>
+                <tr><td><code>WHAD HE 1500</code></td><td>Serial</td><td><code>metasys</code></td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="nut-config">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">NUT files</div><h2 class="sec-title">What does the entry in ups.conf look like?</h2><p class="sec-desc">A Keor SP on USB is listed with usbhid-ups. A Daker DK Plus uses nutdrv_qx.</p></div>
+            <pre class="conf">[legrand]
+    driver = nutdrv_qx
+    port = auto
+    desc = "Legrand Daker DK Plus"</pre>
+        </div>
+    </section>
+
+    <section id="proof" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">How sure is this?</div><h2 class="sec-title">What did we test, and what did we not?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Evidence for this brand</h4><p>The maker documents the standard UPS-MIB for its network card, and UPSight reads that MIB. It is not tested on a UPS of this brand.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>What we connected</h4><p>UPSight was tested with a CyberPower PR1500RTXL2UC over SNMP v1 and v2c, and with a CyberPower PR1500RT2U through a NUT server on a Synology NAS. Both tests used the Android app.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Where the model list comes from</h4><p>The list on this page is copied from the driver list of NUT 2.8.5. It says which driver to use with NUT. It is not a list of models that we tried.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="app">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">The app</div><h2 class="sec-title">What do I get with UPSight?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Alerts</h4><p>UPSight alerts you to a power failure, a low battery, a high load and faults while the app is open. From version 2.1.0 it also checks in the background: about every 15 minutes on Android, when the system allows it on iPhone and iPad, and while the app runs on a Mac. Windows has no background checks.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Your network, no account</h4><p>UPSight talks to your UPS or NUT server directly. There is no account and no cloud between them. For access from outside, use a VPN.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>One price</h4><p>$9.99 once per store. No subscription, no ads and no purchases inside the app.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">FAQ</div><h2 class="sec-title">Frequently asked questions.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Does UPSight work with a Legrand Daker DK Plus? <span class="arw">+</span></div><div class="a"><div class="a-in">Two ways are possible: a CS102 network card, or USB through a NUT server. NUT lists the Daker DK Plus on both USB and serial. We have not tested either.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">What is the CS102 card? <span class="arw">+</span></div><div class="a"><div class="a-in">It is the Legrand card that puts a UPS on the network. The manual lists web access, SNMP, Modbus and support for the standard UPS MIB, RFC 1628. UPSight uses the SNMP part.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Can I monitor a Keor SP at home? <span class="arw">+</span></div><div class="a"><div class="a-in">The Keor SP has USB and is in the NUT list with the usbhid-ups driver. Connect it to a small computer or a NAS that runs NUT, then add the server in UPSight.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">My Keor Multiplug shows no runtime. Is that a fault? <span class="arw">+</span></div><div class="a"><div class="a-in">Probably not. Small models on the nutdrv_qx driver often do not report a runtime at all. UPSight leaves a value empty when the server does not send it.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">How do I read a Megaline or WHAD? <span class="arw">+</span></div><div class="a"><div class="a-in">Both use a serial cable and the metasys driver of NUT. A computer without a serial port needs a USB to serial adapter.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Do I have to enter my phone in the CS102 access table? <span class="arw">+</span></div><div class="a"><div class="a-in">Not for reading. The Legrand manual says a computer that is not in the table can still view the UPS status. It only cannot change settings.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Which community does a CS102 use? <span class="arw">+</span></div><div class="a"><div class="a-in">The one you enter on its SNMP page for GET. Do not use the SET community in UPSight unless you want to start a self-test.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">What is a KEOR SPE and does it work? <span class="arw">+</span></div><div class="a"><div class="a-in">The Keor SPE is a Legrand UPS with a slot for a network card. With a CS102 inside, UPSight can ask it over SNMP. We have not tried it.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Read more</div><h2 class="sec-title">Related guides</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/riello-ups-monitor/">Riello UPS Monitor App with NetMan 204</a></h4><p>Read a Riello UPS over SNMP through a NetMan 204 card, or by USB and serial through a NUT server.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/nut-server-setup/">NUT Server Setup for a UPS App</a></h4><p>Set up a NUT server on Linux so an app can read your UPS: ups.conf, upsd.conf, LISTEN, port 3493 and a user that can only read.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/ups-battery-runtime-and-load/">UPS Runtime, Load and Battery Explained</a></h4><p>How long will a UPS last? What charge, runtime, load, VA and watts mean, and why the runtime number jumps.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/socomec-ups-monitor/">Socomec UPS Monitor App: NETYS via NUT</a></h4><p>Read a Socomec NETYS or MASTERYS UPS through a NUT server that talks to its Net Vision card or serial port.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">From the same developer</div><h2 class="sec-title">Other apps by MiyaraHub</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>Rated <span class="dev-rate" data-app="avr-maestro">4.8 from 424 ratings</span> across Google Play, the App Store and the Microsoft Store, as of December 2026.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>Rated <span class="dev-rate" data-app="projector-pilot">5.0 from 2 ratings</span> across the App Store and the Microsoft Store, as of December 2026.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/synology-manager/">Syno Manager</a></h4><p>Rated <span class="dev-rate" data-app="synology-manager">4.5 from 14 ratings</span> on the App Store, as of December 2026.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>Legal &amp; trademark notice</h3>
+            <p>UPSight is an independent, third-party application developed and published by MiyaraHub Technologies LLC. It is not created by, affiliated with, endorsed by, sponsored by, or officially connected with Legrand, CyberPower, Eaton, APC, Schneider Electric, Tripp Lite, Vertiv, Synology, or any other manufacturer.</p>
+            <p>"Legrand," "Keor," "Daker," "CyberPower," "Eaton," "APC," "Back-UPS," "Smart-UPS," "Tripp Lite," "Vertiv," "Liebert," "Synology," "DiskStation," and all related product names and logos are trademarks or registered trademarks of their respective owners, used here for identification and compatibility purposes only.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>Ready to watch your power?</h2>
+            <p>Get UPSight on your platform of choice - a one-time $9.99 purchase, no subscription.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dlegrand-ups-monitor" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. All rights reserved.</div>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/support/">Support</a></li>
+                <li><a href="/privacy.html">Privacy</a></li>
+                <li><a href="/terms.html">Terms</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="MiyaraHub apps"><span class="fa-h">Apps</span><a href="/avr-maestro/">AVR Maestro</a><a href="/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/synology-manager/">Syno Manager</a><a href="/upsight/">UPSight</a><a href="/fury-path/">FuryPath</a><a href="/uc-remote/">UC Remote</a><a href="/almanox/">Almanox</a><a href="/nexus-deck/">NexusDeck</a><a href="/avr-maestro-mc/">AVR Maestro MC</a><a href="/network-deck/">Network Deck</a><a href="/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/elan-audio-lab/">Elan Audio Lab</a><a href="/support/">Support</a></div>
+    <p class="foot-tm">MiyaraHub apps are independent and are not affiliated with, endorsed by, or sponsored by the makers of the hardware and services they work with. All trademarks belong to their respective owners. <a href="/#legal">Trademark notice</a> &middot; <a href="/accessibility.html">Accessibility</a> &middot; <a href="/legal-notice.html">Legal notice</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

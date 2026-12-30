@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="vi" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cài đặt UPSight: mỗi tùy chọn làm gì</title>
+    <meta name="description" content="Giải thích mọi cài đặt của UPSight: cảnh báo, ngưỡng, chu kỳ thăm dò, giao diện, cỡ chữ, ngôn ngữ, sao lưu, báo cáo sự cố.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="vi_VN">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="Cài đặt UPSight: mỗi tùy chọn làm gì">
+    <meta property="og:description" content="Giải thích mọi cài đặt của UPSight: cảnh báo, ngưỡng, chu kỳ thăm dò, giao diện, cỡ chữ, ngôn ngữ, sao lưu, báo cáo sự cố.">
+    <meta property="og:url" content="https://miyarahub.com/vi/upsight-settings/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Cài đặt UPSight: mỗi tùy chọn làm gì">
+    <meta name="twitter:description" content="Giải thích mọi cài đặt của UPSight: cảnh báo, ngưỡng, chu kỳ thăm dò, giao diện, cỡ chữ, ngôn ngữ, sao lưu, báo cáo sự cố.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="UPSight settings, UPSight poll interval, UPSight notifications, UPSight export configuration, UPSight dark theme">
+    <link rel="canonical" href="https://miyarahub.com/vi/upsight-settings/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/upsight-settings/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/upsight-settings/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/upsight-settings/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/upsight-settings/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/upsight-settings/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/upsight-settings/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/upsight-settings/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/upsight-settings/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/upsight-settings/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/upsight-settings/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/upsight-settings/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/upsight-settings/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/upsight-settings/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/upsight-settings/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/upsight-settings/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/upsight-settings/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/upsight-settings/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/upsight-settings/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/upsight-settings/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/upsight-settings/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/upsight-settings/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/upsight-settings/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/upsight-settings/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/upsight-settings/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/upsight-settings/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/upsight-settings/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/upsight-settings/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/upsight-settings/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/upsight-settings/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/upsight-settings/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/upsight-settings/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Studio phần mềm độc lập nhỏ, chuyên xây dựng ứng dụng gốc, nền tảng web và thương mại điện tử full-stack, công cụ hệ thống và giám sát, tích hợp thiết bị cùng quy trình DevOps.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "vi", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/upsight-settings/#webpage", "url": "https://miyarahub.com/upsight-settings/", "name": "Cài đặt UPSight: mỗi tùy chọn làm gì", "description": "Giải thích mọi cài đặt của UPSight: cảnh báo, ngưỡng, chu kỳ thăm dò, giao diện, cỡ chữ, ngôn ngữ, sao lưu, báo cáo sự cố.", "inLanguage": "vi", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/upsight-settings/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/upsight-settings/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/upsight-getting-started/", "https://miyarahub.com/upsight-help/", "https://miyarahub.com/ups-power-failure-alerts/", "https://miyarahub.com/upsight-pricing/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/upsight-settings/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Trang chủ", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "Cài đặt", "item": "https://miyarahub.com/upsight-settings/"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/upsight-settings/#faq", "url": "https://miyarahub.com/upsight-settings/", "mainEntity": [{"@type": "Question", "name": "Tôi nên dùng chu kỳ thăm dò nào?", "acceptedAnswer": {"@type": "Answer", "text": "30 giây là ổn với vài thiết bị. Sửa thiết bị và chọn một phút trở lên cho card mạng cũ hoặc khi có nhiều thiết bị."}}, {"@type": "Question", "name": "Chu kỳ thăm dò có thay đổi kiểm tra nền không?", "acceptedAnswer": {"@type": "Answer", "text": "Không. Ở chế độ nền từ phiên bản 2.1.0, hệ thống đặt thời gian: khoảng 15 phút một lần trên Android, và bất cứ khi nào iOS cho phép trên iPhone và iPad."}}, {"@type": "Question", "name": "Mỗi UPS có ngưỡng riêng được không?", "acceptedAnswer": {"@type": "Answer", "text": "Không. Ngưỡng giống nhau cho mọi UPS. Bạn chỉ có thể bật hoặc tắt cảnh báo cho từng UPS, trong Cài đặt, Cài đặt thông báo."}}, {"@type": "Question", "name": "Làm sao tắt báo cáo sự cố?", "acceptedAnswer": {"@type": "Answer", "text": "Tắt Gửi báo cáo sự cố trong Cài đặt, từ phiên bản 2.1.0. Các báo cáo đang chờ gửi cũng bị bỏ. Mac và Windows không gửi báo cáo sự cố."}}, {"@type": "Question", "name": "Làm sao đổi ngôn ngữ?", "acceptedAnswer": {"@type": "Answer", "text": "Mở Cài đặt, Ngôn ngữ. Bạn có thể chọn một trong 29 ngôn ngữ hoặc theo ngôn ngữ của thiết bị."}}, {"@type": "Question", "name": "Vì sao thiếu community sau khi nhập?", "acceptedAnswer": {"@type": "Answer", "text": "Tệp xuất không có thông tin bí mật từ phiên bản 2.1.0, nên không ai đọc được chúng từ bản sao lưu. Mở từng thiết bị và nhập lại community hoặc mật khẩu."}}, {"@type": "Question", "name": "Tôi có làm chữ to hơn được không?", "acceptedAnswer": {"@type": "Answer", "text": "Được. Dùng Cỡ hiển thị trong Cài đặt. Từ phiên bản 2.1.0, UPSight còn theo cỡ chữ của hệ thống trên điện thoại, máy tính bảng và Windows."}}, {"@type": "Question", "name": "Tôi có chọn được mục trong thanh menu của ứng dụng không?", "acceptedAnswer": {"@type": "Answer", "text": "Được. Bạn có thể chọn hai đến năm mục cho thanh. Bảng điều khiển luôn đứng đầu, và bạn chọn thứ tự các mục khác."}}, {"@type": "Question", "name": "Tôi có chuyển giữa độ C và độ F được không?", "acceptedAnswer": {"@type": "Answer", "text": "Được, trong Cài đặt. Nó đổi mọi nhiệt độ trong ứng dụng."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/vi/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="Logo MiyaraHub"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="Menu"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="Ngôn ngữ">
+            <li><a href="/vi/" onclick="closeNav()">Trang chủ</a></li>
+            <li><a href="/vi/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#options" onclick="closeNav()">Tùy chọn</a></li>
+            <li><a href="#faq" onclick="closeNav()">FAQ</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/vi/">MiyaraHub</a> / <a href="/vi/upsight/">UPSight</a> / Cài đặt</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · Giải thích cài đặt</span><span class="h1t">Cài đặt UPSight, từng mục một.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">Các giá trị ban đầu là khởi điểm tốt cho một UPS ở nhà. Đổi chúng khi bạn thêm thiết bị hoặc khi cảnh báo đến quá thường.</p>
+            <div class="store-row"><a class="btn primary" href="/vi/upsight/">Xem UPSight</a></div>
+        </div>
+    </header>
+
+    <section id="options" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Tùy chọn</div><h2 class="sec-title">Tôi đặt được những gì?</h2></div>
+            <div class="tbl"><table>
+                <thead><tr><th>Cài đặt</th><th>Giá trị ban đầu</th><th>Chức năng</th></tr></thead>
+                <tbody>
+                <tr><td>Chu kỳ thăm dò mặc định</td><td>30 giây</td><td>Điền chu kỳ khi bạn thêm thiết bị. Để đổi sau, hãy sửa thiết bị</td></tr>
+                <tr><td>Ngưỡng pin yếu</td><td>25 phần trăm</td><td>Gửi cảnh báo khi mức sạc dưới ngưỡng này</td></tr>
+                <tr><td>Ngưỡng tải cao</td><td>80 phần trăm</td><td>Gửi cảnh báo khi tải trên ngưỡng này</td></tr>
+                <tr><td>Community mặc định</td><td>public</td><td>Điền vào trường khi bạn thêm thiết bị SNMP</td></tr>
+                <tr><td>Phiên bản SNMP mặc định</td><td>v2c</td><td>Điền vào trường khi bạn thêm thiết bị SNMP</td></tr>
+                <tr><td>Giao diện</td><td>Chép từ thiết bị của bạn ở lần khởi động đầu</td><td>Sáng, tối, hoặc bản đen cho màn hình AMOLED</td></tr>
+                <tr><td>Cỡ hiển thị</td><td>Vừa</td><td>Làm chữ và nút to hơn hoặc nhỏ hơn</td></tr>
+                <tr><td>Ngôn ngữ</td><td>Ngôn ngữ thiết bị</td><td>29 ngôn ngữ, tách biệt với ngôn ngữ của thiết bị</td></tr>
+                <tr><td>Báo cáo sự cố</td><td>Bật</td><td>Gửi chi tiết sự cố trên Android, iPhone và iPad. Công tắc có từ phiên bản 2.1.0</td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="data">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Dữ liệu của bạn</div><h2 class="sec-title">Dữ liệu của tôi thì sao?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Xuất và nhập</h4><p>Lưu thiết bị, cài đặt cảnh báo và giá trị mặc định vào tệp. Giao diện, cỡ hiển thị, ngôn ngữ và menu không nằm trong đó. Từ phiên bản 2.1.0, tệp không chứa mật khẩu và community.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Lịch sử sự kiện</h4><p>Nằm trên thiết bị của bạn. Bạn có thể xuất ra CSV hoặc xóa.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Nhật ký hỗ trợ</h4><p>UPSight chỉ tạo tệp khi bạn yêu cầu. Địa chỉ được che trừ khi bạn đưa vào.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="app" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Ứng dụng</div><h2 class="sec-title">Tôi được gì với UPSight?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Cảnh báo</h4><p>UPSight cảnh báo bạn khi mất điện, pin yếu, tải cao và có lỗi trong lúc ứng dụng đang mở. Từ phiên bản 2.1.0, ứng dụng còn kiểm tra ở chế độ nền: khoảng 15 phút một lần trên Android, khi hệ thống cho phép trên iPhone và iPad, và trong lúc ứng dụng đang chạy trên Mac. Windows không có kiểm tra nền.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Mạng của bạn, không cần tài khoản</h4><p>UPSight giao tiếp trực tiếp với UPS hoặc máy chủ NUT của bạn. Không có tài khoản và không có đám mây ở giữa. Để truy cập từ bên ngoài, hãy dùng VPN.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Một giá duy nhất</h4><p>$9.99 một lần cho mỗi cửa hàng. Không thuê bao, không quảng cáo và không mua hàng trong ứng dụng.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>Phần cứng đã thử nghiệm</h4><p>UPSight đã được thử nghiệm với CyberPower PR1500RTXL2UC qua SNMP v1 và v2c, và với CyberPower PR1500RT2U qua máy chủ NUT trên NAS Synology. Cả hai thử nghiệm đều dùng ứng dụng Android.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">FAQ</div><h2 class="sec-title">Câu hỏi thường gặp.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Tôi nên dùng chu kỳ thăm dò nào? <span class="arw">+</span></div><div class="a"><div class="a-in">30 giây là ổn với vài thiết bị. Sửa thiết bị và chọn một phút trở lên cho card mạng cũ hoặc khi có nhiều thiết bị.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Chu kỳ thăm dò có thay đổi kiểm tra nền không? <span class="arw">+</span></div><div class="a"><div class="a-in">Không. Ở chế độ nền từ phiên bản 2.1.0, hệ thống đặt thời gian: khoảng 15 phút một lần trên Android, và bất cứ khi nào iOS cho phép trên iPhone và iPad.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Mỗi UPS có ngưỡng riêng được không? <span class="arw">+</span></div><div class="a"><div class="a-in">Không. Ngưỡng giống nhau cho mọi UPS. Bạn chỉ có thể bật hoặc tắt cảnh báo cho từng UPS, trong Cài đặt, Cài đặt thông báo.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Làm sao tắt báo cáo sự cố? <span class="arw">+</span></div><div class="a"><div class="a-in">Tắt Gửi báo cáo sự cố trong Cài đặt, từ phiên bản 2.1.0. Các báo cáo đang chờ gửi cũng bị bỏ. Mac và Windows không gửi báo cáo sự cố.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Làm sao đổi ngôn ngữ? <span class="arw">+</span></div><div class="a"><div class="a-in">Mở Cài đặt, Ngôn ngữ. Bạn có thể chọn một trong 29 ngôn ngữ hoặc theo ngôn ngữ của thiết bị.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Vì sao thiếu community sau khi nhập? <span class="arw">+</span></div><div class="a"><div class="a-in">Tệp xuất không có thông tin bí mật từ phiên bản 2.1.0, nên không ai đọc được chúng từ bản sao lưu. Mở từng thiết bị và nhập lại community hoặc mật khẩu.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Tôi có làm chữ to hơn được không? <span class="arw">+</span></div><div class="a"><div class="a-in">Được. Dùng Cỡ hiển thị trong Cài đặt. Từ phiên bản 2.1.0, UPSight còn theo cỡ chữ của hệ thống trên điện thoại, máy tính bảng và Windows.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Tôi có chọn được mục trong thanh menu của ứng dụng không? <span class="arw">+</span></div><div class="a"><div class="a-in">Được. Bạn có thể chọn hai đến năm mục cho thanh. Bảng điều khiển luôn đứng đầu, và bạn chọn thứ tự các mục khác.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Tôi có chuyển giữa độ C và độ F được không? <span class="arw">+</span></div><div class="a"><div class="a-in">Được, trong Cài đặt. Nó đổi mọi nhiệt độ trong ứng dụng.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Xem thêm</div><h2 class="sec-title">Hướng dẫn liên quan</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/vi/upsight-getting-started/">Bắt đầu với UPSight: thêm UPS của bạn</a></h4><p>Từ cài đặt đến số đọc đầu tiên: cần gì, cách thêm UPS qua SNMP hoặc NUT, và các tab hiển thị gì.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/vi/upsight-help/">Trợ giúp UPSight: thông báo và cách khắc phục</a></h4><p>Các thông báo trong UPSight nghĩa là gì, nên thử gì trước, và cách gửi nhật ký mà không lộ địa chỉ của bạn.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/vi/ups-power-failure-alerts/">Cảnh báo mất điện UPS trên điện thoại</a></h4><p>UPSight gửi những cảnh báo UPS nào, khi nào chúng đến trên Android, iPhone, Mac và Windows, và cách đặt ngưỡng.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/vi/upsight-pricing/">Giá UPSight: trả một lần, không thuê bao</a></h4><p>UPSight giá $9.99, trả một lần cho mỗi cửa hàng. Không thuê bao, quảng cáo, tài khoản. Gồm những gì và cách cửa hàng xử lý.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Cùng nhà phát triển</div><h2 class="sec-title">Các ứng dụng khác của MiyaraHub</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/vi/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>Đạt <span class="dev-rate" data-app="avr-maestro">4.8 từ 424 lượt đánh giá</span> trên Google Play, App Store và Microsoft Store, tính đến tháng 12 năm 2026.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/vi/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>Đạt <span class="dev-rate" data-app="projector-pilot">5.0 từ 2 lượt đánh giá</span> trên App Store và Microsoft Store, tính đến tháng 12 năm 2026.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/vi/synology-manager/">Syno Manager</a></h4><p>Đạt <span class="dev-rate" data-app="synology-manager">4.5 từ 14 lượt đánh giá</span> trên App Store, tính đến tháng 12 năm 2026.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>Thông báo pháp lý &amp; thương hiệu</h3>
+            <p>UPSight là ứng dụng độc lập của bên thứ ba do MiyaraHub Technologies LLC phát triển và phát hành. Ứng dụng không do CyberPower, Eaton, APC, Schneider Electric, Tripp Lite, Vertiv, Synology hay bất kỳ nhà sản xuất nào khác tạo ra, và không có liên kết, chứng thực, tài trợ hay mối quan hệ chính thức nào với họ.</p>
+            <p>"CyberPower," "Eaton," "APC," "Back-UPS," "Smart-UPS," "Tripp Lite," "Vertiv," "Liebert," "Synology," "DiskStation" cùng mọi tên sản phẩm và logo liên quan là nhãn hiệu hoặc nhãn hiệu đã đăng ký của chủ sở hữu tương ứng, chỉ được dùng ở đây cho mục đích nhận diện và tương thích.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>Sẵn sàng theo dõi nguồn điện của bạn?</h2>
+            <p>Tải UPSight trên nền tảng bạn chọn - giao dịch mua một lần $9.99, không đăng ký.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dupsight-settings" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. Bảo lưu mọi quyền.</div>
+            <ul>
+                <li><a href="/vi/">Trang chủ</a></li>
+                <li><a href="/vi/support/">Hỗ trợ</a></li>
+                <li><a href="/vi/privacy.html">Quyền riêng tư</a></li>
+                <li><a href="/vi/terms.html">Điều khoản</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="Ứng dụng MiyaraHub"><span class="fa-h">Ứng dụng</span><a href="/vi/avr-maestro/">AVR Maestro</a><a href="/vi/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/vi/synology-manager/">Syno Manager</a><a href="/vi/upsight/">UPSight</a><a href="/vi/fury-path/">FuryPath</a><a href="/vi/uc-remote/">UC Remote</a><a href="/vi/almanox/">Almanox</a><a href="/vi/nexus-deck/">NexusDeck</a><a href="/vi/avr-maestro-mc/">AVR Maestro MC</a><a href="/vi/network-deck/">Network Deck</a><a href="/vi/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/vi/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/vi/elan-audio-lab/">Elan Audio Lab</a><a href="/vi/support/">Hỗ trợ</a></div>
+    <p class="foot-tm">Các ứng dụng MiyaraHub là độc lập và không có liên kết với, không được bảo trợ hay tài trợ bởi các nhà sản xuất phần cứng và dịch vụ mà chúng hoạt động cùng. Mọi nhãn hiệu thuộc về chủ sở hữu tương ứng. <a href="/vi/#legal">Thông báo về nhãn hiệu</a> &middot; <a href="/vi/accessibility.html">Khả năng tiếp cận</a> &middot; <a href="/vi/legal-notice.html">Thông báo pháp lý</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

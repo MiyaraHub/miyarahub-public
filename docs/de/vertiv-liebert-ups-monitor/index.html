@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vertiv-Liebert-USV-Monitor-App - UPSight</title>
+    <meta name="description" content="Vertiv Liebert USV per SNMP über Unity-Karte oder per USB über NUT-Server auslesen. Smartphone, Tablet und Computer.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="Vertiv-Liebert-USV-Monitor-App - UPSight">
+    <meta property="og:description" content="Vertiv Liebert USV per SNMP über Unity-Karte oder per USB über NUT-Server auslesen. Smartphone, Tablet und Computer.">
+    <meta property="og:url" content="https://miyarahub.com/de/vertiv-liebert-ups-monitor/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Vertiv-Liebert-USV-Monitor-App - UPSight">
+    <meta name="twitter:description" content="Vertiv Liebert USV per SNMP über Unity-Karte oder per USB über NUT-Server auslesen. Smartphone, Tablet und Computer.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="Vertiv UPS monitor app, Liebert GXT5, GXT4, PSI5, IS-UNITY-DP, RDU101, Liebert SNMP">
+    <link rel="canonical" href="https://miyarahub.com/de/vertiv-liebert-ups-monitor/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/vertiv-liebert-ups-monitor/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/vertiv-liebert-ups-monitor/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/vertiv-liebert-ups-monitor/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/vertiv-liebert-ups-monitor/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/vertiv-liebert-ups-monitor/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/vertiv-liebert-ups-monitor/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/vertiv-liebert-ups-monitor/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/vertiv-liebert-ups-monitor/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/vertiv-liebert-ups-monitor/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/vertiv-liebert-ups-monitor/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/vertiv-liebert-ups-monitor/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/vertiv-liebert-ups-monitor/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/vertiv-liebert-ups-monitor/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/vertiv-liebert-ups-monitor/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/vertiv-liebert-ups-monitor/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/vertiv-liebert-ups-monitor/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/vertiv-liebert-ups-monitor/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/vertiv-liebert-ups-monitor/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/vertiv-liebert-ups-monitor/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/vertiv-liebert-ups-monitor/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/vertiv-liebert-ups-monitor/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/vertiv-liebert-ups-monitor/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/vertiv-liebert-ups-monitor/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/vertiv-liebert-ups-monitor/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/vertiv-liebert-ups-monitor/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/vertiv-liebert-ups-monitor/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/vertiv-liebert-ups-monitor/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/vertiv-liebert-ups-monitor/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/vertiv-liebert-ups-monitor/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/vertiv-liebert-ups-monitor/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/vertiv-liebert-ups-monitor/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Kleines, unabhängiges Softwarestudio für native Apps, Full-Stack-Web- und E-Commerce-Plattformen, System- und Monitoring-Tools, Geräteintegrationen und DevOps-Pipelines.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "de", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/vertiv-liebert-ups-monitor/#webpage", "url": "https://miyarahub.com/vertiv-liebert-ups-monitor/", "name": "Vertiv-Liebert-USV-Monitor-App - UPSight", "description": "Vertiv Liebert USV per SNMP über Unity-Karte oder per USB über NUT-Server auslesen. Smartphone, Tablet und Computer.", "inLanguage": "de", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/vertiv-liebert-ups-monitor/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/vertiv-liebert-ups-monitor/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/ups-mib-rfc-1628/", "https://miyarahub.com/snmp-ups-not-responding/", "https://miyarahub.com/snmp-vs-nut/", "https://miyarahub.com/eaton-ups-monitor/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/vertiv-liebert-ups-monitor/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "Vertiv Liebert", "item": "https://miyarahub.com/vertiv-liebert-ups-monitor/"}]}, {"@type": "HowTo", "@id": "https://miyarahub.com/vertiv-liebert-ups-monitor/#howto", "name": "Wie verbinde ich UPSight mit einer Liebert-Unity-Karte?", "step": [{"@type": "HowToStep", "position": 1, "name": "SNMP auf der Karte aktivieren", "text": "Melden Sie sich auf der Weboberfläche der Karte an, öffnen Sie den Ordner Communications und aktivieren Sie bei den Protokollen SNMP. Speichern Sie und starten Sie die Karte neu, falls sie es verlangt.", "url": "https://miyarahub.com/vertiv-liebert-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 2, "name": "Smartphone zur Zugriffsliste hinzufügen", "text": "Tragen Sie in den Zugriffseinstellungen für SNMP v1 und v2c die IP-Adresse Ihres Smartphones oder Computers mit Lesezugriff und einem eigenen Community-Namen ein.", "url": "https://miyarahub.com/vertiv-liebert-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 3, "name": "Die Karte in UPSight hinzufügen", "text": "Fügen Sie ein Gerät hinzu, wählen Sie die SNMP-Version und geben Sie die IP-Adresse der Karte und die Lese-Community ein. Führen Sie „Verbindung testen“ aus und speichern Sie dann.", "url": "https://miyarahub.com/vertiv-liebert-ups-monitor/#setup"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/vertiv-liebert-ups-monitor/#faq", "url": "https://miyarahub.com/vertiv-liebert-ups-monitor/", "mainEntity": [{"@type": "Question", "name": "Funktioniert UPSight mit einer Liebert GXT5?", "acceptedAnswer": {"@type": "Answer", "text": "Es kann eine GXT5 lesen, die eine Netzwerkkarte mit aktiviertem SNMP hat. Wir haben keine getestet. Die Messwerte in Version 2.1.0 wurden mit veröffentlichten MIB-Dateien und Aufzeichnungen aus öffentlichen Quellen abgeglichen."}}, {"@type": "Question", "name": "Welche Vertiv-Karte brauche ich?", "acceptedAnswer": {"@type": "Answer", "text": "Eine Karte mit SNMP, etwa die IS-UNITY-DP oder IS-UNITY-SNMP. Klären Sie mit Vertiv, welche Karte in den Steckplatz Ihrer USV passt."}}, {"@type": "Question", "name": "SNMP ist an, aber UPSight bekommt keine Antwort. Was nun?", "acceptedAnswer": {"@type": "Answer", "text": "Sehen Sie in die Zugriffsliste der Karte. Eine Unity-Karte antwortet nur den ihr bekannten Adressen, die Adresse Ihres Smartphones muss also darin stehen. Ein Smartphone kann eine neue Adresse bekommen, reservieren Sie daher eine im Router."}}, {"@type": "Question", "name": "Warum fehlten früher Ladung und Laufzeit?", "acceptedAnswer": {"@type": "Answer", "text": "Manche Liebert-Karten füllen diese beiden Werte in der Standard-UPS-MIB nicht. Seit Version 2.1.0 liest UPSight sie stattdessen aus der Liebert MIB."}}, {"@type": "Question", "name": "Kann ich eine PSI5 ohne Karte auslesen?", "acceptedAnswer": {"@type": "Answer", "text": "Wenn sie per USB mit einem Computer verbunden ist, auf dem NUT läuft, ja. UPSight liest dann den NUT-Server und nicht die USV selbst."}}, {"@type": "Question", "name": "Spricht UPSight BACnet, Modbus oder YDN23?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Das sind andere Protokolle, die die Karte ausführen kann. UPSight braucht SNMP auf UDP-Port 161."}}, {"@type": "Question", "name": "Werden Geräte von Emerson und Chloride abgedeckt?", "acceptedAnswer": {"@type": "Answer", "text": "Das sind ältere Firmennamen rund um dieselben Produkte. Stellt die Netzwerkkarte die Standard-UPS-MIB bereit, kann UPSight es versuchen. NUT hat in seiner Liste einen Chloride-Eintrag."}}, {"@type": "Question", "name": "Welche Liebert-Modelle kennt NUT?", "acceptedAnswer": {"@type": "Answer", "text": "Die Tabelle führt GXT4, PSI5, PowerSure und ältere UPStation- und GXE-Geräte auf. Eine GXT5 hat in NUT 2.8.5 keine eigene Zeile."}}, {"@type": "Question", "name": "Ist die Standard-SNMP-Einstellung einer Unity-Karte sicher?", "acceptedAnswer": {"@type": "Answer", "text": "Ändern Sie die Standard-Community, bevor Sie sie nutzen, und tragen Sie nur die Adressen ein, die Zugriff brauchen. In einem gemeinsam genutzten Netzwerk ist SNMP v3 die bessere Wahl."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/de/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="MiyaraHub Logo"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="Menü"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="Sprache">
+            <li><a href="/de/" onclick="closeNav()">Start</a></li>
+            <li><a href="/de/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#setup" onclick="closeNav()">Einrichtung</a></li>
+            <li><a href="#faq" onclick="closeNav()">FAQ</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/de/">MiyaraHub</a> / <a href="/de/upsight/">UPSight</a> / Vertiv Liebert</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · Vertiv Liebert GXT und PSI</span><span class="h1t">Überwachen Sie Ihre Vertiv Liebert USV per Smartphone.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">Eine Liebert USV mit Unity- oder RDU-Karte kann über SNMP antworten. UPSight liest die Standard-UPS-MIB und nutzt für Ladung und Laufzeit die Liebert MIB, wenn die Standard-MIB keinen Wert hat.</p>
+            <div class="store-row"><a class="btn primary" href="/de/upsight/">UPSight ansehen</a></div>
+        </div>
+    </header>
+
+    <section id="setup" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Einrichtung</div><h2 class="sec-title">Wie verbinde ich UPSight mit einer Liebert-Unity-Karte?</h2><p class="sec-desc">Vertiv nennt für die Karte IS-UNITY-DP SNMP v1, v2c und v3. Die Karte kann gleichzeitig zwei externe Protokolle ausführen, SNMP muss also eines davon sein.</p></div>
+            <div class="steps">
+                <div class="step fade"><div class="n">1</div><h3>SNMP auf der Karte aktivieren</h3><p>Melden Sie sich auf der Weboberfläche der Karte an, öffnen Sie den Ordner Communications und aktivieren Sie bei den Protokollen SNMP. Speichern Sie und starten Sie die Karte neu, falls sie es verlangt.</p></div>
+                <div class="step fade"><div class="n">2</div><h3>Smartphone zur Zugriffsliste hinzufügen</h3><p>Tragen Sie in den Zugriffseinstellungen für SNMP v1 und v2c die IP-Adresse Ihres Smartphones oder Computers mit Lesezugriff und einem eigenen Community-Namen ein.</p></div>
+                <div class="step fade"><div class="n">3</div><h3>Die Karte in UPSight hinzufügen</h3><p>Fügen Sie ein Gerät hinzu, wählen Sie die SNMP-Version und geben Sie die IP-Adresse der Karte und die Lese-Community ein. Führen Sie „Verbindung testen“ aus und speichern Sie dann.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="values">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Was Sie sehen</div><h2 class="sec-title">Was liest UPSight aus einer Liebert USV aus?</h2><p class="sec-desc">Die Messwerte haben sich in Version 2.1.0 geändert. Frühere Versionen konnten für Vertiv-Geräte falsche Werte anzeigen.</p></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Leistung</h4><p>Stromstatus, Eingangs- und Ausgangsspannung, Frequenz, Last, Ausgangsstrom und Ausgangsleistung in Watt.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Akku</h4><p>Akkuladung, geschätzte Laufzeit, Akkuzustand, Akkuspannung und Akkutemperatur.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Liebert MIB als zweite Quelle</h4><p>Manche Karten lassen die Standardwerte für Ladung und Laufzeit leer. UPSight fragt für diese beiden Werte dann die Liebert-Objekte ab.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>Letzter Selbsttest</h4><p>Das Ergebnis des letzten Tests, den die USV ausgeführt hat. UPSight startet bei einer Vertiv USV keinen über SNMP.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="models" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Modelle</div><h2 class="sec-title">Welche Vertiv-Modelle führt NUT auf?</h2><p class="sec-desc">NUT führt diese Modelle unter Liebert. Vertiv ist der heutige Name des Unternehmens.</p></div>
+            <div class="tbl"><table data-nut-models="12">
+                <thead><tr><th>Modell</th><th>Verbindung</th><th>NUT-Treiber</th></tr></thead>
+                <tbody>
+                <tr><td><code>ITON 600VA</code></td><td>Seriell</td><td><code>blazer_ser</code></td></tr>
+                <tr><td><code>UPStation GXT2</code></td><td>Seriell</td><td><code>liebert</code></td></tr>
+                <tr><td><code>GXE 1-3kVA</code></td><td>Seriell</td><td><code>liebert-gxe (experimental)</code></td></tr>
+                <tr><td><code>GXT2-3000RT230</code></td><td>Keine Angabe</td><td><code>liebert-esp2 (experimental)</code></td></tr>
+                <tr><td><code>GXT4-1500RT120</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>PowerSure Personal XT</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>PowerSure PSA</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>PowerSure PSA 500</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>PowerSure PSA500MT3-230U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>PowerSure PSI 1440</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>PSI5-800RT120</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>PSI5-750MT120 (with IS-UNITY-DP SNMP card)</code></td><td>Netzwerkkarte</td><td><code>snmp-ups</code></td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="nut-config">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">NUT-Dateien</div><h2 class="sec-title">Wie sieht der Eintrag in ups.conf aus?</h2><p class="sec-desc">Eine Liebert mit USB-Anschluss verwendet oft usbhid-ups. Prüfen Sie Ihr Modell in der Tabelle.</p></div>
+            <pre class="conf">[liebert]
+    driver = usbhid-ups
+    port = auto
+    desc = "Liebert PSI5"</pre>
+        </div>
+    </section>
+
+    <section id="proof" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Wie sicher ist das?</div><h2 class="sec-title">Was haben wir getestet und was nicht?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Nachweise für diese Marke</h4><p>UPSight liest die MIB dieser Marke. An einer USV dieser Marke wurde es nicht getestet.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Was wir angeschlossen haben</h4><p>UPSight wurde mit einer CyberPower PR1500RTXL2UC über SNMP v1 und v2c und mit einer CyberPower PR1500RT2U über einen NUT-Server auf einem Synology NAS getestet. Beide Tests liefen mit der Android-App.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Woher die Modellliste stammt</h4><p>Die Liste auf dieser Seite ist aus der Treiberliste von NUT 2.8.5 übernommen. Sie gibt an, welcher Treiber mit NUT zu verwenden ist. Sie ist keine Liste von Modellen, die wir ausprobiert haben.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="app">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Die App</div><h2 class="sec-title">Was bekomme ich mit UPSight?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Benachrichtigungen</h4><p>UPSight benachrichtigt Sie bei Stromausfall, niedrigem Akkustand, hoher Last und Fehlern, solange die App geöffnet ist. Seit Version 2.1.0 prüft die App auch im Hintergrund: auf Android etwa alle 15 Minuten, auf iPhone und iPad, wenn das System es erlaubt, und auf dem Mac, solange die App läuft. Unter Windows gibt es keine Hintergrundprüfungen.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Ihr Netzwerk, kein Konto</h4><p>UPSight kommuniziert direkt mit Ihrer USV oder Ihrem NUT-Server. Dazwischen gibt es weder Konto noch Cloud. Für den Zugriff von außen nutzen Sie ein VPN.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Ein Preis</h4><p>$9.99 einmalig je Store. Kein Abo, keine Werbung und keine Käufe in der App.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">FAQ</div><h2 class="sec-title">Häufig gestellte Fragen.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Funktioniert UPSight mit einer Liebert GXT5? <span class="arw">+</span></div><div class="a"><div class="a-in">Es kann eine GXT5 lesen, die eine Netzwerkkarte mit aktiviertem SNMP hat. Wir haben keine getestet. Die Messwerte in Version 2.1.0 wurden mit veröffentlichten MIB-Dateien und Aufzeichnungen aus öffentlichen Quellen abgeglichen.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Welche Vertiv-Karte brauche ich? <span class="arw">+</span></div><div class="a"><div class="a-in">Eine Karte mit SNMP, etwa die IS-UNITY-DP oder IS-UNITY-SNMP. Klären Sie mit Vertiv, welche Karte in den Steckplatz Ihrer USV passt.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">SNMP ist an, aber UPSight bekommt keine Antwort. Was nun? <span class="arw">+</span></div><div class="a"><div class="a-in">Sehen Sie in die Zugriffsliste der Karte. Eine Unity-Karte antwortet nur den ihr bekannten Adressen, die Adresse Ihres Smartphones muss also darin stehen. Ein Smartphone kann eine neue Adresse bekommen, reservieren Sie daher eine im Router.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Warum fehlten früher Ladung und Laufzeit? <span class="arw">+</span></div><div class="a"><div class="a-in">Manche Liebert-Karten füllen diese beiden Werte in der Standard-UPS-MIB nicht. Seit Version 2.1.0 liest UPSight sie stattdessen aus der Liebert MIB.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Kann ich eine PSI5 ohne Karte auslesen? <span class="arw">+</span></div><div class="a"><div class="a-in">Wenn sie per USB mit einem Computer verbunden ist, auf dem NUT läuft, ja. UPSight liest dann den NUT-Server und nicht die USV selbst.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Spricht UPSight BACnet, Modbus oder YDN23? <span class="arw">+</span></div><div class="a"><div class="a-in">Nein. Das sind andere Protokolle, die die Karte ausführen kann. UPSight braucht SNMP auf UDP-Port 161.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Werden Geräte von Emerson und Chloride abgedeckt? <span class="arw">+</span></div><div class="a"><div class="a-in">Das sind ältere Firmennamen rund um dieselben Produkte. Stellt die Netzwerkkarte die Standard-UPS-MIB bereit, kann UPSight es versuchen. NUT hat in seiner Liste einen Chloride-Eintrag.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Welche Liebert-Modelle kennt NUT? <span class="arw">+</span></div><div class="a"><div class="a-in">Die Tabelle führt GXT4, PSI5, PowerSure und ältere UPStation- und GXE-Geräte auf. Eine GXT5 hat in NUT 2.8.5 keine eigene Zeile.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Ist die Standard-SNMP-Einstellung einer Unity-Karte sicher? <span class="arw">+</span></div><div class="a"><div class="a-in">Ändern Sie die Standard-Community, bevor Sie sie nutzen, und tragen Sie nur die Adressen ein, die Zugriff brauchen. In einem gemeinsam genutzten Netzwerk ist SNMP v3 die bessere Wahl.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Mehr erfahren</div><h2 class="sec-title">Verwandte Anleitungen</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/de/ups-mib-rfc-1628/">UPS-MIB (RFC 1628) mit OIDs erklärt</a></h4><p>Was die Standard-UPS-MIB ist, ihre wichtigsten OIDs für Akku, Eingang, Ausgang und Last und wie man eine Karte mit snmpwalk testet.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/de/snmp-ups-not-responding/">SNMP-USV antwortet nicht: Schritt für Schritt beheben</a></h4><p>Die USV-Karte öffnet sich im Browser, antwortet aber nicht per SNMP? Prüfen Sie SNMP-Zugriff, Community, Adressliste, Port und Netzwerk.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/de/snmp-vs-nut/">SNMP oder NUT für USV-Monitoring: Was passt?</a></h4><p>SNMP braucht eine Netzwerkkarte in der USV, NUT einen Computer und ein USB-Kabel. Kosten, Werte, Ports und Sicherheit im Vergleich.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/de/eaton-ups-monitor/">Eaton-USV-Monitor-App: 5P, 9PX, 9SX</a></h4><p>Eaton USV per SNMP über Network-M2- oder M3-Karte oder per USB über NUT-Server auslesen. Smartphone, Tablet und Computer.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Vom selben Entwickler</div><h2 class="sec-title">Weitere Apps von MiyaraHub</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/de/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>Bewertet mit <span class="dev-rate" data-app="avr-maestro">4.8 aus 424 Bewertungen</span> in Google Play, im App Store und im Microsoft Store, Stand Dezember 2026.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/de/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>Bewertet mit <span class="dev-rate" data-app="projector-pilot">5.0 aus 2 Bewertungen</span> im App Store und im Microsoft Store, Stand Dezember 2026.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/de/synology-manager/">Syno Manager</a></h4><p>Bewertet mit <span class="dev-rate" data-app="synology-manager">4.5 aus 14 Bewertungen</span> im App Store, Stand Dezember 2026.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>Rechtliche Hinweise &amp; Markenhinweis</h3>
+            <p>UPSight ist eine unabhängige App eines Drittanbieters, entwickelt und veröffentlicht von MiyaraHub Technologies LLC. Sie wurde weder von CyberPower, Eaton, APC, Schneider Electric, Tripp Lite, Vertiv, Synology oder einem anderen Hersteller entwickelt noch steht sie in Verbindung mit ihnen, wird von ihnen unterstützt, gesponsert oder ist offiziell mit ihnen verbunden.</p>
+            <p>„CyberPower“, „Eaton“, „APC“, „Back-UPS“, „Smart-UPS“, „Tripp Lite“, „Vertiv“, „Liebert“, „Synology“, „DiskStation“ und alle zugehörigen Produktnamen und Logos sind Marken oder eingetragene Marken ihrer jeweiligen Inhaber und werden hier ausschließlich zur Identifikation und zur Beschreibung der Kompatibilität verwendet.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>Bereit, deinen Strom im Auge zu behalten?</h2>
+            <p>Holen Sie sich UPSight auf der Plattform Ihrer Wahl - ein Einmalkauf für $9.99, kein Abonnement.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dvertiv-liebert-ups-monitor" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. Alle Rechte vorbehalten.</div>
+            <ul>
+                <li><a href="/de/">Start</a></li>
+                <li><a href="/de/support/">Support</a></li>
+                <li><a href="/de/privacy.html">Datenschutz</a></li>
+                <li><a href="/de/terms.html">Nutzungsbedingungen</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="MiyaraHub Apps"><span class="fa-h">Apps</span><a href="/de/avr-maestro/">AVR Maestro</a><a href="/de/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/de/synology-manager/">Syno Manager</a><a href="/de/upsight/">UPSight</a><a href="/de/fury-path/">FuryPath</a><a href="/de/uc-remote/">UC Remote</a><a href="/de/almanox/">Almanox</a><a href="/de/nexus-deck/">NexusDeck</a><a href="/de/avr-maestro-mc/">AVR Maestro MC</a><a href="/de/network-deck/">Network Deck</a><a href="/de/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/de/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/de/elan-audio-lab/">Elan Audio Lab</a><a href="/de/support/">Support</a></div>
+    <p class="foot-tm">MiyaraHub-Apps sind unabhängig und stehen in keiner Verbindung zu den Herstellern der Hardware und Dienste, mit denen sie arbeiten, und werden von diesen weder unterstützt noch gesponsert. Alle Marken gehören ihren jeweiligen Inhabern. <a href="/de/#legal">Markenhinweis</a> &middot; <a href="/de/accessibility.html">Barrierefreiheit</a> &middot; <a href="/de/legal-notice.html">Impressum</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

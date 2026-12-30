@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>适用于手机和电脑的 NUT 客户端应用 - UPSight</title>
+    <meta name="description" content="适用于 iPhone、iPad、Android、Mac 和 Windows 的 NUT 客户端。通过 IP、端口 3493 和 UPS 名称添加 Network UPS Tools 服务器。">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="适用于手机和电脑的 NUT 客户端应用 - UPSight">
+    <meta property="og:description" content="适用于 iPhone、iPad、Android、Mac 和 Windows 的 NUT 客户端。通过 IP、端口 3493 和 UPS 名称添加 Network UPS Tools 服务器。">
+    <meta property="og:url" content="https://miyarahub.com/zh-hans/nut-client-app/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="适用于手机和电脑的 NUT 客户端应用 - UPSight">
+    <meta name="twitter:description" content="适用于 iPhone、iPad、Android、Mac 和 Windows 的 NUT 客户端。通过 IP、端口 3493 和 UPS 名称添加 Network UPS Tools 服务器。">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="NUT client app, Network UPS Tools app, NUT client Android, NUT client iPhone, upsd client, port 3493">
+    <link rel="canonical" href="https://miyarahub.com/zh-hans/nut-client-app/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/nut-client-app/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/nut-client-app/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/nut-client-app/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/nut-client-app/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/nut-client-app/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/nut-client-app/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/nut-client-app/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/nut-client-app/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/nut-client-app/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/nut-client-app/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/nut-client-app/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/nut-client-app/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/nut-client-app/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/nut-client-app/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/nut-client-app/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/nut-client-app/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/nut-client-app/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/nut-client-app/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/nut-client-app/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/nut-client-app/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/nut-client-app/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/nut-client-app/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/nut-client-app/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/nut-client-app/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/nut-client-app/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/nut-client-app/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/nut-client-app/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/nut-client-app/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/nut-client-app/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/nut-client-app/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/nut-client-app/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "一家小而独立的软件工作室，专注原生应用、全栈网站与电商平台、系统与监控工具、设备集成以及 DevOps 流水线。", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "zh-Hans", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/nut-client-app/#webpage", "url": "https://miyarahub.com/nut-client-app/", "name": "适用于手机和电脑的 NUT 客户端应用 - UPSight", "description": "适用于 iPhone、iPad、Android、Mac 和 Windows 的 NUT 客户端。通过 IP、端口 3493 和 UPS 名称添加 Network UPS Tools 服务器。", "inLanguage": "zh-Hans", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/nut-client-app/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/nut-client-app/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/nut-server-setup/", "https://miyarahub.com/synology-ups-monitor/", "https://miyarahub.com/nut-connection-refused/", "https://miyarahub.com/snmp-vs-nut/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/nut-client-app/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "主页", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "NUT 客户端", "item": "https://miyarahub.com/nut-client-app/"}]}, {"@type": "HowTo", "@id": "https://miyarahub.com/nut-client-app/#howto", "name": "如何添加 NUT 服务器？", "step": [{"@type": "HowToStep", "position": 1, "name": "查找 UPS 名称", "text": "在服务器上运行 upsc -l 列出名称。在 Synology NAS 上，名称为 ups。", "url": "https://miyarahub.com/nut-client-app/#setup"}, {"@type": "HowToStep", "position": 2, "name": "添加服务器", "text": "在 UPSight 中添加设备，选择 NUT，并输入 IP 地址、端口 3493 和 UPS 名称。", "url": "https://miyarahub.com/nut-client-app/#setup"}, {"@type": "HowToStep", "position": 3, "name": "仅在需要时输入登录信息", "text": "许多服务器允许任何获准的设备读取。如果你的服务器在 upsd.users 中设有用户，请输入该用户名和密码。", "url": "https://miyarahub.com/nut-client-app/#setup"}, {"@type": "HowToStep", "position": 4, "name": "测试并保存", "text": "运行“测试联机”。如果通过，就保存。该 UPS 会出现在仪表盘上。", "url": "https://miyarahub.com/nut-client-app/#setup"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/nut-client-app/#faq", "url": "https://miyarahub.com/nut-client-app/", "mainEntity": [{"@type": "Question", "name": "什么是 NUT 客户端？", "acceptedAnswer": {"@type": "Answer", "text": "向 NUT 服务器询问 UPS 状态的程序。服务器连着 UPS 的线缆，客户端通过网络读取。UPSight 就是这样一个带界面和提醒的客户端。"}}, {"@type": "Question", "name": "一款应用能读取多台 NUT 服务器吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以。将每个服务器和 UPS 名称作为单独的设备添加。仪表盘会将它们与通过 SNMP 读取的 UPS 一起显示。"}}, {"@type": "Question", "name": "多部手机可以读取同一台 NUT 服务器吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以。一台 NUT 服务器可以响应多个客户端。每台设备都需要被服务器及其防火墙允许。"}}, {"@type": "Question", "name": "如果服务器连接了不止一台 UPS 呢？", "acceptedAnswer": {"@type": "Answer", "text": "每台 UPS 在 NUT 中都有自己的名称。在 UPSight 中为每个名称添加一个设备，地址和端口相同。"}}, {"@type": "Question", "name": "UPSight 需要 NUT 用户名和密码吗？", "acceptedAnswer": {"@type": "Answer", "text": "只有服务器要求时才需要。许多服务器无需登录即可读取。通过 NUT 启动自检则需要具有相应权限的用户。"}}, {"@type": "Question", "name": "与 NUT 服务器的连接是加密的吗？", "acceptedAnswer": {"@type": "Answer", "text": "不是。UPSight 使用未加密的 NUT 协议，因此密码在你的网络上传输时没有保护。请在家中或通过 VPN 使用，不要将端口 3493 开放到互联网。"}}, {"@type": "Question", "name": "UPSight 用 NUT 服务器测试过吗？", "acceptedAnswer": {"@type": "Answer", "text": "测试过，在 Android 应用上使用 Synology NAS 内置的服务器和一台 CyberPower PR1500RT2U。其他 NUT 服务器使用相同的协议。"}}, {"@type": "Question", "name": "UPSight 本身能当 NUT 服务器吗？", "acceptedAnswer": {"@type": "Answer", "text": "不能。手机无法连接通往 UPS 的线缆。你需要一台常开的电脑、NAS 或小型开发板。"}}, {"@type": "Question", "name": "需要哪个版本的 NUT？", "acceptedAnswer": {"@type": "Answer", "text": "UPSight 使用 NUT 协议的基本命令，这些命令多年来一直稳定。Linux 系统自带的版本通常就可以。"}}, {"@type": "Question", "name": "UPSight 能在 NUT 服务器上启动命令吗？", "acceptedAnswer": {"@type": "Answer", "text": "可以启动电池自检，前提是驱动支持 test.battery.start 命令且你的用户有权运行它。它不是用于关机的工具。"}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/zh-hans/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="MiyaraHub 标志"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="菜单"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="语言">
+            <li><a href="/zh-hans/" onclick="closeNav()">主页</a></li>
+            <li><a href="/zh-hans/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#setup" onclick="closeNav()">设置</a></li>
+            <li><a href="#faq" onclick="closeNav()">常见问题</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/zh-hans/">MiyaraHub</a> / <a href="/zh-hans/upsight/">UPSight</a> / NUT 客户端</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · Network UPS Tools 客户端</span><span class="h1t">适用于手机、平板电脑和电脑的 NUT 客户端应用。<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">Network UPS Tools (NUT) 通过你的网络共享 UPS 的状态。UPSight 是它的客户端：你提供服务器地址，它就显示该 UPS。</p>
+            <div class="store-row"><a class="btn primary" href="/zh-hans/upsight/">查看 UPSight</a></div>
+        </div>
+    </header>
+
+    <section id="setup" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">设置</div><h2 class="sec-title">如何添加 NUT 服务器？</h2><p class="sec-desc">你需要服务器的地址以及其上 UPS 的名称。</p></div>
+            <div class="steps">
+                <div class="step fade"><div class="n">1</div><h3>查找 UPS 名称</h3><p>在服务器上运行 upsc -l 列出名称。在 Synology NAS 上，名称为 ups。</p></div>
+                <div class="step fade"><div class="n">2</div><h3>添加服务器</h3><p>在 UPSight 中添加设备，选择 NUT，并输入 IP 地址、端口 3493 和 UPS 名称。</p></div>
+                <div class="step fade"><div class="n">3</div><h3>仅在需要时输入登录信息</h3><p>许多服务器允许任何获准的设备读取。如果你的服务器在 upsd.users 中设有用户，请输入该用户名和密码。</p></div>
+                <div class="step fade"><div class="n">4</div><h3>测试并保存</h3><p>运行“测试联机”。如果通过，就保存。该 UPS 会出现在仪表盘上。</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="values">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">你看到的内容</div><h2 class="sec-title">UPSight 读取哪些 NUT 数值？</h2><p class="sec-desc">左侧的名称是 NUT 变量。服务器未发送的数值会留空。</p></div>
+            <div class="tbl"><table>
+                <thead><tr><th>NUT 变量</th><th>显示为</th></tr></thead>
+                <tbody>
+                <tr><td><code>ups.status</code></td><td>电源状态，以及电量不足、需更换电池和强制关机的警报</td></tr>
+                <tr><td><code>battery.charge</code></td><td>电池电量</td></tr>
+                <tr><td><code>battery.runtime</code></td><td>预估续航时间</td></tr>
+                <tr><td><code>battery.voltage</code></td><td>电池电压</td></tr>
+                <tr><td><code>battery.temperature</code></td><td>电池温度</td></tr>
+                <tr><td><code>input.voltage</code> <code>input.frequency</code></td><td>输入电压和频率</td></tr>
+                <tr><td><code>output.voltage</code> <code>output.current</code></td><td>输出电压和电流</td></tr>
+                <tr><td><code>ups.load</code></td><td>负载</td></tr>
+                <tr><td><code>ups.realpower</code> <code>ups.power</code></td><td>输出功率</td></tr>
+                <tr><td><code>ups.test.result</code></td><td>上次自检结果</td></tr>
+                <tr><td><code>ups.mfr</code> <code>ups.model</code> <code>ups.serial</code></td><td>厂商、型号和序列号</td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="app" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">应用</div><h2 class="sec-title">UPSight 能为我提供什么？</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>提醒</h4><p>应用打开时，UPSight 会就电源故障、电量不足、高负载和故障向你发出提醒。从版本 2.1.0 起，它还会在后台检查：在 Android 上大约每 15 分钟一次，在 iPhone 和 iPad 上于系统允许时进行，在 Mac 上于应用运行期间进行。Windows 没有后台检查。</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>你自己的网络，无需账户</h4><p>UPSight 直接与你的 UPS 或 NUT 服务器通信。两者之间没有账户，也没有云端。如需从外部访问，请使用 VPN。</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>一次定价</h4><p>每个应用商店一次性支付 $9.99。无订阅、无广告，应用内也没有任何购买项目。</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>经过实机测试的硬件</h4><p>UPSight 曾通过 SNMP v1 和 v2c 测试过 CyberPower PR1500RTXL2UC，并通过 Synology NAS 上的 NUT 服务器测试过 CyberPower PR1500RT2U。两项测试均使用 Android 应用。</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">常见问题</div><h2 class="sec-title">常见问题。</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">什么是 NUT 客户端？ <span class="arw">+</span></div><div class="a"><div class="a-in">向 NUT 服务器询问 UPS 状态的程序。服务器连着 UPS 的线缆，客户端通过网络读取。UPSight 就是这样一个带界面和提醒的客户端。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">一款应用能读取多台 NUT 服务器吗？ <span class="arw">+</span></div><div class="a"><div class="a-in">可以。将每个服务器和 UPS 名称作为单独的设备添加。仪表盘会将它们与通过 SNMP 读取的 UPS 一起显示。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">多部手机可以读取同一台 NUT 服务器吗？ <span class="arw">+</span></div><div class="a"><div class="a-in">可以。一台 NUT 服务器可以响应多个客户端。每台设备都需要被服务器及其防火墙允许。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">如果服务器连接了不止一台 UPS 呢？ <span class="arw">+</span></div><div class="a"><div class="a-in">每台 UPS 在 NUT 中都有自己的名称。在 UPSight 中为每个名称添加一个设备，地址和端口相同。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">UPSight 需要 NUT 用户名和密码吗？ <span class="arw">+</span></div><div class="a"><div class="a-in">只有服务器要求时才需要。许多服务器无需登录即可读取。通过 NUT 启动自检则需要具有相应权限的用户。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">与 NUT 服务器的连接是加密的吗？ <span class="arw">+</span></div><div class="a"><div class="a-in">不是。UPSight 使用未加密的 NUT 协议，因此密码在你的网络上传输时没有保护。请在家中或通过 VPN 使用，不要将端口 3493 开放到互联网。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">UPSight 用 NUT 服务器测试过吗？ <span class="arw">+</span></div><div class="a"><div class="a-in">测试过，在 Android 应用上使用 Synology NAS 内置的服务器和一台 CyberPower PR1500RT2U。其他 NUT 服务器使用相同的协议。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">UPSight 本身能当 NUT 服务器吗？ <span class="arw">+</span></div><div class="a"><div class="a-in">不能。手机无法连接通往 UPS 的线缆。你需要一台常开的电脑、NAS 或小型开发板。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">需要哪个版本的 NUT？ <span class="arw">+</span></div><div class="a"><div class="a-in">UPSight 使用 NUT 协议的基本命令，这些命令多年来一直稳定。Linux 系统自带的版本通常就可以。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">UPSight 能在 NUT 服务器上启动命令吗？ <span class="arw">+</span></div><div class="a"><div class="a-in">可以启动电池自检，前提是驱动支持 test.battery.start 命令且你的用户有权运行它。它不是用于关机的工具。</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">了解更多</div><h2 class="sec-title">相关指南</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/zh-hans/nut-server-setup/">为 UPS 应用搭建 NUT 服务器</a></h4><p>在 Linux 上搭建 NUT 服务器，让应用读取你的 UPS：ups.conf、upsd.conf、LISTEN、端口 3493 和只读用户。</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/zh-hans/synology-ups-monitor/">Synology NAS UPS 监控应用</a></h4><p>在手机、平板电脑或电脑上查看 Synology NAS 上的 UPS。在 DSM 中开启 UPS 服务器，允许该设备，然后添加。</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/zh-hans/nut-connection-refused/">NUT 连接被拒绝：解决方法</a></h4><p>解决 UPS 应用中的 NUT 错误：连接被拒绝、访问被拒、数据过期、驱动未连接和未知 UPS。</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/zh-hans/snmp-vs-nut/">UPS 监控用 SNMP 还是 NUT？</a></h4><p>SNMP 需要 UPS 内装网络卡。NUT 需要一台电脑和一根 USB 线。对比成本、数值、端口和安全性。</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">来自同一开发者</div><h2 class="sec-title">MiyaraHub 的其他应用</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/zh-hans/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>截至 2026 年 12 月，在 Google Play、App Store 和 Microsoft Store 上的评分为 <span class="dev-rate" data-app="avr-maestro">4.8，共 424 条评分</span>。</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/zh-hans/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>截至 2026 年 12 月，在 App Store 和 Microsoft Store 上的评分为 <span class="dev-rate" data-app="projector-pilot">5.0，共 2 条评分</span>。</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/zh-hans/synology-manager/">Syno Manager</a></h4><p>截至 2026 年 12 月，在 App Store 上的评分为 <span class="dev-rate" data-app="synology-manager">4.5，共 14 条评分</span>。</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>法律 &amp; 商标声明</h3>
+            <p>UPSight 是由 MiyaraHub Technologies LLC 开发并发布的独立第三方应用。它并非由 CyberPower、Eaton、APC、Schneider Electric、Tripp Lite、Vertiv、Synology 或任何其他制造商创建，与其无关联，未获其认可或赞助，也不存在官方联系。</p>
+            <p>“CyberPower”“Eaton”“APC”“Back-UPS”“Smart-UPS”“Tripp Lite”“Vertiv”“Liebert”“Synology”“DiskStation”以及所有相关产品名称和徽标，均为其各自所有者的商标或注册商标，在此仅用于识别和说明兼容性。</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>准备好守护你的电力了吗？</h2>
+            <p>在您选择的平台上获取 UPSight：一次性购买 $9.99，无需订阅。</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dnut-client-app" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX。保留所有权利。</div>
+            <ul>
+                <li><a href="/zh-hans/">主页</a></li>
+                <li><a href="/zh-hans/support/">支持</a></li>
+                <li><a href="/zh-hans/privacy.html">隐私</a></li>
+                <li><a href="/zh-hans/terms.html">条款</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="MiyaraHub 应用"><span class="fa-h">应用</span><a href="/zh-hans/avr-maestro/">AVR Maestro</a><a href="/zh-hans/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/zh-hans/synology-manager/">Syno Manager</a><a href="/zh-hans/upsight/">UPSight</a><a href="/zh-hans/fury-path/">FuryPath</a><a href="/zh-hans/uc-remote/">UC Remote</a><a href="/zh-hans/almanox/">Almanox</a><a href="/zh-hans/nexus-deck/">NexusDeck</a><a href="/zh-hans/avr-maestro-mc/">AVR Maestro MC</a><a href="/zh-hans/network-deck/">Network Deck</a><a href="/zh-hans/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/zh-hans/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/zh-hans/elan-audio-lab/">Elan Audio Lab</a><a href="/zh-hans/support/">支持</a></div>
+    <p class="foot-tm">MiyaraHub 应用是独立的，与其所配合使用的硬件和服务的制造商没有任何关联，也未获其认可或赞助。所有商标均归其各自所有者所有。<a href="/zh-hans/#legal">商标声明</a> &middot; <a href="/zh-hans/accessibility.html">无障碍</a> &middot; <a href="/zh-hans/legal-notice.html">法律声明</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

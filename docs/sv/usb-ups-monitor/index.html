@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="sv" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Övervaka en USB UPS från telefonen - UPSight</title>
+    <meta name="description" content="En telefon kan inte läsa en UPS via USB-kabel. Dela den med en NUT-server eller NAS och följ den sedan i telefonen med UPSight.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="sv_SE">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="Övervaka en USB UPS från telefonen - UPSight">
+    <meta property="og:description" content="En telefon kan inte läsa en UPS via USB-kabel. Dela den med en NUT-server eller NAS och följ den sedan i telefonen med UPSight.">
+    <meta property="og:url" content="https://miyarahub.com/sv/usb-ups-monitor/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Övervaka en USB UPS från telefonen - UPSight">
+    <meta name="twitter:description" content="En telefon kan inte läsa en UPS via USB-kabel. Dela den med en NUT-server eller NAS och följ den sedan i telefonen med UPSight.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="USB UPS monitor, USB UPS phone, UPS without network card, HID UPS, USB UPS NAS, usbhid-ups">
+    <link rel="canonical" href="https://miyarahub.com/sv/usb-ups-monitor/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/usb-ups-monitor/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/usb-ups-monitor/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/usb-ups-monitor/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/usb-ups-monitor/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/usb-ups-monitor/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/usb-ups-monitor/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/usb-ups-monitor/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/usb-ups-monitor/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/usb-ups-monitor/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/usb-ups-monitor/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/usb-ups-monitor/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/usb-ups-monitor/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/usb-ups-monitor/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/usb-ups-monitor/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/usb-ups-monitor/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/usb-ups-monitor/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/usb-ups-monitor/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/usb-ups-monitor/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/usb-ups-monitor/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/usb-ups-monitor/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/usb-ups-monitor/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/usb-ups-monitor/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/usb-ups-monitor/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/usb-ups-monitor/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/usb-ups-monitor/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/usb-ups-monitor/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/usb-ups-monitor/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/usb-ups-monitor/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/usb-ups-monitor/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/usb-ups-monitor/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/usb-ups-monitor/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Liten, oberoende mjukvarustudio som bygger inbyggda appar, fullstack-webb och e-handelsplattformar, system- och övervakningsverktyg, enhetsintegrationer och DevOps-pipelines.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "sv", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/usb-ups-monitor/#webpage", "url": "https://miyarahub.com/usb-ups-monitor/", "name": "Övervaka en USB UPS från telefonen - UPSight", "description": "En telefon kan inte läsa en UPS via USB-kabel. Dela den med en NUT-server eller NAS och följ den sedan i telefonen med UPSight.", "inLanguage": "sv", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/usb-ups-monitor/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/usb-ups-monitor/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/nut-server-setup/", "https://miyarahub.com/synology-ups-monitor/", "https://miyarahub.com/compatible-ups/", "https://miyarahub.com/nut-client-app/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/usb-ups-monitor/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Hem", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "USB UPS", "item": "https://miyarahub.com/usb-ups-monitor/"}]}, {"@type": "HowTo", "@id": "https://miyarahub.com/usb-ups-monitor/#howto", "name": "Hur ställer jag in det?", "step": [{"@type": "HowToStep", "position": 1, "name": "Anslut USB-kabeln", "text": "Anslut UPS:ens dataport till NAS:en eller datorn. En laddningsport på UPS:en överför inga data.", "url": "https://miyarahub.com/usb-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 2, "name": "Starta servern", "text": "På en Synology NAS, aktivera UPS:en och dess nätverksserver. I Linux, installera NUT. Våra guider för Synology och Linux har detaljerna.", "url": "https://miyarahub.com/usb-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 3, "name": "Lägg till den i UPSight", "text": "Lägg till en enhet, välj NUT och ange adressen, port 3493 och UPS-namnet.", "url": "https://miyarahub.com/usb-ups-monitor/#setup"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/usb-ups-monitor/#faq", "url": "https://miyarahub.com/usb-ups-monitor/", "mainEntity": [{"@type": "Question", "name": "Kan jag ansluta UPS:en till telefonen?", "acceptedAnswer": {"@type": "Answer", "text": "Nej. UPSight läser bara över nätverket. En telefon på en kabel skulle inte heller vara med dig när strömmen går."}}, {"@type": "Question", "name": "Min UPS har en USB-port, men servern ser den inte. Varför?", "acceptedAnswer": {"@type": "Answer", "text": "Kontrollera att det är den fyrkantiga dataporten och inte en USB-laddningsport. Prova sedan en annan kabel, eftersom vissa kablar bara överför ström."}}, {"@type": "Question", "name": "Förlorar jag något jämfört med ett nätverkskort?", "acceptedAnswer": {"@type": "Answer", "text": "Ett kort fungerar utan en annan dator och rapporterar ofta fler värden. USB med NUT rapporterar laddning, belastning, drifttid och spänning på de flesta modeller från de kända märkena."}}, {"@type": "Question", "name": "Vad händer när servern blir strömlös?", "acceptedAnswer": {"@type": "Answer", "text": "Då upphör avläsningarna. Anslut även servern och routern till UPS:en, så att nätverket är igång medan du bevakar batteriet."}}, {"@type": "Question", "name": "Kan NAS:en fortfarande stänga av sig själv?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Att dela UPS:en ändrar inte NAS:ens avstängningsinställningar. UPSight bara läser."}}, {"@type": "Question", "name": "Kan jag använda en USB-nätverksadapter eller USB över IP?", "acceptedAnswer": {"@type": "Answer", "text": "Sådana dosor skickar USB-signalen till en annan dator. Du behöver ändå NUT på den datorn. Ett litet kort med NUT är enklare."}}, {"@type": "Question", "name": "Vilka USB UPS-modeller fungerar?", "acceptedAnswer": {"@type": "Answer", "text": "De som har en drivrutin i NUT. Se listan över tillverkare på vår sida om kompatibla UPS-märken, eller modelltabellen på sidan för ditt märke."}}, {"@type": "Question", "name": "Räcker det med en Raspberry Pi?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. NUT kräver mycket lite kraft. Använd ett bra nätaggregat och anslut det till UPS:en, så att den fortsätter att köra vid ett avbrott."}}, {"@type": "Question", "name": "Kan min router vara NUT-server?", "acceptedAnswer": {"@type": "Answer", "text": "Vissa routrar med OpenWrt och en USB-port kan köra NUT. Tillverkare av vanliga hemroutrar erbjuder det sällan."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/sv/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="MiyaraHub-logotyp"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="Meny"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="Språk">
+            <li><a href="/sv/" onclick="closeNav()">Hem</a></li>
+            <li><a href="/sv/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#options" onclick="closeNav()">Alternativ</a></li>
+            <li><a href="#faq" onclick="closeNav()">Vanliga frågor</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/sv/">MiyaraHub</a> / <a href="/sv/upsight/">UPSight</a> / USB UPS</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · UPS-enheter utan nätverkskort</span><span class="h1t">Övervaka en USB UPS från telefonen.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">De flesta UPS-modeller för hemmet har en USB-port och inget nätverksuttag. En liten server mellan UPS:en och telefonen fyller luckan, och du har kanske redan en.</p>
+            <div class="store-row"><a class="btn primary" href="/sv/upsight/">Se UPSight</a></div>
+        </div>
+    </header>
+
+    <section id="options" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Alternativ</div><h2 class="sec-title">Vad kan dela min USB UPS?</h2><p class="sec-desc">Var och en av dessa håller i USB-kabeln och erbjuder avläsningarna till ditt nätverk.</p></div>
+            <div class="tbl"><table>
+                <thead><tr><th>Enhet</th><th>Vad du behöver</th><th>Arbetsinsats</th></tr></thead>
+                <tbody>
+                <tr><td>Synology NAS</td><td>En inställning i kontrollpanelen</td><td>Liten</td></tr>
+                <tr><td>Litet Linux-kort</td><td>NUT och fyra korta filer</td><td>Medel</td></tr>
+                <tr><td>Linux-dator eller server som alltid är på</td><td>NUT och fyra korta filer</td><td>Medel</td></tr>
+                <tr><td>Ett nätverkskort för UPS:en</td><td>En kortplats i UPS:en och ett kort som passar</td><td>Liten, men det kostar pengar</td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="setup">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Konfiguration</div><h2 class="sec-title">Hur ställer jag in det?</h2><p class="sec-desc">Delarna är desamma för alla märken.</p></div>
+            <div class="steps">
+                <div class="step fade"><div class="n">1</div><h3>Anslut USB-kabeln</h3><p>Anslut UPS:ens dataport till NAS:en eller datorn. En laddningsport på UPS:en överför inga data.</p></div>
+                <div class="step fade"><div class="n">2</div><h3>Starta servern</h3><p>På en Synology NAS, aktivera UPS:en och dess nätverksserver. I Linux, installera NUT. Våra guider för <a href="/sv/synology-ups-monitor/">Synology</a> och <a href="/sv/nut-server-setup/">Linux</a> har detaljerna.</p></div>
+                <div class="step fade"><div class="n">3</div><h3>Lägg till den i UPSight</h3><p>Lägg till en enhet, välj NUT och ange adressen, port 3493 och UPS-namnet.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="app" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Appen</div><h2 class="sec-title">Vad får jag med UPSight?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Aviseringar</h4><p>UPSight varnar dig vid strömavbrott, låg batterinivå, hög belastning och fel medan appen är öppen. Från version 2.1.0 kontrollerar den också i bakgrunden: ungefär var 15:e minut på Android, när systemet tillåter det på iPhone och iPad, och medan appen körs på en Mac. Windows har inga bakgrundskontroller.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Ditt nätverk, inget konto</h4><p>UPSight pratar direkt med din UPS eller NUT-server. Det finns inget konto och inget moln mellan dem. Använd ett VPN för åtkomst utifrån.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Ett pris</h4><p>$9.99 en gång per butik. Ingen prenumeration, inga annonser och inga köp i appen.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>Testad hårdvara</h4><p>UPSight har testats med en CyberPower PR1500RTXL2UC via SNMP v1 och v2c, och med en CyberPower PR1500RT2U via en NUT-server på en Synology NAS. Båda testerna gjordes med Android-appen.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Vanliga frågor</div><h2 class="sec-title">Vanliga frågor.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Kan jag ansluta UPS:en till telefonen? <span class="arw">+</span></div><div class="a"><div class="a-in">Nej. UPSight läser bara över nätverket. En telefon på en kabel skulle inte heller vara med dig när strömmen går.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Min UPS har en USB-port, men servern ser den inte. Varför? <span class="arw">+</span></div><div class="a"><div class="a-in">Kontrollera att det är den fyrkantiga dataporten och inte en USB-laddningsport. Prova sedan en annan kabel, eftersom vissa kablar bara överför ström.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Förlorar jag något jämfört med ett nätverkskort? <span class="arw">+</span></div><div class="a"><div class="a-in">Ett kort fungerar utan en annan dator och rapporterar ofta fler värden. USB med NUT rapporterar laddning, belastning, drifttid och spänning på de flesta modeller från de kända märkena.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Vad händer när servern blir strömlös? <span class="arw">+</span></div><div class="a"><div class="a-in">Då upphör avläsningarna. Anslut även servern och routern till UPS:en, så att nätverket är igång medan du bevakar batteriet.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Kan NAS:en fortfarande stänga av sig själv? <span class="arw">+</span></div><div class="a"><div class="a-in">Ja. Att dela UPS:en ändrar inte NAS:ens avstängningsinställningar. UPSight bara läser.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Kan jag använda en USB-nätverksadapter eller USB över IP? <span class="arw">+</span></div><div class="a"><div class="a-in">Sådana dosor skickar USB-signalen till en annan dator. Du behöver ändå NUT på den datorn. Ett litet kort med NUT är enklare.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Vilka USB UPS-modeller fungerar? <span class="arw">+</span></div><div class="a"><div class="a-in">De som har en drivrutin i NUT. Se listan över tillverkare på vår sida om kompatibla UPS-märken, eller modelltabellen på sidan för ditt märke.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Räcker det med en Raspberry Pi? <span class="arw">+</span></div><div class="a"><div class="a-in">Ja. NUT kräver mycket lite kraft. Använd ett bra nätaggregat och anslut det till UPS:en, så att den fortsätter att köra vid ett avbrott.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Kan min router vara NUT-server? <span class="arw">+</span></div><div class="a"><div class="a-in">Vissa routrar med OpenWrt och en USB-port kan köra NUT. Tillverkare av vanliga hemroutrar erbjuder det sällan.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Läs mer</div><h2 class="sec-title">Relaterade guider</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/sv/nut-server-setup/">Ställ in en NUT-server för en UPS-app</a></h4><p>Ställ in en NUT-server i Linux så att en app kan läsa din UPS: ups.conf, upsd.conf, LISTEN, port 3493 och en läsanvändare.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/sv/synology-ups-monitor/">Synology NAS UPS-övervakningsapp</a></h4><p>Se UPS:en på din Synology NAS i telefon, surfplatta eller dator. Slå på UPS-servern i DSM, tillåt enheten och lägg till den.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/sv/compatible-ups/">Kompatibla UPS-märken och modeller</a></h4><p>Vilka UPS-märken fungerar med UPSight: testade modeller, nätverkskort som läses via SNMP och 1 381 modeller i NUT:s lista.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/sv/nut-client-app/">NUT-klientapp för telefon och dator</a></h4><p>En NUT-klient för iPhone, iPad, Android, Mac och Windows. Lägg till en Network UPS Tools-server med IP, port 3493 och UPS-namn.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Från samma utvecklare</div><h2 class="sec-title">Andra appar från MiyaraHub</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/sv/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>Betyg <span class="dev-rate" data-app="avr-maestro">4,8 av 424 omdömen</span> i Google Play, App Store och Microsoft Store, per december 2026.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/sv/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>Betyg <span class="dev-rate" data-app="projector-pilot">5,0 av 2 omdömen</span> i App Store och Microsoft Store, per december 2026.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/sv/synology-manager/">Syno Manager</a></h4><p>Betyg <span class="dev-rate" data-app="synology-manager">4,5 av 14 omdömen</span> i App Store, per december 2026.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>Juridisk information &amp; varumärkesmeddelande</h3>
+            <p>UPSight är en oberoende app från tredje part som utvecklas och publiceras av MiyaraHub Technologies LLC. Den är inte skapad av, knuten till, godkänd av, sponsrad av eller officiellt ansluten till CyberPower, Eaton, APC, Schneider Electric, Tripp Lite, Vertiv, Synology eller någon annan tillverkare.</p>
+            <p>”CyberPower”, ”Eaton”, ”APC”, ”Back-UPS”, ”Smart-UPS”, ”Tripp Lite”, ”Vertiv”, ”Liebert”, ”Synology”, ”DiskStation” och alla relaterade produktnamn och logotyper är varumärken eller registrerade varumärken som tillhör respektive ägare, och används här endast för identifiering och kompatibilitet.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>Redo att hålla koll på din ström?</h2>
+            <p>Skaffa UPSight på din plattform - ett engångsköp på $9.99, ingen prenumeration.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dusb-ups-monitor" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. Alla rättigheter förbehållna.</div>
+            <ul>
+                <li><a href="/sv/">Hem</a></li>
+                <li><a href="/sv/support/">Support</a></li>
+                <li><a href="/sv/privacy.html">Integritet</a></li>
+                <li><a href="/sv/terms.html">Villkor</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="MiyaraHub-appar"><span class="fa-h">Appar</span><a href="/sv/avr-maestro/">AVR Maestro</a><a href="/sv/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/sv/synology-manager/">Syno Manager</a><a href="/sv/upsight/">UPSight</a><a href="/sv/fury-path/">FuryPath</a><a href="/sv/uc-remote/">UC Remote</a><a href="/sv/almanox/">Almanox</a><a href="/sv/nexus-deck/">NexusDeck</a><a href="/sv/avr-maestro-mc/">AVR Maestro MC</a><a href="/sv/network-deck/">Network Deck</a><a href="/sv/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/sv/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/sv/elan-audio-lab/">Elan Audio Lab</a><a href="/sv/support/">Support</a></div>
+    <p class="foot-tm">MiyaraHub-apparna är oberoende och är inte anknutna till, godkända av eller sponsrade av tillverkarna av den hårdvara och de tjänster de fungerar med. Alla varumärken tillhör sina respektive ägare. <a href="/sv/#legal">Varumärkesmeddelande</a> &middot; <a href="/sv/accessibility.html">Tillgänglighet</a> &middot; <a href="/sv/legal-notice.html">Juridisk information</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

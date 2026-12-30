@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UPSのセルフテスト: 実行と結果の読み方</title>
+    <meta name="description" content="UPSのバッテリーセルフテストで何が分かるか、アプリからの開始方法、対応するUPS、合格と不合格の意味を解説します。">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="UPSのセルフテスト: 実行と結果の読み方">
+    <meta property="og:description" content="UPSのバッテリーセルフテストで何が分かるか、アプリからの開始方法、対応するUPS、合格と不合格の意味を解説します。">
+    <meta property="og:url" content="https://miyarahub.com/ja/ups-self-test/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="UPSのセルフテスト: 実行と結果の読み方">
+    <meta name="twitter:description" content="UPSのバッテリーセルフテストで何が分かるか、アプリからの開始方法、対応するUPS、合格と不合格の意味を解説します。">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="UPS self-test, UPS battery test, start UPS self-test remotely, UPS self-test failed, test.battery.start">
+    <link rel="canonical" href="https://miyarahub.com/ja/ups-self-test/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/ups-self-test/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/ups-self-test/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/ups-self-test/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/ups-self-test/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/ups-self-test/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/ups-self-test/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/ups-self-test/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/ups-self-test/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/ups-self-test/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/ups-self-test/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/ups-self-test/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/ups-self-test/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/ups-self-test/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/ups-self-test/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/ups-self-test/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/ups-self-test/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/ups-self-test/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/ups-self-test/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/ups-self-test/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/ups-self-test/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/ups-self-test/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/ups-self-test/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/ups-self-test/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/ups-self-test/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/ups-self-test/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/ups-self-test/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/ups-self-test/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/ups-self-test/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/ups-self-test/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/ups-self-test/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/ups-self-test/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "ネイティブアプリ、フルスタックのWebおよびEコマースプラットフォーム、システム・監視ツール、デバイス連携、DevOpsパイプラインを手がける、小さな独立系ソフトウェアスタジオです。", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "ja", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/ups-self-test/#webpage", "url": "https://miyarahub.com/ups-self-test/", "name": "UPSのセルフテスト: 実行と結果の読み方", "description": "UPSのバッテリーセルフテストで何が分かるか、アプリからの開始方法、対応するUPS、合格と不合格の意味を解説します。", "inLanguage": "ja", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/ups-self-test/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/ups-self-test/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/ups-battery-runtime-and-load/", "https://miyarahub.com/cyberpower-ups-monitor/", "https://miyarahub.com/ups-status-codes/", "https://miyarahub.com/nut-server-setup/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/ups-self-test/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "セルフテスト", "item": "https://miyarahub.com/ups-self-test/"}]}, {"@type": "HowTo", "@id": "https://miyarahub.com/ups-self-test/#howto", "name": "アプリからセルフテストを開始するには？", "step": [{"@type": "HowToStep", "position": 1, "name": "まずバッテリーを確認する", "text": "充電残量は100パーセント近くにしてください。UPSの先にある機器の作業内容は保存してください。", "url": "https://miyarahub.com/ups-self-test/#setup"}, {"@type": "HowToStep", "position": 2, "name": "書き込み権限を与える", "text": "SNMP v1やv2c経由のCyberPower UPSでは、デバイスに書き込みコミュニティを入力します。汎用ドライバーを使うカードでは、メインのコミュニティに書き込み権限が必要です。v3では、カードでユーザーに書き込み権限を与えます。NUTでは、テストコマンドを実行できるログインを使います。", "url": "https://miyarahub.com/ups-self-test/#setup"}, {"@type": "HowToStep", "position": 3, "name": "テストを開始する", "text": "UPSを開き、「セルフテストを実行」を選びます。UPSは一時的にバッテリーに切り替わります。", "url": "https://miyarahub.com/ups-self-test/#setup"}, {"@type": "HowToStep", "position": 4, "name": "結果を確認する", "text": "バージョン2.1.0からは、「バッテリー」タブに前回の結果が表示されます。", "url": "https://miyarahub.com/ups-self-test/#setup"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/ups-self-test/#faq", "url": "https://miyarahub.com/ups-self-test/", "mainEntity": [{"@type": "Question", "name": "セルフテストは機器に危険ですか？", "acceptedAnswer": {"@type": "Answer", "text": "正常なUPSは機器の電源を保ちます。バッテリーがひどく弱っている場合、テスト中にUPSが停止することがあります。先に作業を保存してください。"}}, {"@type": "Question", "name": "UPSはどのくらいの頻度でテストすべきですか？", "acceptedAnswer": {"@type": "Answer", "text": "多くの機種は2週間ごとに自己テストします。ほとんどの家庭では、数か月に一度の手動テストと、バッテリー交換後のテスト1回で十分です。"}}, {"@type": "Question", "name": "セルフテストが失敗しました。どうすればよいですか？", "acceptedAnswer": {"@type": "Answer", "text": "UPSを1日充電して、もう一度テストしてください。再び失敗する場合は、バッテリーを交換してください。新品のバッテリーでも失敗する場合は、UPSメーカーに連絡してください。"}}, {"@type": "Question", "name": "アプリに「セルフテストには書き込み権限が必要」と表示されるのはなぜですか？", "acceptedAnswer": {"@type": "Answer", "text": "テストは読み取りではなくコマンドです。カードは、書き込みコミュニティか書き込み権限を持つv3ユーザーの場合のみコマンドを受け付けます。"}}, {"@type": "Question", "name": "APCやEatonのUPSでテストを開始できないのはなぜですか？", "acceptedAnswer": {"@type": "Answer", "text": "UPSightは、これらのメーカーにはSNMP経由でコマンドを送りません。カードのWebページでテストを開始してください。UPSightは結果を表示します。"}}, {"@type": "Question", "name": "セルフテストは駆動時間の校正と同じですか？", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。セルフテストは数秒で終わります。校正は駆動時間を測るためにバッテリーを放電させるので、時間がはるかに長く、バッテリーが消耗します。UPSightは校正を開始しません。"}}, {"@type": "Question", "name": "セルフテストはSynology NAS経由で動作しますか？", "acceptedAnswer": {"@type": "Answer", "text": "NAS内のサーバーは読み取り向けです。テストの開始には、その権限を持つNUTユーザーが必要ですが、NASのメニューにはその設定がありません。"}}, {"@type": "Question", "name": "毎月のセルフテストを予約できますか？", "acceptedAnswer": {"@type": "Answer", "text": "UPSightではできません。多くのUPSやネットワークカードには独自のスケジュール機能があります。そこで設定し、結果はUPSightで確認してください。"}}, {"@type": "Question", "name": "「バッテリー」タブに結果がないのはなぜですか？", "acceptedAnswer": {"@type": "Answer", "text": "UPSが起動してからテストを実行していないか、結果を報告しない機種です。UPSでテストを開始して、もう一度確認してください。"}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/ja/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="MiyaraHubのロゴ"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="メニュー"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="言語">
+            <li><a href="/ja/" onclick="closeNav()">ホーム</a></li>
+            <li><a href="/ja/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#who" onclick="closeNav()">サポート</a></li>
+            <li><a href="#faq" onclick="closeNav()">よくある質問</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/ja/">MiyaraHub</a> / <a href="/ja/upsight/">UPSight</a> / セルフテスト</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · バッテリーセルフテスト</span><span class="h1t">UPSのセルフテスト: 開始と結果の読み方。<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">セルフテストは数秒間、負荷をバッテリーにかけて、耐えられるかを確認します。停電で発覚する前に弱ったバッテリーを見つける、最も簡単な方法です。</p>
+            <div class="store-row"><a class="btn primary" href="/ja/upsight/">UPSightを見る</a></div>
+        </div>
+    </header>
+
+    <section id="who" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">サポート</div><h2 class="sec-title">UPSightはどこでセルフテストを開始できますか？</h2><p class="sec-desc">前回の結果の読み取りは、テストの開始より多くの機種で使えます。</p></div>
+            <div class="tbl"><table>
+                <thead><tr><th>接続</th><th>セルフテストの開始</th><th>前回の結果の表示</th></tr></thead>
+                <tbody>
+                <tr><td>SNMP経由のCyberPower</td><td>はい、書き込み権限があれば可能</td><td>対応</td></tr>
+                <tr><td>SNMP経由の標準UPS-MIB</td><td>はい、書き込み権限があれば可能</td><td>対応</td></tr>
+                <tr><td>NUTサーバー</td><td>はい、ドライバーとユーザー権限が許せば可能</td><td>対応</td></tr>
+                <tr><td>SNMP経由のAPC</td><td>非対応</td><td>対応</td></tr>
+                <tr><td>SNMP経由のEaton</td><td>非対応</td><td>対応</td></tr>
+                <tr><td>SNMP経由のTripp Lite</td><td>非対応</td><td>対応</td></tr>
+                <tr><td>SNMP経由のVertiv Liebert</td><td>非対応</td><td>対応</td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="setup">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">手順</div><h2 class="sec-title">アプリからセルフテストを開始するには？</h2></div>
+            <div class="steps">
+                <div class="step fade"><div class="n">1</div><h3>まずバッテリーを確認する</h3><p>充電残量は100パーセント近くにしてください。UPSの先にある機器の作業内容は保存してください。</p></div>
+                <div class="step fade"><div class="n">2</div><h3>書き込み権限を与える</h3><p>SNMP v1やv2c経由のCyberPower UPSでは、デバイスに書き込みコミュニティを入力します。汎用ドライバーを使うカードでは、メインのコミュニティに書き込み権限が必要です。v3では、カードでユーザーに書き込み権限を与えます。NUTでは、テストコマンドを実行できるログインを使います。</p></div>
+                <div class="step fade"><div class="n">3</div><h3>テストを開始する</h3><p>UPSを開き、「セルフテストを実行」を選びます。UPSは一時的にバッテリーに切り替わります。</p></div>
+                <div class="step fade"><div class="n">4</div><h3>結果を確認する</h3><p>バージョン2.1.0からは、「バッテリー」タブに前回の結果が表示されます。</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="results" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">結果</div><h2 class="sec-title">各結果はどういう意味ですか？</h2></div>
+            <div class="tbl"><table>
+                <thead><tr><th>結果</th><th>内容</th></tr></thead>
+                <tbody>
+                <tr><td>合格</td><td>バッテリーが負荷を支えた</td></tr>
+                <tr><td>不合格</td><td>バッテリーまたはUPSに問題がある</td></tr>
+                <tr><td>警告</td><td>テストは終了したが、何か正常でない点があった</td></tr>
+                <tr><td>中止</td><td>停電などでテストが止められた</td></tr>
+                <tr><td>実行中</td><td>テストが実行中</td></tr>
+                <tr><td>テスト未実施</td><td>UPSの起動後、結果がまだない</td></tr>
+                <tr><td>不明</td><td>UPSが結果を返さなかった</td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="app">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">アプリ</div><h2 class="sec-title">UPSightでは何ができますか？</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>アラート</h4><p>UPSightは、アプリを開いている間、停電、バッテリー残量低下、高負荷、故障を通知します。バージョン2.1.0からはバックグラウンドでも確認します。Androidでは約15分ごと、iPhoneとiPadではシステムが許可したとき、Macではアプリの実行中です。Windowsにはバックグラウンドでの確認機能はありません。</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>使うのは自分のネットワーク、アカウント不要</h4><p>UPSightは、UPSまたはNUTサーバーと直接通信します。間にアカウントもクラウドもありません。外出先からアクセスするには、VPNを使ってください。</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>価格は1つだけ</h4><p>ストアごとに$9.99の買い切りです。サブスクリプションも広告もアプリ内購入もありません。</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>テスト済みのハードウェア</h4><p>UPSightは、CyberPower PR1500RTXL2UCをSNMP v1とv2cで、CyberPower PR1500RT2UをSynology NAS上のNUTサーバー経由でテストしました。どちらのテストもAndroidアプリを使用しました。</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">よくある質問</div><h2 class="sec-title">よくある質問</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">セルフテストは機器に危険ですか？ <span class="arw">+</span></div><div class="a"><div class="a-in">正常なUPSは機器の電源を保ちます。バッテリーがひどく弱っている場合、テスト中にUPSが停止することがあります。先に作業を保存してください。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">UPSはどのくらいの頻度でテストすべきですか？ <span class="arw">+</span></div><div class="a"><div class="a-in">多くの機種は2週間ごとに自己テストします。ほとんどの家庭では、数か月に一度の手動テストと、バッテリー交換後のテスト1回で十分です。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">セルフテストが失敗しました。どうすればよいですか？ <span class="arw">+</span></div><div class="a"><div class="a-in">UPSを1日充電して、もう一度テストしてください。再び失敗する場合は、バッテリーを交換してください。新品のバッテリーでも失敗する場合は、UPSメーカーに連絡してください。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">アプリに「セルフテストには書き込み権限が必要」と表示されるのはなぜですか？ <span class="arw">+</span></div><div class="a"><div class="a-in">テストは読み取りではなくコマンドです。カードは、書き込みコミュニティか書き込み権限を持つv3ユーザーの場合のみコマンドを受け付けます。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">APCやEatonのUPSでテストを開始できないのはなぜですか？ <span class="arw">+</span></div><div class="a"><div class="a-in">UPSightは、これらのメーカーにはSNMP経由でコマンドを送りません。カードのWebページでテストを開始してください。UPSightは結果を表示します。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">セルフテストは駆動時間の校正と同じですか？ <span class="arw">+</span></div><div class="a"><div class="a-in">いいえ。セルフテストは数秒で終わります。校正は駆動時間を測るためにバッテリーを放電させるので、時間がはるかに長く、バッテリーが消耗します。UPSightは校正を開始しません。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">セルフテストはSynology NAS経由で動作しますか？ <span class="arw">+</span></div><div class="a"><div class="a-in">NAS内のサーバーは読み取り向けです。テストの開始には、その権限を持つNUTユーザーが必要ですが、NASのメニューにはその設定がありません。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">毎月のセルフテストを予約できますか？ <span class="arw">+</span></div><div class="a"><div class="a-in">UPSightではできません。多くのUPSやネットワークカードには独自のスケジュール機能があります。そこで設定し、結果はUPSightで確認してください。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">「バッテリー」タブに結果がないのはなぜですか？ <span class="arw">+</span></div><div class="a"><div class="a-in">UPSが起動してからテストを実行していないか、結果を報告しない機種です。UPSでテストを開始して、もう一度確認してください。</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">詳しく見る</div><h2 class="sec-title">関連ガイド</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/ja/ups-battery-runtime-and-load/">UPSの駆動時間、負荷、バッテリーを解説</a></h4><p>UPSは何分もつ？充電残量、駆動時間、負荷、VA、ワットの意味と、駆動時間の数値が急に変わる理由を解説します。</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/ja/cyberpower-ups-monitor/">RMCARD向けCyberPower UPSアプリ</a></h4><p>CyberPower UPSをRMCARDネットワークカードまたはNUTサーバー経由で、iPhone、iPad、Android、Mac、Windowsから読み取ります。</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/ja/ups-status-codes/">UPSのステータスコード: OL、OB、LB、RBを解説</a></h4><p>NUTのUPSステータスコードOL、OB、LB、RB、CHRG、BYPASSなどの意味と、それぞれの対処方法を解説します。</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/ja/nut-server-setup/">UPSアプリ向けNUTサーバーの設定</a></h4><p>アプリでUPSを読めるようにLinuxでNUTサーバーを設定: ups.conf、upsd.conf、LISTEN、ポート3493、読み取り専用ユーザー。</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">同じ開発元のアプリ</div><h2 class="sec-title">MiyaraHubのその他のアプリ</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/ja/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>2026年12月時点で、Google Play、App Store、Microsoft Storeの合計の評価は<span class="dev-rate" data-app="avr-maestro">424件で4.8</span>です。</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/ja/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>2026年12月時点で、App StoreとMicrosoft Storeの合計の評価は<span class="dev-rate" data-app="projector-pilot">2件で5.0</span>です。</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/ja/synology-manager/">Syno Manager</a></h4><p>2026年12月時点で、App Storeの評価は<span class="dev-rate" data-app="synology-manager">14件で4.5</span>です。</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>法的事項 &amp; 商標について</h3>
+            <p>UPSightは、MiyaraHub Technologies LLCが開発・公開する独立したサードパーティ製アプリケーションです。CyberPower、Eaton、APC、Schneider Electric、Tripp Lite、Vertiv、Synology、その他のメーカーによって作成されたものではなく、提携、承認、後援、または公式な関係もありません。</p>
+            <p>「CyberPower」「Eaton」「APC」「Back-UPS」「Smart-UPS」「Tripp Lite」「Vertiv」「Liebert」「Synology」「DiskStation」および関連するすべての製品名とロゴは、それぞれの所有者の商標または登録商標であり、ここでは識別と互換性の説明の目的のみで使用しています。</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>電源を見守る準備はできましたか？</h2>
+            <p>お好みのプラットフォームでUPSightを入手できます。$9.99の買い切りで、サブスクリプションはありません。</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dups-self-test" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. 全著作権所有。</div>
+            <ul>
+                <li><a href="/ja/">ホーム</a></li>
+                <li><a href="/ja/support/">サポート</a></li>
+                <li><a href="/ja/privacy.html">プライバシー</a></li>
+                <li><a href="/ja/terms.html">利用規約</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="MiyaraHubのアプリ"><span class="fa-h">アプリ</span><a href="/ja/avr-maestro/">AVR Maestro</a><a href="/ja/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/ja/synology-manager/">Syno Manager</a><a href="/ja/upsight/">UPSight</a><a href="/ja/fury-path/">FuryPath</a><a href="/ja/uc-remote/">UC Remote</a><a href="/ja/almanox/">Almanox</a><a href="/ja/nexus-deck/">NexusDeck</a><a href="/ja/avr-maestro-mc/">AVR Maestro MC</a><a href="/ja/network-deck/">Network Deck</a><a href="/ja/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/ja/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/ja/elan-audio-lab/">Elan Audio Lab</a><a href="/ja/support/">サポート</a></div>
+    <p class="foot-tm">MiyaraHubのアプリは独立したものであり、連携先のハードウェアやサービスの製造元と提携しておらず、その承認やスポンサーを受けていません。すべての商標はそれぞれの所有者に帰属します。<a href="/ja/#legal">商標について</a> &middot; <a href="/ja/accessibility.html">アクセシビリティ</a> &middot; <a href="/ja/legal-notice.html">法的通知</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

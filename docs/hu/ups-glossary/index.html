@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="hu" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UPS-szótár: VA, AVR, üzemidő és más</title>
+    <meta name="description" content="UPS-szavak rövid meghatározása: VA, watt, AVR, vonali interaktív, kettős konverzió, üzemidő, MIB, OID, NUT és mások.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="hu_HU">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="UPS-szótár: VA, AVR, üzemidő és más">
+    <meta property="og:description" content="UPS-szavak rövid meghatározása: VA, watt, AVR, vonali interaktív, kettős konverzió, üzemidő, MIB, OID, NUT és mások.">
+    <meta property="og:url" content="https://miyarahub.com/hu/ups-glossary/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="UPS-szótár: VA, AVR, üzemidő és más">
+    <meta name="twitter:description" content="UPS-szavak rövid meghatározása: VA, watt, AVR, vonali interaktív, kettős konverzió, üzemidő, MIB, OID, NUT és mások.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="UPS glossary, UPS terms, what is AVR UPS, line interactive vs online UPS, what is a UPS MIB">
+    <link rel="canonical" href="https://miyarahub.com/hu/ups-glossary/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/ups-glossary/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/ups-glossary/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/ups-glossary/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/ups-glossary/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/ups-glossary/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/ups-glossary/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/ups-glossary/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/ups-glossary/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/ups-glossary/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/ups-glossary/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/ups-glossary/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/ups-glossary/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/ups-glossary/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/ups-glossary/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/ups-glossary/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/ups-glossary/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/ups-glossary/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/ups-glossary/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/ups-glossary/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/ups-glossary/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/ups-glossary/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/ups-glossary/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/ups-glossary/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/ups-glossary/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/ups-glossary/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/ups-glossary/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/ups-glossary/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/ups-glossary/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/ups-glossary/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/ups-glossary/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/ups-glossary/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Kis, független szoftverstúdió, amely natív alkalmazásokat, teljes körű webes és e-kereskedelmi platformokat, rendszer- és felügyeleti eszközöket, eszközintegrációkat és DevOps-folyamatokat fejleszt.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "hu", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/ups-glossary/#webpage", "url": "https://miyarahub.com/ups-glossary/", "name": "UPS-szótár: VA, AVR, üzemidő és más", "description": "UPS-szavak rövid meghatározása: VA, watt, AVR, vonali interaktív, kettős konverzió, üzemidő, MIB, OID, NUT és mások.", "inLanguage": "hu", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/ups-glossary/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/ups-glossary/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/ups-status-codes/", "https://miyarahub.com/ups-battery-runtime-and-load/", "https://miyarahub.com/ups-mib-rfc-1628/", "https://miyarahub.com/snmp-vs-nut/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/ups-glossary/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Kezdőlap", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "Szószedet", "item": "https://miyarahub.com/ups-glossary/"}]}, {"@type": "DefinedTermSet", "@id": "https://miyarahub.com/ups-glossary/#terms", "name": "Mit jelentenek az UPS-es szakszavak?", "hasDefinedTerm": [{"@type": "DefinedTerm", "name": "UPS", "description": "Szünetmentes tápegység: akkumulátor elektronikával, amely áramkimaradáskor bekapcsolva tartja az eszközöket."}, {"@type": "DefinedTerm", "name": "Készenléti (standby) UPS", "description": "A legegyszerűbb típus. Az eszközök hálózati áramról működnek, és az UPS áramkimaradáskor akkumulátorra kapcsol."}, {"@type": "DefinedTerm", "name": "Vonali interaktív UPS", "description": "Olyan UPS, amely az alacsony és magas feszültséget is kijavítja az akkumulátor használata nélkül."}, {"@type": "DefinedTerm", "name": "Online UPS", "description": "Kettős konverziósnak is nevezik. Az eszközök mindig az UPS által előállított árammal működnek, így nincs kiesés, amikor az áram elmegy."}, {"@type": "DefinedTerm", "name": "AVR", "description": "Automatikus feszültségszabályozás: az a rész, amely emeli vagy csökkenti a feszültséget. Az UPSight nem mutatja, mikor működik."}, {"@type": "DefinedTerm", "name": "Bypass", "description": "Az eszközök közvetlenül a hálózati áramot kapják, az UPS elektronikáját megkerülve."}, {"@type": "DefinedTerm", "name": "Terhelés", "description": "Az UPS a maximális teljesítményének mekkora részét adja le éppen, százalékban."}, {"@type": "DefinedTerm", "name": "Watt", "description": "Az a hatásos teljesítmény, amelyet egy eszköz felhasznál."}, {"@type": "DefinedTerm", "name": "VA", "description": "Voltamper: feszültség szorozva árammal. Egyenlő a wattértékkel vagy nagyobb annál."}, {"@type": "DefinedTerm", "name": "Teljesítménytényező", "description": "A watt és a VA hányadosa. Egy 1500 VA-es, 0.9-es tényezőjű UPS legfeljebb 1350 wattot ad le."}, {"@type": "DefinedTerm", "name": "Üzemidő", "description": "Az akkumulátoros működés becsült ideje a jelenlegi terhelés mellett."}, {"@type": "DefinedTerm", "name": "Önteszt", "description": "Rövid akkumulátoros teszt, amely megmutatja, hogy az akkumulátor elbírja-e a terhelést."}, {"@type": "DefinedTerm", "name": "Kalibráció", "description": "Hosszú kisütés, amelyből az UPS megtanulja a valódi üzemidejét."}, {"@type": "DefinedTerm", "name": "Átkapcsolási feszültség", "description": "Az a határ, amelynél az UPS abbahagyja a hálózati áram használatát, és az akkumulátorra vált."}, {"@type": "DefinedTerm", "name": "SNMP", "description": "Protokoll, amellyel hálózati eszközöktől értékeket lehet lekérni. Az UPS hálózati kártyái ezt használják."}, {"@type": "DefinedTerm", "name": "Community string", "description": "Az SNMP v1 és v2c közös jelszava."}, {"@type": "DefinedTerm", "name": "MIB", "description": "Azoknak az értékeknek a listája, amelyeket egy eszköz SNMP-n kínál."}, {"@type": "DefinedTerm", "name": "OID", "description": "Egy érték száma a MIB-ben."}, {"@type": "DefinedTerm", "name": "Trap", "description": "Üzenet, amelyet a kártya magától küld, ha történik valami. Az UPSight ehelyett lekérdez, és nem fogad trapeket."}, {"@type": "DefinedTerm", "name": "NUT", "description": "Network UPS Tools: nyílt forráskódú programok, amelyek leolvasnak egy UPS-t, és megosztják a hálózaton."}, {"@type": "DefinedTerm", "name": "Hálózati kártya", "description": "Az UPS bővítőhelyébe illeszthető kis számítógép, amely weboldalt és SNMP-t ad az UPS-nek."}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/ups-glossary/#faq", "url": "https://miyarahub.com/ups-glossary/", "mainEntity": [{"@type": "Question", "name": "Melyik UPS-típus a legjobb otthonra?", "acceptedAnswer": {"@type": "Answer", "text": "A vonali interaktív UPS jó középút egy routerhez, egy NAS-hoz és egy számítógéphez. Az online UPS jobban véd, de drágább, és a ventilátora folyamatosan jár."}}, {"@type": "Question", "name": "Mit jelent az 1500 VA / 900 W a címkén?", "acceptedAnswer": {"@type": "Answer", "text": "Az eszközök együtt legfeljebb 900 wattot és legfeljebb 1500 VA-t vehetnek fel. Ellenőrizze mindkét számot, és hagyjon némi tartalékot."}}, {"@type": "Question", "name": "Az AVR ugyanaz, mint a túlfeszültség-védő?", "acceptedAnswer": {"@type": "Answer", "text": "Nem. Az AVR a hosszabb ideig túl alacsony vagy túl magas feszültséget korrigálja. A túlfeszültség-védő a nagyon rövid csúcsokat fogja meg. Sok UPS-ben mindkettő megvan."}}, {"@type": "Question", "name": "Mi az a tiszta szinuszhullámú UPS?", "acceptedAnswer": {"@type": "Answer", "text": "Akkumulátorról ugyanolyan sima hullámot állít elő, mint a konnektor. Egyes számítógép-tápegységeknek erre van szükségük. Az olcsó modellek lépcsős hullámot adnak."}}, {"@type": "Question", "name": "Mindezt tudnom kell az UPSight használatához?", "acceptedAnswer": {"@type": "Answer", "text": "Nem. Egy cím és egy név vagy community név kell. A szakszavak akkor segítenek, amikor az értékeket vagy egy kártya menüjét olvassa."}}, {"@type": "Question", "name": "Mi a különbség a terhelés és a kapacitás között?", "acceptedAnswer": {"@type": "Answer", "text": "A kapacitás az, amit az UPS legfeljebb le tud adni. A terhelés ennek az a része, amelyet az eszközei használnak. 80%-os terhelés mellett kevés hely marad még egy eszköznek."}}, {"@type": "Question", "name": "Mi az a NUT-illesztőprogram?", "acceptedAnswer": {"@type": "Answer", "text": "Egy kis program egy UPS-családhoz. USB-n, soros porton vagy SNMP-n kommunikál az UPS-szel, és átadja az értékeket a NUT-szervernek."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/hu/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="MiyaraHub logó"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="Menü"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="Nyelv">
+            <li><a href="/hu/" onclick="closeNav()">Kezdőlap</a></li>
+            <li><a href="/hu/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#terms" onclick="closeNav()">Szakszavak</a></li>
+            <li><a href="#faq" onclick="closeNav()">GYIK</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/hu/">MiyaraHub</a> / <a href="/hu/upsight/">UPSight</a> / Szójegyzék</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · UPS-szakszavak magyarázata</span><span class="h1t">UPS-szójegyzék közérthetően.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">Az UPS-menük és adatlapok tele vannak rövidítésekkel. Ezekkel találkozik az UPSightban és egy hálózati kártyán.</p>
+            <div class="store-row"><a class="btn primary" href="/hu/upsight/">Az UPSight megtekintése</a></div>
+        </div>
+    </header>
+
+    <section id="terms" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Szakszavak</div><h2 class="sec-title">Mit jelentenek az UPS-es szakszavak?</h2></div>
+            <dl class="terms">
+                <dt>UPS</dt><dd>Szünetmentes tápegység: akkumulátor elektronikával, amely áramkimaradáskor bekapcsolva tartja az eszközöket.</dd>
+                <dt>Készenléti (standby) UPS</dt><dd>A legegyszerűbb típus. Az eszközök hálózati áramról működnek, és az UPS áramkimaradáskor akkumulátorra kapcsol.</dd>
+                <dt>Vonali interaktív UPS</dt><dd>Olyan UPS, amely az alacsony és magas feszültséget is kijavítja az akkumulátor használata nélkül.</dd>
+                <dt>Online UPS</dt><dd>Kettős konverziósnak is nevezik. Az eszközök mindig az UPS által előállított árammal működnek, így nincs kiesés, amikor az áram elmegy.</dd>
+                <dt>AVR</dt><dd>Automatikus feszültségszabályozás: az a rész, amely emeli vagy csökkenti a feszültséget. Az UPSight nem mutatja, mikor működik.</dd>
+                <dt>Bypass</dt><dd>Az eszközök közvetlenül a hálózati áramot kapják, az UPS elektronikáját megkerülve.</dd>
+                <dt>Terhelés</dt><dd>Az UPS a maximális teljesítményének mekkora részét adja le éppen, százalékban.</dd>
+                <dt>Watt</dt><dd>Az a hatásos teljesítmény, amelyet egy eszköz felhasznál.</dd>
+                <dt>VA</dt><dd>Voltamper: feszültség szorozva árammal. Egyenlő a wattértékkel vagy nagyobb annál.</dd>
+                <dt>Teljesítménytényező</dt><dd>A watt és a VA hányadosa. Egy 1500 VA-es, 0.9-es tényezőjű UPS legfeljebb 1350 wattot ad le.</dd>
+                <dt>Üzemidő</dt><dd>Az akkumulátoros működés becsült ideje a jelenlegi terhelés mellett.</dd>
+                <dt>Önteszt</dt><dd>Rövid akkumulátoros teszt, amely megmutatja, hogy az akkumulátor elbírja-e a terhelést.</dd>
+                <dt>Kalibráció</dt><dd>Hosszú kisütés, amelyből az UPS megtanulja a valódi üzemidejét.</dd>
+                <dt>Átkapcsolási feszültség</dt><dd>Az a határ, amelynél az UPS abbahagyja a hálózati áram használatát, és az akkumulátorra vált.</dd>
+                <dt>SNMP</dt><dd>Protokoll, amellyel hálózati eszközöktől értékeket lehet lekérni. Az UPS hálózati kártyái ezt használják.</dd>
+                <dt>Community string</dt><dd>Az SNMP v1 és v2c közös jelszava.</dd>
+                <dt>MIB</dt><dd>Azoknak az értékeknek a listája, amelyeket egy eszköz SNMP-n kínál.</dd>
+                <dt>OID</dt><dd>Egy érték száma a MIB-ben.</dd>
+                <dt>Trap</dt><dd>Üzenet, amelyet a kártya magától küld, ha történik valami. Az UPSight ehelyett lekérdez, és nem fogad trapeket.</dd>
+                <dt>NUT</dt><dd>Network UPS Tools: nyílt forráskódú programok, amelyek leolvasnak egy UPS-t, és megosztják a hálózaton.</dd>
+                <dt>Hálózati kártya</dt><dd>Az UPS bővítőhelyébe illeszthető kis számítógép, amely weboldalt és SNMP-t ad az UPS-nek.</dd>
+            </dl>
+        </div>
+    </section>
+
+    <section id="app">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Az app</div><h2 class="sec-title">Mit kapok az UPSighttal?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Értesítések</h4><p>Az UPSight riaszt áramkimaradásról, alacsony akkumulátorszintről, nagy terhelésről és hibákról, amíg az app nyitva van. A 2.1.0-s verziótól a háttérben is ellenőriz: Androidon nagyjából 15 percenként, iPhone-on és iPaden akkor, amikor a rendszer engedi, Macen pedig az app futása közben. Windowson nincs háttérellenőrzés.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Az Ön hálózata, fiók nélkül</h4><p>Az UPSight közvetlenül kommunikál az UPS-ével vagy a NUT-szerverével. Nincs köztük fiók és felhő. Kívülről való eléréshez használjon VPN-t.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Egyetlen ár</h4><p>$9.99 áruházanként egyszer. Nincs előfizetés, nincs hirdetés, és nincs vásárlás az alkalmazáson belül.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>Tesztelt hardver</h4><p>Az UPSightot egy CyberPower PR1500RTXL2UC eszközzel SNMP v1 és v2c protokollon, valamint egy CyberPower PR1500RT2U eszközzel egy Synology NAS-on futó NUT-szerveren keresztül teszteltük. Mindkét teszt az Android appal történt.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">GYIK</div><h2 class="sec-title">Gyakran ismételt kérdések.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Melyik UPS-típus a legjobb otthonra? <span class="arw">+</span></div><div class="a"><div class="a-in">A vonali interaktív UPS jó középút egy routerhez, egy NAS-hoz és egy számítógéphez. Az online UPS jobban véd, de drágább, és a ventilátora folyamatosan jár.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Mit jelent az 1500 VA / 900 W a címkén? <span class="arw">+</span></div><div class="a"><div class="a-in">Az eszközök együtt legfeljebb 900 wattot és legfeljebb 1500 VA-t vehetnek fel. Ellenőrizze mindkét számot, és hagyjon némi tartalékot.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Az AVR ugyanaz, mint a túlfeszültség-védő? <span class="arw">+</span></div><div class="a"><div class="a-in">Nem. Az AVR a hosszabb ideig túl alacsony vagy túl magas feszültséget korrigálja. A túlfeszültség-védő a nagyon rövid csúcsokat fogja meg. Sok UPS-ben mindkettő megvan.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Mi az a tiszta szinuszhullámú UPS? <span class="arw">+</span></div><div class="a"><div class="a-in">Akkumulátorról ugyanolyan sima hullámot állít elő, mint a konnektor. Egyes számítógép-tápegységeknek erre van szükségük. Az olcsó modellek lépcsős hullámot adnak.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Mindezt tudnom kell az UPSight használatához? <span class="arw">+</span></div><div class="a"><div class="a-in">Nem. Egy cím és egy név vagy community név kell. A szakszavak akkor segítenek, amikor az értékeket vagy egy kártya menüjét olvassa.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Mi a különbség a terhelés és a kapacitás között? <span class="arw">+</span></div><div class="a"><div class="a-in">A kapacitás az, amit az UPS legfeljebb le tud adni. A terhelés ennek az a része, amelyet az eszközei használnak. 80%-os terhelés mellett kevés hely marad még egy eszköznek.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Mi az a NUT-illesztőprogram? <span class="arw">+</span></div><div class="a"><div class="a-in">Egy kis program egy UPS-családhoz. USB-n, soros porton vagy SNMP-n kommunikál az UPS-szel, és átadja az értékeket a NUT-szervernek.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Tovább</div><h2 class="sec-title">Kapcsolódó útmutatók</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/hu/ups-status-codes/">UPS állapotkódok: OL, OB, LB, RB</a></h4><p>Mit jelent az OL, OB, LB, RB, CHRG, BYPASS és a többi NUT UPS-állapotkód, és mi a teendő mindegyiknél.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/hu/ups-battery-runtime-and-load/">UPS üzemidő, terhelés és akkumulátor: magyarázat</a></h4><p>Meddig bírja egy UPS? Mit jelent a töltöttség, az üzemidő, a terhelés, a VA és a watt, és miért ugrál az üzemidő száma.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/hu/ups-mib-rfc-1628/">UPS-MIB (RFC 1628) és OID-jai elmagyarázva</a></h4><p>Mi a szabványos UPS-MIB, melyek a fő OID-jai az akkumulátorhoz, bemenethez, kimenethez és terheléshez, és hogyan tesztelhető egy kártya az snmpwalk paranccsal.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/hu/snmp-vs-nut/">SNMP vagy NUT UPS-figyeléshez: melyik?</a></h4><p>Az SNMP-hez hálózati kártya kell az UPS-be. A NUT-hoz számítógép és USB-kábel. Költség, értékek, portok és biztonság összevetése.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Ugyanattól a fejlesztőtől</div><h2 class="sec-title">A MiyaraHub további appjai</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/hu/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>Értékelése <span class="dev-rate" data-app="avr-maestro">4,8, 424 értékelés alapján</span> a Google Playen, az App Store-ban és a Microsoft Store-ban, 2026 decemberi állapot.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/hu/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>Értékelése <span class="dev-rate" data-app="projector-pilot">5,0, 2 értékelés alapján</span> az App Store-ban és a Microsoft Store-ban, 2026 decemberi állapot.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/hu/synology-manager/">Syno Manager</a></h4><p>Értékelése <span class="dev-rate" data-app="synology-manager">4,5, 14 értékelés alapján</span> az App Store-ban, 2026 decemberi állapot.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>Jogi &amp; védjegyközlemény</h3>
+            <p>Az UPSight független, harmadik féltől származó alkalmazás, amelyet a MiyaraHub Technologies LLC fejlesztett és publikált. Nem a CyberPower, az Eaton, az APC, a Schneider Electric, a Tripp Lite, a Vertiv, a Synology vagy bármely más gyártó hozta létre, nem áll kapcsolatban velük, azok nem támogatják és nem szponzorálják, és nincs velük hivatalos kapcsolatban.</p>
+            <p>A „CyberPower”, az „Eaton”, az „APC”, a „Back-UPS”, a „Smart-UPS”, a „Tripp Lite”, a „Vertiv”, a „Liebert”, a „Synology”, a „DiskStation” és minden kapcsolódó terméknév és logó a megfelelő tulajdonosaik védjegye vagy bejegyzett védjegye, és itt kizárólag azonosítási és kompatibilitási célból szerepel.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>Készen áll, hogy szemmel tartsa az áramellátását?</h2>
+            <p>Töltse le az UPSight alkalmazást az Ön platformjára - egyszeri vásárlás $9.99 áron, előfizetés nélkül.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dups-glossary" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. Minden jog fenntartva.</div>
+            <ul>
+                <li><a href="/hu/">Kezdőlap</a></li>
+                <li><a href="/hu/support/">Támogatás</a></li>
+                <li><a href="/hu/privacy.html">Adatvédelem</a></li>
+                <li><a href="/hu/terms.html">Feltételek</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="MiyaraHub alkalmazások"><span class="fa-h">Alkalmazások</span><a href="/hu/avr-maestro/">AVR Maestro</a><a href="/hu/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/hu/synology-manager/">Syno Manager</a><a href="/hu/upsight/">UPSight</a><a href="/hu/fury-path/">FuryPath</a><a href="/hu/uc-remote/">UC Remote</a><a href="/hu/almanox/">Almanox</a><a href="/hu/nexus-deck/">NexusDeck</a><a href="/hu/avr-maestro-mc/">AVR Maestro MC</a><a href="/hu/network-deck/">Network Deck</a><a href="/hu/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/hu/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/hu/elan-audio-lab/">Elan Audio Lab</a><a href="/hu/support/">Támogatás</a></div>
+    <p class="foot-tm">A MiyaraHub alkalmazások függetlenek, és nem állnak kapcsolatban azokkal a gyártókkal és szolgáltatásokkal, amelyekkel együttműködnek, azok nem támogatják, nem szponzorálják és nem hagyták jóvá őket. Minden védjegy a megfelelő tulajdonosáé. <a href="/hu/#legal">Védjegyközlemény</a> &middot; <a href="/hu/accessibility.html">Akadálymentesség</a> &middot; <a href="/hu/legal-notice.html">Jogi közlemény</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

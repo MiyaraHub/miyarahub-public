@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Словарь ИБП: ВА, AVR, время работы и другое</title>
+    <meta name="description" content="Краткие определения терминов ИБП: ВА, ватты, AVR, линейно-интерактивный, двойное преобразование, MIB, OID, NUT.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="Словарь ИБП: ВА, AVR, время работы и другое">
+    <meta property="og:description" content="Краткие определения терминов ИБП: ВА, ватты, AVR, линейно-интерактивный, двойное преобразование, MIB, OID, NUT.">
+    <meta property="og:url" content="https://miyarahub.com/ru/ups-glossary/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Словарь ИБП: ВА, AVR, время работы и другое">
+    <meta name="twitter:description" content="Краткие определения терминов ИБП: ВА, ватты, AVR, линейно-интерактивный, двойное преобразование, MIB, OID, NUT.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="UPS glossary, UPS terms, what is AVR UPS, line interactive vs online UPS, what is a UPS MIB">
+    <link rel="canonical" href="https://miyarahub.com/ru/ups-glossary/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/ups-glossary/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/ups-glossary/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/ups-glossary/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/ups-glossary/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/ups-glossary/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/ups-glossary/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/ups-glossary/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/ups-glossary/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/ups-glossary/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/ups-glossary/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/ups-glossary/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/ups-glossary/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/ups-glossary/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/ups-glossary/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/ups-glossary/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/ups-glossary/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/ups-glossary/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/ups-glossary/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/ups-glossary/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/ups-glossary/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/ups-glossary/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/ups-glossary/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/ups-glossary/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/ups-glossary/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/ups-glossary/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/ups-glossary/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/ups-glossary/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/ups-glossary/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/ups-glossary/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/ups-glossary/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/ups-glossary/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Небольшая независимая студия: нативные приложения, веб-платформы и интернет-магазины, системные инструменты и мониторинг, интеграции устройств и DevOps-конвейеры.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "ru", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/ups-glossary/#webpage", "url": "https://miyarahub.com/ups-glossary/", "name": "Словарь ИБП: ВА, AVR, время работы и другое", "description": "Краткие определения терминов ИБП: ВА, ватты, AVR, линейно-интерактивный, двойное преобразование, MIB, OID, NUT.", "inLanguage": "ru", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/ups-glossary/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/ups-glossary/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/ups-status-codes/", "https://miyarahub.com/ups-battery-runtime-and-load/", "https://miyarahub.com/ups-mib-rfc-1628/", "https://miyarahub.com/snmp-vs-nut/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/ups-glossary/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "Глоссарий", "item": "https://miyarahub.com/ups-glossary/"}]}, {"@type": "DefinedTermSet", "@id": "https://miyarahub.com/ups-glossary/#terms", "name": "Что значат термины ИБП?", "hasDefinedTerm": [{"@type": "DefinedTerm", "name": "ИБП", "description": "Источник бесперебойного питания: батарея с электроникой, которая не даёт устройствам выключиться при пропадании питания."}, {"@type": "DefinedTerm", "name": "Резервный ИБП", "description": "Самый простой тип. Устройства работают от сети, а при отключении ИБП переключается на батарею."}, {"@type": "DefinedTerm", "name": "Линейно-интерактивный ИБП", "description": "ИБП, который ещё и исправляет пониженное и повышенное напряжение, не расходуя батарею."}, {"@type": "DefinedTerm", "name": "Онлайн-ИБП", "description": "Другое название: двойное преобразование. Устройства всегда работают от напряжения, создаваемого ИБП, поэтому при пропадании сети нет паузы."}, {"@type": "DefinedTerm", "name": "AVR", "description": "Автоматическая регулировка напряжения: часть, которая повышает или понижает напряжение. UPSight не показывает, когда она работает."}, {"@type": "DefinedTerm", "name": "Байпас", "description": "Устройства получают напряжение сети напрямую, минуя электронику ИБП."}, {"@type": "DefinedTerm", "name": "Нагрузка", "description": "Какую часть максимальной мощности ИБП отдаёт сейчас, в процентах."}, {"@type": "DefinedTerm", "name": "Ватт", "description": "Активная мощность, которую потребляет устройство."}, {"@type": "DefinedTerm", "name": "ВА", "description": "Вольт-ампер: напряжение, умноженное на ток. Это значение равно ваттам или больше них."}, {"@type": "DefinedTerm", "name": "Коэффициент мощности", "description": "Ватты, делённые на ВА. ИБП на 1500 VA с коэффициентом 0.9 даёт до 1350 ватт."}, {"@type": "DefinedTerm", "name": "Время работы", "description": "Расчётное время работы от батареи при текущей нагрузке."}, {"@type": "DefinedTerm", "name": "Самотестирование", "description": "Короткая проверка на батарее, которая показывает, выдержит ли батарея нагрузку."}, {"@type": "DefinedTerm", "name": "Калибровка", "description": "Долгий разряд, по которому ИБП узнаёт своё реальное время работы."}, {"@type": "DefinedTerm", "name": "Напряжение переключения", "description": "Порог, при котором ИБП перестаёт использовать сеть и переходит на батарею."}, {"@type": "DefinedTerm", "name": "SNMP", "description": "Протокол для запроса значений у сетевых устройств. Его используют сетевые карты ИБП."}, {"@type": "DefinedTerm", "name": "Строка сообщества", "description": "Общий пароль SNMP v1 и v2c."}, {"@type": "DefinedTerm", "name": "MIB", "description": "Список значений, которые устройство предлагает по SNMP."}, {"@type": "DefinedTerm", "name": "OID", "description": "Номер одного значения в MIB."}, {"@type": "DefinedTerm", "name": "Trap", "description": "Сообщение, которое карта отправляет сама, когда что-то происходит. UPSight вместо этого сам опрашивает и не принимает traps."}, {"@type": "DefinedTerm", "name": "NUT", "description": "Network UPS Tools: программы с открытым кодом, которые читают ИБП и открывают к нему доступ по сети."}, {"@type": "DefinedTerm", "name": "Сетевая карта", "description": "Небольшой компьютер в слоте ИБП, который даёт ему веб-страницу и SNMP."}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/ups-glossary/#faq", "url": "https://miyarahub.com/ups-glossary/", "mainEntity": [{"@type": "Question", "name": "Какой тип ИБП лучше для дома?", "acceptedAnswer": {"@type": "Answer", "text": "Линейно-интерактивный ИБП: хорошая золотая середина для роутера, NAS и компьютера. Онлайн-ИБП защищает лучше, но стоит дороже, и его вентилятор работает постоянно."}}, {"@type": "Question", "name": "Что значит 1500 VA / 900 W на этикетке?", "acceptedAnswer": {"@type": "Answer", "text": "Устройства вместе могут потреблять до 900 ватт и до 1500 VA. Проверяйте оба числа и оставляйте запас."}}, {"@type": "Question", "name": "AVR: это то же самое, что сетевой фильтр от скачков?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. AVR исправляет слишком низкое или слишком высокое напряжение в течение долгого времени. Защита от импульсов останавливает очень короткие всплески. Во многих ИБП есть и то и другое."}}, {"@type": "Question", "name": "Что такое ИБП с чистой синусоидой?", "acceptedAnswer": {"@type": "Answer", "text": "От батареи он выдаёт такую же плавную волну, как в розетке. Некоторым блокам питания компьютеров это нужно. Дешёвые модели выдают ступенчатую волну."}}, {"@type": "Question", "name": "Нужно ли всё это знать, чтобы пользоваться UPSight?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Нужны адрес и имя или community. Эти слова помогают, когда вы читаете значения или меню карты."}}, {"@type": "Question", "name": "Чем отличаются нагрузка и мощность ИБП?", "acceptedAnswer": {"@type": "Answer", "text": "Мощность: это максимум, который может отдать ИБП. Нагрузка: это та часть, которую используют ваши устройства. Нагрузка 80% оставляет мало места ещё для одного устройства."}}, {"@type": "Question", "name": "Что такое драйвер NUT?", "acceptedAnswer": {"@type": "Answer", "text": "Небольшая программа для одного семейства ИБП. Она общается с ИБП по USB, serial или SNMP и передаёт значения серверу NUT."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/ru/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="Логотип MiyaraHub"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="Меню"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="Язык">
+            <li><a href="/ru/" onclick="closeNav()">Главная</a></li>
+            <li><a href="/ru/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#terms" onclick="closeNav()">Термины</a></li>
+            <li><a href="#faq" onclick="closeNav()">FAQ</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/ru/">MiyaraHub</a> / <a href="/ru/upsight/">UPSight</a> / Словарь</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · Термины ИБП</span><span class="h1t">Словарь ИБП простыми словами.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">Меню и спецификации ИБП полны сокращений. Здесь те, что встречаются в UPSight и на сетевой карте.</p>
+            <div class="store-row"><a class="btn primary" href="/ru/upsight/">Подробнее о UPSight</a></div>
+        </div>
+    </header>
+
+    <section id="terms" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Термины</div><h2 class="sec-title">Что значат термины ИБП?</h2></div>
+            <dl class="terms">
+                <dt>ИБП</dt><dd>Источник бесперебойного питания: батарея с электроникой, которая не даёт устройствам выключиться при пропадании питания.</dd>
+                <dt>Резервный ИБП</dt><dd>Самый простой тип. Устройства работают от сети, а при отключении ИБП переключается на батарею.</dd>
+                <dt>Линейно-интерактивный ИБП</dt><dd>ИБП, который ещё и исправляет пониженное и повышенное напряжение, не расходуя батарею.</dd>
+                <dt>Онлайн-ИБП</dt><dd>Другое название: двойное преобразование. Устройства всегда работают от напряжения, создаваемого ИБП, поэтому при пропадании сети нет паузы.</dd>
+                <dt>AVR</dt><dd>Автоматическая регулировка напряжения: часть, которая повышает или понижает напряжение. UPSight не показывает, когда она работает.</dd>
+                <dt>Байпас</dt><dd>Устройства получают напряжение сети напрямую, минуя электронику ИБП.</dd>
+                <dt>Нагрузка</dt><dd>Какую часть максимальной мощности ИБП отдаёт сейчас, в процентах.</dd>
+                <dt>Ватт</dt><dd>Активная мощность, которую потребляет устройство.</dd>
+                <dt>ВА</dt><dd>Вольт-ампер: напряжение, умноженное на ток. Это значение равно ваттам или больше них.</dd>
+                <dt>Коэффициент мощности</dt><dd>Ватты, делённые на ВА. ИБП на 1500 VA с коэффициентом 0.9 даёт до 1350 ватт.</dd>
+                <dt>Время работы</dt><dd>Расчётное время работы от батареи при текущей нагрузке.</dd>
+                <dt>Самотестирование</dt><dd>Короткая проверка на батарее, которая показывает, выдержит ли батарея нагрузку.</dd>
+                <dt>Калибровка</dt><dd>Долгий разряд, по которому ИБП узнаёт своё реальное время работы.</dd>
+                <dt>Напряжение переключения</dt><dd>Порог, при котором ИБП перестаёт использовать сеть и переходит на батарею.</dd>
+                <dt>SNMP</dt><dd>Протокол для запроса значений у сетевых устройств. Его используют сетевые карты ИБП.</dd>
+                <dt>Строка сообщества</dt><dd>Общий пароль SNMP v1 и v2c.</dd>
+                <dt>MIB</dt><dd>Список значений, которые устройство предлагает по SNMP.</dd>
+                <dt>OID</dt><dd>Номер одного значения в MIB.</dd>
+                <dt>Trap</dt><dd>Сообщение, которое карта отправляет сама, когда что-то происходит. UPSight вместо этого сам опрашивает и не принимает traps.</dd>
+                <dt>NUT</dt><dd>Network UPS Tools: программы с открытым кодом, которые читают ИБП и открывают к нему доступ по сети.</dd>
+                <dt>Сетевая карта</dt><dd>Небольшой компьютер в слоте ИБП, который даёт ему веб-страницу и SNMP.</dd>
+            </dl>
+        </div>
+    </section>
+
+    <section id="app">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Приложение</div><h2 class="sec-title">Что даёт UPSight?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Уведомления</h4><p>UPSight оповещает о сбое питания, разряде батареи, высокой нагрузке и неисправностях, пока приложение открыто. Начиная с версии 2.1.0 оно проверяет и в фоне: примерно каждые 15 минут на Android, на iPhone и iPad, когда это позволяет система, и пока приложение запущено на Mac. В Windows фоновых проверок нет.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Ваша сеть, без учётной записи</h4><p>UPSight обращается к вашему ИБП или серверу NUT напрямую. Между ними нет ни учётной записи, ни облака. Для доступа извне используйте VPN.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Одна цена</h4><p>$9.99 один раз в каждом магазине. Без подписки, рекламы и покупок внутри приложения.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>Проверенное оборудование</h4><p>UPSight тестировался с CyberPower PR1500RTXL2UC по SNMP v1 и v2c и с CyberPower PR1500RT2U через сервер NUT на Synology NAS. В обоих тестах использовалось приложение для Android.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">FAQ</div><h2 class="sec-title">Частые вопросы.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Какой тип ИБП лучше для дома? <span class="arw">+</span></div><div class="a"><div class="a-in">Линейно-интерактивный ИБП: хорошая золотая середина для роутера, NAS и компьютера. Онлайн-ИБП защищает лучше, но стоит дороже, и его вентилятор работает постоянно.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Что значит 1500 VA / 900 W на этикетке? <span class="arw">+</span></div><div class="a"><div class="a-in">Устройства вместе могут потреблять до 900 ватт и до 1500 VA. Проверяйте оба числа и оставляйте запас.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">AVR: это то же самое, что сетевой фильтр от скачков? <span class="arw">+</span></div><div class="a"><div class="a-in">Нет. AVR исправляет слишком низкое или слишком высокое напряжение в течение долгого времени. Защита от импульсов останавливает очень короткие всплески. Во многих ИБП есть и то и другое.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Что такое ИБП с чистой синусоидой? <span class="arw">+</span></div><div class="a"><div class="a-in">От батареи он выдаёт такую же плавную волну, как в розетке. Некоторым блокам питания компьютеров это нужно. Дешёвые модели выдают ступенчатую волну.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Нужно ли всё это знать, чтобы пользоваться UPSight? <span class="arw">+</span></div><div class="a"><div class="a-in">Нет. Нужны адрес и имя или community. Эти слова помогают, когда вы читаете значения или меню карты.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Чем отличаются нагрузка и мощность ИБП? <span class="arw">+</span></div><div class="a"><div class="a-in">Мощность: это максимум, который может отдать ИБП. Нагрузка: это та часть, которую используют ваши устройства. Нагрузка 80% оставляет мало места ещё для одного устройства.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Что такое драйвер NUT? <span class="arw">+</span></div><div class="a"><div class="a-in">Небольшая программа для одного семейства ИБП. Она общается с ИБП по USB, serial или SNMP и передаёт значения серверу NUT.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Подробнее</div><h2 class="sec-title">Связанные руководства</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/ru/ups-status-codes/">Коды состояния ИБП: OL, OB, LB, RB</a></h4><p>Что значат OL, OB, LB, RB, CHRG, BYPASS и другие коды состояния ИБП в NUT и что делать в каждом случае.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/ru/ups-battery-runtime-and-load/">Время работы, нагрузка и батарея ИБП</a></h4><p>Сколько проработает ИБП? Что значат заряд, время работы, нагрузка, ВА и ватты и почему время работы скачет.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/ru/ups-mib-rfc-1628/">UPS-MIB (RFC 1628): описание и OID</a></h4><p>Что такое стандартная UPS-MIB, её основные OID для батареи, входа, выхода и нагрузки и проверка карты через snmpwalk.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/ru/snmp-vs-nut/">SNMP или NUT для мониторинга ИБП: что выбрать?</a></h4><p>SNMP нужна сетевая карта в ИБП, NUT нужны компьютер и USB-кабель. Сравнение цены, значений, портов и безопасности.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">От того же разработчика</div><h2 class="sec-title">Другие приложения MiyaraHub</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/ru/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>Оценка <span class="dev-rate" data-app="avr-maestro">4.8 по 424 отзывам</span> в Google Play, App Store и Microsoft Store по состоянию на декабрь 2026 года.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/ru/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>Оценка <span class="dev-rate" data-app="projector-pilot">5.0 по 2 отзывам</span> в App Store и Microsoft Store по состоянию на декабрь 2026 года.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/ru/synology-manager/">Syno Manager</a></h4><p>Оценка <span class="dev-rate" data-app="synology-manager">4.5 по 14 отзывам</span> в App Store по состоянию на декабрь 2026 года.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>Юридическое уведомление &amp; о товарных знаках</h3>
+            <p>UPSight - независимое стороннее приложение, разработанное и опубликованное MiyaraHub Technologies LLC. Оно не создано CyberPower, Eaton, APC, Schneider Electric, Tripp Lite, Vertiv, Synology или любым другим производителем, не связано с ними, не одобрено, не спонсируется и не имеет с ними официальной связи.</p>
+            <p>"CyberPower", "Eaton", "APC", "Back-UPS", "Smart-UPS", "Tripp Lite", "Vertiv", "Liebert", "Synology", "DiskStation" и все связанные названия продуктов и логотипы являются товарными знаками или зарегистрированными товарными знаками их владельцев и используются здесь только для идентификации и указания совместимости.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>Готовы следить за питанием?</h2>
+            <p>Установите UPSight на вашу платформу - разовая покупка за $9.99, без подписки.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dups-glossary" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. Все права защищены.</div>
+            <ul>
+                <li><a href="/ru/">Главная</a></li>
+                <li><a href="/ru/support/">Поддержка</a></li>
+                <li><a href="/ru/privacy.html">Конфиденциальность</a></li>
+                <li><a href="/ru/terms.html">Условия</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="Приложения MiyaraHub"><span class="fa-h">Приложения</span><a href="/ru/avr-maestro/">AVR Maestro</a><a href="/ru/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/ru/synology-manager/">Syno Manager</a><a href="/ru/upsight/">UPSight</a><a href="/ru/fury-path/">FuryPath</a><a href="/ru/uc-remote/">UC Remote</a><a href="/ru/almanox/">Almanox</a><a href="/ru/nexus-deck/">NexusDeck</a><a href="/ru/avr-maestro-mc/">AVR Maestro MC</a><a href="/ru/network-deck/">Network Deck</a><a href="/ru/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/ru/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/ru/elan-audio-lab/">Elan Audio Lab</a><a href="/ru/support/">Поддержка</a></div>
+    <p class="foot-tm">Приложения MiyaraHub независимы и не связаны с производителями оборудования и сервисов, с которыми они работают, не одобрены и не спонсируются ими. Все товарные знаки принадлежат их владельцам. <a href="/ru/#legal">Уведомление о товарных знаках</a> &middot; <a href="/ru/accessibility.html">Доступность</a> &middot; <a href="/ru/legal-notice.html">Правовое уведомление</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Codes d'état d'onduleur : OL, OB, LB, RB</title>
+    <meta name="description" content="Ce que signifient OL, OB, LB, RB, CHRG, BYPASS et les autres codes d'état d'onduleur de NUT, et que faire pour chacun.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="Codes d'état d'onduleur : OL, OB, LB, RB">
+    <meta property="og:description" content="Ce que signifient OL, OB, LB, RB, CHRG, BYPASS et les autres codes d'état d'onduleur de NUT, et que faire pour chacun.">
+    <meta property="og:url" content="https://miyarahub.com/fr/ups-status-codes/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Codes d'état d'onduleur : OL, OB, LB, RB">
+    <meta name="twitter:description" content="Ce que signifient OL, OB, LB, RB, CHRG, BYPASS et les autres codes d'état d'onduleur de NUT, et que faire pour chacun.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="UPS status OL, UPS status OB, OL CHRG, OB DISCHRG, LB low battery, RB replace battery, NUT ups.status">
+    <link rel="canonical" href="https://miyarahub.com/fr/ups-status-codes/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/ups-status-codes/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/ups-status-codes/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/ups-status-codes/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/ups-status-codes/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/ups-status-codes/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/ups-status-codes/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/ups-status-codes/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/ups-status-codes/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/ups-status-codes/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/ups-status-codes/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/ups-status-codes/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/ups-status-codes/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/ups-status-codes/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/ups-status-codes/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/ups-status-codes/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/ups-status-codes/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/ups-status-codes/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/ups-status-codes/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/ups-status-codes/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/ups-status-codes/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/ups-status-codes/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/ups-status-codes/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/ups-status-codes/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/ups-status-codes/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/ups-status-codes/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/ups-status-codes/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/ups-status-codes/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/ups-status-codes/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/ups-status-codes/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/ups-status-codes/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/ups-status-codes/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Petit studio de logiciels indépendant qui conçoit des applications natives, des plateformes web et e-commerce complètes, des outils système et de supervision, des intégrations d'appareils et des pipelines DevOps.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "fr", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/ups-status-codes/#webpage", "url": "https://miyarahub.com/ups-status-codes/", "name": "Codes d'état d'onduleur : OL, OB, LB, RB", "description": "Ce que signifient OL, OB, LB, RB, CHRG, BYPASS et les autres codes d'état d'onduleur de NUT, et que faire pour chacun.", "inLanguage": "fr", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/ups-status-codes/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/ups-status-codes/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/ups-glossary/", "https://miyarahub.com/ups-power-failure-alerts/", "https://miyarahub.com/nut-client-app/", "https://miyarahub.com/ups-battery-runtime-and-load/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/ups-status-codes/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "Codes d'état", "item": "https://miyarahub.com/ups-status-codes/"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/ups-status-codes/#faq", "url": "https://miyarahub.com/ups-status-codes/", "mainEntity": [{"@type": "Question", "name": "Que signifie OL CHRG ?", "acceptedAnswer": {"@type": "Answer", "text": "L'onduleur est alimenté par le secteur et charge sa batterie. Vous le voyez après une coupure. Cela devrait redevenir un simple OL après quelques heures."}}, {"@type": "Question", "name": "Que signifie OB DISCHRG ?", "acceptedAnswer": {"@type": "Answer", "text": "L'onduleur fonctionne sur batterie et la batterie se vide. C'est une vraie coupure, ou quelqu'un a débranché la prise."}}, {"@type": "Question", "name": "Quelle est la différence entre LB et OB ?", "acceptedAnswer": {"@type": "Answer", "text": "OB indique que l'onduleur fonctionne sur batterie. LB indique que la batterie est presque vide. OB LB ensemble signifie qu'il vous reste très peu de temps."}}, {"@type": "Question", "name": "Mon onduleur affiche RB, mais il fonctionne. Puis-je l'ignorer ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Il fonctionne parce que le courant est là. RB signifie que le dernier test a trouvé une batterie faible, et l'onduleur peut s'éteindre à la prochaine coupure."}}, {"@type": "Question", "name": "Pourquoi mon onduleur affiche-t-il BOOST tous les soirs ?", "acceptedAnswer": {"@type": "Answer", "text": "La tension dans votre quartier baisse quand beaucoup de gens consomment du courant. L'onduleur la relève sans utiliser la batterie. Si cela arrive en permanence, prévenez votre fournisseur d'électricité."}}, {"@type": "Question", "name": "Comment voir le code lui-même ?", "acceptedAnswer": {"@type": "Answer", "text": "Exécutez upsc avec le nom de votre onduleur sur le serveur NUT et cherchez ups.status."}}, {"@type": "Question", "name": "Un changement d'état envoie-t-il une alerte ?", "acceptedAnswer": {"@type": "Answer", "text": "Coupure de courant, retour du courant, batterie faible, charge élevée, défauts et alarmes le peuvent. Boost et trim non. C'est un travail normal pour un onduleur, et UPSight l'affiche comme en ligne."}}, {"@type": "Question", "name": "Pourquoi vois-je ALARM dans l'état ?", "acceptedAnswer": {"@type": "Answer", "text": "L'onduleur signale un problème qui n'a pas de code propre. La valeur ups.alarm sur le serveur NUT contient le texte. UPSight n'affiche pas ce texte."}}, {"@type": "Question", "name": "OL TRIM est-il un problème ?", "acceptedAnswer": {"@type": "Answer", "text": "Pas en soi. La tension du secteur est élevée et l'onduleur l'abaisse. Si cela dure des jours, consultez un électricien."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/fr/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="Logo MiyaraHub"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="Menu"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="Langue">
+            <li><a href="/fr/" onclick="closeNav()">Accueil</a></li>
+            <li><a href="/fr/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#codes" onclick="closeNav()">Codes</a></li>
+            <li><a href="#faq" onclick="closeNav()">FAQ</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/fr/">MiyaraHub</a> / <a href="/fr/upsight/">UPSight</a> / Codes d'état</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · NUT ups.status</span><span class="h1t">Codes d'état d'onduleur : ce que veulent dire OL, OB et LB.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">Un serveur NUT décrit un onduleur avec des codes courts dans la valeur ups.status. Il peut y en avoir plusieurs à la fois, comme OL CHRG. UPSight lit les principaux : OL, OB, LB, RB, CHRG et FSD.</p>
+            <div class="store-row"><a class="btn primary" href="/fr/upsight/">Découvrir UPSight</a></div>
+        </div>
+    </header>
+
+    <section id="codes" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Codes</div><h2 class="sec-title">Que signifie chaque code ?</h2><p class="sec-desc">Les codes sont définis par le projet Network UPS Tools.</p></div>
+            <div class="tbl"><table>
+                <thead><tr><th>Code</th><th>Signification</th><th>Que faire</th></tr></thead>
+                <tbody>
+                <tr><td><code>OL</code></td><td>En ligne : l'onduleur est alimenté par le secteur</td><td>Rien</td></tr>
+                <tr><td><code>OB</code></td><td>Sur batterie : le courant du secteur est absent ou mauvais</td><td>Enregistrez votre travail et surveillez l'autonomie</td></tr>
+                <tr><td><code>LB</code></td><td>Batterie faible</td><td>Arrêtez les appareils maintenant</td></tr>
+                <tr><td><code>HB</code></td><td>Batterie haute : le niveau est au-dessus de la limite supérieure</td><td>Vérifiez l'onduleur si cela persiste</td></tr>
+                <tr><td><code>RB</code></td><td>Remplacez la batterie</td><td>Refaites le test, puis commandez une batterie neuve</td></tr>
+                <tr><td><code>CHRG</code></td><td>La batterie se charge</td><td>Rien</td></tr>
+                <tr><td><code>DISCHRG</code></td><td>La batterie se décharge</td><td>Normal avec OB</td></tr>
+                <tr><td><code>BYPASS</code></td><td>Le courant contourne l'électronique de l'onduleur, sans protection</td><td>Cherchez pourquoi, sauf si vous l'avez activé</td></tr>
+                <tr><td><code>CAL</code></td><td>Une calibration d'autonomie est en cours</td><td>Attendez qu'elle se termine</td></tr>
+                <tr><td><code>OVER</code></td><td>Surcharge</td><td>Débranchez un appareil</td></tr>
+                <tr><td><code>TRIM</code></td><td>L'onduleur abaisse une tension trop haute</td><td>Normal pendant un court moment</td></tr>
+                <tr><td><code>BOOST</code></td><td>L'onduleur relève une tension trop basse</td><td>Normal pendant un court moment</td></tr>
+                <tr><td><code>OFF</code></td><td>La sortie de l'onduleur est coupée</td><td>Activez-la sur l'onduleur</td></tr>
+                <tr><td><code>FSD</code></td><td>Arrêt forcé : le serveur demande à ses clients de s'arrêter</td><td>Rien, l'arrêt a commencé</td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="snmp">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">En SNMP</div><h2 class="sec-title">Et les cartes qui n'utilisent pas ces codes ?</h2><p class="sec-desc">Une carte réseau envoie des nombres au lieu de lettres.</p></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Même idée, autre forme</h4><p>La <a href="/fr/ups-mib-rfc-1628/">UPS-MIB standard</a> a normal, bypass, batterie, élévateur et abaisseur pour la source de la sortie. UPSight affiche les deux sortes comme en ligne, sur batterie, défaut, veille ou inconnu. Il ne nomme pas bypass, boost ou trim.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Inconnu est aussi un état</h4><p>À partir de la version 2.1.0, un état qui n'a pas été lu est affiché comme inconnu et jamais comme sain.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="app" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">L'application</div><h2 class="sec-title">Qu'est-ce que j'obtiens avec UPSight ?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Alertes</h4><p>UPSight vous alerte en cas de coupure de courant, de batterie faible, de charge élevée et de défauts tant que l'application est ouverte. À partir de la version 2.1.0, il vérifie aussi en arrière-plan : environ toutes les 15 minutes sur Android, quand le système le permet sur iPhone et iPad, et tant que l'application tourne sur un Mac. Windows n'a pas de vérification en arrière-plan.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Votre réseau, aucun compte</h4><p>UPSight dialogue directement avec votre onduleur ou votre serveur NUT. Il n'y a ni compte ni cloud entre eux. Pour un accès depuis l'extérieur, utilisez un VPN.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Un seul prix</h4><p>$9.99 une seule fois par boutique. Pas d'abonnement, pas de publicité et aucun achat dans l'application.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>Matériel testé</h4><p>UPSight a été testé avec un CyberPower PR1500RTXL2UC via SNMP v1 et v2c, et avec un CyberPower PR1500RT2U via un serveur NUT sur un NAS Synology. Les deux tests ont utilisé l'application Android.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">FAQ</div><h2 class="sec-title">Questions fréquentes.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Que signifie OL CHRG ? <span class="arw">+</span></div><div class="a"><div class="a-in">L'onduleur est alimenté par le secteur et charge sa batterie. Vous le voyez après une coupure. Cela devrait redevenir un simple OL après quelques heures.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Que signifie OB DISCHRG ? <span class="arw">+</span></div><div class="a"><div class="a-in">L'onduleur fonctionne sur batterie et la batterie se vide. C'est une vraie coupure, ou quelqu'un a débranché la prise.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Quelle est la différence entre LB et OB ? <span class="arw">+</span></div><div class="a"><div class="a-in">OB indique que l'onduleur fonctionne sur batterie. LB indique que la batterie est presque vide. OB LB ensemble signifie qu'il vous reste très peu de temps.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Mon onduleur affiche RB, mais il fonctionne. Puis-je l'ignorer ? <span class="arw">+</span></div><div class="a"><div class="a-in">Non. Il fonctionne parce que le courant est là. RB signifie que le dernier test a trouvé une batterie faible, et l'onduleur peut s'éteindre à la prochaine coupure.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Pourquoi mon onduleur affiche-t-il BOOST tous les soirs ? <span class="arw">+</span></div><div class="a"><div class="a-in">La tension dans votre quartier baisse quand beaucoup de gens consomment du courant. L'onduleur la relève sans utiliser la batterie. Si cela arrive en permanence, prévenez votre fournisseur d'électricité.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Comment voir le code lui-même ? <span class="arw">+</span></div><div class="a"><div class="a-in">Exécutez upsc avec le nom de votre onduleur sur le serveur NUT et cherchez ups.status.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Un changement d'état envoie-t-il une alerte ? <span class="arw">+</span></div><div class="a"><div class="a-in">Coupure de courant, retour du courant, batterie faible, charge élevée, défauts et alarmes le peuvent. Boost et trim non. C'est un travail normal pour un onduleur, et UPSight l'affiche comme en ligne.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Pourquoi vois-je ALARM dans l'état ? <span class="arw">+</span></div><div class="a"><div class="a-in">L'onduleur signale un problème qui n'a pas de code propre. La valeur ups.alarm sur le serveur NUT contient le texte. UPSight n'affiche pas ce texte.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">OL TRIM est-il un problème ? <span class="arw">+</span></div><div class="a"><div class="a-in">Pas en soi. La tension du secteur est élevée et l'onduleur l'abaisse. Si cela dure des jours, consultez un électricien.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">En savoir plus</div><h2 class="sec-title">Guides associés</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/fr/ups-glossary/">Glossaire onduleur : VA, AVR, autonomie</a></h4><p>Définitions courtes des termes d'onduleur : VA, watts, AVR, line-interactive, double conversion, autonomie, MIB, OID, NUT et plus.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/fr/ups-power-failure-alerts/">Alertes de coupure d'onduleur sur téléphone</a></h4><p>Quelles alertes d'onduleur UPSight envoie, quand elles arrivent sur Android, iPhone, Mac et Windows, et comment régler les seuils.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/fr/nut-client-app/">App client NUT pour téléphone et PC</a></h4><p>Un client NUT pour iPhone, iPad, Android, Mac et Windows. Ajoutez un serveur Network UPS Tools par IP, port 3493 et nom d'onduleur.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/fr/ups-battery-runtime-and-load/">Autonomie, charge et batterie d'onduleur</a></h4><p>Combien de temps tient un onduleur ? Ce que signifient niveau de batterie, autonomie, charge, VA et watts, et pourquoi l'autonomie affichée saute.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Du même développeur</div><h2 class="sec-title">Autres applications de MiyaraHub</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/fr/avr-maestro/">AVR Maestro pour Denon Marantz</a></h4><p>Note de <span class="dev-rate" data-app="avr-maestro">4,8 sur 424 évaluations</span> sur Google Play, l'App Store et le Microsoft Store, en décembre 2026.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/fr/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>Note de <span class="dev-rate" data-app="projector-pilot">5,0 sur 2 évaluations</span> sur l'App Store et le Microsoft Store, en décembre 2026.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/fr/synology-manager/">Syno Manager</a></h4><p>Note de <span class="dev-rate" data-app="synology-manager">4,5 sur 14 évaluations</span> sur l'App Store, en décembre 2026.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>Mentions légales &amp; marques</h3>
+            <p>UPSight est une application tierce indépendante, développée et publiée par MiyaraHub Technologies LLC. Elle n'est ni créée par, ni affiliée à, ni approuvée par, ni sponsorisée par, ni officiellement liée à CyberPower, Eaton, APC, Schneider Electric, Tripp Lite, Vertiv, Synology ni à aucun autre fabricant.</p>
+            <p>« CyberPower », « Eaton », « APC », « Back-UPS », « Smart-UPS », « Tripp Lite », « Vertiv », « Liebert », « Synology », « DiskStation » et tous les noms de produits et logos associés sont des marques commerciales ou des marques déposées de leurs propriétaires respectifs, utilisées ici uniquement à des fins d'identification et de compatibilité.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>Prêt à surveiller votre alimentation ?</h2>
+            <p>Procurez-vous UPSight sur la plateforme de votre choix - un achat unique de $9.99, sans abonnement.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dups-status-codes" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. Tous droits réservés.</div>
+            <ul>
+                <li><a href="/fr/">Accueil</a></li>
+                <li><a href="/fr/support/">Assistance</a></li>
+                <li><a href="/fr/privacy.html">Confidentialité</a></li>
+                <li><a href="/fr/terms.html">Conditions</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="Applications MiyaraHub"><span class="fa-h">Applications</span><a href="/fr/avr-maestro/">AVR Maestro</a><a href="/fr/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/fr/synology-manager/">Syno Manager</a><a href="/fr/upsight/">UPSight</a><a href="/fr/fury-path/">FuryPath</a><a href="/fr/uc-remote/">UC Remote</a><a href="/fr/almanox/">Almanox</a><a href="/fr/nexus-deck/">NexusDeck</a><a href="/fr/avr-maestro-mc/">AVR Maestro MC</a><a href="/fr/network-deck/">Network Deck</a><a href="/fr/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/fr/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/fr/elan-audio-lab/">Elan Audio Lab</a><a href="/fr/support/">Assistance</a></div>
+    <p class="foot-tm">Les applications MiyaraHub sont indépendantes et ne sont ni affiliées, ni approuvées, ni parrainées par les fabricants du matériel et des services avec lesquels elles fonctionnent. Toutes les marques appartiennent à leurs propriétaires respectifs. <a href="/fr/#legal">Mentions relatives aux marques</a> &middot; <a href="/fr/accessibility.html">Accessibilité</a> &middot; <a href="/fr/legal-notice.html">Mentions légales</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

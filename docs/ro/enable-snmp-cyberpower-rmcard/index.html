@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ro" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activează SNMP pe un CyberPower RMCARD</title>
+    <meta name="description" content="Pas cu pas: activează SNMP v1, v2c sau v3 pe un CyberPower RMCARD205 sau RMCARD305 și setează un community sigur, doar citire.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ro_RO">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="Activează SNMP pe un CyberPower RMCARD">
+    <meta property="og:description" content="Pas cu pas: activează SNMP v1, v2c sau v3 pe un CyberPower RMCARD205 sau RMCARD305 și setează un community sigur, doar citire.">
+    <meta property="og:url" content="https://miyarahub.com/ro/enable-snmp-cyberpower-rmcard/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Activează SNMP pe un CyberPower RMCARD">
+    <meta name="twitter:description" content="Pas cu pas: activează SNMP v1, v2c sau v3 pe un CyberPower RMCARD205 sau RMCARD305 și setează un community sigur, doar citire.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="enable SNMP RMCARD205, RMCARD305 SNMP, CyberPower SNMP community, CyberPower SNMPv3">
+    <link rel="canonical" href="https://miyarahub.com/ro/enable-snmp-cyberpower-rmcard/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/enable-snmp-cyberpower-rmcard/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Studio software mic și independent, care creează aplicații native, platforme web full-stack și de e-commerce, instrumente de sisteme și monitorizare, integrări cu dispozitive și fluxuri DevOps.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "ro", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/enable-snmp-cyberpower-rmcard/#webpage", "url": "https://miyarahub.com/enable-snmp-cyberpower-rmcard/", "name": "Activează SNMP pe un CyberPower RMCARD", "description": "Pas cu pas: activează SNMP v1, v2c sau v3 pe un CyberPower RMCARD205 sau RMCARD305 și setează un community sigur, doar citire.", "inLanguage": "ro", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/enable-snmp-cyberpower-rmcard/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/enable-snmp-cyberpower-rmcard/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/cyberpower-ups-monitor/", "https://miyarahub.com/snmp-ups-not-responding/", "https://miyarahub.com/snmp-ups-monitor/", "https://miyarahub.com/ups-self-test/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/enable-snmp-cyberpower-rmcard/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Acasă", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "RMCARD SNMP", "item": "https://miyarahub.com/enable-snmp-cyberpower-rmcard/"}]}, {"@type": "HowTo", "@id": "https://miyarahub.com/enable-snmp-cyberpower-rmcard/#howto", "name": "Cum activez SNMP pe placă?", "step": [{"@type": "HowToStep", "position": 1, "name": "Deschide placa", "text": "Tastează adresa IP a plăcii într-un browser și autentifică-te cu un cont de administrator.", "url": "https://miyarahub.com/enable-snmp-cyberpower-rmcard/#setup"}, {"@type": "HowToStep", "position": 2, "name": "Mergi la pagina SNMP", "text": "Deschide System, Network Service, SNMPv1 Service. Aceeași pagină se folosește și pentru v2c.", "url": "https://miyarahub.com/enable-snmp-cyberpower-rmcard/#setup"}, {"@type": "HowToStep", "position": 3, "name": "Permite accesul", "text": "Setează Allow Access la Enable. Lasă portul la 161.", "url": "https://miyarahub.com/enable-snmp-cyberpower-rmcard/#setup"}, {"@type": "HowToStep", "position": 4, "name": "Editează un community", "text": "Alege o intrare, tastează propriul nume de community și setează tipul de acces la Read Only.", "url": "https://miyarahub.com/enable-snmp-cyberpower-rmcard/#setup"}, {"@type": "HowToStep", "position": 5, "name": "Limitează adresa", "text": "Introdu adresa telefonului sau un interval care o include. O intrare 0.0.0.0 permite oricărui dispozitiv din rețea să interogheze.", "url": "https://miyarahub.com/enable-snmp-cyberpower-rmcard/#setup"}, {"@type": "HowToStep", "position": 6, "name": "Dezactivează restul", "text": "Setează tipul de acces al celorlalte intrări la Forbidden, apoi aplică modificarea.", "url": "https://miyarahub.com/enable-snmp-cyberpower-rmcard/#setup"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/enable-snmp-cyberpower-rmcard/#faq", "url": "https://miyarahub.com/enable-snmp-cyberpower-rmcard/", "mainEntity": [{"@type": "Question", "name": "Trebuie să repornesc RMCARD?", "acceptedAnswer": {"@type": "Answer", "text": "Aplicarea modificării este de obicei suficientă. Dacă placa tot nu răspunde după un minut, repornește-o din meniul System. UPS-ul continuă să alimenteze dispozitivele."}}, {"@type": "Question", "name": "Care este diferența dintre Read Only și Write/Read?", "acceptedAnswer": {"@type": "Answer", "text": "Read Only permite unui program să vadă valorile. Write/Read îi permite și să le modifice. UPSight monitorizează cu Read Only și are nevoie de acces de scriere doar pentru a porni un autotest."}}, {"@type": "Question", "name": "Nu știu adresa IP a plăcii. Cum o găsesc?", "acceptedAnswer": {"@type": "Answer", "text": "Caută în lista de dispozitive a routerului sau folosește instrumentul CyberPower pentru găsirea plăcilor în rețea. Și un afișaj de pe UPS o poate arăta."}}, {"@type": "Question", "name": "Există SNMP pe vechiul RMCARD202?", "acceptedAnswer": {"@type": "Answer", "text": "Da, NUT listează RMCARD100, 201, 202, 205 și 301 cu driverul său SNMP. Meniurile de pe plăcile mai vechi pot arăta diferit."}}, {"@type": "Question", "name": "Funcționează RMCARD400?", "acceptedAnswer": {"@type": "Answer", "text": "CyberPower îl vinde ca placă mai nouă. Nu avem niciun rezultat pentru el. Dacă oferă același CyberPower MIB, UPSight îl citește. Apasă „Testează conexiunea”."}}, {"@type": "Question", "name": "Pot folosi PowerPanel și UPSight placa în același timp?", "acceptedAnswer": {"@type": "Answer", "text": "Da. O placă răspunde mai multor programe. Dă fiecăruia propriul community dacă vrei să oprești ulterior unul dintre ele."}}, {"@type": "Question", "name": "Cum testez placa fără UPSight?", "acceptedAnswer": {"@type": "Answer", "text": "Rulează snmpwalk de pe un calculator cu adresa, community și OID-ul 1.3.6.1.4.1.3808. Aceasta este partea CyberPower din arbore."}}, {"@type": "Question", "name": "Ce algoritmi SNMPv3 pot alege pe placă?", "acceptedAnswer": {"@type": "Answer", "text": "UPSight cunoaște MD5 și SHA pentru autentificare și DES și AES pentru criptare. Alege dintre acestea pe placă. O placă setată la SHA-256 sau AES-256 nu se va conecta."}}, {"@type": "Question", "name": "Ar trebui să folosesc v1 sau v2c cu placa?", "acceptedAnswer": {"@type": "Answer", "text": "Ambele au funcționat în testul nostru. Alege v2c. Niciuna nu criptează, așa că folosește v3 într-o rețea pe care o împarți cu alții."}}, {"@type": "Question", "name": "Pot lăsa community-ul implicit?", "acceptedAnswer": {"@type": "Answer", "text": "Mai bine nu. Oricine din rețea îl poate ghici. Un nume propriu pentru citire este o protecție suficientă pentru majoritatea locuințelor."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/ro/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="Logo MiyaraHub"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="Meniu"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="Limbă">
+            <li><a href="/ro/" onclick="closeNav()">Acasă</a></li>
+            <li><a href="/ro/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#setup" onclick="closeNav()">Configurare</a></li>
+            <li><a href="#faq" onclick="closeNav()">Întrebări frecvente</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/ro/">MiyaraHub</a> / <a href="/ro/upsight/">UPSight</a> / RMCARD SNMP</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · CyberPower RMCARD205 și RMCARD305</span><span class="h1t">Activează SNMP pe un CyberPower RMCARD.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">Pagina web a plăcii poate funcționa în timp ce SNMP este oprit. Acești pași îl activează doar pentru citire, adică tot ce are nevoie o aplicație de monitorizare.</p>
+            <div class="store-row"><a class="btn primary" href="/ro/upsight/">Vezi UPSight</a></div>
+        </div>
+    </header>
+
+    <section id="setup" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Configurare</div><h2 class="sec-title">Cum activez SNMP pe placă?</h2><p class="sec-desc">Numele meniurilor provin din manualul CyberPower pentru RMCARD205 și RMCARD305.</p></div>
+            <div class="steps">
+                <div class="step fade"><div class="n">1</div><h3>Deschide placa</h3><p>Tastează adresa IP a plăcii într-un browser și autentifică-te cu un cont de administrator.</p></div>
+                <div class="step fade"><div class="n">2</div><h3>Mergi la pagina SNMP</h3><p>Deschide System, Network Service, SNMPv1 Service. Aceeași pagină se folosește și pentru v2c.</p></div>
+                <div class="step fade"><div class="n">3</div><h3>Permite accesul</h3><p>Setează Allow Access la Enable. Lasă portul la 161.</p></div>
+                <div class="step fade"><div class="n">4</div><h3>Editează un community</h3><p>Alege o intrare, tastează propriul nume de community și setează tipul de acces la Read Only.</p></div>
+                <div class="step fade"><div class="n">5</div><h3>Limitează adresa</h3><p>Introdu adresa telefonului sau un interval care o include. O intrare 0.0.0.0 permite oricărui dispozitiv din rețea să interogheze.</p></div>
+                <div class="step fade"><div class="n">6</div><h3>Dezactivează restul</h3><p>Setează tipul de acces al celorlalte intrări la Forbidden, apoi aplică modificarea.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="v3">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">SNMP v3</div><h2 class="sec-title">Cum folosesc SNMP v3 pe un RMCARD?</h2><p class="sec-desc">v3 are pagina sa, lângă pagina v1.</p></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Pe placă</h4><p>Deschide SNMPv3 Service, permite accesul și editează un utilizator: nume, parolă de autentificare și parolă de confidențialitate.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>În UPSight</h4><p>Alege SNMP v3 și introdu același utilizator, aceleași metode și parole. UPSight acceptă v3. Testele noastre cu un UPS CyberPower au folosit v1 și v2c.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="app" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Aplicația</div><h2 class="sec-title">Ce primesc cu UPSight?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Alerte</h4><p>UPSight te alertează la o pană de curent, baterie slabă, sarcină mare și defecțiuni cât timp aplicația este deschisă. Din versiunea 2.1.0 verifică și în fundal: aproximativ la fiecare 15 minute pe Android, când sistemul permite pe iPhone și iPad și cât timp aplicația rulează pe un Mac. Windows nu are verificări în fundal.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Rețeaua ta, fără cont</h4><p>UPSight comunică direct cu UPS-ul sau cu serverul tău NUT. Între ele nu există niciun cont și niciun cloud. Pentru acces din exterior, folosește un VPN.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Un singur preț</h4><p>$9.99 o singură dată în fiecare magazin. Fără abonament, fără reclame și fără achiziții în aplicație.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>Hardware testat</h4><p>UPSight a fost testat cu un CyberPower PR1500RTXL2UC prin SNMP v1 și v2c și cu un CyberPower PR1500RT2U printr-un server NUT pe un NAS Synology. Ambele teste au folosit aplicația Android.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Întrebări frecvente</div><h2 class="sec-title">Întrebări frecvente.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Trebuie să repornesc RMCARD? <span class="arw">+</span></div><div class="a"><div class="a-in">Aplicarea modificării este de obicei suficientă. Dacă placa tot nu răspunde după un minut, repornește-o din meniul System. UPS-ul continuă să alimenteze dispozitivele.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Care este diferența dintre Read Only și Write/Read? <span class="arw">+</span></div><div class="a"><div class="a-in">Read Only permite unui program să vadă valorile. Write/Read îi permite și să le modifice. UPSight monitorizează cu Read Only și are nevoie de acces de scriere doar pentru a porni un autotest.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Nu știu adresa IP a plăcii. Cum o găsesc? <span class="arw">+</span></div><div class="a"><div class="a-in">Caută în lista de dispozitive a routerului sau folosește instrumentul CyberPower pentru găsirea plăcilor în rețea. Și un afișaj de pe UPS o poate arăta.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Există SNMP pe vechiul RMCARD202? <span class="arw">+</span></div><div class="a"><div class="a-in">Da, NUT listează RMCARD100, 201, 202, 205 și 301 cu driverul său SNMP. Meniurile de pe plăcile mai vechi pot arăta diferit.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Funcționează RMCARD400? <span class="arw">+</span></div><div class="a"><div class="a-in">CyberPower îl vinde ca placă mai nouă. Nu avem niciun rezultat pentru el. Dacă oferă același CyberPower MIB, UPSight îl citește. Apasă „Testează conexiunea”.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Pot folosi PowerPanel și UPSight placa în același timp? <span class="arw">+</span></div><div class="a"><div class="a-in">Da. O placă răspunde mai multor programe. Dă fiecăruia propriul community dacă vrei să oprești ulterior unul dintre ele.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Cum testez placa fără UPSight? <span class="arw">+</span></div><div class="a"><div class="a-in">Rulează snmpwalk de pe un calculator cu adresa, community și OID-ul 1.3.6.1.4.1.3808. Aceasta este partea CyberPower din arbore.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Ce algoritmi SNMPv3 pot alege pe placă? <span class="arw">+</span></div><div class="a"><div class="a-in">UPSight cunoaște MD5 și SHA pentru autentificare și DES și AES pentru criptare. Alege dintre acestea pe placă. O placă setată la SHA-256 sau AES-256 nu se va conecta.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Ar trebui să folosesc v1 sau v2c cu placa? <span class="arw">+</span></div><div class="a"><div class="a-in">Ambele au funcționat în testul nostru. Alege v2c. Niciuna nu criptează, așa că folosește v3 într-o rețea pe care o împarți cu alții.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Pot lăsa community-ul implicit? <span class="arw">+</span></div><div class="a"><div class="a-in">Mai bine nu. Oricine din rețea îl poate ghici. Un nume propriu pentru citire este o protecție suficientă pentru majoritatea locuințelor.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Citește mai mult</div><h2 class="sec-title">Ghiduri conexe</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/ro/cyberpower-ups-monitor/">Aplicație pentru UPS CyberPower cu RMCARD</a></h4><p>Citește un UPS CyberPower prin placa de rețea RMCARD sau printr-un server NUT pe iPhone, iPad, Android, Mac sau Windows.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/ro/snmp-ups-not-responding/">UPS care nu răspunde la SNMP: rezolvare pas cu pas</a></h4><p>Placa UPS se deschide în browser, dar nu răspunde la SNMP? Verifică accesul SNMP, community, lista de adrese, portul și rețeaua.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/ro/snmp-ups-monitor/">Aplicație de monitorizare UPS prin SNMP: v1, v2c, v3</a></h4><p>Monitorizează placa de rețea a unui UPS prin SNMP de pe telefon sau calculator. Adresă, community, port UDP 161 și versiuni, explicate.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/ro/ups-self-test/">Autotest UPS: cum îl rulezi și citești rezultatul</a></h4><p>Ce face un autotest de baterie UPS, cum îl pornești dintr-o aplicație, ce UPS permite asta și ce înseamnă reușit sau eșuat.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">De la același dezvoltator</div><h2 class="sec-title">Alte aplicații de la MiyaraHub</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/ro/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>Evaluare <span class="dev-rate" data-app="avr-maestro">4.8 din 424 de evaluări</span> în Google Play, App Store și Microsoft Store, în decembrie 2026.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/ro/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>Evaluare <span class="dev-rate" data-app="projector-pilot">5.0 din 2 evaluări</span> în App Store și Microsoft Store, în decembrie 2026.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/ro/synology-manager/">Syno Manager</a></h4><p>Evaluare <span class="dev-rate" data-app="synology-manager">4.5 din 14 evaluări</span> în App Store, în decembrie 2026.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>Notificare juridică &amp; privind mărcile comerciale</h3>
+            <p>UPSight este o aplicație independentă, a unui terț, dezvoltată și publicată de MiyaraHub Technologies LLC. Nu este creată de CyberPower, Eaton, APC, Schneider Electric, Tripp Lite, Vertiv, Synology sau de alt producător, nu este afiliată, aprobată sau sponsorizată de aceștia și nu are nicio legătură oficială cu ei.</p>
+            <p>„CyberPower”, „Eaton”, „APC”, „Back-UPS”, „Smart-UPS”, „Tripp Lite”, „Vertiv”, „Liebert”, „Synology”, „DiskStation” și toate numele de produse și logourile asociate sunt mărci comerciale sau mărci comerciale înregistrate ale proprietarilor respectivi, folosite aici exclusiv în scop de identificare și compatibilitate.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>Ești gata să-ți supraveghezi alimentarea?</h2>
+            <p>Ia UPSight pe platforma ta preferată - o achiziție unică de $9.99, fără abonament.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Denable-snmp-cyberpower-rmcard" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. Toate drepturile rezervate.</div>
+            <ul>
+                <li><a href="/ro/">Acasă</a></li>
+                <li><a href="/ro/support/">Asistență</a></li>
+                <li><a href="/ro/privacy.html">Confidențialitate</a></li>
+                <li><a href="/ro/terms.html">Termeni</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="Aplicații MiyaraHub"><span class="fa-h">Aplicații</span><a href="/ro/avr-maestro/">AVR Maestro</a><a href="/ro/avr-maestro-onkyo-pioneer/">AVR Maestro pentru Onkyo Pioneer</a><a href="/ro/synology-manager/">Syno Manager</a><a href="/ro/upsight/">UPSight</a><a href="/ro/fury-path/">FuryPath</a><a href="/ro/uc-remote/">UC Remote</a><a href="/ro/almanox/">Almanox</a><a href="/ro/nexus-deck/">NexusDeck</a><a href="/ro/avr-maestro-mc/">AVR Maestro MC</a><a href="/ro/network-deck/">Network Deck</a><a href="/ro/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/ro/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/ro/elan-audio-lab/">Elan Audio Lab</a><a href="/ro/support/">Asistență</a></div>
+    <p class="foot-tm">Aplicațiile MiyaraHub sunt independente și nu sunt afiliate, susținute sau sponsorizate de producătorii echipamentelor și serviciilor cu care funcționează. Toate mărcile comerciale aparțin proprietarilor lor respectivi. <a href="/ro/#legal">Notificare privind mărcile comerciale</a> &middot; <a href="/ro/accessibility.html">Accesibilitate</a> &middot; <a href="/ro/legal-notice.html">Informații legale</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

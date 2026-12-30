@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="cs" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monitor UPS Legrand: Keor, Daker - UPSight</title>
+    <meta name="description" content="Čtěte UPS Legrand Keor nebo Daker přes SNMP kartou CS102, nebo přes USB a sériový port serverem NUT.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="cs_CZ">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="Monitor UPS Legrand: Keor, Daker - UPSight">
+    <meta property="og:description" content="Čtěte UPS Legrand Keor nebo Daker přes SNMP kartou CS102, nebo přes USB a sériový port serverem NUT.">
+    <meta property="og:url" content="https://miyarahub.com/cs/legrand-ups-monitor/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Monitor UPS Legrand: Keor, Daker - UPSight">
+    <meta name="twitter:description" content="Čtěte UPS Legrand Keor nebo Daker přes SNMP kartou CS102, nebo přes USB a sériový port serverem NUT.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="Legrand UPS monitor app, Legrand Keor, Daker DK Plus, CS102 SNMP card, Legrand Megaline, Legrand WHAD">
+    <link rel="canonical" href="https://miyarahub.com/cs/legrand-ups-monitor/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/legrand-ups-monitor/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/legrand-ups-monitor/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Malé nezávislé softwarové studio, které vytváří nativní aplikace, full-stack webové a e-commerce platformy, systémové a monitorovací nástroje, integrace zařízení a DevOps pipeline.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "cs", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/legrand-ups-monitor/#webpage", "url": "https://miyarahub.com/legrand-ups-monitor/", "name": "Monitor UPS Legrand: Keor, Daker - UPSight", "description": "Čtěte UPS Legrand Keor nebo Daker přes SNMP kartou CS102, nebo přes USB a sériový port serverem NUT.", "inLanguage": "cs", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/legrand-ups-monitor/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/legrand-ups-monitor/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/riello-ups-monitor/", "https://miyarahub.com/nut-server-setup/", "https://miyarahub.com/ups-battery-runtime-and-load/", "https://miyarahub.com/socomec-ups-monitor/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/legrand-ups-monitor/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Domů", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "Legrand", "item": "https://miyarahub.com/legrand-ups-monitor/"}]}, {"@type": "HowTo", "@id": "https://miyarahub.com/legrand-ups-monitor/#howto", "name": "Jak připojím UPSight ke kartě Legrand CS102?", "step": [{"@type": "HowToStep", "position": 1, "name": "Otevřete stránku SNMP", "text": "Přihlaste se na webovou stránku CS102 a otevřete Network, Protocols, SNMP.", "url": "https://miyarahub.com/legrand-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 2, "name": "Nastavte komunitu GET", "text": "Zadejte vlastní komunitu pro GET, což znamená čtení. Přístupová tabulka s adresami serverů slouží jen ke změnám a UPSight ji nepotřebuje.", "url": "https://miyarahub.com/legrand-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 3, "name": "Přidejte kartu v UPSight", "text": "Přidejte zařízení, zvolte verzi SNMP a zadejte IP adresu karty a komunitu pro čtení. Spusťte „Vyzkoušejte připojení“ a potom uložte.", "url": "https://miyarahub.com/legrand-ups-monitor/#setup"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/legrand-ups-monitor/#faq", "url": "https://miyarahub.com/legrand-ups-monitor/", "mainEntity": [{"@type": "Question", "name": "Funguje UPSight s Legrand Daker DK Plus?", "acceptedAnswer": {"@type": "Answer", "text": "Jsou dvě cesty: síťová karta CS102, nebo USB přes server NUT. NUT uvádí Daker DK Plus na USB i na sériovém portu. Ani jednu jsme netestovali."}}, {"@type": "Question", "name": "Co je karta CS102?", "acceptedAnswer": {"@type": "Answer", "text": "Je to karta Legrand, která připojí UPS do sítě. Příručka uvádí webový přístup, SNMP, Modbus a podporu standardní UPS MIB, RFC 1628. UPSight využívá část SNMP."}}, {"@type": "Question", "name": "Mohu doma sledovat Keor SP?", "acceptedAnswer": {"@type": "Answer", "text": "Keor SP má USB a je v seznamu NUT s ovladačem usbhid-ups. Připojte ho k malému počítači nebo NAS, na kterém běží NUT, a potom přidejte server do UPSight."}}, {"@type": "Question", "name": "Můj Keor Multiplug neukazuje dobu provozu. Je to závada?", "acceptedAnswer": {"@type": "Answer", "text": "Pravděpodobně ne. Malé modely s ovladačem nutdrv_qx často dobu provozu vůbec nehlásí. UPSight nechá hodnotu prázdnou, když ji server nepošle."}}, {"@type": "Question", "name": "Jak číst Megaline nebo WHAD?", "acceptedAnswer": {"@type": "Answer", "text": "Oba používají sériový kabel a ovladač metasys z NUT. Počítač bez sériového portu potřebuje převodník USB na sériový port."}}, {"@type": "Question", "name": "Musím svůj telefon zapsat do přístupové tabulky CS102?", "acceptedAnswer": {"@type": "Answer", "text": "Pro čtení ne. Příručka Legrand říká, že počítač, který v tabulce není, si stav UPS stále může zobrazit. Jen nemůže měnit nastavení."}}, {"@type": "Question", "name": "Jakou komunitu používá CS102?", "acceptedAnswer": {"@type": "Answer", "text": "Tu, kterou na její stránce SNMP zadáte pro GET. Komunitu SET v UPSight nepoužívejte, pokud nechcete spustit autotest."}}, {"@type": "Question", "name": "Co je KEOR SPE a funguje?", "acceptedAnswer": {"@type": "Answer", "text": "Keor SPE je UPS Legrand se slotem pro síťovou kartu. S kartou CS102 se jí UPSight může ptát přes SNMP. Nezkoušeli jsme to."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/cs/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="Logo MiyaraHub"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="Nabídka"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="Jazyk">
+            <li><a href="/cs/" onclick="closeNav()">Domů</a></li>
+            <li><a href="/cs/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#setup" onclick="closeNav()">Nastavení</a></li>
+            <li><a href="#faq" onclick="closeNav()">FAQ</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/cs/">MiyaraHub</a> / <a href="/cs/upsight/">UPSight</a> / Legrand</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · Legrand Keor, Daker, Niky</span><span class="h1t">Sledujte svou UPS Legrand z telefonu.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">Legrand prodává SNMP kartu CS102 pro část svého sortimentu a její příručka uvádí standardní UPS-MIB. Ostatní modely lze číst přes USB nebo sériový port pomocí NUT.</p>
+            <div class="store-row"><a class="btn primary" href="/cs/upsight/">Zobrazit UPSight</a></div>
+        </div>
+    </header>
+
+    <section id="setup" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Nastavení</div><h2 class="sec-title">Jak připojím UPSight ke kartě Legrand CS102?</h2><p class="sec-desc">Cesta pochází z příručky Legrand k CS102.</p></div>
+            <div class="steps">
+                <div class="step fade"><div class="n">1</div><h3>Otevřete stránku SNMP</h3><p>Přihlaste se na webovou stránku CS102 a otevřete Network, Protocols, SNMP.</p></div>
+                <div class="step fade"><div class="n">2</div><h3>Nastavte komunitu GET</h3><p>Zadejte vlastní komunitu pro GET, což znamená čtení. Přístupová tabulka s adresami serverů slouží jen ke změnám a UPSight ji nepotřebuje.</p></div>
+                <div class="step fade"><div class="n">3</div><h3>Přidejte kartu v UPSight</h3><p>Přidejte zařízení, zvolte verzi SNMP a zadejte IP adresu karty a komunitu pro čtení. Spusťte „Vyzkoušejte připojení“ a potom uložte.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="values">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Co vidíte</div><h2 class="sec-title">Co UPSight zobrazí u UPS Legrand?</h2><p class="sec-desc">Záleží na cestě dovnitř.</p></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Přes kartu CS102</h4><p>Hodnoty standardní UPS-MIB: stav napájení, napětí, frekvenci, zátěž, nabití, dobu provozu, napětí baterie a teplotu, pokud je UPS vyplní.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Přes NUT na USB nebo sériovém portu</h4><p>To, co hlásí ovladač NUT. Mnoho modelů s ovladačem nutdrv_qx dává napětí, zátěž a napětí baterie a nabití jen odhadem.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="models" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Modely</div><h2 class="sec-title">Které modely Legrand uvádí NUT?</h2><p class="sec-desc">Modely Keor, Daker a Niky používají nutdrv_qx nebo usbhid-ups. Modely Megaline a WHAD používají ovladač metasys na sériovém kabelu.</p></div>
+            <div class="tbl long"><table data-nut-models="37">
+                <thead><tr><th>Model</th><th>Připojení</th><th>Ovladač NUT</th></tr></thead>
+                <tbody>
+                <tr><td><code>Daker DK</code></td><td>Sériové</td><td><code>nutdrv_qx</code></td></tr>
+                <tr><td><code>Daker DK</code></td><td>USB</td><td><code>nutdrv_qx</code></td></tr>
+                <tr><td><code>Daker DK Plus</code></td><td>Sériové</td><td><code>nutdrv_qx</code></td></tr>
+                <tr><td><code>Daker DK Plus</code></td><td>USB</td><td><code>nutdrv_qx</code></td></tr>
+                <tr><td><code>Keor Line RT</code></td><td>Sériové</td><td><code>nutdrv_qx</code></td></tr>
+                <tr><td><code>Keor Line RT</code></td><td>USB</td><td><code>nutdrv_qx</code></td></tr>
+                <tr><td><code>Keor LP</code></td><td>Sériové</td><td><code>nutdrv_qx</code></td></tr>
+                <tr><td><code>Keor Multiplug</code></td><td>USB</td><td><code>nutdrv_qx</code></td></tr>
+                <tr><td><code>Keor S</code></td><td>Sériové</td><td><code>nutdrv_qx</code></td></tr>
+                <tr><td><code>Keor S</code></td><td>USB</td><td><code>nutdrv_qx</code></td></tr>
+                <tr><td><code>Keor PDU</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Keor SP</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Keor SPX</code></td><td>USB</td><td><code>nutdrv_qx</code></td></tr>
+                <tr><td><code>Megaline 1250</code></td><td>Sériové</td><td><code>metasys</code></td></tr>
+                <tr><td><code>Megaline 2500</code></td><td>Sériové</td><td><code>metasys</code></td></tr>
+                <tr><td><code>Megaline 3750</code></td><td>Sériové</td><td><code>metasys</code></td></tr>
+                <tr><td><code>Megaline 5000</code></td><td>Sériové</td><td><code>metasys</code></td></tr>
+                <tr><td><code>Megaline 5000 /2</code></td><td>Sériové</td><td><code>metasys</code></td></tr>
+                <tr><td><code>Megaline 6250 /2</code></td><td>Sériové</td><td><code>metasys</code></td></tr>
+                <tr><td><code>Megaline 7500 /2</code></td><td>Sériové</td><td><code>metasys</code></td></tr>
+                <tr><td><code>Megaline 8750 /2</code></td><td>Sériové</td><td><code>metasys</code></td></tr>
+                <tr><td><code>Megaline 10000 /2</code></td><td>Sériové</td><td><code>metasys</code></td></tr>
+                <tr><td><code>Niky</code></td><td>Sériové</td><td><code>nutdrv_qx</code></td></tr>
+                <tr><td><code>Niky</code></td><td>USB</td><td><code>nutdrv_qx</code></td></tr>
+                <tr><td><code>Niky S</code></td><td>Sériové</td><td><code>nutdrv_qx</code></td></tr>
+                <tr><td><code>Niky S</code></td><td>USB</td><td><code>nutdrv_qx</code></td></tr>
+                <tr><td><code>WHAD 800</code></td><td>Sériové</td><td><code>metasys</code></td></tr>
+                <tr><td><code>WHAD 1000</code></td><td>Sériové</td><td><code>metasys</code></td></tr>
+                <tr><td><code>WHAD 1250</code></td><td>Sériové</td><td><code>metasys</code></td></tr>
+                <tr><td><code>WHAD 1500</code></td><td>Sériové</td><td><code>metasys</code></td></tr>
+                <tr><td><code>WHAD 2000</code></td><td>Sériové</td><td><code>metasys</code></td></tr>
+                <tr><td><code>WHAD 2500</code></td><td>Sériové</td><td><code>metasys</code></td></tr>
+                <tr><td><code>WHAD CAB 1250</code></td><td>Sériové</td><td><code>metasys</code></td></tr>
+                <tr><td><code>WHAD CAB 2500</code></td><td>Sériové</td><td><code>metasys</code></td></tr>
+                <tr><td><code>WHAD HE 800</code></td><td>Sériové</td><td><code>metasys</code></td></tr>
+                <tr><td><code>WHAD HE 1000</code></td><td>Sériové</td><td><code>metasys</code></td></tr>
+                <tr><td><code>WHAD HE 1500</code></td><td>Sériové</td><td><code>metasys</code></td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="nut-config">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Soubory NUT</div><h2 class="sec-title">Jak vypadá záznam v ups.conf?</h2><p class="sec-desc">Keor SP na USB je uveden s usbhid-ups. Daker DK Plus používá nutdrv_qx.</p></div>
+            <pre class="conf">[legrand]
+    driver = nutdrv_qx
+    port = auto
+    desc = "Legrand Daker DK Plus"</pre>
+        </div>
+    </section>
+
+    <section id="proof" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Jak jisté to je?</div><h2 class="sec-title">Co jsme testovali a co ne?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Doklady pro tuto značku</h4><p>Výrobce dokumentuje pro svou síťovou kartu standardní UPS-MIB a UPSight tuto MIB čte. Na UPS této značky testován není.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Co jsme připojili</h4><p>UPSight byl testován s CyberPower PR1500RTXL2UC přes SNMP v1 a v2c a s CyberPower PR1500RT2U přes server NUT na Synology NAS. Oba testy proběhly s aplikací pro Android.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Odkud je seznam modelů</h4><p>Seznam na této stránce je zkopírován ze seznamu ovladačů NUT 2.8.5. Říká, který ovladač v NUT použít. Není to seznam modelů, které jsme vyzkoušeli.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="app">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Aplikace</div><h2 class="sec-title">Co s UPSight získám?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Upozornění</h4><p>UPSight vás upozorní na výpadek napájení, slabou baterii, vysokou zátěž a závady, dokud je aplikace otevřená. Od verze 2.1.0 kontroluje také na pozadí: přibližně každých 15 minut na Androidu, na iPhonu a iPadu tehdy, když to systém dovolí, a na Macu, dokud aplikace běží. Ve Windows kontroly na pozadí nejsou.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Vaše síť, žádný účet</h4><p>UPSight komunikuje s vaší UPS nebo serverem NUT přímo. Mezi nimi není žádný účet ani cloud. Pro přístup zvenčí použijte VPN.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Jedna cena</h4><p>$9.99 jednorázově v každém obchodě. Žádné předplatné, žádné reklamy a žádné nákupy v aplikaci.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">FAQ</div><h2 class="sec-title">Často kladené otázky.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Funguje UPSight s Legrand Daker DK Plus? <span class="arw">+</span></div><div class="a"><div class="a-in">Jsou dvě cesty: síťová karta CS102, nebo USB přes server NUT. NUT uvádí Daker DK Plus na USB i na sériovém portu. Ani jednu jsme netestovali.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Co je karta CS102? <span class="arw">+</span></div><div class="a"><div class="a-in">Je to karta Legrand, která připojí UPS do sítě. Příručka uvádí webový přístup, SNMP, Modbus a podporu standardní UPS MIB, RFC 1628. UPSight využívá část SNMP.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Mohu doma sledovat Keor SP? <span class="arw">+</span></div><div class="a"><div class="a-in">Keor SP má USB a je v seznamu NUT s ovladačem usbhid-ups. Připojte ho k malému počítači nebo NAS, na kterém běží NUT, a potom přidejte server do UPSight.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Můj Keor Multiplug neukazuje dobu provozu. Je to závada? <span class="arw">+</span></div><div class="a"><div class="a-in">Pravděpodobně ne. Malé modely s ovladačem nutdrv_qx často dobu provozu vůbec nehlásí. UPSight nechá hodnotu prázdnou, když ji server nepošle.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Jak číst Megaline nebo WHAD? <span class="arw">+</span></div><div class="a"><div class="a-in">Oba používají sériový kabel a ovladač metasys z NUT. Počítač bez sériového portu potřebuje převodník USB na sériový port.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Musím svůj telefon zapsat do přístupové tabulky CS102? <span class="arw">+</span></div><div class="a"><div class="a-in">Pro čtení ne. Příručka Legrand říká, že počítač, který v tabulce není, si stav UPS stále může zobrazit. Jen nemůže měnit nastavení.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Jakou komunitu používá CS102? <span class="arw">+</span></div><div class="a"><div class="a-in">Tu, kterou na její stránce SNMP zadáte pro GET. Komunitu SET v UPSight nepoužívejte, pokud nechcete spustit autotest.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Co je KEOR SPE a funguje? <span class="arw">+</span></div><div class="a"><div class="a-in">Keor SPE je UPS Legrand se slotem pro síťovou kartu. S kartou CS102 se jí UPSight může ptát přes SNMP. Nezkoušeli jsme to.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Číst dále</div><h2 class="sec-title">Související příručky</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/cs/riello-ups-monitor/">Monitor UPS Riello s kartou NetMan 204</a></h4><p>Čtěte UPS Riello přes SNMP kartou NetMan 204, nebo přes USB a sériový port serverem NUT.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/cs/nut-server-setup/">Nastavení serveru NUT pro aplikaci k UPS</a></h4><p>Nastavte server NUT v Linuxu, aby aplikace mohla číst vaši UPS: ups.conf, upsd.conf, LISTEN, port 3493 a uživatel jen pro čtení.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/cs/ups-battery-runtime-and-load/">Výdrž, zátěž a baterie UPS: vysvětlení</a></h4><p>Jak dlouho UPS vydrží? Co znamená nabití, výdrž, zátěž, VA a watty a proč údaj o výdrži skáče.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/cs/socomec-ups-monitor/">Monitor UPS Socomec: NETYS přes NUT</a></h4><p>Čtěte UPS Socomec NETYS nebo MASTERYS přes server NUT, který komunikuje s její kartou Net Vision nebo sériovým portem.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Od stejného vývojáře</div><h2 class="sec-title">Další aplikace od MiyaraHub</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/cs/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>Hodnocení <span class="dev-rate" data-app="avr-maestro">4.8 z 424 hodnocení</span> v Google Play, App Store a Microsoft Store k prosinci 2026.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/cs/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>Hodnocení <span class="dev-rate" data-app="projector-pilot">5.0 z 2 hodnocení</span> v App Store a Microsoft Store k prosinci 2026.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/cs/synology-manager/">Syno Manager</a></h4><p>Hodnocení <span class="dev-rate" data-app="synology-manager">4.5 ze 14 hodnocení</span> v App Store k prosinci 2026.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>Právní upozornění &amp; ochranné známky</h3>
+            <p>UPSight je nezávislá aplikace třetí strany vyvinutá a vydaná společností MiyaraHub Technologies LLC. Nevytvořily ji společnosti Legrand, CyberPower, Eaton, APC, Schneider Electric, Tripp Lite, Vertiv, Synology ani žádný jiný výrobce, není s nimi spojena, není jimi schválena ani sponzorována a nemá s nimi žádné oficiální vazby.</p>
+            <p>„Legrand“, „Keor“, „Daker“, „CyberPower“, „Eaton“, „APC“, „Back-UPS“, „Smart-UPS“, „Tripp Lite“, „Vertiv“, „Liebert“, „Synology“, „DiskStation“ a všechny související názvy produktů a loga jsou ochranné známky nebo registrované ochranné známky jejich příslušných vlastníků, zde použité pouze pro účely identifikace a kompatibility.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>Připraveni sledovat své napájení?</h2>
+            <p>Pořiďte si UPSight na své platformě - jednorázový nákup za $9.99, žádné předplatné.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dlegrand-ups-monitor" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. Všechna práva vyhrazena.</div>
+            <ul>
+                <li><a href="/cs/">Domů</a></li>
+                <li><a href="/cs/support/">Podpora</a></li>
+                <li><a href="/cs/privacy.html">Soukromí</a></li>
+                <li><a href="/cs/terms.html">Podmínky</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="Aplikace MiyaraHub"><span class="fa-h">Aplikace</span><a href="/cs/avr-maestro/">AVR Maestro</a><a href="/cs/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/cs/synology-manager/">Syno Manager</a><a href="/cs/upsight/">UPSight</a><a href="/cs/fury-path/">FuryPath</a><a href="/cs/uc-remote/">UC Remote</a><a href="/cs/almanox/">Almanox</a><a href="/cs/nexus-deck/">NexusDeck</a><a href="/cs/avr-maestro-mc/">AVR Maestro MC</a><a href="/cs/network-deck/">Network Deck</a><a href="/cs/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/cs/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/cs/elan-audio-lab/">Elan Audio Lab</a><a href="/cs/support/">Podpora</a></div>
+    <p class="foot-tm">Aplikace MiyaraHub jsou nezávislé a nejsou přidružené k výrobcům hardwaru a služeb, se kterými spolupracují, ani jimi schválené či sponzorované. Všechny ochranné známky patří jejich příslušným vlastníkům. <a href="/cs/#legal">Upozornění o ochranných známkách</a> &middot; <a href="/cs/accessibility.html">Přístupnost</a> &middot; <a href="/cs/legal-notice.html">Právní informace</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

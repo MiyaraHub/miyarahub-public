@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="id" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mulai Memakai UPSight: Tambahkan UPS Anda</title>
+    <meta name="description" content="Dari pemasangan hingga pembacaan pertama: yang diperlukan, cara menambah UPS via SNMP atau NUT, dan isi tiap tab.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="id_ID">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="Mulai Memakai UPSight: Tambahkan UPS Anda">
+    <meta property="og:description" content="Dari pemasangan hingga pembacaan pertama: yang diperlukan, cara menambah UPS via SNMP atau NUT, dan isi tiap tab.">
+    <meta property="og:url" content="https://miyarahub.com/id/upsight-getting-started/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mulai Memakai UPSight: Tambahkan UPS Anda">
+    <meta name="twitter:description" content="Dari pemasangan hingga pembacaan pertama: yang diperlukan, cara menambah UPS via SNMP atau NUT, dan isi tiap tab.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="UPSight setup, UPSight getting started, UPSight add device, UPSight guide">
+    <link rel="canonical" href="https://miyarahub.com/id/upsight-getting-started/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/upsight-getting-started/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/upsight-getting-started/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/upsight-getting-started/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/upsight-getting-started/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/upsight-getting-started/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/upsight-getting-started/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/upsight-getting-started/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/upsight-getting-started/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/upsight-getting-started/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/upsight-getting-started/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/upsight-getting-started/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/upsight-getting-started/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/upsight-getting-started/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/upsight-getting-started/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/upsight-getting-started/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/upsight-getting-started/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/upsight-getting-started/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/upsight-getting-started/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/upsight-getting-started/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/upsight-getting-started/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/upsight-getting-started/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/upsight-getting-started/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/upsight-getting-started/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/upsight-getting-started/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/upsight-getting-started/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/upsight-getting-started/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/upsight-getting-started/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/upsight-getting-started/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/upsight-getting-started/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/upsight-getting-started/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/upsight-getting-started/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Studio software independen berskala kecil yang membangun aplikasi native, platform web full-stack dan e-commerce, sistem dan alat pemantauan, integrasi perangkat, serta pipeline DevOps.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "id", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/upsight-getting-started/#webpage", "url": "https://miyarahub.com/upsight-getting-started/", "name": "Mulai Memakai UPSight: Tambahkan UPS Anda", "description": "Dari pemasangan hingga pembacaan pertama: yang diperlukan, cara menambah UPS via SNMP atau NUT, dan isi tiap tab.", "inLanguage": "id", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/upsight-getting-started/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/upsight-getting-started/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/upsight-settings/", "https://miyarahub.com/upsight-help/", "https://miyarahub.com/compatible-ups/", "https://miyarahub.com/snmp-vs-nut/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/upsight-getting-started/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "Memulai", "item": "https://miyarahub.com/upsight-getting-started/"}]}, {"@type": "HowTo", "@id": "https://miyarahub.com/upsight-getting-started/#howto", "name": "Bagaimana cara menambahkan UPS pertama saya?", "step": [{"@type": "HowToStep", "position": 1, "name": "Buka panduan penyiapan", "text": "Mulai versi 2.1.0, panduan terbuka sendiri pada pemasangan baru. Anda bisa membukanya lagi di Setelan.", "url": "https://miyarahub.com/upsight-getting-started/#setup"}, {"@type": "HowToStep", "position": 2, "name": "Masukkan alamat", "text": "Ketik alamat IP dan pilih SNMP atau NUT.", "url": "https://miyarahub.com/upsight-getting-started/#setup"}, {"@type": "HowToStep", "position": 3, "name": "Jalankan Uji koneksi", "text": "UPSight menemukan mereknya dan memilih driver. Jika uji gagal, pesannya menyebutkan apa yang perlu diperiksa.", "url": "https://miyarahub.com/upsight-getting-started/#setup"}, {"@type": "HowToStep", "position": 4, "name": "Simpan perangkat", "text": "Beri nama yang Anda kenal, seperti Rak atau Kantor.", "url": "https://miyarahub.com/upsight-getting-started/#setup"}, {"@type": "HowToStep", "position": 5, "name": "Atur peringatan", "text": "Izinkan notifikasi dan periksa batas untuk baterai lemah dan beban tinggi.", "url": "https://miyarahub.com/upsight-getting-started/#setup"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/upsight-getting-started/#faq", "url": "https://miyarahub.com/upsight-getting-started/", "mainEntity": [{"@type": "Question", "name": "Bagaimana cara menemukan alamat IP UPS saya?", "acceptedAnswer": {"@type": "Answer", "text": "Lihat daftar perangkat di router Anda. Kartu jaringan sering muncul dengan nama produsennya. Sebagian unit UPS menampilkan alamat di layarnya."}}, {"@type": "Question", "name": "SNMP atau NUT: mana yang saya pilih?", "acceptedAnswer": {"@type": "Answer", "text": "SNMP jika UPS sendiri memiliki soket jaringan. NUT jika UPS tersambung dengan kabel USB ke NAS atau komputer."}}, {"@type": "Question", "name": "Driver mana yang harus saya pilih?", "acceptedAnswer": {"@type": "Answer", "text": "Tidak perlu. Uji koneksi menemukan mereknya dan memilih driver. Tab Info pada perangkat menunjukkan driver yang dipakai."}}, {"@type": "Question", "name": "Berapa banyak unit UPS yang bisa saya tambahkan?", "acceptedAnswer": {"@type": "Answer", "text": "UPSight tidak menetapkan batas. Jika perangkatnya banyak, pilih interval polling yang lebih panjang, agar beban jaringan dan ponsel lebih ringan."}}, {"@type": "Question", "name": "Bagaimana cara memindahkan perangkat saya ke ponsel baru?", "acceptedAnswer": {"@type": "Answer", "text": "Ekspor konfigurasi di Setelan lalu impor di ponsel baru. Mulai versi 2.1.0, file tidak berisi kata sandi maupun community, jadi masukkan lagi keduanya."}}, {"@type": "Question", "name": "Bisakah saya melewati panduan penyiapan?", "acceptedAnswer": {"@type": "Answer", "text": "Bisa, setiap langkah punya cara untuk dilewati. Orang yang memperbarui dari versi lama tidak melihatnya sama sekali."}}, {"@type": "Question", "name": "Uji berhasil, tetapi ada nilai yang hilang. Apakah itu normal?", "acceptedAnswer": {"@type": "Answer", "text": "Ya. Uji menunjukkan bahwa UPSight bisa membaca UPS. Nilai mana yang masuk tergantung pada model dan pada kartu atau drivernya."}}, {"@type": "Question", "name": "Bisakah saya mencoba aplikasi tanpa UPS?", "acceptedAnswer": {"@type": "Answer", "text": "Tidak ada mode demo. Tanpa UPS, dasbor kosong."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/id/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="Logo MiyaraHub"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="Menu"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="Bahasa">
+            <li><a href="/id/" onclick="closeNav()">Beranda</a></li>
+            <li><a href="/id/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#need" onclick="closeNav()">Sebelum Anda mulai</a></li>
+            <li><a href="#faq" onclick="closeNav()">FAQ</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/id/">MiyaraHub</a> / <a href="/id/upsight/">UPSight</a> / Memulai</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · Langkah pertama</span><span class="h1t">Memulai UPSight: tambahkan UPS pertama Anda.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">Anda memerlukan satu alamat dan satu nama atau community. Jika sudah siap, pembacaan pertama hanya perlu beberapa menit.</p>
+            <div class="store-row"><a class="btn primary" href="/id/upsight/">Lihat UPSight</a></div>
+        </div>
+    </header>
+
+    <section id="need" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Sebelum Anda mulai</div><h2 class="sec-title">Apa yang saya perlukan?</h2><p class="sec-desc">Salah satu dari dua daftar sudah cukup.</p></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Untuk UPS dengan kartu jaringan</h4><p>Alamat IP kartu, versi SNMP, dan community baca. SNMP harus aktif.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Untuk UPS dengan kabel USB</h4><p>Alamat IP server NUT dan nama UPS di server itu. Pada NAS Synology, namanya ups.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="setup">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Langkah pertama</div><h2 class="sec-title">Bagaimana cara menambahkan UPS pertama saya?</h2></div>
+            <div class="steps">
+                <div class="step fade"><div class="n">1</div><h3>Buka panduan penyiapan</h3><p>Mulai versi 2.1.0, panduan terbuka sendiri pada pemasangan baru. Anda bisa membukanya lagi di Setelan.</p></div>
+                <div class="step fade"><div class="n">2</div><h3>Masukkan alamat</h3><p>Ketik alamat IP dan pilih SNMP atau NUT.</p></div>
+                <div class="step fade"><div class="n">3</div><h3>Jalankan Uji koneksi</h3><p>UPSight menemukan mereknya dan memilih driver. Jika uji gagal, pesannya menyebutkan apa yang perlu diperiksa.</p></div>
+                <div class="step fade"><div class="n">4</div><h3>Simpan perangkat</h3><p>Beri nama yang Anda kenal, seperti Rak atau Kantor.</p></div>
+                <div class="step fade"><div class="n">5</div><h3>Atur peringatan</h3><p>Izinkan notifikasi dan periksa batas untuk baterai lemah dan beban tinggi.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tabs" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Tab</div><h2 class="sec-title">Apa isi setiap tab UPS?</h2></div>
+            <div class="tbl"><table>
+                <thead><tr><th>Tab</th><th>Isi</th></tr></thead>
+                <tbody>
+                <tr><td>Ikhtisar</td><td>Aliran daya, muatan, waktu cadangan, dan beban</td></tr>
+                <tr><td>Daya</td><td>Tegangan masukan dan keluaran, frekuensi, arus, dan daya</td></tr>
+                <tr><td>Baterai</td><td>Muatan, waktu cadangan, tegangan, suhu, dan uji mandiri terakhir</td></tr>
+                <tr><td>Outlet</td><td>Outlet yang dicantumkan UPS, jika ada</td></tr>
+                <tr><td>Peristiwa</td><td>Apa yang terjadi pada UPS ini dan kapan</td></tr>
+                <tr><td>Info</td><td>Model, nomor seri, firmware, dan koneksi</td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="app">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Aplikasi</div><h2 class="sec-title">Apa yang saya dapat dengan UPSight?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Peringatan</h4><p>UPSight memperingatkan Anda tentang listrik padam, baterai lemah, beban tinggi, dan gangguan saat aplikasi terbuka. Mulai versi 2.1.0, aplikasi juga memeriksa di latar belakang: sekitar setiap 15 menit di Android, saat sistem mengizinkannya di iPhone dan iPad, dan selama aplikasi berjalan di Mac. Windows tidak memiliki pemeriksaan latar belakang.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Jaringan Anda, tanpa akun</h4><p>UPSight berkomunikasi langsung dengan UPS atau server NUT Anda. Tidak ada akun dan tidak ada cloud di antaranya. Untuk akses dari luar, gunakan VPN.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Satu harga</h4><p>$9.99 sekali per toko. Tanpa langganan, tanpa iklan, dan tanpa pembelian dalam aplikasi.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>Perangkat keras yang diuji</h4><p>UPSight diuji dengan CyberPower PR1500RTXL2UC lewat SNMP v1 dan v2c, serta dengan CyberPower PR1500RT2U lewat server NUT pada NAS Synology. Kedua pengujian memakai aplikasi Android.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">FAQ</div><h2 class="sec-title">Pertanyaan yang sering diajukan.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Bagaimana cara menemukan alamat IP UPS saya? <span class="arw">+</span></div><div class="a"><div class="a-in">Lihat daftar perangkat di router Anda. Kartu jaringan sering muncul dengan nama produsennya. Sebagian unit UPS menampilkan alamat di layarnya.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">SNMP atau NUT: mana yang saya pilih? <span class="arw">+</span></div><div class="a"><div class="a-in">SNMP jika UPS sendiri memiliki soket jaringan. NUT jika UPS tersambung dengan kabel USB ke NAS atau komputer.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Driver mana yang harus saya pilih? <span class="arw">+</span></div><div class="a"><div class="a-in">Tidak perlu. Uji koneksi menemukan mereknya dan memilih driver. Tab Info pada perangkat menunjukkan driver yang dipakai.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Berapa banyak unit UPS yang bisa saya tambahkan? <span class="arw">+</span></div><div class="a"><div class="a-in">UPSight tidak menetapkan batas. Jika perangkatnya banyak, pilih interval polling yang lebih panjang, agar beban jaringan dan ponsel lebih ringan.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Bagaimana cara memindahkan perangkat saya ke ponsel baru? <span class="arw">+</span></div><div class="a"><div class="a-in">Ekspor konfigurasi di Setelan lalu impor di ponsel baru. Mulai versi 2.1.0, file tidak berisi kata sandi maupun community, jadi masukkan lagi keduanya.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Bisakah saya melewati panduan penyiapan? <span class="arw">+</span></div><div class="a"><div class="a-in">Bisa, setiap langkah punya cara untuk dilewati. Orang yang memperbarui dari versi lama tidak melihatnya sama sekali.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Uji berhasil, tetapi ada nilai yang hilang. Apakah itu normal? <span class="arw">+</span></div><div class="a"><div class="a-in">Ya. Uji menunjukkan bahwa UPSight bisa membaca UPS. Nilai mana yang masuk tergantung pada model dan pada kartu atau drivernya.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Bisakah saya mencoba aplikasi tanpa UPS? <span class="arw">+</span></div><div class="a"><div class="a-in">Tidak ada mode demo. Tanpa UPS, dasbor kosong.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Baca selengkapnya</div><h2 class="sec-title">Panduan terkait</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/id/upsight-settings/">Pengaturan UPSight: Fungsi Setiap Opsi</a></h4><p>Semua pengaturan UPSight dijelaskan: peringatan, batas, interval polling, tema, ukuran teks, bahasa, cadangan, laporan crash.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/id/upsight-help/">Bantuan UPSight: Pesan dan Solusinya</a></h4><p>Arti pesan di UPSight, apa yang harus dicoba dulu, dan cara mengirim log kepada kami tanpa menampilkan alamat Anda.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/id/compatible-ups/">Merek dan Model UPS yang Kompatibel</a></h4><p>Merek UPS yang bekerja dengan UPSight: model yang diuji, kartu jaringan yang dibaca lewat SNMP, dan 1,381 model di daftar NUT.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/id/snmp-vs-nut/">SNMP vs NUT untuk Monitor UPS: Pilih Mana?</a></h4><p>SNMP memerlukan kartu jaringan di UPS. NUT memerlukan komputer dan kabel USB. Perbandingan biaya, nilai, port, dan keamanan.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Dari pengembang yang sama</div><h2 class="sec-title">Aplikasi lain dari MiyaraHub</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/id/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>Diberi nilai <span class="dev-rate" data-app="avr-maestro">4.8 dari 424 rating</span> di Google Play, App Store, dan Microsoft Store, per Desember 2026.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/id/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>Diberi nilai <span class="dev-rate" data-app="projector-pilot">5.0 dari 2 rating</span> di App Store dan Microsoft Store, per Desember 2026.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/id/synology-manager/">Syno Manager</a></h4><p>Diberi nilai <span class="dev-rate" data-app="synology-manager">4.5 dari 14 rating</span> di App Store, per Desember 2026.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>Pemberitahuan hukum &amp; merek dagang</h3>
+            <p>UPSight adalah aplikasi pihak ketiga yang independen, dikembangkan dan diterbitkan oleh MiyaraHub Technologies LLC. Aplikasi ini tidak dibuat oleh, tidak berafiliasi dengan, tidak didukung, tidak disponsori, dan tidak terhubung secara resmi dengan CyberPower, Eaton, APC, Schneider Electric, Tripp Lite, Vertiv, Synology, atau produsen lainnya.</p>
+            <p>"CyberPower," "Eaton," "APC," "Back-UPS," "Smart-UPS," "Tripp Lite," "Vertiv," "Liebert," "Synology," "DiskStation," dan semua nama produk serta logo terkait adalah merek dagang atau merek dagang terdaftar milik pemiliknya masing-masing, digunakan di sini hanya untuk keperluan identifikasi dan kompatibilitas.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>Siap memantau daya Anda?</h2>
+            <p>Dapatkan UPSight di platform pilihan Anda - pembelian satu kali $9.99, tanpa langganan.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dupsight-getting-started" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. Hak cipta dilindungi undang-undang.</div>
+            <ul>
+                <li><a href="/id/">Beranda</a></li>
+                <li><a href="/id/support/">Dukungan</a></li>
+                <li><a href="/id/privacy.html">Privasi</a></li>
+                <li><a href="/id/terms.html">Ketentuan</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="Aplikasi MiyaraHub"><span class="fa-h">Aplikasi</span><a href="/id/avr-maestro/">AVR Maestro</a><a href="/id/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/id/synology-manager/">Syno Manager</a><a href="/id/upsight/">UPSight</a><a href="/id/fury-path/">FuryPath</a><a href="/id/uc-remote/">UC Remote</a><a href="/id/almanox/">Almanox</a><a href="/id/nexus-deck/">NexusDeck</a><a href="/id/avr-maestro-mc/">AVR Maestro MC</a><a href="/id/network-deck/">Network Deck</a><a href="/id/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/id/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/id/elan-audio-lab/">Elan Audio Lab</a><a href="/id/support/">Dukungan</a></div>
+    <p class="foot-tm">Aplikasi MiyaraHub bersifat independen dan tidak berafiliasi dengan, didukung oleh, atau disponsori oleh pembuat perangkat keras dan layanan yang bekerja bersama aplikasi tersebut. Semua merek dagang adalah milik pemiliknya masing-masing. <a href="/id/#legal">Pemberitahuan merek dagang</a> &middot; <a href="/id/accessibility.html">Aksesibilitas</a> &middot; <a href="/id/legal-notice.html">Pemberitahuan hukum</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

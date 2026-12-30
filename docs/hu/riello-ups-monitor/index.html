@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="hu" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riello UPS-figyelő app NetMan 204-gyel - UPSight</title>
+    <meta name="description" content="Riello UPS olvasása SNMP-n NetMan 204 kártyán, vagy USB-n és soros porton NUT-szerveren keresztül.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="hu_HU">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="Riello UPS-figyelő app NetMan 204-gyel - UPSight">
+    <meta property="og:description" content="Riello UPS olvasása SNMP-n NetMan 204 kártyán, vagy USB-n és soros porton NUT-szerveren keresztül.">
+    <meta property="og:url" content="https://miyarahub.com/hu/riello-ups-monitor/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Riello UPS-figyelő app NetMan 204-gyel - UPSight">
+    <meta name="twitter:description" content="Riello UPS olvasása SNMP-n NetMan 204 kártyán, vagy USB-n és soros porton NUT-szerveren keresztül.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="Riello UPS monitor app, NetMan 204 SNMP, Riello Sentinel, Riello NPW, Riello NDG, riello_usb, riello_ser">
+    <link rel="canonical" href="https://miyarahub.com/hu/riello-ups-monitor/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/riello-ups-monitor/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/riello-ups-monitor/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/riello-ups-monitor/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/riello-ups-monitor/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/riello-ups-monitor/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/riello-ups-monitor/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/riello-ups-monitor/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/riello-ups-monitor/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/riello-ups-monitor/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/riello-ups-monitor/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/riello-ups-monitor/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/riello-ups-monitor/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/riello-ups-monitor/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/riello-ups-monitor/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/riello-ups-monitor/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/riello-ups-monitor/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/riello-ups-monitor/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/riello-ups-monitor/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/riello-ups-monitor/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/riello-ups-monitor/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/riello-ups-monitor/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/riello-ups-monitor/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/riello-ups-monitor/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/riello-ups-monitor/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/riello-ups-monitor/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/riello-ups-monitor/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/riello-ups-monitor/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/riello-ups-monitor/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/riello-ups-monitor/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/riello-ups-monitor/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/riello-ups-monitor/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Kis, független szoftverstúdió, amely natív alkalmazásokat, teljes körű webes és e-kereskedelmi platformokat, rendszer- és felügyeleti eszközöket, eszközintegrációkat és DevOps-folyamatokat fejleszt.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "hu", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/riello-ups-monitor/#webpage", "url": "https://miyarahub.com/riello-ups-monitor/", "name": "Riello UPS-figyelő app NetMan 204-gyel - UPSight", "description": "Riello UPS olvasása SNMP-n NetMan 204 kártyán, vagy USB-n és soros porton NUT-szerveren keresztül.", "inLanguage": "hu", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/riello-ups-monitor/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/riello-ups-monitor/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/ups-mib-rfc-1628/", "https://miyarahub.com/nut-server-setup/", "https://miyarahub.com/legrand-ups-monitor/", "https://miyarahub.com/ups-glossary/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/riello-ups-monitor/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Kezdőlap", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "Riello", "item": "https://miyarahub.com/riello-ups-monitor/"}]}, {"@type": "HowTo", "@id": "https://miyarahub.com/riello-ups-monitor/#howto", "name": "Hogyan csatlakoztatom az UPSightot egy NetMan 204-hez?", "step": [{"@type": "HowToStep", "position": 1, "name": "Engedélyezze az SNMP-t a kártyán", "text": "Jelentkezzen be rendszergazdaként a NetMan 204 weboldalán, nyissa meg az SNMP oldalt, és jelölje be az Enable SNMP opciót. Verziónak válassza az SNMPv1/v2 lehetőséget.", "url": "https://miyarahub.com/riello-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 2, "name": "Állítsa be a Get community nevet", "text": "A Get community az olvasási hozzáférésé. Írjon be saját nevet, a Set community maradjon használaton kívül, és mentsen. A kártya a módosítás alkalmazásához újraindul.", "url": "https://miyarahub.com/riello-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 3, "name": "Add hozzá a kártyát az UPSightban", "text": "Adjon hozzá egy eszközt, válassza ki az SNMP-verziót, majd adja meg a kártya IP-címét és az olvasási community nevet. Futtassa a „Csatlakozás ellenőrzése” funkciót, majd mentsen.", "url": "https://miyarahub.com/riello-ups-monitor/#setup"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/riello-ups-monitor/#faq", "url": "https://miyarahub.com/riello-ups-monitor/", "mainEntity": [{"@type": "Question", "name": "Támogatja az UPSight a Riello NetMan 204-et?", "acceptedAnswer": {"@type": "Answer", "text": "A Riello kézikönyve szerint a kártya az RFC 1628-at, más néven UPS-MIB-et követi, és az UPSight ezt a MIB-et olvassa. A párost hardveren nem teszteltük."}}, {"@type": "Question", "name": "Működik a régebbi NetMan 102 Plusszal?", "acceptedAnswer": {"@type": "Answer", "text": "A NUT az SNMP illesztőprogramjával két Sentinel modellt listáz e kártya mögött, tehát SNMP-n válaszol. Azt, hogy mindent kitölt-e, amit az UPSight kér, nem tudjuk. Ellenőrizze a kapcsolatot."}}, {"@type": "Question", "name": "Aktív az SNMP egy új NetMan 204-en?", "acceptedAnswer": {"@type": "Answer", "text": "A kézikönyv az SNMP-t a kártya szállításakor aktív szolgáltatások között sorolja fel. Mielőtt rá hagyatkozna, változtassa meg az alapértelmezett community neveket."}}, {"@type": "Question", "name": "Hogyan használok SNMP v3-at NetMan 204-en?", "acceptedAnswer": {"@type": "Answer", "text": "A kártya varázsló oldalán állítsa a verziót SNMPv3-ra, majd adja meg ugyanazt a felhasználót, hitelesítési és titkosítási beállításokat az UPSightban. Az UPSight támogatja a v3-at, de valódi UPS-en nem ellenőriztük."}}, {"@type": "Question", "name": "Melyik NUT-illesztőprogram való Riello UPS-hez?", "acceptedAnswer": {"@type": "Answer", "text": "USB-kábelhez a riello_usb, soros kábelhez a riello_ser illesztőprogramot használja. Mindkettő ugyanazokat a családokat fedi le, például NPW, NDG, VSD, SDH, SDL és SDU."}}, {"@type": "Question", "name": "Olvashatok háromfázisú Riello UPS-t, például Multi Sentryt?", "acceptedAnswer": {"@type": "Answer", "text": "A táblázatban vannak soros bejegyzések a nagyobb családokhoz. Az UPSight feszültségre és terhelésre egy-egy értéket mutat, így háromfázisú eszközön az egyes fázisokat nem látja külön."}}, {"@type": "Question", "name": "Rielloként mutatja az UPSight a Riello UPS-t?", "acceptedAnswer": {"@type": "Answer", "text": "Azt a nevet mutatja, amelyet a kártya vagy a NUT-szerver közöl. Saját nevet is adhat az eszköznek."}}, {"@type": "Question", "name": "Használható együtt a NetMan 204 és a NUT?", "acceptedAnswer": {"@type": "Answer", "text": "Igen. A NUT-ban van SNMP illesztőprogram a szabványos UPS-MIB-es kártyákhoz, így egy szerver olvashatja a kártyát a leállításhoz, miközben az UPSight a telefonjára olvassa."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/hu/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="MiyaraHub logó"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="Menü"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="Nyelv">
+            <li><a href="/hu/" onclick="closeNav()">Kezdőlap</a></li>
+            <li><a href="/hu/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#setup" onclick="closeNav()">Beállítás</a></li>
+            <li><a href="#faq" onclick="closeNav()">GYIK</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/hu/">MiyaraHub</a> / <a href="/hu/upsight/">UPSight</a> / Riello</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · Riello UPS és NetMan 204</span><span class="h1t">Figyelje a Riello UPS-ét a telefonjáról.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">A Riello NetMan 204 kártya egy SNMP-ügynök, amely a szabványos UPS-MIB-et használja. Az UPSightban van ehhez a MIB-hez egy általános illesztőprogram. A kártya nélküli modellek NUT-on keresztül mehetnek.</p>
+            <div class="store-row"><a class="btn primary" href="/hu/upsight/">Az UPSight megtekintése</a></div>
+        </div>
+    </header>
+
+    <section id="setup" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Beállítás</div><h2 class="sec-title">Hogyan csatlakoztatom az UPSightot egy NetMan 204-hez?</h2><p class="sec-desc">A mezőnevek a Riello NetMan 204 kézikönyvében szereplő nevek.</p></div>
+            <div class="steps">
+                <div class="step fade"><div class="n">1</div><h3>Engedélyezze az SNMP-t a kártyán</h3><p>Jelentkezzen be rendszergazdaként a NetMan 204 weboldalán, nyissa meg az SNMP oldalt, és jelölje be az Enable SNMP opciót. Verziónak válassza az SNMPv1/v2 lehetőséget.</p></div>
+                <div class="step fade"><div class="n">2</div><h3>Állítsa be a Get community nevet</h3><p>A Get community az olvasási hozzáférésé. Írjon be saját nevet, a Set community maradjon használaton kívül, és mentsen. A kártya a módosítás alkalmazásához újraindul.</p></div>
+                <div class="step fade"><div class="n">3</div><h3>Add hozzá a kártyát az UPSightban</h3><p>Adjon hozzá egy eszközt, válassza ki az SNMP-verziót, majd adja meg a kártya IP-címét és az olvasási community nevet. Futtassa a „Csatlakozás ellenőrzése” funkciót, majd mentsen.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="values">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Amit lát</div><h2 class="sec-title">Mit olvas ki az UPSight egy Riello UPS-ből?</h2><p class="sec-desc">Ezek az RFC 1628 szabványos objektumai, amelyeket az UPSight lekér. A Riello dönti el, melyik modell melyiket tölti ki.</p></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Teljesítmény</h4><p>Áramellátási állapot, bemeneti és kimeneti feszültség, frekvencia és terhelés.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Akkumulátor</h4><p>Töltöttség, becsült üzemidő, akkumulátorfeszültség és akkumulátor-hőmérséklet.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Általános eszközként jelenik meg</h4><p>A Riello márkának nincs saját illesztőprogramja az UPSightban. Az eszköz az általános UPS-MIB illesztőprogram alatt jelenik meg a kártya által közölt modellnévvel.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="models" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Modellek</div><h2 class="sec-title">Mely Riello modelleket sorolja fel a NUT?</h2><p class="sec-desc">A NUT-ban két, a Riello protokollhoz írt illesztőprogram van, egy USB-hez és egy soros porthoz. Két sor egy régebbi NetMan kártyán keresztül megy.</p></div>
+            <div class="tbl long"><table data-nut-models="52">
+                <thead><tr><th>Modell</th><th>Kapcsolat</th><th>NUT-illesztőprogram</th></tr></thead>
+                <tbody>
+                <tr><td><code>Sentinel SDL 6000-7</code></td><td>Hálózati kártya</td><td><code>snmp-ups</code></td></tr>
+                <tr><td><code>Sentinel Dual SDH 1000-7</code></td><td>Hálózati kártya</td><td><code>snmp-ups</code></td></tr>
+                <tr><td><code>IDG 400/600/800/1200/1600</code></td><td>USB</td><td><code>riello_usb</code></td></tr>
+                <tr><td><code>IPG 600/800</code></td><td>USB</td><td><code>riello_usb</code></td></tr>
+                <tr><td><code>WPG 400/600/800</code></td><td>USB</td><td><code>riello_usb</code></td></tr>
+                <tr><td><code>NPW 600/800/1000/1500/2000</code></td><td>USB</td><td><code>riello_usb</code></td></tr>
+                <tr><td><code>NDG 800/1000/1500/2000</code></td><td>USB</td><td><code>riello_usb</code></td></tr>
+                <tr><td><code>DVT 500/800/1100/1500/2000</code></td><td>USB</td><td><code>riello_usb</code></td></tr>
+                <tr><td><code>DVR 500/800/1100</code></td><td>USB</td><td><code>riello_usb</code></td></tr>
+                <tr><td><code>DVD 1500/2200/3000</code></td><td>USB</td><td><code>riello_usb</code></td></tr>
+                <tr><td><code>VST 800/1100/1500/2000</code></td><td>USB</td><td><code>riello_usb</code></td></tr>
+                <tr><td><code>VSR 800/1100</code></td><td>USB</td><td><code>riello_usb</code></td></tr>
+                <tr><td><code>VSD 1100/1500/2200/3000</code></td><td>USB</td><td><code>riello_usb</code></td></tr>
+                <tr><td><code>SEP 700/1000/1500/2200/3000</code></td><td>USB</td><td><code>riello_usb</code></td></tr>
+                <tr><td><code>SDH 1000/1500/2200/3000</code></td><td>USB</td><td><code>riello_usb</code></td></tr>
+                <tr><td><code>SDL 3300/4000/5000/6000/6500/8000/10000</code></td><td>USB</td><td><code>riello_usb</code></td></tr>
+                <tr><td><code>SDU 4000/5000/6000/8000/10000</code></td><td>USB</td><td><code>riello_usb</code></td></tr>
+                <tr><td><code>SPW</code></td><td>USB</td><td><code>riello_usb</code></td></tr>
+                <tr><td><code>SPT</code></td><td>USB</td><td><code>riello_usb</code></td></tr>
+                <tr><td><code>STW 5000/6000/8000/10000</code></td><td>USB</td><td><code>riello_usb</code></td></tr>
+                <tr><td><code>S3M</code></td><td>USB</td><td><code>riello_usb</code></td></tr>
+                <tr><td><code>S3T</code></td><td>USB</td><td><code>riello_usb</code></td></tr>
+                <tr><td><code>NDG 800/1000/1500/2000</code></td><td>Soros</td><td><code>riello_ser</code></td></tr>
+                <tr><td><code>DVT 500/800/1100/1500/2000</code></td><td>Soros</td><td><code>riello_ser</code></td></tr>
+                <tr><td><code>DVR 500/800/1100</code></td><td>Soros</td><td><code>riello_ser</code></td></tr>
+                <tr><td><code>DVD 1500/2200/3000</code></td><td>Soros</td><td><code>riello_ser</code></td></tr>
+                <tr><td><code>VST 800/1100/1500/2000</code></td><td>Soros</td><td><code>riello_ser</code></td></tr>
+                <tr><td><code>VSR 800/1100</code></td><td>Soros</td><td><code>riello_ser</code></td></tr>
+                <tr><td><code>VSD 1100/1500/2200/3000</code></td><td>Soros</td><td><code>riello_ser</code></td></tr>
+                <tr><td><code>SEP 700/1000/1500/2200/3000</code></td><td>Soros</td><td><code>riello_ser</code></td></tr>
+                <tr><td><code>SDH 1000/1500/2200/3000</code></td><td>Soros</td><td><code>riello_ser</code></td></tr>
+                <tr><td><code>SDL 3300/4000/5000/6000/6500/8000/10000</code></td><td>Soros</td><td><code>riello_ser</code></td></tr>
+                <tr><td><code>SDU 4000/5000/6000/8000/10000</code></td><td>Soros</td><td><code>riello_ser</code></td></tr>
+                <tr><td><code>SPW</code></td><td>Soros</td><td><code>riello_ser</code></td></tr>
+                <tr><td><code>SPT</code></td><td>Soros</td><td><code>riello_ser</code></td></tr>
+                <tr><td><code>STW 5000/6000/8000/10000</code></td><td>Soros</td><td><code>riello_ser</code></td></tr>
+                <tr><td><code>S3M</code></td><td>Soros</td><td><code>riello_ser</code></td></tr>
+                <tr><td><code>S3T</code></td><td>Soros</td><td><code>riello_ser</code></td></tr>
+                <tr><td><code>MCT</code></td><td>Soros</td><td><code>riello_ser</code></td></tr>
+                <tr><td><code>MST</code></td><td>Soros</td><td><code>riello_ser</code></td></tr>
+                <tr><td><code>MCM</code></td><td>Soros</td><td><code>riello_ser</code></td></tr>
+                <tr><td><code>MCT</code></td><td>Soros</td><td><code>riello_ser</code></td></tr>
+                <tr><td><code>MHE</code></td><td>Soros</td><td><code>riello_ser</code></td></tr>
+                <tr><td><code>MHT</code></td><td>Soros</td><td><code>riello_ser</code></td></tr>
+                <tr><td><code>MPT</code></td><td>Soros</td><td><code>riello_ser</code></td></tr>
+                <tr><td><code>MPM</code></td><td>Soros</td><td><code>riello_ser</code></td></tr>
+                <tr><td><code>NXE</code></td><td>Soros</td><td><code>riello_ser</code></td></tr>
+                <tr><td><code>(various)</code></td><td>Hálózati kártya</td><td><code>snmp-ups</code></td></tr>
+                <tr><td><code>(various)</code></td><td>Hálózati kártya</td><td><code>snmp-ups</code></td></tr>
+                <tr><td><code>(various)</code></td><td>Hálózati kártya</td><td><code>snmp-ups</code></td></tr>
+                <tr><td><code>(various)</code></td><td>Hálózati kártya</td><td><code>snmp-ups</code></td></tr>
+                <tr><td><code>(various)</code></td><td>Hálózati kártya</td><td><code>snmp-ups</code></td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="nut-config">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">NUT-fájlok</div><h2 class="sec-title">Hogyan néz ki a bejegyzés az ups.conf fájlban?</h2><p class="sec-desc">Az USB-s Riello a riello_usb illesztőprogramot használja.</p></div>
+            <pre class="conf">[riello]
+    driver = riello_usb
+    port = auto
+    desc = "Riello Sentinel SDU"</pre>
+        </div>
+    </section>
+
+    <section id="proof" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Mennyire biztos ez?</div><h2 class="sec-title">Mit teszteltünk, és mit nem?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Bizonyítékok ennél a márkánál</h4><p>A gyártó a hálózati kártyájához a szabványos UPS-MIB-et dokumentálja, és az UPSight ezt a MIB-et olvassa. E márka UPS-én nincs tesztelve.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Amit csatlakoztattunk</h4><p>Az UPSightot egy CyberPower PR1500RTXL2UC eszközzel SNMP v1 és v2c protokollon, valamint egy CyberPower PR1500RT2U eszközzel egy Synology NAS-on futó NUT-szerveren keresztül teszteltük. Mindkét teszt az Android appal történt.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Honnan származik a modelllista</h4><p>Az oldalon szereplő lista a NUT 2.8.5 illesztőprogram-listájából való. Azt mutatja meg, melyik illesztőprogramot kell a NUT-tal használni. Nem azoknak a modelleknek a listája, amelyeket kipróbáltunk.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="app">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Az app</div><h2 class="sec-title">Mit kapok az UPSighttal?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Értesítések</h4><p>Az UPSight riaszt áramkimaradásról, alacsony akkumulátorszintről, nagy terhelésről és hibákról, amíg az app nyitva van. A 2.1.0-s verziótól a háttérben is ellenőriz: Androidon nagyjából 15 percenként, iPhone-on és iPaden akkor, amikor a rendszer engedi, Macen pedig az app futása közben. Windowson nincs háttérellenőrzés.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Az Ön hálózata, fiók nélkül</h4><p>Az UPSight közvetlenül kommunikál az UPS-ével vagy a NUT-szerverével. Nincs köztük fiók és felhő. Kívülről való eléréshez használjon VPN-t.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Egyetlen ár</h4><p>$9.99 áruházanként egyszer. Nincs előfizetés, nincs hirdetés, és nincs vásárlás az alkalmazáson belül.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">GYIK</div><h2 class="sec-title">Gyakran ismételt kérdések.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Támogatja az UPSight a Riello NetMan 204-et? <span class="arw">+</span></div><div class="a"><div class="a-in">A Riello kézikönyve szerint a kártya az RFC 1628-at, más néven UPS-MIB-et követi, és az UPSight ezt a MIB-et olvassa. A párost hardveren nem teszteltük.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Működik a régebbi NetMan 102 Plusszal? <span class="arw">+</span></div><div class="a"><div class="a-in">A NUT az SNMP illesztőprogramjával két Sentinel modellt listáz e kártya mögött, tehát SNMP-n válaszol. Azt, hogy mindent kitölt-e, amit az UPSight kér, nem tudjuk. Ellenőrizze a kapcsolatot.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Aktív az SNMP egy új NetMan 204-en? <span class="arw">+</span></div><div class="a"><div class="a-in">A kézikönyv az SNMP-t a kártya szállításakor aktív szolgáltatások között sorolja fel. Mielőtt rá hagyatkozna, változtassa meg az alapértelmezett community neveket.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Hogyan használok SNMP v3-at NetMan 204-en? <span class="arw">+</span></div><div class="a"><div class="a-in">A kártya varázsló oldalán állítsa a verziót SNMPv3-ra, majd adja meg ugyanazt a felhasználót, hitelesítési és titkosítási beállításokat az UPSightban. Az UPSight támogatja a v3-at, de valódi UPS-en nem ellenőriztük.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Melyik NUT-illesztőprogram való Riello UPS-hez? <span class="arw">+</span></div><div class="a"><div class="a-in">USB-kábelhez a riello_usb, soros kábelhez a riello_ser illesztőprogramot használja. Mindkettő ugyanazokat a családokat fedi le, például NPW, NDG, VSD, SDH, SDL és SDU.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Olvashatok háromfázisú Riello UPS-t, például Multi Sentryt? <span class="arw">+</span></div><div class="a"><div class="a-in">A táblázatban vannak soros bejegyzések a nagyobb családokhoz. Az UPSight feszültségre és terhelésre egy-egy értéket mutat, így háromfázisú eszközön az egyes fázisokat nem látja külön.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Rielloként mutatja az UPSight a Riello UPS-t? <span class="arw">+</span></div><div class="a"><div class="a-in">Azt a nevet mutatja, amelyet a kártya vagy a NUT-szerver közöl. Saját nevet is adhat az eszköznek.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Használható együtt a NetMan 204 és a NUT? <span class="arw">+</span></div><div class="a"><div class="a-in">Igen. A NUT-ban van SNMP illesztőprogram a szabványos UPS-MIB-es kártyákhoz, így egy szerver olvashatja a kártyát a leállításhoz, miközben az UPSight a telefonjára olvassa.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Tovább</div><h2 class="sec-title">Kapcsolódó útmutatók</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/hu/ups-mib-rfc-1628/">UPS-MIB (RFC 1628) és OID-jai elmagyarázva</a></h4><p>Mi a szabványos UPS-MIB, melyek a fő OID-jai az akkumulátorhoz, bemenethez, kimenethez és terheléshez, és hogyan tesztelhető egy kártya az snmpwalk paranccsal.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/hu/nut-server-setup/">NUT-szerver beállítása UPS-apphoz</a></h4><p>NUT-szerver beállítása Linuxon, hogy egy app olvashassa az UPS-t: ups.conf, upsd.conf, LISTEN, 3493-as port és csak olvasási jogú felhasználó.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/hu/legrand-ups-monitor/">Legrand UPS-figyelő app: Keor, Daker</a></h4><p>Legrand Keor vagy Daker UPS olvasása SNMP-n CS102 kártyán, vagy USB-n és soros porton NUT-szerveren keresztül.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/hu/ups-glossary/">UPS-szótár: VA, AVR, üzemidő és más</a></h4><p>UPS-szavak rövid meghatározása: VA, watt, AVR, vonali interaktív, kettős konverzió, üzemidő, MIB, OID, NUT és mások.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Ugyanattól a fejlesztőtől</div><h2 class="sec-title">A MiyaraHub további appjai</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/hu/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>Értékelése <span class="dev-rate" data-app="avr-maestro">4,8, 424 értékelés alapján</span> a Google Playen, az App Store-ban és a Microsoft Store-ban, 2026 decemberi állapot.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/hu/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>Értékelése <span class="dev-rate" data-app="projector-pilot">5,0, 2 értékelés alapján</span> az App Store-ban és a Microsoft Store-ban, 2026 decemberi állapot.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/hu/synology-manager/">Syno Manager</a></h4><p>Értékelése <span class="dev-rate" data-app="synology-manager">4,5, 14 értékelés alapján</span> az App Store-ban, 2026 decemberi állapot.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>Jogi &amp; védjegyközlemény</h3>
+            <p>Az UPSight független, harmadik féltől származó alkalmazás, amelyet a MiyaraHub Technologies LLC fejleszt és ad ki. Nem a Riello UPS, a CyberPower, az Eaton, az APC, a Schneider Electric, a Tripp Lite, a Vertiv, a Synology vagy bármely más gyártó készítette, nem áll velük kapcsolatban, nem hagyták jóvá, nem szponzorálják, és hivatalosan nem kötődik hozzájuk.</p>
+            <p>A „Riello”, a „Sentinel”, a „NetMan”, a „CyberPower”, az „Eaton”, az „APC”, a „Back-UPS”, a „Smart-UPS”, a „Tripp Lite”, a „Vertiv”, a „Liebert”, a „Synology”, a „DiskStation” és minden kapcsolódó terméknév és logó a megfelelő tulajdonosaik védjegye vagy bejegyzett védjegye, és itt kizárólag azonosítási és kompatibilitási célból szerepel.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>Készen áll, hogy szemmel tartsa az áramellátását?</h2>
+            <p>Töltse le az UPSight alkalmazást az Ön platformjára - egyszeri vásárlás $9.99 áron, előfizetés nélkül.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Driello-ups-monitor" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. Minden jog fenntartva.</div>
+            <ul>
+                <li><a href="/hu/">Kezdőlap</a></li>
+                <li><a href="/hu/support/">Támogatás</a></li>
+                <li><a href="/hu/privacy.html">Adatvédelem</a></li>
+                <li><a href="/hu/terms.html">Feltételek</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="MiyaraHub alkalmazások"><span class="fa-h">Alkalmazások</span><a href="/hu/avr-maestro/">AVR Maestro</a><a href="/hu/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/hu/synology-manager/">Syno Manager</a><a href="/hu/upsight/">UPSight</a><a href="/hu/fury-path/">FuryPath</a><a href="/hu/uc-remote/">UC Remote</a><a href="/hu/almanox/">Almanox</a><a href="/hu/nexus-deck/">NexusDeck</a><a href="/hu/avr-maestro-mc/">AVR Maestro MC</a><a href="/hu/network-deck/">Network Deck</a><a href="/hu/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/hu/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/hu/elan-audio-lab/">Elan Audio Lab</a><a href="/hu/support/">Támogatás</a></div>
+    <p class="foot-tm">A MiyaraHub alkalmazások függetlenek, és nem állnak kapcsolatban azokkal a gyártókkal és szolgáltatásokkal, amelyekkel együttműködnek, azok nem támogatják, nem szponzorálják és nem hagyták jóvá őket. Minden védjegy a megfelelő tulajdonosáé. <a href="/hu/#legal">Védjegyközlemény</a> &middot; <a href="/hu/accessibility.html">Akadálymentesség</a> &middot; <a href="/hu/legal-notice.html">Jogi közlemény</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

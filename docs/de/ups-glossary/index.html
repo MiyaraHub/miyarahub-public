@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="de" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>USV-Glossar: VA, AVR, Laufzeit und mehr</title>
+    <meta name="description" content="Kurze Definitionen von USV-Begriffen: VA, Watt, AVR, Line-Interactive, Doppelwandlung, Laufzeit, MIB, OID, NUT und mehr.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="USV-Glossar: VA, AVR, Laufzeit und mehr">
+    <meta property="og:description" content="Kurze Definitionen von USV-Begriffen: VA, Watt, AVR, Line-Interactive, Doppelwandlung, Laufzeit, MIB, OID, NUT und mehr.">
+    <meta property="og:url" content="https://miyarahub.com/de/ups-glossary/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="USV-Glossar: VA, AVR, Laufzeit und mehr">
+    <meta name="twitter:description" content="Kurze Definitionen von USV-Begriffen: VA, Watt, AVR, Line-Interactive, Doppelwandlung, Laufzeit, MIB, OID, NUT und mehr.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="UPS glossary, UPS terms, what is AVR UPS, line interactive vs online UPS, what is a UPS MIB">
+    <link rel="canonical" href="https://miyarahub.com/de/ups-glossary/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/ups-glossary/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/ups-glossary/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/ups-glossary/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/ups-glossary/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/ups-glossary/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/ups-glossary/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/ups-glossary/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/ups-glossary/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/ups-glossary/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/ups-glossary/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/ups-glossary/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/ups-glossary/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/ups-glossary/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/ups-glossary/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/ups-glossary/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/ups-glossary/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/ups-glossary/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/ups-glossary/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/ups-glossary/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/ups-glossary/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/ups-glossary/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/ups-glossary/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/ups-glossary/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/ups-glossary/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/ups-glossary/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/ups-glossary/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/ups-glossary/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/ups-glossary/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/ups-glossary/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/ups-glossary/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/ups-glossary/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Kleines, unabhängiges Softwarestudio für native Apps, Full-Stack-Web- und E-Commerce-Plattformen, System- und Monitoring-Tools, Geräteintegrationen und DevOps-Pipelines.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "de", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/ups-glossary/#webpage", "url": "https://miyarahub.com/ups-glossary/", "name": "USV-Glossar: VA, AVR, Laufzeit und mehr", "description": "Kurze Definitionen von USV-Begriffen: VA, Watt, AVR, Line-Interactive, Doppelwandlung, Laufzeit, MIB, OID, NUT und mehr.", "inLanguage": "de", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/ups-glossary/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/ups-glossary/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/ups-status-codes/", "https://miyarahub.com/ups-battery-runtime-and-load/", "https://miyarahub.com/ups-mib-rfc-1628/", "https://miyarahub.com/snmp-vs-nut/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/ups-glossary/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "Glossar", "item": "https://miyarahub.com/ups-glossary/"}]}, {"@type": "DefinedTermSet", "@id": "https://miyarahub.com/ups-glossary/#terms", "name": "Was bedeuten die USV-Begriffe?", "hasDefinedTerm": [{"@type": "DefinedTerm", "name": "UPS", "description": "Unterbrechungsfreie Stromversorgung: ein Akku mit Elektronik, der Geräte bei Stromausfall weiterlaufen lässt."}, {"@type": "DefinedTerm", "name": "Standby-USV", "description": "Der einfachste Typ. Die Geräte laufen mit Netzstrom, und bei Ausfall schaltet die USV auf Akku um."}, {"@type": "DefinedTerm", "name": "Line-Interactive-USV", "description": "Eine USV, die auch zu niedrige und zu hohe Spannung korrigiert, ohne den Akku zu nutzen."}, {"@type": "DefinedTerm", "name": "Online-USV", "description": "Auch Doppelwandlung genannt. Die Geräte laufen immer mit Strom, den die USV erzeugt, daher gibt es bei Stromausfall keine Lücke."}, {"@type": "DefinedTerm", "name": "AVR", "description": "Automatische Spannungsregelung: der Teil, der die Spannung anhebt oder absenkt. UPSight zeigt nicht an, wann er arbeitet."}, {"@type": "DefinedTerm", "name": "Bypass", "description": "Die Geräte erhalten Netzstrom direkt, an der USV-Elektronik vorbei."}, {"@type": "DefinedTerm", "name": "Last", "description": "Wie viel ihrer maximalen Leistung die USV gerade abgibt, in Prozent."}, {"@type": "DefinedTerm", "name": "Watt", "description": "Die Wirkleistung, die ein Gerät verbraucht."}, {"@type": "DefinedTerm", "name": "VA", "description": "Voltampere: Spannung mal Stromstärke. Der Wert ist gleich oder höher als die Wattzahl."}, {"@type": "DefinedTerm", "name": "Leistungsfaktor", "description": "Watt geteilt durch VA. Eine USV mit 1500 VA und einem Faktor von 0.9 liefert bis zu 1350 Watt."}, {"@type": "DefinedTerm", "name": "Laufzeit", "description": "Die geschätzte Zeit im Akkubetrieb bei der aktuellen Last."}, {"@type": "DefinedTerm", "name": "Selbsttest", "description": "Ein kurzer Test im Akkubetrieb, der zeigt, ob der Akku die Last tragen kann."}, {"@type": "DefinedTerm", "name": "Kalibrierung", "description": "Eine lange Entladung, die der USV ihre echte Laufzeit beibringt."}, {"@type": "DefinedTerm", "name": "Umschaltspannung", "description": "Die Grenze, bei der eine USV den Netzstrom nicht mehr nutzt und auf den Akku geht."}, {"@type": "DefinedTerm", "name": "SNMP", "description": "Ein Protokoll, um Netzwerkgeräte nach Werten zu fragen. USV-Netzwerkkarten verwenden es."}, {"@type": "DefinedTerm", "name": "Community-String", "description": "Das gemeinsame Passwort von SNMP v1 und v2c."}, {"@type": "DefinedTerm", "name": "MIB", "description": "Die Liste der Werte, die ein Gerät über SNMP anbietet."}, {"@type": "DefinedTerm", "name": "OID", "description": "Die Nummer eines Werts in einer MIB."}, {"@type": "DefinedTerm", "name": "Trap", "description": "Eine Meldung, die eine Karte von sich aus sendet, wenn etwas passiert. UPSight fragt stattdessen selbst und empfängt keine Traps."}, {"@type": "DefinedTerm", "name": "NUT", "description": "Network UPS Tools: Open-Source-Programme, die eine USV auslesen und im Netzwerk bereitstellen."}, {"@type": "DefinedTerm", "name": "Netzwerkkarte", "description": "Ein kleiner Computer in einem Steckplatz der USV, der ihr eine Webseite und SNMP gibt."}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/ups-glossary/#faq", "url": "https://miyarahub.com/ups-glossary/", "mainEntity": [{"@type": "Question", "name": "Welcher USV-Typ ist am besten für zu Hause?", "acceptedAnswer": {"@type": "Answer", "text": "Eine Line-Interactive-USV ist ein guter Mittelweg für Router, NAS und Computer. Eine Online-USV schützt besser, kostet aber mehr, und ihr Lüfter läuft ständig."}}, {"@type": "Question", "name": "Was bedeutet 1500 VA / 900 W auf dem Etikett?", "acceptedAnswer": {"@type": "Answer", "text": "Die Geräte dürfen zusammen bis zu 900 Watt und bis zu 1500 VA verbrauchen. Prüfen Sie beide Zahlen und lassen Sie etwas Reserve."}}, {"@type": "Question", "name": "Ist AVR dasselbe wie ein Überspannungsschutz?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. AVR korrigiert eine über längere Zeit zu niedrige oder zu hohe Spannung. Ein Überspannungsschutz stoppt sehr kurze Spitzen. Viele USV haben beides."}}, {"@type": "Question", "name": "Was ist eine USV mit reiner Sinuswelle?", "acceptedAnswer": {"@type": "Answer", "text": "Im Akkubetrieb erzeugt sie dieselbe gleichmäßige Welle wie das Stromnetz. Manche Computernetzteile brauchen das. Günstige Modelle erzeugen eine gestufte Welle."}}, {"@type": "Question", "name": "Muss ich das alles wissen, um UPSight zu nutzen?", "acceptedAnswer": {"@type": "Answer", "text": "Nein. Sie brauchen eine Adresse und einen Namen oder eine Community. Die Begriffe helfen beim Lesen der Werte oder des Menüs einer Karte."}}, {"@type": "Question", "name": "Was ist der Unterschied zwischen Last und Kapazität?", "acceptedAnswer": {"@type": "Answer", "text": "Die Kapazität ist, was die USV höchstens liefern kann. Die Last ist der Teil davon, den Ihre Geräte nutzen. Eine Last von 80% lässt wenig Platz für ein weiteres Gerät."}}, {"@type": "Question", "name": "Was ist ein NUT-Treiber?", "acceptedAnswer": {"@type": "Answer", "text": "Ein kleines Programm für eine USV-Familie. Es spricht über USB, seriell oder SNMP mit der USV und gibt die Werte an den NUT-Server."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/de/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="MiyaraHub Logo"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="Menü"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="Sprache">
+            <li><a href="/de/" onclick="closeNav()">Start</a></li>
+            <li><a href="/de/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#terms" onclick="closeNav()">Begriffe</a></li>
+            <li><a href="#faq" onclick="closeNav()">FAQ</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/de/">MiyaraHub</a> / <a href="/de/upsight/">UPSight</a> / Glossar</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · USV-Begriffe erklärt</span><span class="h1t">Ein USV-Glossar in einfachen Worten.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">USV-Menüs und Datenblätter sind voller Abkürzungen. Diese begegnen Ihnen in UPSight und auf einer Netzwerkkarte.</p>
+            <div class="store-row"><a class="btn primary" href="/de/upsight/">UPSight ansehen</a></div>
+        </div>
+    </header>
+
+    <section id="terms" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Begriffe</div><h2 class="sec-title">Was bedeuten die USV-Begriffe?</h2></div>
+            <dl class="terms">
+                <dt>UPS</dt><dd>Unterbrechungsfreie Stromversorgung: ein Akku mit Elektronik, der Geräte bei Stromausfall weiterlaufen lässt.</dd>
+                <dt>Standby-USV</dt><dd>Der einfachste Typ. Die Geräte laufen mit Netzstrom, und bei Ausfall schaltet die USV auf Akku um.</dd>
+                <dt>Line-Interactive-USV</dt><dd>Eine USV, die auch zu niedrige und zu hohe Spannung korrigiert, ohne den Akku zu nutzen.</dd>
+                <dt>Online-USV</dt><dd>Auch Doppelwandlung genannt. Die Geräte laufen immer mit Strom, den die USV erzeugt, daher gibt es bei Stromausfall keine Lücke.</dd>
+                <dt>AVR</dt><dd>Automatische Spannungsregelung: der Teil, der die Spannung anhebt oder absenkt. UPSight zeigt nicht an, wann er arbeitet.</dd>
+                <dt>Bypass</dt><dd>Die Geräte erhalten Netzstrom direkt, an der USV-Elektronik vorbei.</dd>
+                <dt>Last</dt><dd>Wie viel ihrer maximalen Leistung die USV gerade abgibt, in Prozent.</dd>
+                <dt>Watt</dt><dd>Die Wirkleistung, die ein Gerät verbraucht.</dd>
+                <dt>VA</dt><dd>Voltampere: Spannung mal Stromstärke. Der Wert ist gleich oder höher als die Wattzahl.</dd>
+                <dt>Leistungsfaktor</dt><dd>Watt geteilt durch VA. Eine USV mit 1500 VA und einem Faktor von 0.9 liefert bis zu 1350 Watt.</dd>
+                <dt>Laufzeit</dt><dd>Die geschätzte Zeit im Akkubetrieb bei der aktuellen Last.</dd>
+                <dt>Selbsttest</dt><dd>Ein kurzer Test im Akkubetrieb, der zeigt, ob der Akku die Last tragen kann.</dd>
+                <dt>Kalibrierung</dt><dd>Eine lange Entladung, die der USV ihre echte Laufzeit beibringt.</dd>
+                <dt>Umschaltspannung</dt><dd>Die Grenze, bei der eine USV den Netzstrom nicht mehr nutzt und auf den Akku geht.</dd>
+                <dt>SNMP</dt><dd>Ein Protokoll, um Netzwerkgeräte nach Werten zu fragen. USV-Netzwerkkarten verwenden es.</dd>
+                <dt>Community-String</dt><dd>Das gemeinsame Passwort von SNMP v1 und v2c.</dd>
+                <dt>MIB</dt><dd>Die Liste der Werte, die ein Gerät über SNMP anbietet.</dd>
+                <dt>OID</dt><dd>Die Nummer eines Werts in einer MIB.</dd>
+                <dt>Trap</dt><dd>Eine Meldung, die eine Karte von sich aus sendet, wenn etwas passiert. UPSight fragt stattdessen selbst und empfängt keine Traps.</dd>
+                <dt>NUT</dt><dd>Network UPS Tools: Open-Source-Programme, die eine USV auslesen und im Netzwerk bereitstellen.</dd>
+                <dt>Netzwerkkarte</dt><dd>Ein kleiner Computer in einem Steckplatz der USV, der ihr eine Webseite und SNMP gibt.</dd>
+            </dl>
+        </div>
+    </section>
+
+    <section id="app">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Die App</div><h2 class="sec-title">Was bekomme ich mit UPSight?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Benachrichtigungen</h4><p>UPSight benachrichtigt Sie bei Stromausfall, niedrigem Akkustand, hoher Last und Fehlern, solange die App geöffnet ist. Seit Version 2.1.0 prüft die App auch im Hintergrund: auf Android etwa alle 15 Minuten, auf iPhone und iPad, wenn das System es erlaubt, und auf dem Mac, solange die App läuft. Unter Windows gibt es keine Hintergrundprüfungen.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Ihr Netzwerk, kein Konto</h4><p>UPSight kommuniziert direkt mit Ihrer USV oder Ihrem NUT-Server. Dazwischen gibt es weder Konto noch Cloud. Für den Zugriff von außen nutzen Sie ein VPN.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Ein Preis</h4><p>$9.99 einmalig je Store. Kein Abo, keine Werbung und keine Käufe in der App.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>Getestete Hardware</h4><p>UPSight wurde mit einer CyberPower PR1500RTXL2UC über SNMP v1 und v2c und mit einer CyberPower PR1500RT2U über einen NUT-Server auf einem Synology NAS getestet. Beide Tests liefen mit der Android-App.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">FAQ</div><h2 class="sec-title">Häufig gestellte Fragen.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Welcher USV-Typ ist am besten für zu Hause? <span class="arw">+</span></div><div class="a"><div class="a-in">Eine Line-Interactive-USV ist ein guter Mittelweg für Router, NAS und Computer. Eine Online-USV schützt besser, kostet aber mehr, und ihr Lüfter läuft ständig.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Was bedeutet 1500 VA / 900 W auf dem Etikett? <span class="arw">+</span></div><div class="a"><div class="a-in">Die Geräte dürfen zusammen bis zu 900 Watt und bis zu 1500 VA verbrauchen. Prüfen Sie beide Zahlen und lassen Sie etwas Reserve.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Ist AVR dasselbe wie ein Überspannungsschutz? <span class="arw">+</span></div><div class="a"><div class="a-in">Nein. AVR korrigiert eine über längere Zeit zu niedrige oder zu hohe Spannung. Ein Überspannungsschutz stoppt sehr kurze Spitzen. Viele USV haben beides.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Was ist eine USV mit reiner Sinuswelle? <span class="arw">+</span></div><div class="a"><div class="a-in">Im Akkubetrieb erzeugt sie dieselbe gleichmäßige Welle wie das Stromnetz. Manche Computernetzteile brauchen das. Günstige Modelle erzeugen eine gestufte Welle.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Muss ich das alles wissen, um UPSight zu nutzen? <span class="arw">+</span></div><div class="a"><div class="a-in">Nein. Sie brauchen eine Adresse und einen Namen oder eine Community. Die Begriffe helfen beim Lesen der Werte oder des Menüs einer Karte.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Was ist der Unterschied zwischen Last und Kapazität? <span class="arw">+</span></div><div class="a"><div class="a-in">Die Kapazität ist, was die USV höchstens liefern kann. Die Last ist der Teil davon, den Ihre Geräte nutzen. Eine Last von 80% lässt wenig Platz für ein weiteres Gerät.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Was ist ein NUT-Treiber? <span class="arw">+</span></div><div class="a"><div class="a-in">Ein kleines Programm für eine USV-Familie. Es spricht über USB, seriell oder SNMP mit der USV und gibt die Werte an den NUT-Server.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Mehr erfahren</div><h2 class="sec-title">Verwandte Anleitungen</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/de/ups-status-codes/">USV-Statuscodes: OL, OB, LB, RB erklärt</a></h4><p>Was OL, OB, LB, RB, CHRG, BYPASS und andere NUT-USV-Statuscodes bedeuten und was bei jedem zu tun ist.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/de/ups-battery-runtime-and-load/">USV-Laufzeit, Last und Akku erklärt</a></h4><p>Wie lange hält eine USV? Was Ladung, Laufzeit, Last, VA und Watt bedeuten und warum die Laufzeitangabe springt.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/de/ups-mib-rfc-1628/">UPS-MIB (RFC 1628) mit OIDs erklärt</a></h4><p>Was die Standard-UPS-MIB ist, ihre wichtigsten OIDs für Akku, Eingang, Ausgang und Last und wie man eine Karte mit snmpwalk testet.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/de/snmp-vs-nut/">SNMP oder NUT für USV-Monitoring: Was passt?</a></h4><p>SNMP braucht eine Netzwerkkarte in der USV, NUT einen Computer und ein USB-Kabel. Kosten, Werte, Ports und Sicherheit im Vergleich.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Vom selben Entwickler</div><h2 class="sec-title">Weitere Apps von MiyaraHub</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/de/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>Bewertet mit <span class="dev-rate" data-app="avr-maestro">4.8 aus 424 Bewertungen</span> in Google Play, im App Store und im Microsoft Store, Stand Dezember 2026.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/de/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>Bewertet mit <span class="dev-rate" data-app="projector-pilot">5.0 aus 2 Bewertungen</span> im App Store und im Microsoft Store, Stand Dezember 2026.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/de/synology-manager/">Syno Manager</a></h4><p>Bewertet mit <span class="dev-rate" data-app="synology-manager">4.5 aus 14 Bewertungen</span> im App Store, Stand Dezember 2026.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>Rechtliche Hinweise &amp; Markenhinweis</h3>
+            <p>UPSight ist eine unabhängige App eines Drittanbieters, entwickelt und veröffentlicht von MiyaraHub Technologies LLC. Sie wurde weder von CyberPower, Eaton, APC, Schneider Electric, Tripp Lite, Vertiv, Synology oder einem anderen Hersteller entwickelt noch steht sie in Verbindung mit ihnen, wird von ihnen unterstützt, gesponsert oder ist offiziell mit ihnen verbunden.</p>
+            <p>„CyberPower“, „Eaton“, „APC“, „Back-UPS“, „Smart-UPS“, „Tripp Lite“, „Vertiv“, „Liebert“, „Synology“, „DiskStation“ und alle zugehörigen Produktnamen und Logos sind Marken oder eingetragene Marken ihrer jeweiligen Inhaber und werden hier ausschließlich zur Identifikation und zur Beschreibung der Kompatibilität verwendet.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>Bereit, deinen Strom im Auge zu behalten?</h2>
+            <p>Holen Sie sich UPSight auf der Plattform Ihrer Wahl - ein Einmalkauf für $9.99, kein Abonnement.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dups-glossary" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. Alle Rechte vorbehalten.</div>
+            <ul>
+                <li><a href="/de/">Start</a></li>
+                <li><a href="/de/support/">Support</a></li>
+                <li><a href="/de/privacy.html">Datenschutz</a></li>
+                <li><a href="/de/terms.html">Nutzungsbedingungen</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="MiyaraHub Apps"><span class="fa-h">Apps</span><a href="/de/avr-maestro/">AVR Maestro</a><a href="/de/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/de/synology-manager/">Syno Manager</a><a href="/de/upsight/">UPSight</a><a href="/de/fury-path/">FuryPath</a><a href="/de/uc-remote/">UC Remote</a><a href="/de/almanox/">Almanox</a><a href="/de/nexus-deck/">NexusDeck</a><a href="/de/avr-maestro-mc/">AVR Maestro MC</a><a href="/de/network-deck/">Network Deck</a><a href="/de/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/de/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/de/elan-audio-lab/">Elan Audio Lab</a><a href="/de/support/">Support</a></div>
+    <p class="foot-tm">MiyaraHub-Apps sind unabhängig und stehen in keiner Verbindung zu den Herstellern der Hardware und Dienste, mit denen sie arbeiten, und werden von diesen weder unterstützt noch gesponsert. Alle Marken gehören ihren jeweiligen Inhabern. <a href="/de/#legal">Markenhinweis</a> &middot; <a href="/de/accessibility.html">Barrierefreiheit</a> &middot; <a href="/de/legal-notice.html">Impressum</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="uk" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ДБЖ: час роботи, навантаження та батарея</title>
+    <meta name="description" content="Скільки пропрацює ДБЖ? Що означають заряд, час роботи, навантаження, VA і вати та чому час роботи стрибає.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="uk_UA">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="ДБЖ: час роботи, навантаження та батарея">
+    <meta property="og:description" content="Скільки пропрацює ДБЖ? Що означають заряд, час роботи, навантаження, VA і вати та чому час роботи стрибає.">
+    <meta property="og:url" content="https://miyarahub.com/uk/ups-battery-runtime-and-load/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ДБЖ: час роботи, навантаження та батарея">
+    <meta name="twitter:description" content="Скільки пропрацює ДБЖ? Що означають заряд, час роботи, навантаження, VA і вати та чому час роботи стрибає.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="UPS runtime calculator, UPS load percent, UPS battery charge, VA vs watts, UPS battery temperature, UPS battery life">
+    <link rel="canonical" href="https://miyarahub.com/uk/ups-battery-runtime-and-load/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/ups-battery-runtime-and-load/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/ups-battery-runtime-and-load/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Невелика незалежна студія, що створює нативні застосунки, повноцінні вебплатформи та платформи електронної комерції, системи й інструменти моніторингу, інтеграції з пристроями та DevOps-конвеєри.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "uk", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/ups-battery-runtime-and-load/#webpage", "url": "https://miyarahub.com/ups-battery-runtime-and-load/", "name": "ДБЖ: час роботи, навантаження та батарея", "description": "Скільки пропрацює ДБЖ? Що означають заряд, час роботи, навантаження, VA і вати та чому час роботи стрибає.", "inLanguage": "uk", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/ups-battery-runtime-and-load/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/ups-battery-runtime-and-load/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/ups-self-test/", "https://miyarahub.com/ups-power-failure-alerts/", "https://miyarahub.com/ups-status-codes/", "https://miyarahub.com/ups-glossary/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/ups-battery-runtime-and-load/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Головна", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "Час роботи та навантаження", "item": "https://miyarahub.com/ups-battery-runtime-and-load/"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/ups-battery-runtime-and-load/#faq", "url": "https://miyarahub.com/ups-battery-runtime-and-load/", "mainEntity": [{"@type": "Question", "name": "Скільки мій ДБЖ пропрацює від батареї?", "acceptedAnswer": {"@type": "Answer", "text": "Подивіться на час роботи, коли ввімкнені ваші звичайні пристрої. Це число розраховане для такого навантаження. Щоб переконатися, від'єднайте ДБЖ від розетки на кілька хвилин і подивіться, як швидко падає заряд."}}, {"@type": "Question", "name": "Чому час роботи весь час змінюється?", "acceptedAnswer": {"@type": "Answer", "text": "Він залежить від навантаження. Коли комп'ютер починає інтенсивно працювати, навантаження зростає, а оцінка зменшується."}}, {"@type": "Question", "name": "Яке навантаження для ДБЖ нормальне?", "acceptedAnswer": {"@type": "Answer", "text": "Від 30 до 70 відсотків - комфортно. Понад 80 відсотків майже не лишається місця для нового пристрою, і UPSight може попередити вас у цей момент."}}, {"@type": "Question", "name": "Яка різниця між VA і ватами?", "acceptedAnswer": {"@type": "Answer", "text": "Вати - це потужність, яку споживають ваші пристрої. VA враховує також частину, що рухається туди й назад. ДБЖ має обмеження для обох, і потрібно не перевищувати жодне."}}, {"@type": "Question", "name": "Чому для мого ДБЖ немає часу роботи?", "acceptedAnswer": {"@type": "Answer", "text": "Деякі прості моделі його не повідомляють, переважно через USB з базовим протоколом. UPSight залишає значення порожнім, бо вигадане число гірше, ніж жодного."}}, {"@type": "Question", "name": "Чому під час відключення заряд одразу падає?", "acceptedAnswer": {"@type": "Answer", "text": "Стара батарея втрачає напругу, щойно їй доводиться працювати, а прості моделі обчислюють заряд за напругою. Якщо ДБЖ потім вимикається зарано, замініть батарею."}}, {"@type": "Question", "name": "Чи може UPSight показати історію навантаження?", "acceptedAnswer": {"@type": "Answer", "text": "UPSight показує поточні значення та веде список подій, який можна експортувати в CSV. Довгострокових графіків він не будує."}}, {"@type": "Question", "name": "За якого заряду UPSight попереджає мене?", "acceptedAnswer": {"@type": "Answer", "text": "За 25 відсотків, доки ви не виберете інший поріг у налаштуваннях сповіщень. Вищий поріг дає вам більше часу на дії."}}, {"@type": "Question", "name": "Коли слід замінити батарею?", "acceptedAnswer": {"@type": "Answer", "text": "Коли самотест не пройдено, коли час роботи за того самого навантаження скоротився вдвічі або коли так каже виробник. Не чекайте першого справжнього відключення."}}, {"@type": "Question", "name": "Наскільки теплою може бути батарея ДБЖ?", "acceptedAnswer": {"@type": "Answer", "text": "Свинцеві батареї люблять приблизно 20-25 градусів Цельсія. За емпіричним правилом, кожні додаткові 10 градусів скорочують їхній термін служби вдвічі."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/uk/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="Логотип MiyaraHub"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="Меню"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="Мова">
+            <li><a href="/uk/" onclick="closeNav()">Головна</a></li>
+            <li><a href="/uk/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#numbers" onclick="closeNav()">Числа</a></li>
+            <li><a href="#faq" onclick="closeNav()">FAQ</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/uk/">MiyaraHub</a> / <a href="/uk/upsight/">UPSight</a> / Час роботи та навантаження</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · Як читати числа</span><span class="h1t">Час роботи, навантаження та батарея ДБЖ простими словами.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">Час роботи, який повідомляє ДБЖ, - це оцінка, а не обіцянка. Він змінюється залежно від навантаження, віку батареї та температури.</p>
+            <div class="store-row"><a class="btn primary" href="/uk/upsight/">Докладніше про UPSight</a></div>
+        </div>
+    </header>
+
+    <section id="numbers" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Числа</div><h2 class="sec-title">Що означає кожне значення?</h2></div>
+            <div class="tbl"><table>
+                <thead><tr><th>Значення</th><th>Значення</th><th>Варто звернути увагу, коли</th></tr></thead>
+                <tbody>
+                <tr><td>Заряд</td><td>Наскільки заряджена батарея, у відсотках</td><td>Він кілька днів лишається нижче 100 відсотків</td></tr>
+                <tr><td>Час роботи</td><td>Скільки хвилин лишилося за поточного навантаження</td><td>Він набагато коротший, ніж торік за того самого навантаження</td></tr>
+                <tr><td>Навантаження</td><td>Використана частка потужності, яку може віддати ДБЖ</td><td>Воно перевищує 80 відсотків</td></tr>
+                <tr><td>Напруга батареї</td><td>Напруга акумуляторного блока</td><td>Вона швидко падає, щойно ДБЖ переходить на батарею</td></tr>
+                <tr><td>Температура батареї</td><td>Температура біля батареї</td><td>Вона значно вища за температуру в кімнаті</td></tr>
+                <tr><td>Вати та VA</td><td>Активна та повна потужність</td><td>Будь-яке з них наближається до межі на наклейці</td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="longer">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Довший час роботи</div><h2 class="sec-title">Як отримати більше хвилин?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Зменште навантаження</h4><p>Принтерам, моніторам і зарядним пристроям ДБЖ не потрібен. Половина навантаження дає більш ніж удвічі довший час роботи.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Тримайте в прохолоді</h4><p>Тепло старить свинцеві батареї. Залиште простір навколо ДБЖ.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Замінюйте батарею вчасно</h4><p>Багато свинцевих батарей служать три-п'ять років. Непройдений <a href="/uk/ups-self-test/">самотест</a> - явна ознака.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="app" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Застосунок</div><h2 class="sec-title">Що я отримую з UPSight?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Сповіщення</h4><p>UPSight сповіщає про збій живлення, низький заряд батареї, високе навантаження та несправності, поки застосунок відкритий. Від версії 2.1.0 він також перевіряє у фоновому режимі: приблизно кожні 15 хвилин на Android, коли це дозволяє система на iPhone та iPad, і поки застосунок працює на Mac. У Windows фонових перевірок немає.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Ваша мережа, без облікового запису</h4><p>UPSight спілкується з вашим ДБЖ або сервером NUT напряму. Між ними немає ні облікового запису, ні хмари. Для доступу ззовні використовуйте VPN.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Одна ціна</h4><p>$9.99 один раз у кожному магазині. Без підписки, реклами та покупок у застосунку.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>Перевірене обладнання</h4><p>UPSight тестували з CyberPower PR1500RTXL2UC через SNMP v1 і v2c та з CyberPower PR1500RT2U через сервер NUT на Synology NAS. В обох тестах використовувався застосунок для Android.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">FAQ</div><h2 class="sec-title">Поширені запитання.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Скільки мій ДБЖ пропрацює від батареї? <span class="arw">+</span></div><div class="a"><div class="a-in">Подивіться на час роботи, коли ввімкнені ваші звичайні пристрої. Це число розраховане для такого навантаження. Щоб переконатися, від'єднайте ДБЖ від розетки на кілька хвилин і подивіться, як швидко падає заряд.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Чому час роботи весь час змінюється? <span class="arw">+</span></div><div class="a"><div class="a-in">Він залежить від навантаження. Коли комп'ютер починає інтенсивно працювати, навантаження зростає, а оцінка зменшується.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Яке навантаження для ДБЖ нормальне? <span class="arw">+</span></div><div class="a"><div class="a-in">Від 30 до 70 відсотків - комфортно. Понад 80 відсотків майже не лишається місця для нового пристрою, і UPSight може попередити вас у цей момент.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Яка різниця між VA і ватами? <span class="arw">+</span></div><div class="a"><div class="a-in">Вати - це потужність, яку споживають ваші пристрої. VA враховує також частину, що рухається туди й назад. ДБЖ має обмеження для обох, і потрібно не перевищувати жодне.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Чому для мого ДБЖ немає часу роботи? <span class="arw">+</span></div><div class="a"><div class="a-in">Деякі прості моделі його не повідомляють, переважно через USB з базовим протоколом. UPSight залишає значення порожнім, бо вигадане число гірше, ніж жодного.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Чому під час відключення заряд одразу падає? <span class="arw">+</span></div><div class="a"><div class="a-in">Стара батарея втрачає напругу, щойно їй доводиться працювати, а прості моделі обчислюють заряд за напругою. Якщо ДБЖ потім вимикається зарано, замініть батарею.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Чи може UPSight показати історію навантаження? <span class="arw">+</span></div><div class="a"><div class="a-in">UPSight показує поточні значення та веде список подій, який можна експортувати в CSV. Довгострокових графіків він не будує.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">За якого заряду UPSight попереджає мене? <span class="arw">+</span></div><div class="a"><div class="a-in">За 25 відсотків, доки ви не виберете інший поріг у налаштуваннях сповіщень. Вищий поріг дає вам більше часу на дії.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Коли слід замінити батарею? <span class="arw">+</span></div><div class="a"><div class="a-in">Коли самотест не пройдено, коли час роботи за того самого навантаження скоротився вдвічі або коли так каже виробник. Не чекайте першого справжнього відключення.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Наскільки теплою може бути батарея ДБЖ? <span class="arw">+</span></div><div class="a"><div class="a-in">Свинцеві батареї люблять приблизно 20-25 градусів Цельсія. За емпіричним правилом, кожні додаткові 10 градусів скорочують їхній термін служби вдвічі.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Докладніше</div><h2 class="sec-title">Пов'язані посібники</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/uk/ups-self-test/">Самотест ДБЖ: запуск і розбір результату</a></h4><p>Що робить самотест батареї ДБЖ, як запустити його із застосунку, які ДБЖ це дозволяють і що означає результат.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/uk/ups-power-failure-alerts/">Сповіщення про збій живлення ДБЖ на телефоні</a></h4><p>Які сповіщення про ДБЖ надсилає UPSight, коли вони приходять на Android, iPhone, Mac і Windows та як задати пороги.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/uk/ups-status-codes/">Коди стану ДБЖ: OL, OB, LB, RB</a></h4><p>Що означають OL, OB, LB, RB, CHRG, BYPASS та інші коди стану ДБЖ у NUT і що робити з кожним.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/uk/ups-glossary/">Словник ДБЖ: VA, AVR, час роботи та інше</a></h4><p>Короткі визначення термінів ДБЖ: VA, вати, AVR, лінійно-інтерактивний, подвійне перетворення, час роботи, MIB, OID, NUT.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Від того самого розробника</div><h2 class="sec-title">Інші застосунки MiyaraHub</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/uk/avr-maestro/">AVR Maestro для Denon Marantz</a></h4><p>Оцінка <span class="dev-rate" data-app="avr-maestro">4.8 на основі 424 оцінок</span> у Google Play, App Store і Microsoft Store станом на грудень 2026 року.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/uk/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>Оцінка <span class="dev-rate" data-app="projector-pilot">5.0 на основі 2 оцінок</span> в App Store і Microsoft Store станом на грудень 2026 року.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/uk/synology-manager/">Syno Manager</a></h4><p>Оцінка <span class="dev-rate" data-app="synology-manager">4.5 на основі 14 оцінок</span> в App Store станом на грудень 2026 року.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>Правове повідомлення &amp; торговельні марки</h3>
+            <p>UPSight - це незалежний застосунок стороннього розробника, створений і виданий компанією MiyaraHub Technologies LLC. Він не створений CyberPower, Eaton, APC, Schneider Electric, Tripp Lite, Vertiv, Synology чи будь-яким іншим виробником, не пов'язаний з ними, не схвалений ними, не спонсорований ними й не має з ними офіційного зв'язку.</p>
+            <p>«CyberPower», «Eaton», «APC», «Back-UPS», «Smart-UPS», «Tripp Lite», «Vertiv», «Liebert», «Synology», «DiskStation» та всі пов'язані назви продуктів і логотипи є торговельними марками або зареєстрованими торговельними марками їхніх відповідних власників і використовуються тут лише для ідентифікації та опису сумісності.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>Готові стежити за живленням?</h2>
+            <p>Отримайте UPSight на вашій платформі - одноразова покупка за $9.99, без підписки.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dups-battery-runtime-and-load" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. Усі права захищено.</div>
+            <ul>
+                <li><a href="/uk/">Головна</a></li>
+                <li><a href="/uk/support/">Підтримка</a></li>
+                <li><a href="/uk/privacy.html">Приватність</a></li>
+                <li><a href="/uk/terms.html">Умови</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="Застосунки MiyaraHub"><span class="fa-h">Застосунки</span><a href="/uk/avr-maestro/">AVR Maestro</a><a href="/uk/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/uk/synology-manager/">Syno Manager</a><a href="/uk/upsight/">UPSight</a><a href="/uk/fury-path/">FuryPath</a><a href="/uk/uc-remote/">UC Remote</a><a href="/uk/almanox/">Almanox</a><a href="/uk/nexus-deck/">NexusDeck</a><a href="/uk/avr-maestro-mc/">AVR Maestro MC</a><a href="/uk/network-deck/">Network Deck</a><a href="/uk/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/uk/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/uk/elan-audio-lab/">Elan Audio Lab</a><a href="/uk/support/">Підтримка</a></div>
+    <p class="foot-tm">Застосунки MiyaraHub є незалежними і не пов'язані з виробниками обладнання та сервісів, з якими вони працюють, не схвалені і не спонсоровані ними. Усі торговельні марки належать їхнім відповідним власникам. <a href="/uk/#legal">Повідомлення про торговельні марки</a> &middot; <a href="/uk/accessibility.html">Доступність</a> &middot; <a href="/uk/legal-notice.html">Юридична інформація</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

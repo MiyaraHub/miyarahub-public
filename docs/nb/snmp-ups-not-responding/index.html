@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="nb" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SNMP UPS svarer ikke: slik løser du det steg for steg</title>
+    <meta name="description" content="Åpnes UPS-kortet i nettleseren, men svarer ikke på SNMP? Sjekk SNMP-tilgang, community, adresseliste, port og nettverk.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="nb_NO">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="SNMP UPS svarer ikke: slik løser du det steg for steg">
+    <meta property="og:description" content="Åpnes UPS-kortet i nettleseren, men svarer ikke på SNMP? Sjekk SNMP-tilgang, community, adresseliste, port og nettverk.">
+    <meta property="og:url" content="https://miyarahub.com/nb/snmp-ups-not-responding/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="SNMP UPS svarer ikke: slik løser du det steg for steg">
+    <meta name="twitter:description" content="Åpnes UPS-kortet i nettleseren, men svarer ikke på SNMP? Sjekk SNMP-tilgang, community, adresseliste, port og nettverk.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="SNMP UPS not responding, no SNMP response, SNMP timeout UPS, UPS community wrong, UDP 161 blocked">
+    <link rel="canonical" href="https://miyarahub.com/nb/snmp-ups-not-responding/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/snmp-ups-not-responding/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Et lite, uavhengig programvarestudio som bygger native apper, fullstack-nettløsninger og e-handelsplattformer, system- og overvåkingsverktøy, enhetsintegrasjoner og DevOps-pipelines.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "nb", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/snmp-ups-not-responding/#webpage", "url": "https://miyarahub.com/snmp-ups-not-responding/", "name": "SNMP UPS svarer ikke: slik løser du det steg for steg", "description": "Åpnes UPS-kortet i nettleseren, men svarer ikke på SNMP? Sjekk SNMP-tilgang, community, adresseliste, port og nettverk.", "inLanguage": "nb", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/snmp-ups-not-responding/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/snmp-ups-not-responding/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/snmp-ups-monitor/", "https://miyarahub.com/enable-snmp-cyberpower-rmcard/", "https://miyarahub.com/nut-connection-refused/", "https://miyarahub.com/upsight-help/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/snmp-ups-not-responding/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Hjem", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "Ikke noe SNMP-svar", "item": "https://miyarahub.com/snmp-ups-not-responding/"}]}, {"@type": "HowTo", "@id": "https://miyarahub.com/snmp-ups-not-responding/#howto", "name": "Hva bør jeg sjekke, og i hvilken rekkefølge?", "step": [{"@type": "HowToStep", "position": 1, "name": "Åpne kortet i en nettleser", "text": "Bruk telefonen som kjører UPSight. Hvis siden ikke åpnes, er problemet nettverket eller adressen, og ikke SNMP.", "url": "https://miyarahub.com/snmp-ups-not-responding/#fix"}, {"@type": "HowToStep", "position": 2, "name": "Sjekk at SNMP er slått på", "text": "En nettside beviser det ikke. Finn SNMP-innstillingen på kortet og aktiver versjonen du bruker.", "url": "https://miyarahub.com/snmp-ups-not-responding/#fix"}, {"@type": "HowToStep", "position": 3, "name": "Sammenlign community", "text": "Store og små bokstaver teller. Se etter et mellomrom på slutten når du limer inn.", "url": "https://miyarahub.com/snmp-ups-not-responding/#fix"}, {"@type": "HowToStep", "position": 4, "name": "Sjekk tilgangslisten", "text": "Mange kort svarer bare adresser på listen. Legg til telefonen, eller et område som dekker den.", "url": "https://miyarahub.com/snmp-ups-not-responding/#fix"}, {"@type": "HowToStep", "position": 5, "name": "Sjekk versjonen", "text": "Prøv v2c, deretter v1. Et gammelt kort kan bare kjenne v1, og et nytt kan bare tillate v3.", "url": "https://miyarahub.com/snmp-ups-not-responding/#fix"}, {"@type": "HowToStep", "position": 6, "name": "Sjekk UDP-port 161", "text": "En brannmur mellom to nettverk slipper ofte gjennom nettsiden og stopper UDP.", "url": "https://miyarahub.com/snmp-ups-not-responding/#fix"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/snmp-ups-not-responding/#faq", "url": "https://miyarahub.com/snmp-ups-not-responding/", "mainEntity": [{"@type": "Question", "name": "Hvorfor kommer det ingen feil ved feil community?", "acceptedAnswer": {"@type": "Answer", "text": "SNMP v1 og v2c er bygget slik. Et kort som ikke kjenner community-en, forkaster spørsmålet. Appen kan bare melde at ingenting kom tilbake."}}, {"@type": "Question", "name": "Hva sier UPSight når et kort ikke svarer?", "acceptedAnswer": {"@type": "Answer", "text": "Den sier at den ikke kunne nå adressen, eller at det ikke kom noe SNMP-svar, og nevner hva du bør sjekke, som adresse, port og community."}}, {"@type": "Question", "name": "Hva betyr det hvis UPS-en svarer, men ikke rapporterer UPS-data?", "acceptedAnswer": {"@type": "Answer", "text": "Enheten snakker SNMP, men ikke en av MIB-ene UPSight leser. Du kan ha skrevet inn adressen til en svitsj, eller kortet har bare en privat MIB. En NUT-server kan hjelpe da."}}, {"@type": "Question", "name": "Kan telefonen min være årsaken?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. På iPhone og iPad trenger UPSight tillatelsen for det lokale nettverket. Se i systeminnstillingene under Personvern, Lokalt nettverk."}}, {"@type": "Question", "name": "Hvordan unngår jeg at adressene endrer seg?", "acceptedAnswer": {"@type": "Answer", "text": "Reserver en adresse for kortet og for telefonen i ruteren. Slå av privat WiFi-adresse på telefonen for dette nettverket, ellers ser ruteren en ny enhet."}}, {"@type": "Question", "name": "Fungerer UPSight fra et gjestenettverk?", "acceptedAnswer": {"@type": "Answer", "text": "Vanligvis ikke. Gjestenettverk holder enheter atskilt. Koble telefonen til hovednettverket."}}, {"@type": "Question", "name": "Hvordan sender jeg dere logger?", "acceptedAnswer": {"@type": "Answer", "text": "Åpne Støtte i Innstillinger og lag loggfilen. Adressene er maskert med mindre du tar dem med, og community er ikke med i filen."}}, {"@type": "Question", "name": "SNMPv3 kobler ikke til, men brukeren er riktig. Hvorfor?", "acceptedAnswer": {"@type": "Answer", "text": "Se på algoritmene på kortet. UPSight kjenner MD5 og SHA for innlogging, og DES og AES for kryptering, så et kort satt til SHA-256 eller AES-256 vil ikke koble til."}}, {"@type": "Question", "name": "Må jeg starte kortet på nytt etter en endring?", "acceptedAnswer": {"@type": "Answer", "text": "Noen kort tar i bruk en endring med en gang og noen etter en omstart. Hvis ingenting hjelper, starter du kortet på nytt. Det slår ikke av utgangen på vanlige enheter, men les håndboken først."}}, {"@type": "Question", "name": "Kan for mange apper blokkere kortet?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Små kort håndterer få spørsmål om gangen. Stopp annen overvåking som en test, og velg et lengre polling-intervall hvis det hjelper."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/nb/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="MiyaraHub-logo"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="Meny"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="Språk">
+            <li><a href="/nb/" onclick="closeNav()">Hjem</a></li>
+            <li><a href="/nb/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#fix" onclick="closeNav()">Løsning</a></li>
+            <li><a href="#faq" onclick="closeNav()">FAQ</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/nb/">MiyaraHub</a> / <a href="/nb/upsight/">UPSight</a> / Ikke noe SNMP-svar</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · SNMP-feilsøking</span><span class="h1t">SNMP UPS svarer ikke? Start her.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">Et kort som avviser deg over SNMP, sier ikke hvorfor. Det forblir stille. Derfor ser alle årsaker like ut, og derfor er rekkefølgen på sjekkene viktig.</p>
+            <div class="store-row"><a class="btn primary" href="/nb/upsight/">Se UPSight</a></div>
+        </div>
+    </header>
+
+    <section id="fix" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Løsning</div><h2 class="sec-title">Hva bør jeg sjekke, og i hvilken rekkefølge?</h2><p class="sec-desc">Stopp ved det første trinnet som mislykkes.</p></div>
+            <div class="steps">
+                <div class="step fade"><div class="n">1</div><h3>Åpne kortet i en nettleser</h3><p>Bruk telefonen som kjører UPSight. Hvis siden ikke åpnes, er problemet nettverket eller adressen, og ikke SNMP.</p></div>
+                <div class="step fade"><div class="n">2</div><h3>Sjekk at SNMP er slått på</h3><p>En nettside beviser det ikke. Finn SNMP-innstillingen på kortet og aktiver versjonen du bruker.</p></div>
+                <div class="step fade"><div class="n">3</div><h3>Sammenlign community</h3><p>Store og små bokstaver teller. Se etter et mellomrom på slutten når du limer inn.</p></div>
+                <div class="step fade"><div class="n">4</div><h3>Sjekk tilgangslisten</h3><p>Mange kort svarer bare adresser på listen. Legg til telefonen, eller et område som dekker den.</p></div>
+                <div class="step fade"><div class="n">5</div><h3>Sjekk versjonen</h3><p>Prøv v2c, deretter v1. Et gammelt kort kan bare kjenne v1, og et nytt kan bare tillate v3.</p></div>
+                <div class="step fade"><div class="n">6</div><h3>Sjekk UDP-port 161</h3><p>En brannmur mellom to nettverk slipper ofte gjennom nettsiden og stopper UDP.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="symptoms">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Symptomer</div><h2 class="sec-title">Hva forteller symptomet meg?</h2></div>
+            <div class="tbl"><table>
+                <thead><tr><th>Hva du ser</th><th>Sannsynlig årsak</th></tr></thead>
+                <tbody>
+                <tr><td>Det virket i går</td><td>Telefonen eller kortet har fått en ny IP-adresse</td></tr>
+                <tr><td>Bare telefonen feiler, en datamaskin virker</td><td>Tilgangslisten nevner bare datamaskinen</td></tr>
+                <tr><td>UPSight svarer med ingen UPS-data</td><td>Kortet snakker SNMP, men ikke en MIB som UPSight leser</td></tr>
+                <tr><td>Verdier kommer og går</td><td>Svakt WiFi, eller for mange programmer spør kortet</td></tr>
+                <tr><td>v3 feiler og v2c virker</td><td>Bruker, metode eller passord stemmer ikke</td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="app" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Appen</div><h2 class="sec-title">Hva får jeg med UPSight?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Varsler</h4><p>UPSight varsler deg om strømbrudd, lavt batteri, høy belastning og feil mens appen er åpen. Fra versjon 2.1.0 sjekker den også i bakgrunnen: omtrent hvert 15. minutt på Android, når systemet tillater det på iPhone og iPad, og mens appen kjører på en Mac. Windows har ingen bakgrunnssjekk.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Nettverket ditt, ingen konto</h4><p>UPSight snakker direkte med UPS-en eller NUT-serveren. Det er ingen konto og ingen sky imellom. Bruk VPN for tilgang utenfra.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Én pris</h4><p>$9.99 én gang per butikk. Ingen abonnement, ingen reklame og ingen kjøp inne i appen.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>Testet maskinvare</h4><p>UPSight er testet med en CyberPower PR1500RTXL2UC over SNMP v1 og v2c, og med en CyberPower PR1500RT2U via en NUT-server på en Synology NAS. Begge testene ble gjort med Android-appen.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">FAQ</div><h2 class="sec-title">Ofte stilte spørsmål.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Hvorfor kommer det ingen feil ved feil community? <span class="arw">+</span></div><div class="a"><div class="a-in">SNMP v1 og v2c er bygget slik. Et kort som ikke kjenner community-en, forkaster spørsmålet. Appen kan bare melde at ingenting kom tilbake.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Hva sier UPSight når et kort ikke svarer? <span class="arw">+</span></div><div class="a"><div class="a-in">Den sier at den ikke kunne nå adressen, eller at det ikke kom noe SNMP-svar, og nevner hva du bør sjekke, som adresse, port og community.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Hva betyr det hvis UPS-en svarer, men ikke rapporterer UPS-data? <span class="arw">+</span></div><div class="a"><div class="a-in">Enheten snakker SNMP, men ikke en av MIB-ene UPSight leser. Du kan ha skrevet inn adressen til en svitsj, eller kortet har bare en privat MIB. En NUT-server kan hjelpe da.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Kan telefonen min være årsaken? <span class="arw">+</span></div><div class="a"><div class="a-in">Ja. På iPhone og iPad trenger UPSight tillatelsen for det lokale nettverket. Se i systeminnstillingene under Personvern, Lokalt nettverk.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Hvordan unngår jeg at adressene endrer seg? <span class="arw">+</span></div><div class="a"><div class="a-in">Reserver en adresse for kortet og for telefonen i ruteren. Slå av privat WiFi-adresse på telefonen for dette nettverket, ellers ser ruteren en ny enhet.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Fungerer UPSight fra et gjestenettverk? <span class="arw">+</span></div><div class="a"><div class="a-in">Vanligvis ikke. Gjestenettverk holder enheter atskilt. Koble telefonen til hovednettverket.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Hvordan sender jeg dere logger? <span class="arw">+</span></div><div class="a"><div class="a-in">Åpne Støtte i Innstillinger og lag loggfilen. Adressene er maskert med mindre du tar dem med, og community er ikke med i filen.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">SNMPv3 kobler ikke til, men brukeren er riktig. Hvorfor? <span class="arw">+</span></div><div class="a"><div class="a-in">Se på algoritmene på kortet. UPSight kjenner MD5 og SHA for innlogging, og DES og AES for kryptering, så et kort satt til SHA-256 eller AES-256 vil ikke koble til.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Må jeg starte kortet på nytt etter en endring? <span class="arw">+</span></div><div class="a"><div class="a-in">Noen kort tar i bruk en endring med en gang og noen etter en omstart. Hvis ingenting hjelper, starter du kortet på nytt. Det slår ikke av utgangen på vanlige enheter, men les håndboken først.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Kan for mange apper blokkere kortet? <span class="arw">+</span></div><div class="a"><div class="a-in">Ja. Små kort håndterer få spørsmål om gangen. Stopp annen overvåking som en test, og velg et lengre polling-intervall hvis det hjelper.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Les mer</div><h2 class="sec-title">Relaterte guider</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/nb/snmp-ups-monitor/">SNMP UPS-overvåkingsapp: v1, v2c, v3</a></h4><p>Overvåk et UPS-nettverkskort over SNMP fra telefon eller datamaskin. Adresse, community, UDP-port 161 og versjoner forklart.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/nb/enable-snmp-cyberpower-rmcard/">Slå på SNMP på et CyberPower RMCARD</a></h4><p>Steg for steg: slå på SNMP v1, v2c eller v3 på et CyberPower RMCARD205 eller RMCARD305 og angi en trygg community med kun lesetilgang.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/nb/nut-connection-refused/">NUT tilkobling avvist: slik løser du det</a></h4><p>Løs NUT-feil i en UPS-app: tilkobling avvist, tilgang nektet, utdaterte data, driver ikke tilkoblet og ukjent UPS.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/nb/upsight-help/">UPSight-hjelp: meldinger og løsninger</a></h4><p>Hva meldingene i UPSight betyr, hva du bør prøve først, og hvordan du sender oss logger uten å vise adressene dine.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Fra samme utvikler</div><h2 class="sec-title">Andre apper fra MiyaraHub</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/nb/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>Vurdert til <span class="dev-rate" data-app="avr-maestro">4.8 av 424 vurderinger</span> samlet på Google Play, App Store og Microsoft Store, per desember 2026.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/nb/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>Vurdert til <span class="dev-rate" data-app="projector-pilot">5.0 av 2 vurderinger</span> samlet på App Store og Microsoft Store, per desember 2026.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/nb/synology-manager/">Syno Manager</a></h4><p>Vurdert til <span class="dev-rate" data-app="synology-manager">4.5 av 14 vurderinger</span> på App Store, per desember 2026.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>Juridisk merknad &amp; varemerker</h3>
+            <p>UPSight er en uavhengig tredjepartsapp utviklet og utgitt av MiyaraHub Technologies LLC. Den er ikke laget av, tilknyttet, godkjent av, sponset av eller offisielt knyttet til CyberPower, Eaton, APC, Schneider Electric, Tripp Lite, Vertiv, Synology eller noen annen produsent.</p>
+            <p>«CyberPower», «Eaton», «APC», «Back-UPS», «Smart-UPS», «Tripp Lite», «Vertiv», «Liebert», «Synology», «DiskStation» og alle tilhørende produktnavn og logoer er varemerker eller registrerte varemerker som tilhører sine respektive eiere, og brukes her utelukkende for identifikasjon og kompatibilitet.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>Klar til å holde øye med strømmen?</h2>
+            <p>Få UPSight på plattformen du foretrekker - et engangskjøp på $9.99, uten abonnement.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dsnmp-ups-not-responding" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. Med enerett.</div>
+            <ul>
+                <li><a href="/nb/">Hjem</a></li>
+                <li><a href="/nb/support/">Support</a></li>
+                <li><a href="/nb/privacy.html">Personvern</a></li>
+                <li><a href="/nb/terms.html">Vilkår</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="MiyaraHub-apper"><span class="fa-h">Apper</span><a href="/nb/avr-maestro/">AVR Maestro</a><a href="/nb/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/nb/synology-manager/">Syno Manager</a><a href="/nb/upsight/">UPSight</a><a href="/nb/fury-path/">FuryPath</a><a href="/nb/uc-remote/">UC Remote</a><a href="/nb/almanox/">Almanox</a><a href="/nb/nexus-deck/">NexusDeck</a><a href="/nb/avr-maestro-mc/">AVR Maestro MC</a><a href="/nb/network-deck/">Network Deck</a><a href="/nb/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/nb/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/nb/elan-audio-lab/">Elan Audio Lab</a><a href="/nb/support/">Support</a></div>
+    <p class="foot-tm">MiyaraHub-appene er uavhengige og er ikke tilknyttet, godkjent eller sponset av produsentene av maskinvaren og tjenestene de fungerer sammen med. Alle varemerker tilhører sine respektive eiere. <a href="/nb/#legal">Varemerkemerknad</a> &middot; <a href="/nb/accessibility.html">Tilgjengelighet</a> &middot; <a href="/nb/legal-notice.html">Juridisk merknad</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

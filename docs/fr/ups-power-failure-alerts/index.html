@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alertes de coupure d'onduleur - UPSight</title>
+    <meta name="description" content="Quelles alertes d'onduleur UPSight envoie, quand elles arrivent sur Android, iPhone, Mac et Windows, et comment régler les seuils.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="Alertes de coupure d'onduleur - UPSight">
+    <meta property="og:description" content="Quelles alertes d'onduleur UPSight envoie, quand elles arrivent sur Android, iPhone, Mac et Windows, et comment régler les seuils.">
+    <meta property="og:url" content="https://miyarahub.com/fr/ups-power-failure-alerts/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Alertes de coupure d'onduleur - UPSight">
+    <meta name="twitter:description" content="Quelles alertes d'onduleur UPSight envoie, quand elles arrivent sur Android, iPhone, Mac et Windows, et comment régler les seuils.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="UPS power failure alert, power outage notification phone, UPS on battery notification, low battery UPS alert">
+    <link rel="canonical" href="https://miyarahub.com/fr/ups-power-failure-alerts/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/ups-power-failure-alerts/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/ups-power-failure-alerts/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/ups-power-failure-alerts/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/ups-power-failure-alerts/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/ups-power-failure-alerts/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/ups-power-failure-alerts/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/ups-power-failure-alerts/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/ups-power-failure-alerts/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/ups-power-failure-alerts/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/ups-power-failure-alerts/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/ups-power-failure-alerts/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/ups-power-failure-alerts/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/ups-power-failure-alerts/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/ups-power-failure-alerts/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/ups-power-failure-alerts/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/ups-power-failure-alerts/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/ups-power-failure-alerts/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/ups-power-failure-alerts/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/ups-power-failure-alerts/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/ups-power-failure-alerts/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/ups-power-failure-alerts/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/ups-power-failure-alerts/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/ups-power-failure-alerts/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/ups-power-failure-alerts/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/ups-power-failure-alerts/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/ups-power-failure-alerts/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/ups-power-failure-alerts/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/ups-power-failure-alerts/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/ups-power-failure-alerts/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/ups-power-failure-alerts/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/ups-power-failure-alerts/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Petit studio de logiciels indépendant qui conçoit des applications natives, des plateformes web et e-commerce complètes, des outils système et de supervision, des intégrations d'appareils et des pipelines DevOps.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "fr", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/ups-power-failure-alerts/#webpage", "url": "https://miyarahub.com/ups-power-failure-alerts/", "name": "Alertes de coupure d'onduleur - UPSight", "description": "Quelles alertes d'onduleur UPSight envoie, quand elles arrivent sur Android, iPhone, Mac et Windows, et comment régler les seuils.", "inLanguage": "fr", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/ups-power-failure-alerts/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/ups-power-failure-alerts/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/ups-app-for-android/", "https://miyarahub.com/ups-app-for-iphone/", "https://miyarahub.com/ups-battery-runtime-and-load/", "https://miyarahub.com/upsight-settings/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/ups-power-failure-alerts/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "Alertes de courant", "item": "https://miyarahub.com/ups-power-failure-alerts/"}]}, {"@type": "HowTo", "@id": "https://miyarahub.com/ups-power-failure-alerts/#howto", "name": "Comment configurer les alertes ?", "step": [{"@type": "HowToStep", "position": 1, "name": "Autorisez les notifications", "text": "Acceptez la demande du système quand UPSight la pose. Vous pouvez la modifier plus tard dans les réglages du système.", "url": "https://miyarahub.com/ups-power-failure-alerts/#setup"}, {"@type": "HowToStep", "position": 2, "name": "Fixez les seuils", "text": "Ouvrez Paramètres, Paramètre de notification, et fixez les seuils de batterie faible et de charge élevée.", "url": "https://miyarahub.com/ups-power-failure-alerts/#setup"}, {"@type": "HowToStep", "position": 3, "name": "Envoyez un test", "text": "Utilisez « Envoyer une notification de test » pour vérifier que votre téléphone l'affiche.", "url": "https://miyarahub.com/ups-power-failure-alerts/#setup"}, {"@type": "HowToStep", "position": 4, "name": "Gardez le réseau en marche", "text": "Branchez aussi le routeur et le commutateur sur l'onduleur. Sans eux, aucun relevé n'atteint votre téléphone pendant une coupure.", "url": "https://miyarahub.com/ups-power-failure-alerts/#setup"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/ups-power-failure-alerts/#faq", "url": "https://miyarahub.com/ups-power-failure-alerts/", "mainEntity": [{"@type": "Question", "name": "En combien de temps serai-je informé d'une coupure de courant ?", "acceptedAnswer": {"@type": "Answer", "text": "Tant qu'UPSight est ouvert, à l'interrogation suivante, normalement en moins de 30 secondes. En arrière-plan à partir de la version 2.1.0, Android vérifie environ toutes les 15 minutes : une coupure brève peut donc passer inaperçue."}}, {"@type": "Question", "name": "Vais-je recevoir une alerte sur mon iPhone quand l'application est fermée ?", "acceptedAnswer": {"@type": "Answer", "text": "N'y comptez pas. À partir de la version 2.1.0, l'application demande à iOS des vérifications en arrière-plan, mais iOS décide quand elles ont lieu et peut les sauter."}}, {"@type": "Question", "name": "Vais-je recevoir des alertes quand je ne suis pas chez moi ?", "acceptedAnswer": {"@type": "Answer", "text": "Seulement si votre téléphone peut joindre l'onduleur, par exemple via un VPN. UPSight n'a pas de service cloud qui surveille votre maison à votre place."}}, {"@type": "Question", "name": "Puis-je recevoir un e-mail ou un SMS ?", "acceptedAnswer": {"@type": "Answer", "text": "Pas d'UPSight. Beaucoup de cartes réseau et le NAS Synology peuvent envoyer des e-mails eux-mêmes. Utilisez cela pour un avertissement qui ne dépend pas de votre téléphone."}}, {"@type": "Question", "name": "Pourquoi n'ai-je reçu aucune alerte pendant une coupure ?", "acceptedAnswer": {"@type": "Answer", "text": "Le plus souvent, le WiFi était coupé aussi, car le routeur n'était pas sur l'onduleur. Les autres causes sont un téléphone loin de la maison et un économiseur de batterie qui arrête les applications."}}, {"@type": "Question", "name": "Vais-je recevoir la même alerte encore et encore ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. À partir de la version 2.1.0, une coupure est signalée une seule fois, que l'application ouverte ou une vérification en arrière-plan l'ait vue en premier."}}, {"@type": "Question", "name": "Puis-je couper le son pour un seul onduleur ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Ouvrez Paramètres, Paramètre de notification, et désactivez les alertes de cet onduleur."}}, {"@type": "Question", "name": "Android a-t-il besoin d'un réglage particulier ?", "acceptedAnswer": {"@type": "Answer", "text": "Autorisez les notifications, et retirez UPSight de l'économiseur de batterie si le fabricant de votre téléphone ferme les applications qui ne sont pas à l'écran."}}, {"@type": "Question", "name": "Comment tester les alertes pour de vrai ?", "acceptedAnswer": {"@type": "Answer", "text": "Débranchez l'onduleur du mur pendant une minute, batterie pleine. Vous devriez voir l'onduleur sur batterie et recevoir une alerte à l'interrogation suivante."}}, {"@type": "Question", "name": "Puis-je changer le son ?", "acceptedAnswer": {"@type": "Answer", "text": "Vous pouvez activer ou désactiver le son et la vibration dans UPSight. La sonnerie elle-même se règle dans les paramètres de notification de votre téléphone."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/fr/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="Logo MiyaraHub"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="Menu"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="Langue">
+            <li><a href="/fr/" onclick="closeNav()">Accueil</a></li>
+            <li><a href="/fr/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#timing" onclick="closeNav()">Délais</a></li>
+            <li><a href="#faq" onclick="closeNav()">FAQ</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/fr/">MiyaraHub</a> / <a href="/fr/upsight/">UPSight</a> / Alertes de courant</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · Alertes et vérifications en arrière-plan</span><span class="h1t">Des alertes d'onduleur sur votre téléphone quand le courant est coupé.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">UPSight peut vous dire qu'un onduleur fonctionne sur batterie, que sa batterie est faible ou que le courant est revenu. Le délai dépend de votre appareil : voici donc les règles exactes.</p>
+            <div class="store-row"><a class="btn primary" href="/fr/upsight/">Découvrir UPSight</a></div>
+        </div>
+    </header>
+
+    <section id="timing" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Délais</div><h2 class="sec-title">Quand une alerte arrive-t-elle ?</h2><p class="sec-desc">Tant qu'UPSight est ouvert, il interroge chaque onduleur toutes les 30 secondes, ou à l'intervalle que vous choisissez. Les vérifications en arrière-plan demandent la version 2.1.0.</p></div>
+            <div class="tbl"><table>
+                <thead><tr><th>Appareil</th><th>Quand UPSight est ouvert</th><th>Quand UPSight est fermé</th></tr></thead>
+                <tbody>
+                <tr><td>Android</td><td>À chaque interrogation</td><td>Environ toutes les 15 minutes</td></tr>
+                <tr><td>iPhone et iPad</td><td>À chaque interrogation</td><td>Le système décide, et peut ne pas vérifier du tout</td></tr>
+                <tr><td>Mac</td><td>À chaque interrogation</td><td>Seulement tant qu'UPSight reste en cours d'exécution</td></tr>
+                <tr><td>Windows</td><td>À chaque interrogation</td><td>Aucune vérification</td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="kinds">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Types</div><h2 class="sec-title">Quelles alertes existe-t-il ?</h2><p class="sec-desc">Coupure de courant, retour du courant, batterie faible et appareil hors ligne ont chacun un interrupteur. Vous pouvez aussi désactiver toutes les alertes d'un onduleur.</p></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Coupure de courant</h4><p>Coupure de courant et retour du courant.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Batterie</h4><p>Batterie faible à 25 pour cent et batterie revenue à la normale. Vous pouvez changer le seuil.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Charge</h4><p>Charge élevée à 80 pour cent. Vous pouvez changer le seuil.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>Défauts</h4><p>Un défaut ou une alarme que l'onduleur signale.</p></div></div>
+                <div class="p"><span class="g">&#9673;</span><div><h4>Connexion</h4><p>Appareil hors ligne et de nouveau en ligne. Ces deux-là n'arrivent que tant qu'UPSight est ouvert.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="setup" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Configuration</div><h2 class="sec-title">Comment configurer les alertes ?</h2></div>
+            <div class="steps">
+                <div class="step fade"><div class="n">1</div><h3>Autorisez les notifications</h3><p>Acceptez la demande du système quand UPSight la pose. Vous pouvez la modifier plus tard dans les réglages du système.</p></div>
+                <div class="step fade"><div class="n">2</div><h3>Fixez les seuils</h3><p>Ouvrez Paramètres, Paramètre de notification, et fixez les seuils de batterie faible et de charge élevée.</p></div>
+                <div class="step fade"><div class="n">3</div><h3>Envoyez un test</h3><p>Utilisez « Envoyer une notification de test » pour vérifier que votre téléphone l'affiche.</p></div>
+                <div class="step fade"><div class="n">4</div><h3>Gardez le réseau en marche</h3><p>Branchez aussi le routeur et le commutateur sur l'onduleur. Sans eux, aucun relevé n'atteint votre téléphone pendant une coupure.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="app">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">L'application</div><h2 class="sec-title">Qu'est-ce que j'obtiens avec UPSight ?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Alertes</h4><p>UPSight vous alerte en cas de coupure de courant, de batterie faible, de charge élevée et de défauts tant que l'application est ouverte. À partir de la version 2.1.0, il vérifie aussi en arrière-plan : environ toutes les 15 minutes sur Android, quand le système le permet sur iPhone et iPad, et tant que l'application tourne sur un Mac. Windows n'a pas de vérification en arrière-plan.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Votre réseau, aucun compte</h4><p>UPSight dialogue directement avec votre onduleur ou votre serveur NUT. Il n'y a ni compte ni cloud entre eux. Pour un accès depuis l'extérieur, utilisez un VPN.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Un seul prix</h4><p>$9.99 une seule fois par boutique. Pas d'abonnement, pas de publicité et aucun achat dans l'application.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>Matériel testé</h4><p>UPSight a été testé avec un CyberPower PR1500RTXL2UC via SNMP v1 et v2c, et avec un CyberPower PR1500RT2U via un serveur NUT sur un NAS Synology. Les deux tests ont utilisé l'application Android.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">FAQ</div><h2 class="sec-title">Questions fréquentes.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">En combien de temps serai-je informé d'une coupure de courant ? <span class="arw">+</span></div><div class="a"><div class="a-in">Tant qu'UPSight est ouvert, à l'interrogation suivante, normalement en moins de 30 secondes. En arrière-plan à partir de la version 2.1.0, Android vérifie environ toutes les 15 minutes : une coupure brève peut donc passer inaperçue.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Vais-je recevoir une alerte sur mon iPhone quand l'application est fermée ? <span class="arw">+</span></div><div class="a"><div class="a-in">N'y comptez pas. À partir de la version 2.1.0, l'application demande à iOS des vérifications en arrière-plan, mais iOS décide quand elles ont lieu et peut les sauter.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Vais-je recevoir des alertes quand je ne suis pas chez moi ? <span class="arw">+</span></div><div class="a"><div class="a-in">Seulement si votre téléphone peut joindre l'onduleur, par exemple via un VPN. UPSight n'a pas de service cloud qui surveille votre maison à votre place.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Puis-je recevoir un e-mail ou un SMS ? <span class="arw">+</span></div><div class="a"><div class="a-in">Pas d'UPSight. Beaucoup de cartes réseau et le NAS Synology peuvent envoyer des e-mails eux-mêmes. Utilisez cela pour un avertissement qui ne dépend pas de votre téléphone.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Pourquoi n'ai-je reçu aucune alerte pendant une coupure ? <span class="arw">+</span></div><div class="a"><div class="a-in">Le plus souvent, le WiFi était coupé aussi, car le routeur n'était pas sur l'onduleur. Les autres causes sont un téléphone loin de la maison et un économiseur de batterie qui arrête les applications.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Vais-je recevoir la même alerte encore et encore ? <span class="arw">+</span></div><div class="a"><div class="a-in">Non. À partir de la version 2.1.0, une coupure est signalée une seule fois, que l'application ouverte ou une vérification en arrière-plan l'ait vue en premier.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Puis-je couper le son pour un seul onduleur ? <span class="arw">+</span></div><div class="a"><div class="a-in">Oui. Ouvrez Paramètres, Paramètre de notification, et désactivez les alertes de cet onduleur.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Android a-t-il besoin d'un réglage particulier ? <span class="arw">+</span></div><div class="a"><div class="a-in">Autorisez les notifications, et retirez UPSight de l'économiseur de batterie si le fabricant de votre téléphone ferme les applications qui ne sont pas à l'écran.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Comment tester les alertes pour de vrai ? <span class="arw">+</span></div><div class="a"><div class="a-in">Débranchez l'onduleur du mur pendant une minute, batterie pleine. Vous devriez voir l'onduleur sur batterie et recevoir une alerte à l'interrogation suivante.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Puis-je changer le son ? <span class="arw">+</span></div><div class="a"><div class="a-in">Vous pouvez activer ou désactiver le son et la vibration dans UPSight. La sonnerie elle-même se règle dans les paramètres de notification de votre téléphone.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">En savoir plus</div><h2 class="sec-title">Guides associés</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/fr/ups-app-for-android/">App onduleur pour Android</a></h4><p>UPSight pour téléphones et tablettes Android : lit un onduleur en SNMP ou NUT, avec alertes de coupure de courant et de batterie faible.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/fr/ups-app-for-iphone/">App onduleur pour iPhone et iPad</a></h4><p>UPSight pour iPhone et iPad lit un onduleur en SNMP ou NUT sur votre propre réseau. Sans compte ni abonnement.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/fr/ups-battery-runtime-and-load/">Autonomie, charge et batterie d'onduleur</a></h4><p>Combien de temps tient un onduleur ? Ce que signifient niveau de batterie, autonomie, charge, VA et watts, et pourquoi l'autonomie affichée saute.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/fr/upsight-settings/">Réglages d'UPSight : le rôle de chaque option</a></h4><p>Tous les réglages d'UPSight expliqués : alertes, seuils, intervalle, thème, taille du texte, langue, sauvegarde et rapports de plantage.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Du même développeur</div><h2 class="sec-title">Autres applications de MiyaraHub</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/fr/avr-maestro/">AVR Maestro pour Denon Marantz</a></h4><p>Note de <span class="dev-rate" data-app="avr-maestro">4,8 sur 424 évaluations</span> sur Google Play, l'App Store et le Microsoft Store, en décembre 2026.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/fr/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>Note de <span class="dev-rate" data-app="projector-pilot">5,0 sur 2 évaluations</span> sur l'App Store et le Microsoft Store, en décembre 2026.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/fr/synology-manager/">Syno Manager</a></h4><p>Note de <span class="dev-rate" data-app="synology-manager">4,5 sur 14 évaluations</span> sur l'App Store, en décembre 2026.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>Mentions légales &amp; marques</h3>
+            <p>UPSight est une application tierce indépendante, développée et publiée par MiyaraHub Technologies LLC. Elle n'est ni créée par, ni affiliée à, ni approuvée par, ni sponsorisée par, ni officiellement liée à CyberPower, Eaton, APC, Schneider Electric, Tripp Lite, Vertiv, Synology ni à aucun autre fabricant.</p>
+            <p>« CyberPower », « Eaton », « APC », « Back-UPS », « Smart-UPS », « Tripp Lite », « Vertiv », « Liebert », « Synology », « DiskStation » et tous les noms de produits et logos associés sont des marques commerciales ou des marques déposées de leurs propriétaires respectifs, utilisées ici uniquement à des fins d'identification et de compatibilité.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>Prêt à surveiller votre alimentation ?</h2>
+            <p>Procurez-vous UPSight sur la plateforme de votre choix - un achat unique de $9.99, sans abonnement.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dups-power-failure-alerts" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. Tous droits réservés.</div>
+            <ul>
+                <li><a href="/fr/">Accueil</a></li>
+                <li><a href="/fr/support/">Assistance</a></li>
+                <li><a href="/fr/privacy.html">Confidentialité</a></li>
+                <li><a href="/fr/terms.html">Conditions</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="Applications MiyaraHub"><span class="fa-h">Applications</span><a href="/fr/avr-maestro/">AVR Maestro</a><a href="/fr/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/fr/synology-manager/">Syno Manager</a><a href="/fr/upsight/">UPSight</a><a href="/fr/fury-path/">FuryPath</a><a href="/fr/uc-remote/">UC Remote</a><a href="/fr/almanox/">Almanox</a><a href="/fr/nexus-deck/">NexusDeck</a><a href="/fr/avr-maestro-mc/">AVR Maestro MC</a><a href="/fr/network-deck/">Network Deck</a><a href="/fr/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/fr/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/fr/elan-audio-lab/">Elan Audio Lab</a><a href="/fr/support/">Assistance</a></div>
+    <p class="foot-tm">Les applications MiyaraHub sont indépendantes et ne sont ni affiliées, ni approuvées, ni parrainées par les fabricants du matériel et des services avec lesquels elles fonctionnent. Toutes les marques appartiennent à leurs propriétaires respectifs. <a href="/fr/#legal">Mentions relatives aux marques</a> &middot; <a href="/fr/accessibility.html">Accessibilité</a> &middot; <a href="/fr/legal-notice.html">Mentions légales</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

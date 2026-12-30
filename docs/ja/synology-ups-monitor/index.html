@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Synology NASのUPSをiPhoneとAndroidで監視 - UPSight</title>
-    <meta name="description" content="Synology NASに接続したUPSを、iPhone、iPad、Android、Mac、Windowsで確認。DSMでUPSサーバーを有効にし、デバイスを許可して、NUTで追加するだけです。">
+    <title>Synology NAS向けUPS監視アプリ - UPSight</title>
+    <meta name="description" content="Synology NASのUPSをスマホ、タブレット、パソコンで確認。DSMでUPSサーバーをオンにし、デバイスを許可して追加します。">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta property="og:site_name" content="MiyaraHub">
     <meta property="og:type" content="website">
@@ -38,8 +38,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-    <meta property="og:title" content="Synology NASのUPSをiPhoneとAndroidで監視 - UPSight">
-    <meta property="og:description" content="Synology NASに接続したUPSを、iPhone、iPad、Android、Mac、Windowsで確認。DSMでUPSサーバーを有効にし、デバイスを許可して、NUTで追加するだけです。">
+    <meta property="og:title" content="Synology NAS向けUPS監視アプリ - UPSight">
+    <meta property="og:description" content="Synology NASのUPSをスマホ、タブレット、パソコンで確認。DSMでUPSサーバーをオンにし、デバイスを許可して追加します。">
     <meta property="og:url" content="https://miyarahub.com/ja/synology-ups-monitor/">
     <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
     <meta property="og:image:type" content="image/png">
@@ -47,11 +47,11 @@
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Synology NASのUPSをiPhoneとAndroidで監視 - UPSight">
-    <meta name="twitter:description" content="Synology NASに接続したUPSを、iPhone、iPad、Android、Mac、Windowsで確認。DSMでUPSサーバーを有効にし、デバイスを許可して、NUTで追加するだけです。">
+    <meta name="twitter:title" content="Synology NAS向けUPS監視アプリ - UPSight">
+    <meta name="twitter:description" content="Synology NASのUPSをスマホ、タブレット、パソコンで確認。DSMでUPSサーバーをオンにし、デバイスを許可して追加します。">
     <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
     <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
-    <meta name="keywords" content="Synology UPS monitor, Synology UPS iPhone, Synology UPS Android, Synology NUT server, DSM network UPS server, NUT client Synology">
+    <meta name="keywords" content="Synology UPS app, monitor UPS Synology, Synology NUT server, Synology network UPS server, Permitted DiskStation Devices, DSM UPS app">
     <link rel="canonical" href="https://miyarahub.com/ja/synology-ups-monitor/">
 <!--hreflang-->
 <link rel="alternate" hreflang="en" href="https://miyarahub.com/synology-ups-monitor/" />
@@ -118,8 +118,17 @@
         .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
         .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
         .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
     </style>
-    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "ネイティブアプリ、フルスタックのWebおよびEコマースプラットフォーム、システム・監視ツール、デバイス連携、DevOpsパイプラインを手がける、小さな独立系ソフトウェアスタジオです。", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "ja", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/synology-ups-monitor/#webpage", "url": "https://miyarahub.com/synology-ups-monitor/", "name": "Synology NASのUPSをiPhoneとAndroidで監視 - UPSight", "description": "Synology NASに接続したUPSを、iPhone、iPad、Android、Mac、Windowsで確認。DSMでUPSサーバーを有効にし、デバイスを許可して、NUTで追加するだけです。", "inLanguage": "ja", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/synology-ups-monitor/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/synology-ups-monitor/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/synology-ups-monitor/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "Synology NASに接続したUPS", "item": "https://miyarahub.com/synology-ups-monitor/"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/synology-ups-monitor/#faq", "url": "https://miyarahub.com/synology-ups-monitor/", "mainEntity": [{"@type": "Question", "name": "UPSightは、Synology NASに接続したUPSで使えますか?", "acceptedAnswer": {"@type": "Answer", "text": "はい。DSMは、USBでNASに接続したUPSをNUTサーバー経由で共有でき、UPSightはNUTクライアントです。1台のSynology NASに接続したCyberPower PR1500RT2Uを、Androidアプリで読み取るテストを行いました。他の機種では、取得できる値がこれより少ない場合や多い場合があります。"}}, {"@type": "Question", "name": "NASが接続を拒否するのはなぜですか?", "acceptedAnswer": {"@type": "Answer", "text": "デバイスが許可リストに登録されていないためです。DSMは「許可されたDiskStationデバイス」(Permitted DiskStation Devices)に追加されたアドレスにのみ応答します。お使いのスマートフォンやパソコンのアドレスを追加し、アドレスが変わらないようにルーターで固定してください。"}}, {"@type": "Question", "name": "ユーザー名とパスワードは必要ですか?", "acceptedAnswer": {"@type": "Answer", "text": "テストしたNASでは、UPSの読み取りには不要でした。UPSightではどちらも空欄のままにして、サーバーがログインを求める場合にのみ入力してください。"}}, {"@type": "Question", "name": "停電時に、UPSightがNASをシャットダウンしますか?", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。NASがセーフモードに入るタイミングは、同じUPSのページで設定した時間に従ってDSMが判断します。UPSightはUPSを読み取り、その状態を表示して通知します。"}}, {"@type": "Question", "name": "アプリを閉じていても通知されますか?", "acceptedAnswer": {"@type": "Answer", "text": "バージョン2.0.1では、UPSightを開いている間のみ通知します。バージョン2.1.0からは、バックグラウンドでもUPSを確認します。頻度は、Androidでは約15分ごと、iPhoneとiPadではシステムが許可したとき、MacではUPSightの実行中です。Windowsにはバックグラウンドでの確認機能がありません。デバイスのオフラインと復帰の通知には、アプリを開いておく必要があります。"}}]}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "ネイティブアプリ、フルスタックのWebおよびEコマースプラットフォーム、システム・監視ツール、デバイス連携、DevOpsパイプラインを手がける、小さな独立系ソフトウェアスタジオです。", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "ja", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/synology-ups-monitor/#webpage", "url": "https://miyarahub.com/synology-ups-monitor/", "name": "Synology NAS向けUPS監視アプリ - UPSight", "description": "Synology NASのUPSをスマホ、タブレット、パソコンで確認。DSMでUPSサーバーをオンにし、デバイスを許可して追加します。", "inLanguage": "ja", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/synology-ups-monitor/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/synology-ups-monitor/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/nut-client-app/", "https://miyarahub.com/nut-connection-refused/", "https://miyarahub.com/usb-ups-monitor/", "https://miyarahub.com/cyberpower-ups-monitor/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/synology-ups-monitor/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "Synology NASに接続したUPS", "item": "https://miyarahub.com/synology-ups-monitor/"}]}, {"@type": "HowTo", "@id": "https://miyarahub.com/synology-ups-monitor/#howto", "name": "SynologyのUPSをUPSightで読み取るには?", "step": [{"@type": "HowToStep", "position": 1, "name": "ネットワークUPSサーバーを有効にする", "text": "DSMで「コントロールパネル」の「ハードウェアと電源」の「UPS」を開きます。USB接続のUPSに対するUPSサポートをオンにし、ネットワークUPSサーバーをオンにします。初期状態はオフです。", "url": "https://miyarahub.com/synology-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 2, "name": "デバイスを許可する", "text": "同じページで「許可されたDiskStationデバイス」(Permitted DiskStation Devices)を開き、UPSightを使うスマートフォン、タブレット、パソコンそれぞれのIPアドレスを追加して、変更を適用します。", "url": "https://miyarahub.com/synology-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 3, "name": "UPSightにNASを追加する", "text": "デバイスを追加してNUTを選び、NASのIPアドレスを入力します。ポートは3493、UPS名はupsのままにします。「テスト接続」を実行してから保存します。", "url": "https://miyarahub.com/synology-ups-monitor/#setup"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/synology-ups-monitor/#faq", "url": "https://miyarahub.com/synology-ups-monitor/", "mainEntity": [{"@type": "Question", "name": "UPSightは、Synology NASに接続したUPSで使えますか?", "acceptedAnswer": {"@type": "Answer", "text": "はい。DSMは、USBでNASに接続したUPSをNUTサーバー経由で共有でき、UPSightはNUTクライアントです。1台のSynology NASに接続したCyberPower PR1500RT2Uを、Androidアプリで読み取るテストを行いました。他の機種では、取得できる値がこれより少ない場合や多い場合があります。"}}, {"@type": "Question", "name": "NASが接続を拒否するのはなぜですか?", "acceptedAnswer": {"@type": "Answer", "text": "デバイスが許可リストに登録されていないためです。DSMは「許可されたDiskStationデバイス」(Permitted DiskStation Devices)に追加されたアドレスにのみ応答します。お使いのスマートフォンやパソコンのアドレスを追加し、アドレスが変わらないようにルーターで固定してください。"}}, {"@type": "Question", "name": "ユーザー名とパスワードは必要ですか?", "acceptedAnswer": {"@type": "Answer", "text": "テストしたNASでは、UPSの読み取りには不要でした。UPSightではどちらも空欄のままにして、サーバーがログインを求める場合にのみ入力してください。"}}, {"@type": "Question", "name": "停電時に、UPSightがNASをシャットダウンしますか?", "acceptedAnswer": {"@type": "Answer", "text": "いいえ。NASがセーフモードに入るタイミングは、同じUPSのページで設定した時間に従ってDSMが判断します。UPSightはUPSを読み取り、その状態を表示して通知します。"}}, {"@type": "Question", "name": "Synology NASのUPS名は何ですか？", "acceptedAnswer": {"@type": "Answer", "text": "小文字のupsです。DSMはどの機種でもこの名前を使うため、調べる必要はありません。"}}, {"@type": "Question", "name": "他のサーバーもNASから同じUPSを読み取れますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい。別のSynology NASやNUTクライアントを持つコンピューターが読み取り、自身をシャットダウンできます。それぞれのアドレスを許可リストに追加してください。"}}, {"@type": "Question", "name": "Synology NASで使えるUPSメーカーはどれですか？", "acceptedAnswer": {"@type": "Answer", "text": "Synologyは、サイトでUPSの互換性リストを公開しています。NASは内部でNUTドライバーを使うため、APC、CyberPower、Eatonの一般的なUSBモデルはよく認識されます。"}}, {"@type": "Question", "name": "NASはネットワークカード付きのUPSを読み取れますか？", "acceptedAnswer": {"@type": "Answer", "text": "DSMにはSNMP UPS用の設定があります。UPSにカードがあれば、UPSightもNASを介さず直接カードに問い合わせできます。"}}, {"@type": "Question", "name": "QNAPや他のNASでも使えますか？", "acceptedAnswer": {"@type": "Answer", "text": "NUTサーバーを提供するNASなら、同じように動作するはずです。UPS名とログイン情報は異なる場合があります。テストしたのはSynology NASのみです。"}}, {"@type": "Question", "name": "UPSightはSyno Managerとどう違いますか？", "acceptedAnswer": {"@type": "Answer", "text": "UPSightはUPSを監視します。Syno ManagerはNAS本体向けの当社アプリで、ストレージ、システムの状態、ファイルを扱います。"}}, {"@type": "Question", "name": "NAS自体は警告を送りますか？", "acceptedAnswer": {"@type": "Answer", "text": "はい、DSMはUPSに関するメールやプッシュ通知を送れます。停電を知るもう1つの手段として、DSMの通知設定でオンにしてください。"}}]}]}</script>
 </head>
 <body>
 
@@ -137,7 +146,7 @@
     <header class="hero">
         <div class="wrap">
             <div class="crumb"><a href="/ja/">MiyaraHub</a> / <a href="/ja/upsight/">UPSight</a> / Synology NASに接続したUPS</div>
-            <h1 class="hk"><span class="kicker h1k">UPSight &middot; Synology NASとNUT</span><span class="h1t">Synology NASのUPSを監視。<span class="stargl">&#10022;</span></span></h1>
+            <h1 class="hk"><span class="kicker h1k">UPSight · Synology NASとNUT</span><span class="h1t">Synology NASのUPSを監視。<span class="stargl">&#10022;</span></span></h1>
             <p class="hero-sub" style="margin-top:1.4rem">USBでSynology NASに接続したUPSは、スマートフォン、タブレット、パソコンから読み取れます。DSMがUPSをNetwork UPS Tools (NUT)サーバーとして共有し、UPSightはそのサーバーをネットワーク経由で直接読み取ります。間にクラウドアカウントは必要ありません。</p>
             <div class="store-row"><a class="btn primary" href="/ja/upsight/">UPSightを見る</a></div>
         </div>
@@ -168,14 +177,26 @@
         <div class="wrap">
             <div class="sec-head"><div class="kicker">接続できない場合</div><h2 class="sec-title">UPSightがNASに接続できないのはなぜですか?</h2><p class="sec-desc">確認することは3つです。</p></div>
             <div class="priv">
-                <div class="p"><span class="g">&#9888;</span><div><h4>アクセスが拒否される</h4><p>NASは応答しましたが、拒否しました。お使いのデバイスのアドレスが許可リストにないか、追加した後にアドレスが変わっています。</p></div></div>
-                <div class="p"><span class="g">&#9678;</span><div><h4>ポート3493で応答がない</h4><p>ネットワークUPSサーバーがオフになっているか、NASのファイアウォールのルールがポートをブロックしています。</p></div></div>
-                <div class="p"><span class="g">&#9634;</span><div><h4>UPSが見つからない</h4><p>UPSight に入力する UPS 名は、小文字の ups にしてください。DSM はこの名前で UPS を共有します。</p></div></div>
+                <div class="p"><span class="g">&#9673;</span><div><h4>アクセスが拒否される</h4><p>NASは応答しましたが、拒否しました。お使いのデバイスのアドレスが許可リストにないか、追加した後にアドレスが変わっています。</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>ポート3493で応答がない</h4><p>ネットワークUPSサーバーがオフになっているか、NASのファイアウォールのルールがポートをブロックしています。</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>UPSが見つからない</h4><p>UPSight に入力する UPS 名は、小文字の ups にしてください。DSM はこの名前で UPS を共有します。</p></div></div>
             </div>
         </div>
     </section>
 
-    <section id="faq">
+    <section id="app">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">アプリ</div><h2 class="sec-title">UPSightでは何ができますか？</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>アラート</h4><p>UPSightは、アプリを開いている間、停電、バッテリー残量低下、高負荷、故障を通知します。バージョン2.1.0からはバックグラウンドでも確認します。Androidでは約15分ごと、iPhoneとiPadではシステムが許可したとき、Macではアプリの実行中です。Windowsにはバックグラウンドでの確認機能はありません。</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>使うのは自分のネットワーク、アカウント不要</h4><p>UPSightは、UPSまたはNUTサーバーと直接通信します。間にアカウントもクラウドもありません。外出先からアクセスするには、VPNを使ってください。</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>価格は1つだけ</h4><p>ストアごとに$9.99の買い切りです。サブスクリプションも広告もアプリ内購入もありません。</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>テスト済みのハードウェア</h4><p>UPSightは、CyberPower PR1500RTXL2UCをSNMP v1とv2cで、CyberPower PR1500RT2UをSynology NAS上のNUTサーバー経由でテストしました。どちらのテストもAndroidアプリを使用しました。</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="sec-band">
         <div class="wrap">
             <div class="sec-head"><div class="kicker">よくある質問</div><h2 class="sec-title">よくある質問</h2></div>
             <div class="faq">
@@ -183,7 +204,36 @@
                 <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">NASが接続を拒否するのはなぜですか? <span class="arw">+</span></div><div class="a"><div class="a-in">デバイスが許可リストに登録されていないためです。DSMは「許可されたDiskStationデバイス」(Permitted DiskStation Devices)に追加されたアドレスにのみ応答します。お使いのスマートフォンやパソコンのアドレスを追加し、アドレスが変わらないようにルーターで固定してください。</div></div></div>
                 <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">ユーザー名とパスワードは必要ですか? <span class="arw">+</span></div><div class="a"><div class="a-in">テストしたNASでは、UPSの読み取りには不要でした。UPSightではどちらも空欄のままにして、サーバーがログインを求める場合にのみ入力してください。</div></div></div>
                 <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">停電時に、UPSightがNASをシャットダウンしますか? <span class="arw">+</span></div><div class="a"><div class="a-in">いいえ。NASがセーフモードに入るタイミングは、同じUPSのページで設定した時間に従ってDSMが判断します。UPSightはUPSを読み取り、その状態を表示して通知します。</div></div></div>
-                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">アプリを閉じていても通知されますか? <span class="arw">+</span></div><div class="a"><div class="a-in">バージョン2.0.1では、UPSightを開いている間のみ通知します。バージョン2.1.0からは、バックグラウンドでもUPSを確認します。頻度は、Androidでは約15分ごと、iPhoneとiPadではシステムが許可したとき、MacではUPSightの実行中です。Windowsにはバックグラウンドでの確認機能がありません。デバイスのオフラインと復帰の通知には、アプリを開いておく必要があります。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Synology NASのUPS名は何ですか？ <span class="arw">+</span></div><div class="a"><div class="a-in">小文字のupsです。DSMはどの機種でもこの名前を使うため、調べる必要はありません。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">他のサーバーもNASから同じUPSを読み取れますか？ <span class="arw">+</span></div><div class="a"><div class="a-in">はい。別のSynology NASやNUTクライアントを持つコンピューターが読み取り、自身をシャットダウンできます。それぞれのアドレスを許可リストに追加してください。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Synology NASで使えるUPSメーカーはどれですか？ <span class="arw">+</span></div><div class="a"><div class="a-in">Synologyは、サイトでUPSの互換性リストを公開しています。NASは内部でNUTドライバーを使うため、APC、CyberPower、Eatonの一般的なUSBモデルはよく認識されます。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">NASはネットワークカード付きのUPSを読み取れますか？ <span class="arw">+</span></div><div class="a"><div class="a-in">DSMにはSNMP UPS用の設定があります。UPSにカードがあれば、UPSightもNASを介さず直接カードに問い合わせできます。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">QNAPや他のNASでも使えますか？ <span class="arw">+</span></div><div class="a"><div class="a-in">NUTサーバーを提供するNASなら、同じように動作するはずです。UPS名とログイン情報は異なる場合があります。テストしたのはSynology NASのみです。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">UPSightはSyno Managerとどう違いますか？ <span class="arw">+</span></div><div class="a"><div class="a-in">UPSightはUPSを監視します。Syno ManagerはNAS本体向けの当社アプリで、ストレージ、システムの状態、ファイルを扱います。</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">NAS自体は警告を送りますか？ <span class="arw">+</span></div><div class="a"><div class="a-in">はい、DSMはUPSに関するメールやプッシュ通知を送れます。停電を知るもう1つの手段として、DSMの通知設定でオンにしてください。</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">詳しく見る</div><h2 class="sec-title">関連ガイド</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/ja/nut-client-app/">スマホとPC向けNUTクライアントアプリ</a></h4><p>iPhone、iPad、Android、Mac、Windows向けのNUTクライアント。Network UPS ToolsサーバーをIP、ポート3493、UPS名で追加。</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/ja/nut-connection-refused/">NUTの接続拒否: 解決方法</a></h4><p>UPSアプリのNUTエラーを解決: 接続拒否、アクセス拒否、data stale、driver not connected、UPSが不明。</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/ja/usb-ups-monitor/">USB接続のUPSをスマホで監視</a></h4><p>スマホはUSBケーブル接続のUPSを読み取れません。NUTサーバーやNASで共有すれば、UPSightを使ってスマホで確認できます。</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/ja/cyberpower-ups-monitor/">RMCARD向けCyberPower UPSアプリ</a></h4><p>CyberPower UPSをRMCARDネットワークカードまたはNUTサーバー経由で、iPhone、iPad、Android、Mac、Windowsから読み取ります。</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">同じ開発元のアプリ</div><h2 class="sec-title">MiyaraHubのその他のアプリ</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/ja/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>2026年12月時点で、Google Play、App Store、Microsoft Storeの合計の評価は<span class="dev-rate" data-app="avr-maestro">424件で4.8</span>です。</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/ja/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>2026年12月時点で、App StoreとMicrosoft Storeの合計の評価は<span class="dev-rate" data-app="projector-pilot">2件で5.0</span>です。</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/ja/synology-manager/">Syno Manager</a></h4><p>2026年12月時点で、App Storeの評価は<span class="dev-rate" data-app="synology-manager">14件で4.5</span>です。</p></div></div>
             </div>
         </div>
     </section>

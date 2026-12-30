@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="sv" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UPSight-inställningar: vad varje val gör</title>
+    <meta name="description" content="Alla inställningar i UPSight förklarade: aviseringar, gränsvärden, pollingintervall, tema, textstorlek, språk, säkerhetskopia och kraschrapporter.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="sv_SE">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="UPSight-inställningar: vad varje val gör">
+    <meta property="og:description" content="Alla inställningar i UPSight förklarade: aviseringar, gränsvärden, pollingintervall, tema, textstorlek, språk, säkerhetskopia och kraschrapporter.">
+    <meta property="og:url" content="https://miyarahub.com/sv/upsight-settings/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="UPSight-inställningar: vad varje val gör">
+    <meta name="twitter:description" content="Alla inställningar i UPSight förklarade: aviseringar, gränsvärden, pollingintervall, tema, textstorlek, språk, säkerhetskopia och kraschrapporter.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="UPSight settings, UPSight poll interval, UPSight notifications, UPSight export configuration, UPSight dark theme">
+    <link rel="canonical" href="https://miyarahub.com/sv/upsight-settings/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/upsight-settings/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/upsight-settings/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/upsight-settings/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/upsight-settings/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/upsight-settings/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/upsight-settings/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/upsight-settings/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/upsight-settings/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/upsight-settings/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/upsight-settings/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/upsight-settings/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/upsight-settings/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/upsight-settings/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/upsight-settings/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/upsight-settings/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/upsight-settings/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/upsight-settings/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/upsight-settings/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/upsight-settings/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/upsight-settings/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/upsight-settings/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/upsight-settings/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/upsight-settings/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/upsight-settings/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/upsight-settings/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/upsight-settings/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/upsight-settings/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/upsight-settings/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/upsight-settings/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/upsight-settings/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/upsight-settings/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Liten, oberoende mjukvarustudio som bygger inbyggda appar, fullstack-webb och e-handelsplattformar, system- och övervakningsverktyg, enhetsintegrationer och DevOps-pipelines.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "sv", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/upsight-settings/#webpage", "url": "https://miyarahub.com/upsight-settings/", "name": "UPSight-inställningar: vad varje val gör", "description": "Alla inställningar i UPSight förklarade: aviseringar, gränsvärden, pollingintervall, tema, textstorlek, språk, säkerhetskopia och kraschrapporter.", "inLanguage": "sv", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/upsight-settings/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/upsight-settings/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/upsight-getting-started/", "https://miyarahub.com/upsight-help/", "https://miyarahub.com/ups-power-failure-alerts/", "https://miyarahub.com/upsight-pricing/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/upsight-settings/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Hem", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "Inställningar", "item": "https://miyarahub.com/upsight-settings/"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/upsight-settings/#faq", "url": "https://miyarahub.com/upsight-settings/", "mainEntity": [{"@type": "Question", "name": "Vilket pollingintervall ska jag använda?", "acceptedAnswer": {"@type": "Answer", "text": "30 sekunder går bra för några få enheter. Redigera enheten och välj en minut eller mer för gamla nätverkskort eller för många enheter."}}, {"@type": "Question", "name": "Påverkar pollingintervallet bakgrundskontrollerna?", "acceptedAnswer": {"@type": "Answer", "text": "Nej. I bakgrunden från version 2.1.0 bestämmer systemet tiden: ungefär var 15:e minut på Android, och när iOS tillåter det på iPhone och iPad."}}, {"@type": "Question", "name": "Kan varje UPS ha egna gränsvärden?", "acceptedAnswer": {"@type": "Answer", "text": "Nej. Gränsvärdena är desamma för alla UPS-enheter. Du kan bara slå på eller av aviseringar för varje UPS, i Inställningar, Meddelandeinställning."}}, {"@type": "Question", "name": "Hur stänger jag av kraschrapporter?", "acceptedAnswer": {"@type": "Answer", "text": "Stäng av Skicka kraschrapporter i Inställningar, från version 2.1.0. Rapporter som väntar på att skickas kastas också. Mac och Windows skickar inga kraschrapporter."}}, {"@type": "Question", "name": "Hur byter jag språk?", "acceptedAnswer": {"@type": "Answer", "text": "Öppna Inställningar, Språk. Du kan välja ett av 29 språk eller följa enhetens språk."}}, {"@type": "Question", "name": "Varför saknas community efter en import?", "acceptedAnswer": {"@type": "Answer", "text": "Exportfilen innehåller inga hemligheter från version 2.1.0, så ingen kan läsa dem från en säkerhetskopia. Öppna varje enhet och ange community eller lösenord igen."}}, {"@type": "Question", "name": "Kan jag göra texten större?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Använd Visningsstorlek i Inställningar. Från version 2.1.0 följer UPSight även systemets textstorlek på telefoner, surfplattor och Windows."}}, {"@type": "Question", "name": "Kan jag välja vad som finns i appens menyfält?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Du kan välja två till fem objekt för fältet. Översikten ligger alltid först, och du bestämmer ordningen på de andra."}}, {"@type": "Question", "name": "Kan jag växla mellan Celsius och Fahrenheit?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, i Inställningar. Det ändrar alla temperaturer i appen."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/sv/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="MiyaraHub-logotyp"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="Meny"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="Språk">
+            <li><a href="/sv/" onclick="closeNav()">Hem</a></li>
+            <li><a href="/sv/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#options" onclick="closeNav()">Alternativ</a></li>
+            <li><a href="#faq" onclick="closeNav()">Vanliga frågor</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/sv/">MiyaraHub</a> / <a href="/sv/upsight/">UPSight</a> / Inställningar</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · Inställningarna förklarade</span><span class="h1t">UPSights inställningar, en i taget.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">Startvärdena är en bra början för en UPS hemma. Ändra dem när du lägger till fler enheter eller när en avisering kommer för ofta.</p>
+            <div class="store-row"><a class="btn primary" href="/sv/upsight/">Se UPSight</a></div>
+        </div>
+    </header>
+
+    <section id="options" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Alternativ</div><h2 class="sec-title">Vad kan jag ställa in?</h2></div>
+            <div class="tbl"><table>
+                <thead><tr><th>Inställning</th><th>Startvärde</th><th>Vad den gör</th></tr></thead>
+                <tbody>
+                <tr><td>Standardintervall för polling</td><td>30 sekunder</td><td>Fyller i intervallet när du lägger till en enhet. Redigera enheten för att ändra det senare</td></tr>
+                <tr><td>Gräns för låg batterinivå</td><td>25 procent</td><td>Skickar en avisering under denna laddning</td></tr>
+                <tr><td>Gräns för hög belastning</td><td>80 procent</td><td>Skickar en avisering över denna belastning</td></tr>
+                <tr><td>Standardcommunity</td><td>public</td><td>Fyller i fältet när du lägger till en SNMP-enhet</td></tr>
+                <tr><td>Standardversion av SNMP</td><td>v2c</td><td>Fyller i fältet när du lägger till en SNMP-enhet</td></tr>
+                <tr><td>Tema</td><td>Kopieras från din enhet vid första starten</td><td>Ljust, mörkt eller en svart version för AMOLED-skärmar</td></tr>
+                <tr><td>Visningsstorlek</td><td>Medel</td><td>Gör text och reglage större eller mindre</td></tr>
+                <tr><td>Språk</td><td>Enhetens språk</td><td>29 språk, oberoende av enhetens språk</td></tr>
+                <tr><td>Kraschrapporter</td><td>På</td><td>Skickar kraschdetaljer på Android, iPhone och iPad. Reglaget finns från version 2.1.0</td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="data">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Dina data</div><h2 class="sec-title">Vad händer med mina uppgifter?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Export och import</h4><p>Sparar enheter, aviseringsinställningar och standardvärden i en fil. Tema, visningsstorlek, språk och meny ingår inte. Från version 2.1.0 innehåller den inga lösenord och inga communityer.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Händelsehistorik</h4><p>Stannar på din enhet. Du kan exportera den som CSV eller rensa den.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Supportloggar</h4><p>UPSight skapar filen bara när du ber om det. Adresserna maskeras om du inte väljer att ta med dem.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="app" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Appen</div><h2 class="sec-title">Vad får jag med UPSight?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Aviseringar</h4><p>UPSight varnar dig vid strömavbrott, låg batterinivå, hög belastning och fel medan appen är öppen. Från version 2.1.0 kontrollerar den också i bakgrunden: ungefär var 15:e minut på Android, när systemet tillåter det på iPhone och iPad, och medan appen körs på en Mac. Windows har inga bakgrundskontroller.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Ditt nätverk, inget konto</h4><p>UPSight pratar direkt med din UPS eller NUT-server. Det finns inget konto och inget moln mellan dem. Använd ett VPN för åtkomst utifrån.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Ett pris</h4><p>$9.99 en gång per butik. Ingen prenumeration, inga annonser och inga köp i appen.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>Testad hårdvara</h4><p>UPSight har testats med en CyberPower PR1500RTXL2UC via SNMP v1 och v2c, och med en CyberPower PR1500RT2U via en NUT-server på en Synology NAS. Båda testerna gjordes med Android-appen.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Vanliga frågor</div><h2 class="sec-title">Vanliga frågor.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Vilket pollingintervall ska jag använda? <span class="arw">+</span></div><div class="a"><div class="a-in">30 sekunder går bra för några få enheter. Redigera enheten och välj en minut eller mer för gamla nätverkskort eller för många enheter.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Påverkar pollingintervallet bakgrundskontrollerna? <span class="arw">+</span></div><div class="a"><div class="a-in">Nej. I bakgrunden från version 2.1.0 bestämmer systemet tiden: ungefär var 15:e minut på Android, och när iOS tillåter det på iPhone och iPad.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Kan varje UPS ha egna gränsvärden? <span class="arw">+</span></div><div class="a"><div class="a-in">Nej. Gränsvärdena är desamma för alla UPS-enheter. Du kan bara slå på eller av aviseringar för varje UPS, i Inställningar, Meddelandeinställning.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Hur stänger jag av kraschrapporter? <span class="arw">+</span></div><div class="a"><div class="a-in">Stäng av Skicka kraschrapporter i Inställningar, från version 2.1.0. Rapporter som väntar på att skickas kastas också. Mac och Windows skickar inga kraschrapporter.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Hur byter jag språk? <span class="arw">+</span></div><div class="a"><div class="a-in">Öppna Inställningar, Språk. Du kan välja ett av 29 språk eller följa enhetens språk.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Varför saknas community efter en import? <span class="arw">+</span></div><div class="a"><div class="a-in">Exportfilen innehåller inga hemligheter från version 2.1.0, så ingen kan läsa dem från en säkerhetskopia. Öppna varje enhet och ange community eller lösenord igen.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Kan jag göra texten större? <span class="arw">+</span></div><div class="a"><div class="a-in">Ja. Använd Visningsstorlek i Inställningar. Från version 2.1.0 följer UPSight även systemets textstorlek på telefoner, surfplattor och Windows.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Kan jag välja vad som finns i appens menyfält? <span class="arw">+</span></div><div class="a"><div class="a-in">Ja. Du kan välja två till fem objekt för fältet. Översikten ligger alltid först, och du bestämmer ordningen på de andra.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Kan jag växla mellan Celsius och Fahrenheit? <span class="arw">+</span></div><div class="a"><div class="a-in">Ja, i Inställningar. Det ändrar alla temperaturer i appen.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Läs mer</div><h2 class="sec-title">Relaterade guider</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/sv/upsight-getting-started/">Kom igång med UPSight: lägg till din UPS</a></h4><p>Från installation till första avläsningen: vad du behöver, hur du lägger till en UPS via SNMP eller NUT och vad flikarna visar.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/sv/upsight-help/">UPSight-hjälp: meddelanden och lösningar</a></h4><p>Vad meddelandena i UPSight betyder, vad du ska prova först och hur du skickar loggar till oss utan att visa dina adresser.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/sv/ups-power-failure-alerts/">Strömavbrottsaviseringar från din UPS i telefonen</a></h4><p>Vilka UPS-aviseringar UPSight skickar, när de kommer på Android, iPhone, Mac och Windows och hur du ställer in gränsvärdena.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/sv/upsight-pricing/">Pris för UPSight: en betalning, ingen prenumeration</a></h4><p>UPSight kostar $9.99 en gång per butik. Ingen prenumeration, inga annonser, inget konto. Vad som ingår och hur butikerna hanterar det.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Från samma utvecklare</div><h2 class="sec-title">Andra appar från MiyaraHub</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/sv/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>Betyg <span class="dev-rate" data-app="avr-maestro">4,8 av 424 omdömen</span> i Google Play, App Store och Microsoft Store, per december 2026.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/sv/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>Betyg <span class="dev-rate" data-app="projector-pilot">5,0 av 2 omdömen</span> i App Store och Microsoft Store, per december 2026.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/sv/synology-manager/">Syno Manager</a></h4><p>Betyg <span class="dev-rate" data-app="synology-manager">4,5 av 14 omdömen</span> i App Store, per december 2026.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>Juridisk information &amp; varumärkesmeddelande</h3>
+            <p>UPSight är en oberoende app från tredje part som utvecklas och publiceras av MiyaraHub Technologies LLC. Den är inte skapad av, knuten till, godkänd av, sponsrad av eller officiellt ansluten till CyberPower, Eaton, APC, Schneider Electric, Tripp Lite, Vertiv, Synology eller någon annan tillverkare.</p>
+            <p>”CyberPower”, ”Eaton”, ”APC”, ”Back-UPS”, ”Smart-UPS”, ”Tripp Lite”, ”Vertiv”, ”Liebert”, ”Synology”, ”DiskStation” och alla relaterade produktnamn och logotyper är varumärken eller registrerade varumärken som tillhör respektive ägare, och används här endast för identifiering och kompatibilitet.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>Redo att hålla koll på din ström?</h2>
+            <p>Skaffa UPSight på din plattform - ett engångsköp på $9.99, ingen prenumeration.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dupsight-settings" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. Alla rättigheter förbehållna.</div>
+            <ul>
+                <li><a href="/sv/">Hem</a></li>
+                <li><a href="/sv/support/">Support</a></li>
+                <li><a href="/sv/privacy.html">Integritet</a></li>
+                <li><a href="/sv/terms.html">Villkor</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="MiyaraHub-appar"><span class="fa-h">Appar</span><a href="/sv/avr-maestro/">AVR Maestro</a><a href="/sv/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/sv/synology-manager/">Syno Manager</a><a href="/sv/upsight/">UPSight</a><a href="/sv/fury-path/">FuryPath</a><a href="/sv/uc-remote/">UC Remote</a><a href="/sv/almanox/">Almanox</a><a href="/sv/nexus-deck/">NexusDeck</a><a href="/sv/avr-maestro-mc/">AVR Maestro MC</a><a href="/sv/network-deck/">Network Deck</a><a href="/sv/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/sv/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/sv/elan-audio-lab/">Elan Audio Lab</a><a href="/sv/support/">Support</a></div>
+    <p class="foot-tm">MiyaraHub-apparna är oberoende och är inte anknutna till, godkända av eller sponsrade av tillverkarna av den hårdvara och de tjänster de fungerar med. Alla varumärken tillhör sina respektive ägare. <a href="/sv/#legal">Varumärkesmeddelande</a> &middot; <a href="/sv/accessibility.html">Tillgänglighet</a> &middot; <a href="/sv/legal-notice.html">Juridisk information</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

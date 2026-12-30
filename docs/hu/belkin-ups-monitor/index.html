@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="hu" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belkin UPS-figyelő app régi UPS-hez - UPSight</title>
+    <meta name="description" content="A NUT-szerver sok régi Belkin UPS-t még most is olvas. Nézze meg az állapotukat telefonon, táblagépen vagy számítógépen.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="hu_HU">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="Belkin UPS-figyelő app régi UPS-hez - UPSight">
+    <meta property="og:description" content="A NUT-szerver sok régi Belkin UPS-t még most is olvas. Nézze meg az állapotukat telefonon, táblagépen vagy számítógépen.">
+    <meta property="og:url" content="https://miyarahub.com/hu/belkin-ups-monitor/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Belkin UPS-figyelő app régi UPS-hez - UPSight">
+    <meta name="twitter:description" content="A NUT-szerver sok régi Belkin UPS-t még most is olvas. Nézze meg az állapotukat telefonon, táblagépen vagy számítógépen.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="Belkin UPS monitor app, Belkin F6C1200, Belkin F6C900, Belkin Universal UPS, Bulldog alternative">
+    <link rel="canonical" href="https://miyarahub.com/hu/belkin-ups-monitor/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/belkin-ups-monitor/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/belkin-ups-monitor/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/belkin-ups-monitor/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/belkin-ups-monitor/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/belkin-ups-monitor/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/belkin-ups-monitor/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/belkin-ups-monitor/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/belkin-ups-monitor/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/belkin-ups-monitor/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/belkin-ups-monitor/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/belkin-ups-monitor/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/belkin-ups-monitor/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/belkin-ups-monitor/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/belkin-ups-monitor/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/belkin-ups-monitor/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/belkin-ups-monitor/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/belkin-ups-monitor/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/belkin-ups-monitor/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/belkin-ups-monitor/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/belkin-ups-monitor/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/belkin-ups-monitor/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/belkin-ups-monitor/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/belkin-ups-monitor/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/belkin-ups-monitor/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/belkin-ups-monitor/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/belkin-ups-monitor/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/belkin-ups-monitor/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/belkin-ups-monitor/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/belkin-ups-monitor/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/belkin-ups-monitor/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/belkin-ups-monitor/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Kis, független szoftverstúdió, amely natív alkalmazásokat, teljes körű webes és e-kereskedelmi platformokat, rendszer- és felügyeleti eszközöket, eszközintegrációkat és DevOps-folyamatokat fejleszt.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "hu", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/belkin-ups-monitor/#webpage", "url": "https://miyarahub.com/belkin-ups-monitor/", "name": "Belkin UPS-figyelő app régi UPS-hez - UPSight", "description": "A NUT-szerver sok régi Belkin UPS-t még most is olvas. Nézze meg az állapotukat telefonon, táblagépen vagy számítógépen.", "inLanguage": "hu", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/belkin-ups-monitor/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/belkin-ups-monitor/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/usb-ups-monitor/", "https://miyarahub.com/ups-battery-runtime-and-load/", "https://miyarahub.com/best-ups-monitoring-app/", "https://miyarahub.com/nut-server-setup/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/belkin-ups-monitor/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Kezdőlap", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "Belkin", "item": "https://miyarahub.com/belkin-ups-monitor/"}]}, {"@type": "HowTo", "@id": "https://miyarahub.com/belkin-ups-monitor/#howto", "name": "Hogyan csatlakoztatok egy Belkin UPS-t az UPSighthoz?", "step": [{"@type": "HowToStep", "position": 1, "name": "Csatlakoztassa az UPS-t egy NUT-szerverhez", "text": "Dugja be az UPS-t a modellhez való kábellel egy számítógépbe, NAS-ba vagy kis Linux-lapkába, és telepítse oda a Network UPS Toolst (NUT).", "url": "https://miyarahub.com/belkin-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 2, "name": "Állítsa be az illesztőprogramot", "text": "Vegye fel az UPS-t az ups.conf fájlba az oldalon található táblázat szerinti illesztőprogrammal, majd indítsa el a NUT illesztőprogramot és szervert.", "url": "https://miyarahub.com/belkin-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 3, "name": "Engedje be a hálózatát", "text": "A NUT eleinte csak a saját számítógépén figyel. Adjon egy LISTEN sort az upsd.conf fájlhoz, és nyissa meg a 3493-as TCP-portot azon a számítógépen.", "url": "https://miyarahub.com/belkin-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 4, "name": "Adja hozzá a szervert az UPSightban", "text": "Adjon hozzá egy eszközt, válassza a NUT-ot, adja meg a szerver IP-címét, a 3493-as portot és az ups.conf szerinti UPS-nevet. Futtassa a „Csatlakozás ellenőrzése” funkciót, majd mentsen.", "url": "https://miyarahub.com/belkin-ups-monitor/#setup"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/belkin-ups-monitor/#faq", "url": "https://miyarahub.com/belkin-ups-monitor/", "mainEntity": [{"@type": "Question", "name": "Az UPSight még támogatja a Belkint?", "acceptedAnswer": {"@type": "Answer", "text": "NUT-on keresztül igen. Az UPSight bármely NUT-szervert olvas, és nem számít, milyen régi az UPS. Belkin eszközt nem teszteltünk."}}, {"@type": "Question", "name": "Szükségem van a Bulldog szoftverre?", "acceptedAnswer": {"@type": "Answer", "text": "Nem. A Bulldog volt az a figyelőprogram, amelyet a Belkin ezekhez az eszközökhöz mellékelt. A NUT maga kommunikál az UPS-szel."}}, {"@type": "Question", "name": "Mi a különbség az F6C és az F6H között?", "acceptedAnswer": {"@type": "Answer", "text": "Ezek termékcsaládok. Az illesztőprogram a pontos számtól függ, ezért olvassa le a teljes modellszámot a hátoldali címkéről."}}, {"@type": "Question", "name": "Melyik illesztőprogram való soros Universal UPS-hez?", "acceptedAnswer": {"@type": "Answer", "text": "A NUT-ban van egy belkinunv nevű illesztőprogram a soros kábeles Belkin Universal UPS-hez. A táblázat mutatja, mely sorok használják."}}, {"@type": "Question", "name": "A Belkinem csak az online és az akkumulátoros állapotot mutatja. Kaphatok többet?", "acceptedAnswer": {"@type": "Answer", "text": "Ettől a modelltől nem. Egyszerű érintkezővonalakon jelez, ezért nincs kiolvasható töltöttség vagy terhelés. Az UPSight a két állapotot így is megmutatja, és riaszt róluk."}}, {"@type": "Question", "name": "Vehetek még új Belkin UPS-t?", "acceptedAnswer": {"@type": "Answer", "text": "Nem tudunk jelenleg forgalmazott Belkin UPS-ről. Ha lecseréli az eszközt, olyat válasszon, amelyen van hálózati kártya vagy a NUT által listázott USB-port."}}, {"@type": "Question", "name": "Miért van két sor az F6C1200 modellemhez?", "acceptedAnswer": {"@type": "Answer", "text": "A Belkin 2007-ben megváltoztatta az USB-elektronikát. A régebbi eszközök usbhid-ups, a későbbiek blazer_usb vagy nutdrv_qx illesztőprogramot használnak."}}, {"@type": "Question", "name": "Hogyan látom, melyik USB-változatom van?", "acceptedAnswer": {"@type": "Answer", "text": "Futtassa az lsusb parancsot Linuxon. A 050d szám a régebbi, a 0665 a későbbi eszközöket jelöli. A táblázat mutatja, melyikhez melyik illesztőprogram tartozik."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/hu/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="MiyaraHub logó"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="Menü"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="Nyelv">
+            <li><a href="/hu/" onclick="closeNav()">Kezdőlap</a></li>
+            <li><a href="/hu/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#setup" onclick="closeNav()">Beállítás</a></li>
+            <li><a href="#faq" onclick="closeNav()">GYIK</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/hu/">MiyaraHub</a> / <a href="/hu/upsight/">UPSight</a> / Belkin</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · Belkin F6C és F6H</span><span class="h1t">Figyelje a régi Belkin UPS-ét a telefonjáról.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">Az ezekhez az eszközökhöz való Belkin szoftver régóta elavult. A NUT-ban továbbra is vannak illesztőprogramok sok F6C és F6H modellhez, és az UPSight megmutatja, amit közölnek.</p>
+            <div class="store-row"><a class="btn primary" href="/hu/upsight/">Az UPSight megtekintése</a></div>
+        </div>
+    </header>
+
+    <section id="setup" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Beállítás</div><h2 class="sec-title">Hogyan csatlakoztatok egy Belkin UPS-t az UPSighthoz?</h2><p class="sec-desc">Egy kis Linuxos számítógép a kényelmes választás, mert a régi Belkin szoftverre nincs szükség.</p></div>
+            <div class="steps">
+                <div class="step fade"><div class="n">1</div><h3>Csatlakoztassa az UPS-t egy NUT-szerverhez</h3><p>Dugja be az UPS-t a modellhez való kábellel egy számítógépbe, NAS-ba vagy kis Linux-lapkába, és telepítse oda a Network UPS Toolst (NUT).</p></div>
+                <div class="step fade"><div class="n">2</div><h3>Állítsa be az illesztőprogramot</h3><p>Vegye fel az UPS-t az ups.conf fájlba az oldalon található táblázat szerinti illesztőprogrammal, majd indítsa el a NUT illesztőprogramot és szervert.</p></div>
+                <div class="step fade"><div class="n">3</div><h3>Engedje be a hálózatát</h3><p>A NUT eleinte csak a saját számítógépén figyel. Adjon egy LISTEN sort az upsd.conf fájlhoz, és nyissa meg a 3493-as TCP-portot azon a számítógépen.</p></div>
+                <div class="step fade"><div class="n">4</div><h3>Adja hozzá a szervert az UPSightban</h3><p>Adjon hozzá egy eszközt, válassza a NUT-ot, adja meg a szerver IP-címét, a 3493-as portot és az ups.conf szerinti UPS-nevet. Futtassa a „Csatlakozás ellenőrzése” funkciót, majd mentsen.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="check">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Mielőtt elkezdenéd</div><h2 class="sec-title">Megéri még egy régi Belkin UPS?</h2><p class="sec-desc">Egy app nem teszi újjá a régi akkumulátort.</p></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Először tesztelje az akkumulátort</h4><p>Az ólomakkumulátorok néhány évig bírják. Tárolás után cserélje ki az eszköz akkumulátorát, és csak utána csatlakoztassa.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Kevés értékre számítson</h4><p>Ezek a modellek legfeljebb az áramellátás állapotát, a töltöttséget, a terhelést és a feszültséget közlik. Egyesek csak azt küldik, hogy van-e áram, és alacsony-e az akkumulátor.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="models" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Modellek</div><h2 class="sec-title">Mely Belkin modelleket sorolja fel a NUT?</h2><p class="sec-desc">Ugyanaz az F6C szám létezhet USB-s és soros változatban is.</p></div>
+            <div class="tbl long"><table data-nut-models="28">
+                <thead><tr><th>Modell</th><th>Kapcsolat</th><th>NUT-illesztőprogram</th></tr></thead>
+                <tbody>
+                <tr><td><code>Active Battery Backup BU30 series</code></td><td>USB</td><td><code>blazer_usb</code></td></tr>
+                <tr><td><code>Home Office F6H350-SER</code></td><td>Soros</td><td><code>genericups upstype=7</code></td></tr>
+                <tr><td><code>Home Office F6H500-SER</code></td><td>Soros</td><td><code>genericups upstype=7</code></td></tr>
+                <tr><td><code>Home Office F6H650-SER</code></td><td>Soros</td><td><code>genericups upstype=7</code></td></tr>
+                <tr><td><code>F6H375-USB</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>F6H375-USB</code></td><td>USB</td><td><code>blazer_usb</code></td></tr>
+                <tr><td><code>Office Series F6C550-AVR</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Regulator PRO-USB</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Regulator Pro</code></td><td>Soros</td><td><code>belkin</code></td></tr>
+                <tr><td><code>Resource</code></td><td>Soros</td><td><code>genericups upstype=4</code></td></tr>
+                <tr><td><code>Small Enterprise F6C1500-TW-RK</code></td><td>Soros</td><td><code>belkin</code></td></tr>
+                <tr><td><code>Small Enterprise F6C1500-TW-RK</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Universal UPS F6C100-UNV</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Universal UPS F6C120-UNV</code></td><td>Soros</td><td><code>belkinunv</code></td></tr>
+                <tr><td><code>Universal UPS F6C120-UNV</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Universal UPS F6C800-UNV</code></td><td>Soros</td><td><code>belkinunv</code></td></tr>
+                <tr><td><code>Universal UPS F6C800-UNV</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Universal UPS F6C1100-UNV</code></td><td>Soros</td><td><code>belkinunv</code></td></tr>
+                <tr><td><code>Universal UPS F6C1100-UNV</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Universal UPS F6C1100-UNV</code></td><td>USB</td><td><code>blazer_usb</code></td></tr>
+                <tr><td><code>Universal UPS F6C1200-UNV</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Universal UPS F6C1200-UNV</code></td><td>USB</td><td><code>blazer_usb</code></td></tr>
+                <tr><td><code>Universal UPS F6C1200-UNV</code></td><td>USB</td><td><code>nutdrv_qx</code></td></tr>
+                <tr><td><code>Universal UPS F6H350deUNV</code></td><td>Soros</td><td><code>blazer_ser</code></td></tr>
+                <tr><td><code>Universal UPS F6H350ukUNV</code></td><td>Soros</td><td><code>blazer_ser</code></td></tr>
+                <tr><td><code>Universal UPS F6H500ukUNV</code></td><td>Soros</td><td><code>blazer_ser</code></td></tr>
+                <tr><td><code>Universal UPS F6H650ukUNV</code></td><td>Soros</td><td><code>blazer_ser</code></td></tr>
+                <tr><td><code>F6S600auUSB</code></td><td>USB</td><td><code>blazer_usb</code></td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="nut-config">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">NUT-fájlok</div><h2 class="sec-title">Hogyan néz ki a bejegyzés az ups.conf fájlban?</h2><p class="sec-desc">Sok USB-s modell az usbhid-ups illesztőprogramot használja. Néhányhoz soros porton a belkinunv vagy a blazer illesztőprogram kell.</p></div>
+            <pre class="conf">[belkin]
+    driver = usbhid-ups
+    port = auto
+    desc = "Belkin F6C1200-UNV"</pre>
+        </div>
+    </section>
+
+    <section id="proof" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Mennyire biztos ez?</div><h2 class="sec-title">Mit teszteltünk, és mit nem?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Bizonyítékok ennél a márkánál</h4><p>Az UPSight ezt a márkát NUT-szerveren keresztül olvassa. E márka UPS-én nincs tesztelve.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Amit csatlakoztattunk</h4><p>Az UPSightot egy CyberPower PR1500RTXL2UC eszközzel SNMP v1 és v2c protokollon, valamint egy CyberPower PR1500RT2U eszközzel egy Synology NAS-on futó NUT-szerveren keresztül teszteltük. Mindkét teszt az Android appal történt.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Honnan származik a modelllista</h4><p>Az oldalon szereplő lista a NUT 2.8.5 illesztőprogram-listájából való. Azt mutatja meg, melyik illesztőprogramot kell a NUT-tal használni. Nem azoknak a modelleknek a listája, amelyeket kipróbáltunk.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="app">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Az app</div><h2 class="sec-title">Mit kapok az UPSighttal?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Értesítések</h4><p>Az UPSight riaszt áramkimaradásról, alacsony akkumulátorszintről, nagy terhelésről és hibákról, amíg az app nyitva van. A 2.1.0-s verziótól a háttérben is ellenőriz: Androidon nagyjából 15 percenként, iPhone-on és iPaden akkor, amikor a rendszer engedi, Macen pedig az app futása közben. Windowson nincs háttérellenőrzés.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Az Ön hálózata, fiók nélkül</h4><p>Az UPSight közvetlenül kommunikál az UPS-ével vagy a NUT-szerverével. Nincs köztük fiók és felhő. Kívülről való eléréshez használjon VPN-t.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Egyetlen ár</h4><p>$9.99 áruházanként egyszer. Nincs előfizetés, nincs hirdetés, és nincs vásárlás az alkalmazáson belül.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">GYIK</div><h2 class="sec-title">Gyakran ismételt kérdések.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Az UPSight még támogatja a Belkint? <span class="arw">+</span></div><div class="a"><div class="a-in">NUT-on keresztül igen. Az UPSight bármely NUT-szervert olvas, és nem számít, milyen régi az UPS. Belkin eszközt nem teszteltünk.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Szükségem van a Bulldog szoftverre? <span class="arw">+</span></div><div class="a"><div class="a-in">Nem. A Bulldog volt az a figyelőprogram, amelyet a Belkin ezekhez az eszközökhöz mellékelt. A NUT maga kommunikál az UPS-szel.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Mi a különbség az F6C és az F6H között? <span class="arw">+</span></div><div class="a"><div class="a-in">Ezek termékcsaládok. Az illesztőprogram a pontos számtól függ, ezért olvassa le a teljes modellszámot a hátoldali címkéről.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Melyik illesztőprogram való soros Universal UPS-hez? <span class="arw">+</span></div><div class="a"><div class="a-in">A NUT-ban van egy belkinunv nevű illesztőprogram a soros kábeles Belkin Universal UPS-hez. A táblázat mutatja, mely sorok használják.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">A Belkinem csak az online és az akkumulátoros állapotot mutatja. Kaphatok többet? <span class="arw">+</span></div><div class="a"><div class="a-in">Ettől a modelltől nem. Egyszerű érintkezővonalakon jelez, ezért nincs kiolvasható töltöttség vagy terhelés. Az UPSight a két állapotot így is megmutatja, és riaszt róluk.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Vehetek még új Belkin UPS-t? <span class="arw">+</span></div><div class="a"><div class="a-in">Nem tudunk jelenleg forgalmazott Belkin UPS-ről. Ha lecseréli az eszközt, olyat válasszon, amelyen van hálózati kártya vagy a NUT által listázott USB-port.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Miért van két sor az F6C1200 modellemhez? <span class="arw">+</span></div><div class="a"><div class="a-in">A Belkin 2007-ben megváltoztatta az USB-elektronikát. A régebbi eszközök usbhid-ups, a későbbiek blazer_usb vagy nutdrv_qx illesztőprogramot használnak.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Hogyan látom, melyik USB-változatom van? <span class="arw">+</span></div><div class="a"><div class="a-in">Futtassa az lsusb parancsot Linuxon. A 050d szám a régebbi, a 0665 a későbbi eszközöket jelöli. A táblázat mutatja, melyikhez melyik illesztőprogram tartozik.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Tovább</div><h2 class="sec-title">Kapcsolódó útmutatók</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/hu/usb-ups-monitor/">USB-s UPS figyelése telefonról</a></h4><p>A telefon nem tud USB-kábeles UPS-t olvasni. Ossza meg NUT-szerverrel vagy NAS-szal, majd figyelje a telefonján az UPSighttal.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/hu/ups-battery-runtime-and-load/">UPS üzemidő, terhelés és akkumulátor: magyarázat</a></h4><p>Meddig bírja egy UPS? Mit jelent a töltöttség, az üzemidő, a terhelés, a VA és a watt, és miért ugrál az üzemidő száma.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/hu/best-ups-monitoring-app/">A legjobb UPS-figyelő app? Tisztességes összevetés</a></h4><p>UPSight, UPSnut Pro, UPS Power Monitor, PowerPanel és NUT-eszközök összevetése: eszközök, SNMP, NUT, árazás és korlátok.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/hu/nut-server-setup/">NUT-szerver beállítása UPS-apphoz</a></h4><p>NUT-szerver beállítása Linuxon, hogy egy app olvashassa az UPS-t: ups.conf, upsd.conf, LISTEN, 3493-as port és csak olvasási jogú felhasználó.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Ugyanattól a fejlesztőtől</div><h2 class="sec-title">A MiyaraHub további appjai</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/hu/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>Értékelése <span class="dev-rate" data-app="avr-maestro">4,8, 424 értékelés alapján</span> a Google Playen, az App Store-ban és a Microsoft Store-ban, 2026 decemberi állapot.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/hu/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>Értékelése <span class="dev-rate" data-app="projector-pilot">5,0, 2 értékelés alapján</span> az App Store-ban és a Microsoft Store-ban, 2026 decemberi állapot.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/hu/synology-manager/">Syno Manager</a></h4><p>Értékelése <span class="dev-rate" data-app="synology-manager">4,5, 14 értékelés alapján</span> az App Store-ban, 2026 decemberi állapot.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>Jogi &amp; védjegyközlemény</h3>
+            <p>Az UPSight független, harmadik féltől származó alkalmazás, amelyet a MiyaraHub Technologies LLC fejleszt és ad ki. Nem a Belkin, a CyberPower, az Eaton, az APC, a Schneider Electric, a Tripp Lite, a Vertiv, a Synology vagy bármely más gyártó készítette, nem áll velük kapcsolatban, nem hagyták jóvá, nem szponzorálják, és hivatalosan nem kötődik hozzájuk.</p>
+            <p>A „Belkin”, a „CyberPower”, az „Eaton”, az „APC”, a „Back-UPS”, a „Smart-UPS”, a „Tripp Lite”, a „Vertiv”, a „Liebert”, a „Synology”, a „DiskStation” és minden kapcsolódó terméknév és logó a megfelelő tulajdonosaik védjegye vagy bejegyzett védjegye, és itt kizárólag azonosítási és kompatibilitási célból szerepel.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>Készen áll, hogy szemmel tartsa az áramellátását?</h2>
+            <p>Töltse le az UPSight alkalmazást az Ön platformjára - egyszeri vásárlás $9.99 áron, előfizetés nélkül.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dbelkin-ups-monitor" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. Minden jog fenntartva.</div>
+            <ul>
+                <li><a href="/hu/">Kezdőlap</a></li>
+                <li><a href="/hu/support/">Támogatás</a></li>
+                <li><a href="/hu/privacy.html">Adatvédelem</a></li>
+                <li><a href="/hu/terms.html">Feltételek</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="MiyaraHub alkalmazások"><span class="fa-h">Alkalmazások</span><a href="/hu/avr-maestro/">AVR Maestro</a><a href="/hu/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/hu/synology-manager/">Syno Manager</a><a href="/hu/upsight/">UPSight</a><a href="/hu/fury-path/">FuryPath</a><a href="/hu/uc-remote/">UC Remote</a><a href="/hu/almanox/">Almanox</a><a href="/hu/nexus-deck/">NexusDeck</a><a href="/hu/avr-maestro-mc/">AVR Maestro MC</a><a href="/hu/network-deck/">Network Deck</a><a href="/hu/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/hu/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/hu/elan-audio-lab/">Elan Audio Lab</a><a href="/hu/support/">Támogatás</a></div>
+    <p class="foot-tm">A MiyaraHub alkalmazások függetlenek, és nem állnak kapcsolatban azokkal a gyártókkal és szolgáltatásokkal, amelyekkel együttműködnek, azok nem támogatják, nem szponzorálják és nem hagyták jóvá őket. Minden védjegy a megfelelő tulajdonosáé. <a href="/hu/#legal">Védjegyközlemény</a> &middot; <a href="/hu/accessibility.html">Akadálymentesség</a> &middot; <a href="/hu/legal-notice.html">Jogi közlemény</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

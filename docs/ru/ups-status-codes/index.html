@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Коды состояния ИБП: OL, OB, LB, RB</title>
+    <meta name="description" content="Что значат OL, OB, LB, RB, CHRG, BYPASS и другие коды состояния ИБП в NUT и что делать в каждом случае.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="Коды состояния ИБП: OL, OB, LB, RB">
+    <meta property="og:description" content="Что значат OL, OB, LB, RB, CHRG, BYPASS и другие коды состояния ИБП в NUT и что делать в каждом случае.">
+    <meta property="og:url" content="https://miyarahub.com/ru/ups-status-codes/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Коды состояния ИБП: OL, OB, LB, RB">
+    <meta name="twitter:description" content="Что значат OL, OB, LB, RB, CHRG, BYPASS и другие коды состояния ИБП в NUT и что делать в каждом случае.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="UPS status OL, UPS status OB, OL CHRG, OB DISCHRG, LB low battery, RB replace battery, NUT ups.status">
+    <link rel="canonical" href="https://miyarahub.com/ru/ups-status-codes/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/ups-status-codes/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/ups-status-codes/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/ups-status-codes/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/ups-status-codes/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/ups-status-codes/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/ups-status-codes/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/ups-status-codes/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/ups-status-codes/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/ups-status-codes/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/ups-status-codes/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/ups-status-codes/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/ups-status-codes/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/ups-status-codes/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/ups-status-codes/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/ups-status-codes/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/ups-status-codes/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/ups-status-codes/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/ups-status-codes/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/ups-status-codes/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/ups-status-codes/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/ups-status-codes/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/ups-status-codes/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/ups-status-codes/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/ups-status-codes/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/ups-status-codes/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/ups-status-codes/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/ups-status-codes/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/ups-status-codes/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/ups-status-codes/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/ups-status-codes/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/ups-status-codes/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Небольшая независимая студия: нативные приложения, веб-платформы и интернет-магазины, системные инструменты и мониторинг, интеграции устройств и DevOps-конвейеры.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "ru", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/ups-status-codes/#webpage", "url": "https://miyarahub.com/ups-status-codes/", "name": "Коды состояния ИБП: OL, OB, LB, RB", "description": "Что значат OL, OB, LB, RB, CHRG, BYPASS и другие коды состояния ИБП в NUT и что делать в каждом случае.", "inLanguage": "ru", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/ups-status-codes/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/ups-status-codes/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/ups-glossary/", "https://miyarahub.com/ups-power-failure-alerts/", "https://miyarahub.com/nut-client-app/", "https://miyarahub.com/ups-battery-runtime-and-load/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/ups-status-codes/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "Коды состояния", "item": "https://miyarahub.com/ups-status-codes/"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/ups-status-codes/#faq", "url": "https://miyarahub.com/ups-status-codes/", "mainEntity": [{"@type": "Question", "name": "Что значит OL CHRG?", "acceptedAnswer": {"@type": "Answer", "text": "У ИБП есть питание из сети, и он заряжает батарею. Это видно после отключения. Через несколько часов должно остаться просто OL."}}, {"@type": "Question", "name": "Что значит OB DISCHRG?", "acceptedAnswer": {"@type": "Answer", "text": "ИБП работает от батареи, и батарея разряжается. Это настоящее отключение, или кто-то выдернул вилку."}}, {"@type": "Question", "name": "Чем отличаются LB и OB?", "acceptedAnswer": {"@type": "Answer", "text": "OB говорит, что ИБП работает от батареи. LB говорит, что батарея почти разряжена. OB LB вместе означает, что времени очень мало."}}, {"@type": "Question", "name": "Мой ИБП показывает RB, но работает. Можно не обращать внимания?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Он работает, потому что есть питание. RB означает, что последний тест обнаружил слабую батарею, и при следующем отключении ИБП может выключиться."}}, {"@type": "Question", "name": "Почему мой ИБП каждый вечер показывает BOOST?", "acceptedAnswer": {"@type": "Answer", "text": "Напряжение в вашем районе падает, когда многие пользуются электричеством. ИБП поднимает его, не расходуя батарею. Если это происходит постоянно, сообщите в энергокомпанию."}}, {"@type": "Question", "name": "Как увидеть сам код?", "acceptedAnswer": {"@type": "Answer", "text": "Выполните upsc с именем вашего ИБП на сервере NUT и найдите ups.status."}}, {"@type": "Question", "name": "Присылается ли оповещение при смене статуса?", "acceptedAnswer": {"@type": "Answer", "text": "Сбой питания, восстановление питания, низкий заряд, высокая нагрузка, неисправности и тревоги могут присылать. Boost и trim нет. Это обычная работа ИБП, и UPSight показывает его как работающий от сети."}}, {"@type": "Question", "name": "Почему в статусе есть ALARM?", "acceptedAnswer": {"@type": "Answer", "text": "ИБП сообщает о проблеме, у которой нет собственного кода. Текст находится в значении ups.alarm на сервере NUT. UPSight этот текст не показывает."}}, {"@type": "Question", "name": "OL TRIM: это проблема?", "acceptedAnswer": {"@type": "Answer", "text": "Сам по себе нет. Напряжение в сети высокое, и ИБП его понижает. Если это длится несколько дней, обратитесь к электрику."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/ru/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="Логотип MiyaraHub"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="Меню"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="Язык">
+            <li><a href="/ru/" onclick="closeNav()">Главная</a></li>
+            <li><a href="/ru/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#codes" onclick="closeNav()">Коды</a></li>
+            <li><a href="#faq" onclick="closeNav()">FAQ</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/ru/">MiyaraHub</a> / <a href="/ru/upsight/">UPSight</a> / Коды состояния</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · NUT ups.status</span><span class="h1t">Коды состояния ИБП: что значат OL, OB и LB.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">Сервер NUT описывает ИБП короткими кодами в значении ups.status. Их может быть несколько сразу, например OL CHRG. UPSight читает основные: OL, OB, LB, RB, CHRG и FSD.</p>
+            <div class="store-row"><a class="btn primary" href="/ru/upsight/">Подробнее о UPSight</a></div>
+        </div>
+    </header>
+
+    <section id="codes" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Коды</div><h2 class="sec-title">Что значит каждый код?</h2><p class="sec-desc">Коды определены проектом Network UPS Tools.</p></div>
+            <div class="tbl"><table>
+                <thead><tr><th>Код</th><th>Значение</th><th>Что делать</th></tr></thead>
+                <tbody>
+                <tr><td><code>OL</code></td><td>От сети: у ИБП есть питание из розетки</td><td>Ничего</td></tr>
+                <tr><td><code>OB</code></td><td>От батареи: сетевое питание пропало или плохое</td><td>Сохраните работу и следите за временем работы</td></tr>
+                <tr><td><code>LB</code></td><td>Низкий заряд батареи</td><td>Выключайте устройства сейчас</td></tr>
+                <tr><td><code>HB</code></td><td>Высокий заряд: заряд выше верхнего порога</td><td>Проверьте ИБП, если это не проходит</td></tr>
+                <tr><td><code>RB</code></td><td>Замените батарею</td><td>Повторите тест, затем закажите новую батарею</td></tr>
+                <tr><td><code>CHRG</code></td><td>Батарея заряжается</td><td>Ничего</td></tr>
+                <tr><td><code>DISCHRG</code></td><td>Батарея разряжается</td><td>Нормально вместе с OB</td></tr>
+                <tr><td><code>BYPASS</code></td><td>Питание идёт в обход электроники ИБП, без защиты</td><td>Выясните почему, если вы не включали это сами</td></tr>
+                <tr><td><code>CAL</code></td><td>Идёт калибровка времени работы</td><td>Дождитесь окончания</td></tr>
+                <tr><td><code>OVER</code></td><td>Перегрузка</td><td>Отключите одно из устройств</td></tr>
+                <tr><td><code>TRIM</code></td><td>ИБП понижает высокое напряжение</td><td>Нормально на короткое время</td></tr>
+                <tr><td><code>BOOST</code></td><td>ИБП повышает низкое напряжение</td><td>Нормально на короткое время</td></tr>
+                <tr><td><code>OFF</code></td><td>Выход ИБП выключен</td><td>Включите его на самом ИБП</td></tr>
+                <tr><td><code>FSD</code></td><td>Принудительное выключение: сервер велит клиентам завершить работу</td><td>Ничего, выключение уже началось</td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="snmp">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">По SNMP</div><h2 class="sec-title">А карты, которые не используют эти коды?</h2><p class="sec-desc">Сетевая карта присылает числа вместо букв.</p></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Та же идея, другая форма</h4><p>В <a href="/ru/ups-mib-rfc-1628/">стандартной UPS-MIB</a> для источника выхода есть normal, bypass, battery, booster и reducer. UPSight показывает оба вида как работу от сети, работу от батареи, неисправность, режим ожидания или неизвестно. Bypass, boost и trim он не называет.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Неизвестно: тоже состояние</h4><p>Начиная с версии 2.1.0 непрочитанный статус показывается как неизвестный и никогда как исправный.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="app" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Приложение</div><h2 class="sec-title">Что даёт UPSight?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Уведомления</h4><p>UPSight оповещает о сбое питания, разряде батареи, высокой нагрузке и неисправностях, пока приложение открыто. Начиная с версии 2.1.0 оно проверяет и в фоне: примерно каждые 15 минут на Android, на iPhone и iPad, когда это позволяет система, и пока приложение запущено на Mac. В Windows фоновых проверок нет.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Ваша сеть, без учётной записи</h4><p>UPSight обращается к вашему ИБП или серверу NUT напрямую. Между ними нет ни учётной записи, ни облака. Для доступа извне используйте VPN.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Одна цена</h4><p>$9.99 один раз в каждом магазине. Без подписки, рекламы и покупок внутри приложения.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>Проверенное оборудование</h4><p>UPSight тестировался с CyberPower PR1500RTXL2UC по SNMP v1 и v2c и с CyberPower PR1500RT2U через сервер NUT на Synology NAS. В обоих тестах использовалось приложение для Android.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">FAQ</div><h2 class="sec-title">Частые вопросы.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Что значит OL CHRG? <span class="arw">+</span></div><div class="a"><div class="a-in">У ИБП есть питание из сети, и он заряжает батарею. Это видно после отключения. Через несколько часов должно остаться просто OL.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Что значит OB DISCHRG? <span class="arw">+</span></div><div class="a"><div class="a-in">ИБП работает от батареи, и батарея разряжается. Это настоящее отключение, или кто-то выдернул вилку.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Чем отличаются LB и OB? <span class="arw">+</span></div><div class="a"><div class="a-in">OB говорит, что ИБП работает от батареи. LB говорит, что батарея почти разряжена. OB LB вместе означает, что времени очень мало.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Мой ИБП показывает RB, но работает. Можно не обращать внимания? <span class="arw">+</span></div><div class="a"><div class="a-in">Нет. Он работает, потому что есть питание. RB означает, что последний тест обнаружил слабую батарею, и при следующем отключении ИБП может выключиться.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Почему мой ИБП каждый вечер показывает BOOST? <span class="arw">+</span></div><div class="a"><div class="a-in">Напряжение в вашем районе падает, когда многие пользуются электричеством. ИБП поднимает его, не расходуя батарею. Если это происходит постоянно, сообщите в энергокомпанию.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Как увидеть сам код? <span class="arw">+</span></div><div class="a"><div class="a-in">Выполните upsc с именем вашего ИБП на сервере NUT и найдите ups.status.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Присылается ли оповещение при смене статуса? <span class="arw">+</span></div><div class="a"><div class="a-in">Сбой питания, восстановление питания, низкий заряд, высокая нагрузка, неисправности и тревоги могут присылать. Boost и trim нет. Это обычная работа ИБП, и UPSight показывает его как работающий от сети.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Почему в статусе есть ALARM? <span class="arw">+</span></div><div class="a"><div class="a-in">ИБП сообщает о проблеме, у которой нет собственного кода. Текст находится в значении ups.alarm на сервере NUT. UPSight этот текст не показывает.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">OL TRIM: это проблема? <span class="arw">+</span></div><div class="a"><div class="a-in">Сам по себе нет. Напряжение в сети высокое, и ИБП его понижает. Если это длится несколько дней, обратитесь к электрику.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Подробнее</div><h2 class="sec-title">Связанные руководства</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/ru/ups-glossary/">Словарь ИБП: ВА, AVR, время работы и другое</a></h4><p>Краткие определения терминов ИБП: ВА, ватты, AVR, линейно-интерактивный, двойное преобразование, MIB, OID, NUT.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/ru/ups-power-failure-alerts/">Оповещения о сбое питания ИБП на телефон</a></h4><p>Какие оповещения присылает UPSight, когда они приходят на Android, iPhone, Mac и Windows и как задать пороги.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/ru/nut-client-app/">Клиент NUT для телефона и компьютера</a></h4><p>Клиент NUT для iPhone, iPad, Android, Mac и Windows. Добавьте сервер Network UPS Tools по IP, порту 3493 и имени ИБП.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/ru/ups-battery-runtime-and-load/">Время работы, нагрузка и батарея ИБП</a></h4><p>Сколько проработает ИБП? Что значат заряд, время работы, нагрузка, ВА и ватты и почему время работы скачет.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">От того же разработчика</div><h2 class="sec-title">Другие приложения MiyaraHub</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/ru/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>Оценка <span class="dev-rate" data-app="avr-maestro">4.8 по 424 отзывам</span> в Google Play, App Store и Microsoft Store по состоянию на декабрь 2026 года.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/ru/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>Оценка <span class="dev-rate" data-app="projector-pilot">5.0 по 2 отзывам</span> в App Store и Microsoft Store по состоянию на декабрь 2026 года.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/ru/synology-manager/">Syno Manager</a></h4><p>Оценка <span class="dev-rate" data-app="synology-manager">4.5 по 14 отзывам</span> в App Store по состоянию на декабрь 2026 года.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>Юридическое уведомление &amp; о товарных знаках</h3>
+            <p>UPSight - независимое стороннее приложение, разработанное и опубликованное MiyaraHub Technologies LLC. Оно не создано CyberPower, Eaton, APC, Schneider Electric, Tripp Lite, Vertiv, Synology или любым другим производителем, не связано с ними, не одобрено, не спонсируется и не имеет с ними официальной связи.</p>
+            <p>"CyberPower", "Eaton", "APC", "Back-UPS", "Smart-UPS", "Tripp Lite", "Vertiv", "Liebert", "Synology", "DiskStation" и все связанные названия продуктов и логотипы являются товарными знаками или зарегистрированными товарными знаками их владельцев и используются здесь только для идентификации и указания совместимости.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>Готовы следить за питанием?</h2>
+            <p>Установите UPSight на вашу платформу - разовая покупка за $9.99, без подписки.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dups-status-codes" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. Все права защищены.</div>
+            <ul>
+                <li><a href="/ru/">Главная</a></li>
+                <li><a href="/ru/support/">Поддержка</a></li>
+                <li><a href="/ru/privacy.html">Конфиденциальность</a></li>
+                <li><a href="/ru/terms.html">Условия</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="Приложения MiyaraHub"><span class="fa-h">Приложения</span><a href="/ru/avr-maestro/">AVR Maestro</a><a href="/ru/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/ru/synology-manager/">Syno Manager</a><a href="/ru/upsight/">UPSight</a><a href="/ru/fury-path/">FuryPath</a><a href="/ru/uc-remote/">UC Remote</a><a href="/ru/almanox/">Almanox</a><a href="/ru/nexus-deck/">NexusDeck</a><a href="/ru/avr-maestro-mc/">AVR Maestro MC</a><a href="/ru/network-deck/">Network Deck</a><a href="/ru/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/ru/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/ru/elan-audio-lab/">Elan Audio Lab</a><a href="/ru/support/">Поддержка</a></div>
+    <p class="foot-tm">Приложения MiyaraHub независимы и не связаны с производителями оборудования и сервисов, с которыми они работают, не одобрены и не спонсируются ими. Все товарные знаки принадлежат их владельцам. <a href="/ru/#legal">Уведомление о товарных знаках</a> &middot; <a href="/ru/accessibility.html">Доступность</a> &middot; <a href="/ru/legal-notice.html">Правовое уведомление</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

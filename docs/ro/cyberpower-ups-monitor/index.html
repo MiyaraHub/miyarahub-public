@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>UPS CyberPower cu RMCARD pe iPhone și Android - UPSight</title>
-    <meta name="description" content="Citește un UPS CyberPower cu placă de rețea RMCARD pe iPhone, iPad, Android, Mac sau Windows. Activează SNMP pe placă și adaugă adresa ei IP în UPSight.">
+    <title>Aplicație pentru UPS CyberPower cu RMCARD - UPSight</title>
+    <meta name="description" content="Citește un UPS CyberPower prin placa de rețea RMCARD sau printr-un server NUT pe iPhone, iPad, Android, Mac sau Windows.">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta property="og:site_name" content="MiyaraHub">
     <meta property="og:type" content="website">
@@ -38,8 +38,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-    <meta property="og:title" content="UPS CyberPower cu RMCARD pe iPhone și Android - UPSight">
-    <meta property="og:description" content="Citește un UPS CyberPower cu placă de rețea RMCARD pe iPhone, iPad, Android, Mac sau Windows. Activează SNMP pe placă și adaugă adresa ei IP în UPSight.">
+    <meta property="og:title" content="Aplicație pentru UPS CyberPower cu RMCARD - UPSight">
+    <meta property="og:description" content="Citește un UPS CyberPower prin placa de rețea RMCARD sau printr-un server NUT pe iPhone, iPad, Android, Mac sau Windows.">
     <meta property="og:url" content="https://miyarahub.com/ro/cyberpower-ups-monitor/">
     <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
     <meta property="og:image:type" content="image/png">
@@ -47,11 +47,11 @@
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="UPS CyberPower cu RMCARD pe iPhone și Android - UPSight">
-    <meta name="twitter:description" content="Citește un UPS CyberPower cu placă de rețea RMCARD pe iPhone, iPad, Android, Mac sau Windows. Activează SNMP pe placă și adaugă adresa ei IP în UPSight.">
+    <meta name="twitter:title" content="Aplicație pentru UPS CyberPower cu RMCARD - UPSight">
+    <meta name="twitter:description" content="Citește un UPS CyberPower prin placa de rețea RMCARD sau printr-un server NUT pe iPhone, iPad, Android, Mac sau Windows.">
     <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
     <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
-    <meta name="keywords" content="CyberPower UPS app, CyberPower RMCARD app, RMCARD205, CyberPower UPS iPhone, CyberPower UPS Android, CyberPower SNMP monitor, UPS monitor app">
+    <meta name="keywords" content="CyberPower UPS app, CyberPower RMCARD app, RMCARD205, RMCARD305, CyberPower UPS iPhone, CyberPower UPS Android, CyberPower SNMP monitor, PR1500RTXL2UC, OR1500LCDRT2U, CP1500">
     <link rel="canonical" href="https://miyarahub.com/ro/cyberpower-ups-monitor/">
 <!--hreflang-->
 <link rel="alternate" hreflang="en" href="https://miyarahub.com/cyberpower-ups-monitor/" />
@@ -118,8 +118,17 @@
         .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
         .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
         .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
     </style>
-    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Studio software mic și independent, care creează aplicații native, platforme web full-stack și de e-commerce, instrumente de sisteme și monitorizare, integrări cu dispozitive și fluxuri DevOps.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "ro", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/cyberpower-ups-monitor/#webpage", "url": "https://miyarahub.com/cyberpower-ups-monitor/", "name": "UPS CyberPower cu RMCARD pe iPhone și Android - UPSight", "description": "Citește un UPS CyberPower cu placă de rețea RMCARD pe iPhone, iPad, Android, Mac sau Windows. Activează SNMP pe placă și adaugă adresa ei IP în UPSight.", "inLanguage": "ro", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/cyberpower-ups-monitor/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/cyberpower-ups-monitor/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/cyberpower-ups-monitor/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Acasă", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "CyberPower RMCARD", "item": "https://miyarahub.com/cyberpower-ups-monitor/"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/cyberpower-ups-monitor/#faq", "url": "https://miyarahub.com/cyberpower-ups-monitor/", "mainEntity": [{"@type": "Question", "name": "Funcționează UPSight cu o placă CyberPower RMCARD?", "acceptedAnswer": {"@type": "Answer", "text": "Da. UPSight citește datele UPS-ului CyberPower pe care placa le oferă prin SNMP. A fost testat cu un CyberPower PR1500RTXL2UC, citit de aplicația pentru Android prin SNMP v1 și v2c. Placa de rețea din acest UPS se prezintă doar ca UPS SNMP Card, firmware 1.6.0, așa că nu putem spune ce model RMCARD este. Alte plăci pot raporta mai puține sau mai multe valori."}}, {"@type": "Question", "name": "De ce nu răspunde placa?", "acceptedAnswer": {"@type": "Answer", "text": "SNMP este oprit pe placă, community din UPSight nu este cel setat pe placă sau placa permite doar alte adrese IP. Verifică toate trei la System, Network Service, SNMPv1 Service."}}, {"@type": "Question", "name": "Pot porni și opri prizele?", "acceptedAnswer": {"@type": "Answer", "text": "UPSight poate comuta prizele la unitățile CyberPower prin SNMP sau printr-un server NUT care permite acest lucru. Are nevoie de un community cu tipul de acces Write/Read și de un UPS cu prize care pot fi comutate. Pe UPS-ul testat, listarea și redenumirea prizelor au funcționat. Oprirea lor nu a fost încercată, deoarece acel UPS alimentează echipamente în funcțiune."}}, {"@type": "Question", "name": "Acceptă UPSight SNMPv3 pe placă?", "acceptedAnswer": {"@type": "Answer", "text": "UPSight acceptă SNMP v1, v2c și v3. Doar v1 și v2c au fost verificate cu un UPS CyberPower real, așa că testează conexiunea înainte să te bazezi pe v3."}}, {"@type": "Question", "name": "Poate UPSight citi un UPS CyberPower fără placă de rețea?", "acceptedAnswer": {"@type": "Answer", "text": "Da, prin NUT. Conectează UPS-ul prin USB la un server, un NAS sau un Raspberry Pi care rulează un server Network UPS Tools (NUT) și adaugă acel server în UPSight."}}, {"@type": "Question", "name": "Mă alertează când aplicația este închisă?", "acceptedAnswer": {"@type": "Answer", "text": "Versiunea 2.0.1 te alertează doar cât timp UPSight este deschis. Începând cu versiunea 2.1.0, îți verifică UPS-ul și în fundal: aproximativ la fiecare 15 minute pe Android, când sistemul o permite pe iPhone și iPad, și cât timp UPSight rulează pe un Mac. Windows nu are verificări în fundal. Alertele pentru dispozitivele care devin offline sau revin necesită aplicația deschisă."}}]}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Studio software mic și independent, care creează aplicații native, platforme web full-stack și de e-commerce, instrumente de sisteme și monitorizare, integrări cu dispozitive și fluxuri DevOps.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "ro", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/cyberpower-ups-monitor/#webpage", "url": "https://miyarahub.com/cyberpower-ups-monitor/", "name": "Aplicație pentru UPS CyberPower cu RMCARD - UPSight", "description": "Citește un UPS CyberPower prin placa de rețea RMCARD sau printr-un server NUT pe iPhone, iPad, Android, Mac sau Windows.", "inLanguage": "ro", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/cyberpower-ups-monitor/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/cyberpower-ups-monitor/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/enable-snmp-cyberpower-rmcard/", "https://miyarahub.com/snmp-ups-not-responding/", "https://miyarahub.com/powerchute-powerpanel-alternative/", "https://miyarahub.com/synology-ups-monitor/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/cyberpower-ups-monitor/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Acasă", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "CyberPower RMCARD", "item": "https://miyarahub.com/cyberpower-ups-monitor/"}]}, {"@type": "HowTo", "@id": "https://miyarahub.com/cyberpower-ups-monitor/#howto", "name": "Cum conectez UPSight la o placă CyberPower RMCARD?", "step": [{"@type": "HowToStep", "position": 1, "name": "Activează SNMP pe placă", "text": "Deschide adresa IP a plăcii într-un browser și autentifică-te. Mergi la System, Network Service, SNMPv1 Service și setează Allow Access la Enable.", "url": "https://miyarahub.com/cyberpower-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 2, "name": "Verifică community", "text": "Pe aceeași pagină, notează un community cu tipul de acces Read Only. Dacă intrarea are o adresă IP, aceasta trebuie să acopere telefonul sau calculatorul tău. Folosește un nume de community propriu, nu unul obișnuit.", "url": "https://miyarahub.com/cyberpower-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 3, "name": "Adaugă placa în UPSight", "text": "Adaugă un dispozitiv, alege SNMP v2c sau v1 și introdu adresa IP a plăcii și community. Apasă „Testează conexiunea”, apoi salvează. UPSight detectează marca și modelul.", "url": "https://miyarahub.com/cyberpower-ups-monitor/#setup"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/cyberpower-ups-monitor/#faq", "url": "https://miyarahub.com/cyberpower-ups-monitor/", "mainEntity": [{"@type": "Question", "name": "Funcționează UPSight cu o placă CyberPower RMCARD?", "acceptedAnswer": {"@type": "Answer", "text": "Da. UPSight citește datele UPS-ului CyberPower pe care placa le oferă prin SNMP. A fost testat cu un CyberPower PR1500RTXL2UC, citit de aplicația pentru Android prin SNMP v1 și v2c. Placa de rețea din acest UPS se prezintă doar ca UPS SNMP Card, firmware 1.6.0, așa că nu putem spune ce model RMCARD este. Alte plăci pot raporta mai puține sau mai multe valori."}}, {"@type": "Question", "name": "De ce nu răspunde placa?", "acceptedAnswer": {"@type": "Answer", "text": "SNMP este oprit pe placă, community din UPSight nu este cel setat pe placă sau placa permite doar alte adrese IP. Verifică toate trei la System, Network Service, SNMPv1 Service."}}, {"@type": "Question", "name": "Pot porni și opri prizele?", "acceptedAnswer": {"@type": "Answer", "text": "Nu. UPSight nu comută prizele. Pentru asta folosește pagina web a plăcii de rețea și citește numele prizelor în UPSight."}}, {"@type": "Question", "name": "Acceptă UPSight SNMPv3 pe placă?", "acceptedAnswer": {"@type": "Answer", "text": "UPSight acceptă SNMP v1, v2c și v3. Doar v1 și v2c au fost verificate cu un UPS CyberPower real, așa că testează conexiunea înainte să te bazezi pe v3."}}, {"@type": "Question", "name": "Poate UPSight citi un UPS CyberPower fără placă de rețea?", "acceptedAnswer": {"@type": "Answer", "text": "Da, prin NUT. Conectează UPS-ul prin USB la un server, un NAS sau un Raspberry Pi care rulează un server Network UPS Tools (NUT) și adaugă acel server în UPSight."}}, {"@type": "Question", "name": "Ce serii CyberPower pot primi o placă de rețea?", "acceptedAnswer": {"@type": "Answer", "text": "În principal modelele rack și tower pentru companii, cum sunt seriile PR, OL și OR. Caută un slot de card pe spate și verifică în fișa tehnică ce placă acceptă."}}, {"@type": "Question", "name": "Pot monitoriza un CP1500 sau un CP1350 de acasă?", "acceptedAnswer": {"@type": "Answer", "text": "Acestea au USB și nu au slot pentru placă. Folosește un server NUT sau un NAS. Tabelul de pe această pagină arată driverul pentru fiecare model pe care îl listează NUT."}}, {"@type": "Question", "name": "Ce era greșit la temperatura bateriei în versiunea 2.0.1?", "acceptedAnswer": {"@type": "Answer", "text": "Afișa tensiunea nominală a bateriei în locul temperaturii. Versiunea 2.1.0 corectează asta și, de asemenea, o falsă defecțiune când UPS-ul ridica o tensiune scăzută."}}, {"@type": "Question", "name": "Ce modele de UPS ați conectat?", "acceptedAnswer": {"@type": "Answer", "text": "Un PR1500RTXL2UC cu placa sa de rețea și un PR1500RT2U pe portul USB al unui NAS Synology. Alte modele CyberPower ar trebui să funcționeze la fel, dar nu le-am încercat."}}, {"@type": "Question", "name": "Am nevoie de un cont PowerPanel?", "acceptedAnswer": {"@type": "Answer", "text": "Nu. UPSight citește placa din propria ta rețea. PowerPanel este un program separat de la CyberPower."}}, {"@type": "Question", "name": "UPSight este făcut de CyberPower?", "acceptedAnswer": {"@type": "Answer", "text": "Nu. Este o aplicație independentă. CyberPower este o marcă a proprietarului ei, iar noi folosim numele doar pentru a spune ce UPS citește aplicația."}}]}]}</script>
 </head>
 <body>
 
@@ -137,7 +146,7 @@
     <header class="hero">
         <div class="wrap">
             <div class="crumb"><a href="/ro/">MiyaraHub</a> / <a href="/ro/upsight/">UPSight</a> / CyberPower RMCARD</div>
-            <h1 class="hk"><span class="kicker h1k">UPSight &middot; CyberPower RMCARD și SNMP</span><span class="h1t">Monitorizează UPS-ul CyberPower de pe telefon.<span class="stargl">&#10022;</span></span></h1>
+            <h1 class="hk"><span class="kicker h1k">UPSight · CyberPower RMCARD și SNMP</span><span class="h1t">Monitorizează UPS-ul CyberPower de pe telefon.<span class="stargl">&#10022;</span></span></h1>
             <p class="hero-sub" style="margin-top:1.4rem">Un UPS CyberPower cu placă de rețea poate fi citit de pe telefon, tabletă sau calculator. Placa răspunde prin SNMP, iar UPSight o citește direct prin rețeaua ta, fără un cont în cloud la mijloc.</p>
             <div class="store-row"><a class="btn primary" href="/ro/upsight/">Vezi UPSight</a></div>
         </div>
@@ -159,7 +168,9 @@
             <div class="sec-head"><div class="kicker">Ce vezi</div><h2 class="sec-title">Ce raportează un UPS CyberPower?</h2><p class="sec-desc">Ce a trimis CyberPower PR1500RTXL2UC testat. UPS-ul tău și placa lui decid ce raportează.</p></div>
             <div class="priv">
                 <div class="p"><span class="g">&#9673;</span><div><h4>Alimentare și baterie</h4><p>Stare, încărcarea bateriei, autonomie, tensiunea și temperatura bateriei, tensiunea de intrare și de ieșire, frecvență, sarcină, curent și putere de ieșire.</p></div></div>
-                <div class="p"><span class="g">&#9635;</span><div><h4>Prize și identificare</h4><p>Numele și stările celor 15 prize ale sale, modelul, numărul de serie și versiunea de firmware.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Identificare</h4><p>Modelul, numărul de serie și versiunea de firmware.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Ultimul autotest</h4><p>Rezultatul ultimului test de baterie. Poți și porni unul, dacă dai UPSight un community cu acces de scriere.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>Lista prizelor</h4><p>Numele prizelor pe care le listează placa. UPSight nu pornește și nu oprește prizele.</p></div></div>
             </div>
         </div>
     </section>
@@ -168,23 +179,142 @@
         <div class="wrap">
             <div class="sec-head"><div class="kicker">Dacă nu se conectează</div><h2 class="sec-title">De ce nu poate UPSight să citească placa?</h2><p class="sec-desc">Trei lucruri de verificat.</p></div>
             <div class="priv">
-                <div class="p"><span class="g">&#9888;</span><div><h4>SNMP este oprit</h4><p>Pagina web a plăcii se deschide, dar placa nu răspunde la UPSight. Setează Allow Access la Enable în SNMPv1 Service.</p></div></div>
-                <div class="p"><span class="g">&#9678;</span><div><h4>Community nu se potrivește</h4><p>O placă nu spune că un community este greșit. Rămâne tăcută, așa că compară cele două intrări literă cu literă.</p></div></div>
-                <div class="p"><span class="g">&#9634;</span><div><h4>Altă rețea</h4><p>SNMP folosește portul UDP 161. O rețea pentru oaspeți sau un firewall între telefon și placă îl poate bloca.</p></div></div>
+                <div class="p"><span class="g">&#9673;</span><div><h4>SNMP este oprit</h4><p>Pagina web a plăcii se deschide, dar placa nu răspunde la UPSight. Setează Allow Access la Enable în SNMPv1 Service.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Community nu se potrivește</h4><p>O placă nu spune că un community este greșit. Rămâne tăcută, așa că compară cele două intrări literă cu literă.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Altă rețea</h4><p>SNMP folosește portul UDP 161. O rețea pentru oaspeți sau un firewall între telefon și placă îl poate bloca.</p></div></div>
             </div>
         </div>
     </section>
 
-    <section id="faq">
+    <section id="models">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Modele</div><h2 class="sec-title">Ce modele CyberPower sunt în lista NUT?</h2><p class="sec-desc">Modelele CyberPower cu port USB pot fi citite printr-un server NUT. NUT încadrează marca la Cyber Power Systems.</p></div>
+            <div class="tbl long"><table data-nut-models="58">
+                <thead><tr><th>Model</th><th>Conexiune</th><th>Driver NUT</th></tr></thead>
+                <tbody>
+                <tr><td><code>550SL</code></td><td>Serial</td><td><code>genericups upstype=7</code></td></tr>
+                <tr><td><code>725SL</code></td><td>Serial</td><td><code>genericups upstype=7</code></td></tr>
+                <tr><td><code>CPS1100AVR</code></td><td>Nespecificat</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>CPS1200AVR</code></td><td>Nespecificat</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>CPS1250AVR</code></td><td>Nespecificat</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>CPS1500AVR</code></td><td>Nespecificat</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>CPS1500AVR-HO</code></td><td>Nespecificat</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>CPS320AVR</code></td><td>Nespecificat</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>CPS500AVR</code></td><td>Nespecificat</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>CPS650AVR</code></td><td>Nespecificat</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>CPS700AVR</code></td><td>Nespecificat</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>CPS800AVR</code></td><td>Nespecificat</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>CPS825VA</code></td><td>Nespecificat</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>CPS850AVR</code></td><td>Nespecificat</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>CPS900AVR</code></td><td>Nespecificat</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>PR2200</code></td><td>Nespecificat</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>Power99</code></td><td>Serial</td><td><code>genericups upstype=7</code></td></tr>
+                <tr><td><code>AE550</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>BL1250U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>BR1000ELCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CP1350AVRLCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CP1500AVRLCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CP850PFCLCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CP1350PFCLCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CP1350EPFCLCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CP1500PFCLCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CPJ500</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CP900AVR</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CPS685AVR</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CPS800AVR</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>OL3000RMXL2U</code></td><td>Nespecificat</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>PR3000E</code></td><td>Nespecificat</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>Value 1500ELCD-RU</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Value 400E</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Value 600E</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Value 800E</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>VP1200ELCD (ValueII_1200E)</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CP 1500C</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CP1000PFCLCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CP1500EPFCLCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CP825AVR-G / LE825G</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>EC350G</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>EC750G</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>EC850LCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>OR1500ERM1U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>OR2200LCDRM2U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>OR700LCDRM1U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>OR500LCDRM1U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>RT650EI</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>UT2200E</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>PR1500RT2U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>PR6000LCDRTXL5U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>PR2200LCDRT2U</code></td><td>Placă de rețea</td><td><code>snmp-ups</code></td></tr>
+                <tr><td><code>RMCARD100</code></td><td>Placă de rețea</td><td><code>snmp-ups</code></td></tr>
+                <tr><td><code>RMCARD201</code></td><td>Placă de rețea</td><td><code>snmp-ups</code></td></tr>
+                <tr><td><code>RMCARD202</code></td><td>Placă de rețea</td><td><code>snmp-ups</code></td></tr>
+                <tr><td><code>RMCARD205</code></td><td>Placă de rețea</td><td><code>snmp-ups</code></td></tr>
+                <tr><td><code>RMCARD301</code></td><td>Placă de rețea</td><td><code>snmp-ups</code></td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="proof" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Cât de sigur este?</div><h2 class="sec-title">Ce am testat și ce nu?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Dovezi pentru această marcă</h4><p>Testat cu un UPS CyberPower prin SNMP v1 și v2c și printr-un server NUT.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Ce am conectat</h4><p>UPSight a fost testat cu un CyberPower PR1500RTXL2UC prin SNMP v1 și v2c și cu un CyberPower PR1500RT2U printr-un server NUT pe un NAS Synology. Ambele teste au folosit aplicația Android.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>De unde provine lista de modele</h4><p>Lista de pe această pagină este copiată din lista de drivere NUT 2.8.5. Ea arată ce driver să folosești cu NUT. Nu este o listă de modele pe care le-am încercat.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="app">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Aplicația</div><h2 class="sec-title">Ce primesc cu UPSight?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Alerte</h4><p>UPSight te alertează la o pană de curent, baterie slabă, sarcină mare și defecțiuni cât timp aplicația este deschisă. Din versiunea 2.1.0 verifică și în fundal: aproximativ la fiecare 15 minute pe Android, când sistemul permite pe iPhone și iPad și cât timp aplicația rulează pe un Mac. Windows nu are verificări în fundal.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Rețeaua ta, fără cont</h4><p>UPSight comunică direct cu UPS-ul sau cu serverul tău NUT. Între ele nu există niciun cont și niciun cloud. Pentru acces din exterior, folosește un VPN.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Un singur preț</h4><p>$9.99 o singură dată în fiecare magazin. Fără abonament, fără reclame și fără achiziții în aplicație.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="sec-band">
         <div class="wrap">
             <div class="sec-head"><div class="kicker">Întrebări frecvente</div><h2 class="sec-title">Întrebări frecvente.</h2></div>
             <div class="faq">
                 <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Funcționează UPSight cu o placă CyberPower RMCARD? <span class="arw">+</span></div><div class="a"><div class="a-in">Da. UPSight citește datele UPS-ului CyberPower pe care placa le oferă prin SNMP. A fost testat cu un CyberPower PR1500RTXL2UC, citit de aplicația pentru Android prin SNMP v1 și v2c. Placa de rețea din acest UPS se prezintă doar ca UPS SNMP Card, firmware 1.6.0, așa că nu putem spune ce model RMCARD este. Alte plăci pot raporta mai puține sau mai multe valori.</div></div></div>
                 <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">De ce nu răspunde placa? <span class="arw">+</span></div><div class="a"><div class="a-in">SNMP este oprit pe placă, community din UPSight nu este cel setat pe placă sau placa permite doar alte adrese IP. Verifică toate trei la System, Network Service, SNMPv1 Service.</div></div></div>
-                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Pot porni și opri prizele? <span class="arw">+</span></div><div class="a"><div class="a-in">UPSight poate comuta prizele la unitățile CyberPower prin SNMP sau printr-un server NUT care permite acest lucru. Are nevoie de un community cu tipul de acces Write/Read și de un UPS cu prize care pot fi comutate. Pe UPS-ul testat, listarea și redenumirea prizelor au funcționat. Oprirea lor nu a fost încercată, deoarece acel UPS alimentează echipamente în funcțiune.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Pot porni și opri prizele? <span class="arw">+</span></div><div class="a"><div class="a-in">Nu. UPSight nu comută prizele. Pentru asta folosește pagina web a plăcii de rețea și citește numele prizelor în UPSight.</div></div></div>
                 <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Acceptă UPSight SNMPv3 pe placă? <span class="arw">+</span></div><div class="a"><div class="a-in">UPSight acceptă SNMP v1, v2c și v3. Doar v1 și v2c au fost verificate cu un UPS CyberPower real, așa că testează conexiunea înainte să te bazezi pe v3.</div></div></div>
                 <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Poate UPSight citi un UPS CyberPower fără placă de rețea? <span class="arw">+</span></div><div class="a"><div class="a-in">Da, prin NUT. Conectează UPS-ul prin USB la un server, un NAS sau un Raspberry Pi care rulează un server Network UPS Tools (NUT) și adaugă acel server în UPSight.</div></div></div>
-                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Mă alertează când aplicația este închisă? <span class="arw">+</span></div><div class="a"><div class="a-in">Versiunea 2.0.1 te alertează doar cât timp UPSight este deschis. Începând cu versiunea 2.1.0, îți verifică UPS-ul și în fundal: aproximativ la fiecare 15 minute pe Android, când sistemul o permite pe iPhone și iPad, și cât timp UPSight rulează pe un Mac. Windows nu are verificări în fundal. Alertele pentru dispozitivele care devin offline sau revin necesită aplicația deschisă.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Ce serii CyberPower pot primi o placă de rețea? <span class="arw">+</span></div><div class="a"><div class="a-in">În principal modelele rack și tower pentru companii, cum sunt seriile PR, OL și OR. Caută un slot de card pe spate și verifică în fișa tehnică ce placă acceptă.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Pot monitoriza un CP1500 sau un CP1350 de acasă? <span class="arw">+</span></div><div class="a"><div class="a-in">Acestea au USB și nu au slot pentru placă. Folosește un server NUT sau un NAS. Tabelul de pe această pagină arată driverul pentru fiecare model pe care îl listează NUT.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Ce era greșit la temperatura bateriei în versiunea 2.0.1? <span class="arw">+</span></div><div class="a"><div class="a-in">Afișa tensiunea nominală a bateriei în locul temperaturii. Versiunea 2.1.0 corectează asta și, de asemenea, o falsă defecțiune când UPS-ul ridica o tensiune scăzută.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Ce modele de UPS ați conectat? <span class="arw">+</span></div><div class="a"><div class="a-in">Un PR1500RTXL2UC cu placa sa de rețea și un PR1500RT2U pe portul USB al unui NAS Synology. Alte modele CyberPower ar trebui să funcționeze la fel, dar nu le-am încercat.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Am nevoie de un cont PowerPanel? <span class="arw">+</span></div><div class="a"><div class="a-in">Nu. UPSight citește placa din propria ta rețea. PowerPanel este un program separat de la CyberPower.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">UPSight este făcut de CyberPower? <span class="arw">+</span></div><div class="a"><div class="a-in">Nu. Este o aplicație independentă. CyberPower este o marcă a proprietarului ei, iar noi folosim numele doar pentru a spune ce UPS citește aplicația.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Citește mai mult</div><h2 class="sec-title">Ghiduri conexe</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/ro/enable-snmp-cyberpower-rmcard/">Activează SNMP pe un CyberPower RMCARD</a></h4><p>Pas cu pas: activează SNMP v1, v2c sau v3 pe un CyberPower RMCARD205 sau RMCARD305 și setează un community sigur, doar citire.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/ro/snmp-ups-not-responding/">UPS care nu răspunde la SNMP: rezolvare pas cu pas</a></h4><p>Placa UPS se deschide în browser, dar nu răspunde la SNMP? Verifică accesul SNMP, community, lista de adrese, portul și rețeaua.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/ro/powerchute-powerpanel-alternative/">Aplicație alternativă la PowerChute și PowerPanel</a></h4><p>Ce poate prelua UPSight de la APC PowerChute sau CyberPower PowerPanel, ce nu poate face și când să le păstrezi pe ambele.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/ro/synology-ups-monitor/">Aplicație UPS pentru NAS Synology</a></h4><p>Vezi UPS-ul de pe NAS-ul Synology pe telefon, tabletă sau calculator. Pornește serverul UPS în DSM, permite dispozitivul, adaugă-l.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">De la același dezvoltator</div><h2 class="sec-title">Alte aplicații de la MiyaraHub</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/ro/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>Evaluare <span class="dev-rate" data-app="avr-maestro">4.8 din 424 de evaluări</span> în Google Play, App Store și Microsoft Store, în decembrie 2026.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/ro/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>Evaluare <span class="dev-rate" data-app="projector-pilot">5.0 din 2 evaluări</span> în App Store și Microsoft Store, în decembrie 2026.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/ro/synology-manager/">Syno Manager</a></h4><p>Evaluare <span class="dev-rate" data-app="synology-manager">4.5 din 14 evaluări</span> în App Store, în decembrie 2026.</p></div></div>
             </div>
         </div>
     </section>

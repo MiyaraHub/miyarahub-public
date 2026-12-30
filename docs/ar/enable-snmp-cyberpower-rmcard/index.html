@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تفعيل SNMP على CyberPower RMCARD</title>
+    <meta name="description" content="خطوة بخطوة: فعّل SNMP v1 أو v2c أو v3 على CyberPower RMCARD205 أو RMCARD305 واضبط سلسلة مجتمع آمنة للقراءة فقط.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ar_AR">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="تفعيل SNMP على CyberPower RMCARD">
+    <meta property="og:description" content="خطوة بخطوة: فعّل SNMP v1 أو v2c أو v3 على CyberPower RMCARD205 أو RMCARD305 واضبط سلسلة مجتمع آمنة للقراءة فقط.">
+    <meta property="og:url" content="https://miyarahub.com/ar/enable-snmp-cyberpower-rmcard/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="تفعيل SNMP على CyberPower RMCARD">
+    <meta name="twitter:description" content="خطوة بخطوة: فعّل SNMP v1 أو v2c أو v3 على CyberPower RMCARD205 أو RMCARD305 واضبط سلسلة مجتمع آمنة للقراءة فقط.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="enable SNMP RMCARD205, RMCARD305 SNMP, CyberPower SNMP community, CyberPower SNMPv3">
+    <link rel="canonical" href="https://miyarahub.com/ar/enable-snmp-cyberpower-rmcard/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/enable-snmp-cyberpower-rmcard/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/enable-snmp-cyberpower-rmcard/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "استوديو برمجيات صغير ومستقل يبني تطبيقات أصلية ومنصات ويب متكاملة ومنصات تجارة إلكترونية وأنظمة وأدوات مراقبة وتكاملات أجهزة ومسارات DevOps.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "ar", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/enable-snmp-cyberpower-rmcard/#webpage", "url": "https://miyarahub.com/enable-snmp-cyberpower-rmcard/", "name": "تفعيل SNMP على CyberPower RMCARD", "description": "خطوة بخطوة: فعّل SNMP v1 أو v2c أو v3 على CyberPower RMCARD205 أو RMCARD305 واضبط سلسلة مجتمع آمنة للقراءة فقط.", "inLanguage": "ar", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/enable-snmp-cyberpower-rmcard/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/enable-snmp-cyberpower-rmcard/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/cyberpower-ups-monitor/", "https://miyarahub.com/snmp-ups-not-responding/", "https://miyarahub.com/snmp-ups-monitor/", "https://miyarahub.com/ups-self-test/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/enable-snmp-cyberpower-rmcard/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "RMCARD SNMP", "item": "https://miyarahub.com/enable-snmp-cyberpower-rmcard/"}]}, {"@type": "HowTo", "@id": "https://miyarahub.com/enable-snmp-cyberpower-rmcard/#howto", "name": "كيف أفعّل SNMP على البطاقة؟", "step": [{"@type": "HowToStep", "position": 1, "name": "فتح البطاقة", "text": "اكتب عنوان IP للبطاقة في متصفح وسجّل الدخول بحساب مسؤول.", "url": "https://miyarahub.com/enable-snmp-cyberpower-rmcard/#setup"}, {"@type": "HowToStep", "position": 2, "name": "الانتقال إلى صفحة SNMP", "text": "افتح System ثم Network Service ثم SNMPv1 Service. تُستخدم الصفحة نفسها لـ v2c.", "url": "https://miyarahub.com/enable-snmp-cyberpower-rmcard/#setup"}, {"@type": "HowToStep", "position": 3, "name": "السماح بالوصول", "text": "اضبط Allow Access على Enable. اترك المنفذ على 161.", "url": "https://miyarahub.com/enable-snmp-cyberpower-rmcard/#setup"}, {"@type": "HowToStep", "position": 4, "name": "تعديل مجتمع واحد", "text": "اختر إدخالًا، واكتب اسم مجتمعك الخاص، واضبط نوع الوصول على Read Only.", "url": "https://miyarahub.com/enable-snmp-cyberpower-rmcard/#setup"}, {"@type": "HowToStep", "position": 5, "name": "تقييد العنوان", "text": "أدخل عنوان هاتفك أو نطاقًا يشمله. الإدخال 0.0.0.0 يسمح لكل جهاز على الشبكة بالاستعلام.", "url": "https://miyarahub.com/enable-snmp-cyberpower-rmcard/#setup"}, {"@type": "HowToStep", "position": 6, "name": "تعطيل الباقي", "text": "اضبط نوع الوصول للإدخالات الأخرى على Forbidden، ثم طبّق التغيير.", "url": "https://miyarahub.com/enable-snmp-cyberpower-rmcard/#setup"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/enable-snmp-cyberpower-rmcard/#faq", "url": "https://miyarahub.com/enable-snmp-cyberpower-rmcard/", "mainEntity": [{"@type": "Question", "name": "هل يجب أن أعيد تشغيل RMCARD؟", "acceptedAnswer": {"@type": "Answer", "text": "عادةً يكفي تطبيق التغيير. إذا ظلت البطاقة لا تستجيب بعد دقيقة، فأعد تشغيلها من قائمة System فيها. يُبقي UPS أجهزتك موصولة بالطاقة."}}, {"@type": "Question", "name": "ما الفرق بين Read Only وWrite/Read؟", "acceptedAnswer": {"@type": "Answer", "text": "يتيح Read Only للبرنامج رؤية القيم. ويتيح له Write/Read أيضًا تغييرها. يراقب UPSight باستخدام Read Only، ولا يحتاج إلى صلاحية الكتابة إلا لبدء اختبار ذاتي."}}, {"@type": "Question", "name": "لا أعرف عنوان IP للبطاقة. كيف أجده؟", "acceptedAnswer": {"@type": "Answer", "text": "ابحث في قائمة الأجهزة في جهاز التوجيه، أو استخدم أداة CyberPower للعثور على البطاقات على الشبكة. وقد تعرضه أيضًا شاشة على جهاز UPS."}}, {"@type": "Question", "name": "هل يوجد SNMP في RMCARD202 الأقدم؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم، يدرج NUT بطاقات RMCARD100 و201 و202 و205 و301 مع برنامج تشغيل SNMP الخاص به. قد تبدو القوائم في البطاقات الأقدم مختلفة."}}, {"@type": "Question", "name": "هل تعمل RMCARD400؟", "acceptedAnswer": {"@type": "Answer", "text": "تبيعها CyberPower على أنها بطاقة أحدث. ليست لدينا نتيجة لها. إذا كانت تقدم CyberPower MIB نفسها، فإن UPSight يقرؤها. شغّل «اختبار الاتصال»."}}, {"@type": "Question", "name": "هل يمكن لـ PowerPanel وUPSight استخدام البطاقة معًا؟", "acceptedAnswer": {"@type": "Answer", "text": "نعم. تستجيب البطاقة لأكثر من برنامج. أعط كلًا منها سلسلة مجتمع خاصة إذا أردت إيقاف أحدها لاحقًا."}}, {"@type": "Question", "name": "كيف أختبر البطاقة دون UPSight؟", "acceptedAnswer": {"@type": "Answer", "text": "شغّل snmpwalk من حاسوب مع العنوان وسلسلة المجتمع وOID ‏1.3.6.1.4.1.3808. هذا هو الجزء الخاص بـ CyberPower من الشجرة."}}, {"@type": "Question", "name": "ما خوارزميات SNMPv3 التي يمكنني اختيارها على البطاقة؟", "acceptedAnswer": {"@type": "Answer", "text": "يعرف UPSight خوارزميتَي MD5 وSHA لتسجيل الدخول، وDES وAES للتشفير. اختر من هذه على البطاقة. البطاقة المضبوطة على SHA-256 أو AES-256 لن تتصل."}}, {"@type": "Question", "name": "هل ينبغي أن أستخدم v1 أو v2c مع البطاقة؟", "acceptedAnswer": {"@type": "Answer", "text": "كلاهما عمل في اختبارنا. اختر v2c. ولا يشفّر أي منهما، لذا استخدم v3 على شبكة تشاركها مع آخرين."}}, {"@type": "Question", "name": "هل يمكنني ترك سلسلة المجتمع الافتراضية كما هي؟", "acceptedAnswer": {"@type": "Answer", "text": "الأفضل ألا تفعل. يستطيع أي شخص على الشبكة تخمينها. اسمك الخاص للقراءة حماية كافية لمعظم المنازل."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/ar/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="شعار MiyaraHub"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="القائمة"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="اللغة">
+            <li><a href="/ar/" onclick="closeNav()">الرئيسية</a></li>
+            <li><a href="/ar/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#setup" onclick="closeNav()">الإعداد</a></li>
+            <li><a href="#faq" onclick="closeNav()">الأسئلة الشائعة</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/ar/">MiyaraHub</a> / <a href="/ar/upsight/">UPSight</a> / RMCARD SNMP</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · CyberPower RMCARD205 وRMCARD305</span><span class="h1t">فعّل SNMP على CyberPower RMCARD.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">قد تعمل صفحة الويب الخاصة بالبطاقة بينما يكون SNMP متوقفًا. تشغّله هذه الخطوات للقراءة فقط، وهو كل ما يحتاجه تطبيق المراقبة.</p>
+            <div class="store-row"><a class="btn primary" href="/ar/upsight/">اطّلع على UPSight</a></div>
+        </div>
+    </header>
+
+    <section id="setup" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">الإعداد</div><h2 class="sec-title">كيف أفعّل SNMP على البطاقة؟</h2><p class="sec-desc">أسماء القوائم مأخوذة من دليل CyberPower لبطاقتي RMCARD205 وRMCARD305.</p></div>
+            <div class="steps">
+                <div class="step fade"><div class="n">1</div><h3>فتح البطاقة</h3><p>اكتب عنوان IP للبطاقة في متصفح وسجّل الدخول بحساب مسؤول.</p></div>
+                <div class="step fade"><div class="n">2</div><h3>الانتقال إلى صفحة SNMP</h3><p>افتح System ثم Network Service ثم SNMPv1 Service. تُستخدم الصفحة نفسها لـ v2c.</p></div>
+                <div class="step fade"><div class="n">3</div><h3>السماح بالوصول</h3><p>اضبط Allow Access على Enable. اترك المنفذ على 161.</p></div>
+                <div class="step fade"><div class="n">4</div><h3>تعديل مجتمع واحد</h3><p>اختر إدخالًا، واكتب اسم مجتمعك الخاص، واضبط نوع الوصول على Read Only.</p></div>
+                <div class="step fade"><div class="n">5</div><h3>تقييد العنوان</h3><p>أدخل عنوان هاتفك أو نطاقًا يشمله. الإدخال 0.0.0.0 يسمح لكل جهاز على الشبكة بالاستعلام.</p></div>
+                <div class="step fade"><div class="n">6</div><h3>تعطيل الباقي</h3><p>اضبط نوع الوصول للإدخالات الأخرى على Forbidden، ثم طبّق التغيير.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="v3">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">SNMP v3</div><h2 class="sec-title">كيف أستخدم SNMP v3 على RMCARD؟</h2><p class="sec-desc">لـ v3 صفحة خاصة بجانب صفحة v1.</p></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>على البطاقة</h4><p>افتح SNMPv3 Service، واسمح بالوصول، وعدّل مستخدمًا: الاسم وكلمة مرور المصادقة وكلمة مرور الخصوصية.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>في UPSight</h4><p>اختر SNMP v3 وأدخل المستخدم والطرق وكلمات المرور نفسها. يدعم UPSight الإصدار v3. واستخدمت اختباراتنا مع UPS من CyberPower الإصدارين v1 وv2c.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="app" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">التطبيق</div><h2 class="sec-title">ما الذي أحصل عليه مع UPSight؟</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>التنبيهات</h4><p>ينبهك UPSight إلى انقطاع الطاقة وانخفاض البطارية وارتفاع الحمل والأعطال أثناء فتح التطبيق. وابتداءً من الإصدار 2.1.0 يفحص أيضًا في الخلفية: كل 15 دقيقة تقريبًا على Android، وعندما يسمح النظام بذلك على iPhone وiPad، وأثناء تشغيل التطبيق على Mac. أما Windows فلا يدعم الفحص في الخلفية.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>شبكتك، دون حساب</h4><p>يتحدث UPSight مع UPS أو خادم NUT مباشرةً. لا يوجد حساب ولا سحابة بينهما. وللوصول من الخارج استخدم VPN.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>سعر واحد</h4><p>$9.99 مرة واحدة لكل متجر. لا اشتراك، ولا إعلانات، ولا عمليات شراء داخل التطبيق.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>العتاد المختبَر</h4><p>اختُبر UPSight مع CyberPower PR1500RTXL2UC عبر SNMP v1 وv2c، ومع CyberPower PR1500RT2U عبر خادم NUT على Synology NAS. استخدم كلا الاختبارين تطبيق Android.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">الأسئلة الشائعة</div><h2 class="sec-title">الأسئلة الشائعة.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">هل يجب أن أعيد تشغيل RMCARD؟ <span class="arw">+</span></div><div class="a"><div class="a-in">عادةً يكفي تطبيق التغيير. إذا ظلت البطاقة لا تستجيب بعد دقيقة، فأعد تشغيلها من قائمة System فيها. يُبقي UPS أجهزتك موصولة بالطاقة.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">ما الفرق بين Read Only وWrite/Read؟ <span class="arw">+</span></div><div class="a"><div class="a-in">يتيح Read Only للبرنامج رؤية القيم. ويتيح له Write/Read أيضًا تغييرها. يراقب UPSight باستخدام Read Only، ولا يحتاج إلى صلاحية الكتابة إلا لبدء اختبار ذاتي.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">لا أعرف عنوان IP للبطاقة. كيف أجده؟ <span class="arw">+</span></div><div class="a"><div class="a-in">ابحث في قائمة الأجهزة في جهاز التوجيه، أو استخدم أداة CyberPower للعثور على البطاقات على الشبكة. وقد تعرضه أيضًا شاشة على جهاز UPS.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">هل يوجد SNMP في RMCARD202 الأقدم؟ <span class="arw">+</span></div><div class="a"><div class="a-in">نعم، يدرج NUT بطاقات RMCARD100 و201 و202 و205 و301 مع برنامج تشغيل SNMP الخاص به. قد تبدو القوائم في البطاقات الأقدم مختلفة.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">هل تعمل RMCARD400؟ <span class="arw">+</span></div><div class="a"><div class="a-in">تبيعها CyberPower على أنها بطاقة أحدث. ليست لدينا نتيجة لها. إذا كانت تقدم CyberPower MIB نفسها، فإن UPSight يقرؤها. شغّل «اختبار الاتصال».</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">هل يمكن لـ PowerPanel وUPSight استخدام البطاقة معًا؟ <span class="arw">+</span></div><div class="a"><div class="a-in">نعم. تستجيب البطاقة لأكثر من برنامج. أعط كلًا منها سلسلة مجتمع خاصة إذا أردت إيقاف أحدها لاحقًا.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">كيف أختبر البطاقة دون UPSight؟ <span class="arw">+</span></div><div class="a"><div class="a-in">شغّل snmpwalk من حاسوب مع العنوان وسلسلة المجتمع وOID ‏1.3.6.1.4.1.3808. هذا هو الجزء الخاص بـ CyberPower من الشجرة.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">ما خوارزميات SNMPv3 التي يمكنني اختيارها على البطاقة؟ <span class="arw">+</span></div><div class="a"><div class="a-in">يعرف UPSight خوارزميتَي MD5 وSHA لتسجيل الدخول، وDES وAES للتشفير. اختر من هذه على البطاقة. البطاقة المضبوطة على SHA-256 أو AES-256 لن تتصل.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">هل ينبغي أن أستخدم v1 أو v2c مع البطاقة؟ <span class="arw">+</span></div><div class="a"><div class="a-in">كلاهما عمل في اختبارنا. اختر v2c. ولا يشفّر أي منهما، لذا استخدم v3 على شبكة تشاركها مع آخرين.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">هل يمكنني ترك سلسلة المجتمع الافتراضية كما هي؟ <span class="arw">+</span></div><div class="a"><div class="a-in">الأفضل ألا تفعل. يستطيع أي شخص على الشبكة تخمينها. اسمك الخاص للقراءة حماية كافية لمعظم المنازل.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">اقرأ المزيد</div><h2 class="sec-title">أدلة ذات صلة</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/ar/cyberpower-ups-monitor/">تطبيق UPS من CyberPower لبطاقة RMCARD</a></h4><p>اقرأ UPS من CyberPower عبر بطاقة الشبكة RMCARD أو خادم NUT على iPhone أو iPad أو Android أو Mac أو Windows.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/ar/snmp-ups-not-responding/">UPS لا يستجيب لـ SNMP: الحل خطوة بخطوة</a></h4><p>بطاقة UPS تفتح في المتصفح لكنها لا تستجيب لـ SNMP؟ افحص وصول SNMP وسلسلة المجتمع وقائمة العناوين والمنفذ والشبكة.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/ar/snmp-ups-monitor/">تطبيق مراقبة UPS عبر SNMP: الإصدارات v1 وv2c وv3</a></h4><p>راقب بطاقة شبكة UPS عبر SNMP من هاتف أو حاسوب. شرح العنوان وسلسلة المجتمع ومنفذ UDP 161 والإصدارات.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/ar/ups-self-test/">الاختبار الذاتي لـ UPS: تشغيله وقراءة النتيجة</a></h4><p>ماذا يفعل الاختبار الذاتي لبطارية UPS، وكيف تبدؤه من تطبيق، وأي UPS يسمح به، وما معنى النجاح أو الفشل.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">من المطوّر نفسه</div><h2 class="sec-title">تطبيقات أخرى من MiyaraHub</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/ar/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>التقييم <span class="dev-rate" data-app="avr-maestro">4.8 من 424 تقييمًا</span> عبر Google Play وApp Store وMicrosoft Store، حتى ديسمبر 2026.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/ar/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>التقييم <span class="dev-rate" data-app="projector-pilot">5.0 من 2 من التقييمات</span> عبر App Store وMicrosoft Store، حتى ديسمبر 2026.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/ar/synology-manager/">Syno Manager</a></h4><p>التقييم <span class="dev-rate" data-app="synology-manager">4.5 من 14 تقييمًا</span> على App Store، حتى ديسمبر 2026.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>إشعار قانوني وإشعار العلامات التجارية</h3>
+            <p>UPSight تطبيق مستقل تابع لجهة خارجية تطوّره وتنشره MiyaraHub Technologies LLC. ولم تنشئه CyberPower أو Eaton أو APC أو Schneider Electric أو Tripp Lite أو Vertiv أو Synology أو أي شركة مصنِّعة أخرى، ولا يرتبط بها ولا يحظى بتأييدها أو رعايتها، ولا صلة رسمية له بها.</p>
+            <p>«CyberPower» و«Eaton» و«APC» و«Back-UPS» و«Smart-UPS» و«Tripp Lite» و«Vertiv» و«Liebert» و«Synology» و«DiskStation» وجميع أسماء المنتجات والشعارات ذات الصلة هي علامات تجارية أو علامات تجارية مسجّلة لأصحابها، وتُستخدم هنا لأغراض التعريف والتوافق فقط.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>هل أنت مستعد لمراقبة طاقتك؟</h2>
+            <p>احصل على UPSight على منصتك المفضلة - عملية شراء لمرة واحدة بسعر $9.99، دون اشتراك.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Denable-snmp-cyberpower-rmcard" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. جميع الحقوق محفوظة.</div>
+            <ul>
+                <li><a href="/ar/">الرئيسية</a></li>
+                <li><a href="/ar/support/">الدعم</a></li>
+                <li><a href="/ar/privacy.html">الخصوصية</a></li>
+                <li><a href="/ar/terms.html">الشروط</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="تطبيقات MiyaraHub"><span class="fa-h">التطبيقات</span><a href="/ar/avr-maestro/">AVR Maestro</a><a href="/ar/avr-maestro-onkyo-pioneer/">AVR Maestro لأجهزة Onkyo وPioneer</a><a href="/ar/synology-manager/">Syno Manager</a><a href="/ar/upsight/">UPSight</a><a href="/ar/fury-path/">FuryPath</a><a href="/ar/uc-remote/">UC Remote</a><a href="/ar/almanox/">Almanox</a><a href="/ar/nexus-deck/">NexusDeck</a><a href="/ar/avr-maestro-mc/">AVR Maestro MC</a><a href="/ar/network-deck/">Network Deck</a><a href="/ar/projector-pilot/">Projector Pilot PJLink & VP21</a><a href="/ar/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/ar/elan-audio-lab/">Elan Audio Lab</a><a href="/ar/support/">الدعم</a></div>
+    <p class="foot-tm">تطبيقات MiyaraHub مستقلة، وهي غير تابعة لمصنّعي الأجهزة والخدمات التي تعمل معها ولا معتمدة منهم ولا مرعية من جانبهم. جميع العلامات التجارية مملوكة لأصحابها. <a href="/ar/#legal">إشعار العلامات التجارية</a> &middot; <a href="/ar/accessibility.html">إمكانية الوصول</a> &middot; <a href="/ar/legal-notice.html">الإشعار القانوني</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

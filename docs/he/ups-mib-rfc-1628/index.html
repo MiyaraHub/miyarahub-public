@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UPS-MIB (RFC 1628) בהסבר עם OIDs</title>
+    <meta name="description" content="מהו ה-UPS-MIB הסטנדרטי, ה-OIDs העיקריים שלו לסוללה, לכניסה, ליציאה ולעומס, ואיך בודקים כרטיס עם snmpwalk.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="he_IL">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="UPS-MIB (RFC 1628) בהסבר עם OIDs">
+    <meta property="og:description" content="מהו ה-UPS-MIB הסטנדרטי, ה-OIDs העיקריים שלו לסוללה, לכניסה, ליציאה ולעומס, ואיך בודקים כרטיס עם snmpwalk.">
+    <meta property="og:url" content="https://miyarahub.com/he/ups-mib-rfc-1628/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="UPS-MIB (RFC 1628) בהסבר עם OIDs">
+    <meta name="twitter:description" content="מהו ה-UPS-MIB הסטנדרטי, ה-OIDs העיקריים שלו לסוללה, לכניסה, ליציאה ולעומס, ואיך בודקים כרטיס עם snmpwalk.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="UPS-MIB, RFC 1628, UPS OID list, 1.3.6.1.2.1.33, upsEstimatedChargeRemaining, snmpwalk UPS">
+    <link rel="canonical" href="https://miyarahub.com/he/ups-mib-rfc-1628/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/ups-mib-rfc-1628/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/ups-mib-rfc-1628/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/ups-mib-rfc-1628/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/ups-mib-rfc-1628/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/ups-mib-rfc-1628/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/ups-mib-rfc-1628/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/ups-mib-rfc-1628/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/ups-mib-rfc-1628/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/ups-mib-rfc-1628/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/ups-mib-rfc-1628/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/ups-mib-rfc-1628/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/ups-mib-rfc-1628/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/ups-mib-rfc-1628/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/ups-mib-rfc-1628/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/ups-mib-rfc-1628/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/ups-mib-rfc-1628/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/ups-mib-rfc-1628/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/ups-mib-rfc-1628/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/ups-mib-rfc-1628/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/ups-mib-rfc-1628/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/ups-mib-rfc-1628/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/ups-mib-rfc-1628/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/ups-mib-rfc-1628/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/ups-mib-rfc-1628/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/ups-mib-rfc-1628/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/ups-mib-rfc-1628/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/ups-mib-rfc-1628/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/ups-mib-rfc-1628/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/ups-mib-rfc-1628/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/ups-mib-rfc-1628/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/ups-mib-rfc-1628/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "סטודיו תוכנה קטן ועצמאי שבונה אפליקציות מקוריות, פלטפורמות ווב ומסחר אלקטרוני מלאות, כלי מערכות וניטור, אינטגרציות למכשירים וצינורות DevOps.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "מאיר מיארה", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "he", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/ups-mib-rfc-1628/#webpage", "url": "https://miyarahub.com/ups-mib-rfc-1628/", "name": "UPS-MIB (RFC 1628) בהסבר עם OIDs", "description": "מהו ה-UPS-MIB הסטנדרטי, ה-OIDs העיקריים שלו לסוללה, לכניסה, ליציאה ולעומס, ואיך בודקים כרטיס עם snmpwalk.", "inLanguage": "he", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/ups-mib-rfc-1628/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/ups-mib-rfc-1628/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/snmp-ups-monitor/", "https://miyarahub.com/tripp-lite-ups-monitor/", "https://miyarahub.com/ups-glossary/", "https://miyarahub.com/snmp-ups-not-responding/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/ups-mib-rfc-1628/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "בית", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "UPS-MIB", "item": "https://miyarahub.com/ups-mib-rfc-1628/"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/ups-mib-rfc-1628/#faq", "url": "https://miyarahub.com/ups-mib-rfc-1628/", "mainEntity": [{"@type": "Question", "name": "מה פירוש OID?", "acceptedAnswer": {"@type": "Answer", "text": "מזהה אובייקט: מספר עם נקודות שמציין ערך אחד. המספר זהה בכל כרטיס שעומד בתקן."}}, {"@type": "Question", "name": "אילו מותגי UPS משתמשים ב-RFC 1628?", "acceptedAnswer": {"@type": "Answer", "text": "Tripp Lite, ‏Vertiv, ‏Riello, ‏Legrand, ‏PowerWalker ו-Salicru מציינים אותו במסמכים לחלק מהכרטיסים שלהם, וכרטיסי Eaton מספקים אותו לצד ה-MIB שלהם."}}, {"@type": "Question", "name": "האם APC תומכת ב-RFC 1628?", "acceptedAnswer": {"@type": "Answer", "text": "ל-Schneider Electric יש מאמר תמיכה על כך עבור Network Management Card 2. ‏UPSight משתמשת ב-PowerNet MIB עבור APC, כי הוא מחזיק יותר ערכים."}}, {"@type": "Question", "name": "האם ה-UPS-MIB מפרט שקעים?", "acceptedAnswer": {"@type": "Answer", "text": "לא. הוא מכסה את ה-UPS כולו. שקעים, שמות וקבוצות נמצאים ב-MIB פרטיים."}}, {"@type": "Question", "name": "אפשר להפעיל בדיקת סוללה דרך ה-UPS-MIB?", "acceptedAnswer": {"@type": "Answer", "text": "בתקן יש אובייקטים לכך. UPSight יכולה להפעיל בדיקה עצמית בכרטיס שמשתמש בדרייבר הכללי, אם ל-community שאתם מזינים בשדה הראשי יש גישת כתיבה, או שלמשתמש v3 יש אותה."}}, {"@type": "Question", "name": "למה snmpwalk עובד כש-UPSight לא?", "acceptedAnswer": {"@type": "Answer", "text": "השוו את הגרסה ואת ה-community בשניהם. אחר כך ודאו שהטלפון ברשימת הגישה של הכרטיס, כי ייתכן שהמחשב שממנו בדקתם הוא היחיד שמורשה."}}, {"@type": "Question", "name": "למה שם הדגם משונה?", "acceptedAnswer": {"@type": "Answer", "text": "UPSight מציגה את מה שהכרטיס שולח. כרטיסים מסוימים שולחים את שם הכרטיס ולא את שם ה-UPS. אפשר לתת למכשיר שם משלכם באפליקציה."}}, {"@type": "Question", "name": "יש תקן חדש יותר?", "acceptedAnswer": {"@type": "Answer", "text": "אין בשימוש נרחב תקן UPS כללי חדש יותר. היצרנים מוסיפים פונקציות חדשות ב-MIB הפרטיים שלהם."}}, {"@type": "Question", "name": "מהו ה-OID של הבדיקה העצמית האחרונה?", "acceptedAnswer": {"@type": "Answer", "text": "קבוצת הבדיקות מתחילה ב-1.3.6.1.2.1.33.1.7. סיכום התוצאה הוא מספר 3 בקבוצה הזו."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/he/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="הלוגו של MiyaraHub"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="תפריט"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="שפה">
+            <li><a href="/he/" onclick="closeNav()">בית</a></li>
+            <li><a href="/he/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#oids" onclick="closeNav()">OIDs</a></li>
+            <li><a href="#faq" onclick="closeNav()">שאלות נפוצות (FAQ)</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/he/">MiyaraHub</a> / <a href="/he/upsight/">UPSight</a> / UPS-MIB</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · RFC 1628</span><span class="h1t">UPS-MIB, ‏RFC 1628, במילים פשוטות.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">RFC 1628 הוא תקן ציבורי משנת 1994 שנותן לכל יצרני ה-UPS את אותם שמות לאותם ערכים. UPSight משתמשת בו לכל כרטיס שאין לו דרייבר משלו.</p>
+            <div class="store-row"><a class="btn primary" href="/he/upsight/">לצפייה ב-UPSight</a></div>
+        </div>
+    </header>
+
+    <section id="oids" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">OIDs</div><h2 class="sec-title">אילו OIDs חשובים ל-UPS?</h2><p class="sec-desc">כולם מתחילים ב-1.3.6.1.2.1.33. אלה שאנשים מחפשים הכי הרבה.</p></div>
+            <div class="tbl"><table>
+                <thead><tr><th>OID</th><th>אובייקט</th><th>משמעות</th></tr></thead>
+                <tbody>
+                <tr><td><code>1.3.6.1.2.1.33.1.1.2.0</code></td><td><code>upsIdentModel</code></td><td>שם הדגם</td></tr>
+                <tr><td><code>1.3.6.1.2.1.33.1.2.1.0</code></td><td><code>upsBatteryStatus</code></td><td>סוללה רגילה, חלשה או מרוקנת</td></tr>
+                <tr><td><code>1.3.6.1.2.1.33.1.2.2.0</code></td><td><code>upsSecondsOnBattery</code></td><td>זמן על סוללה בשניות</td></tr>
+                <tr><td><code>1.3.6.1.2.1.33.1.2.3.0</code></td><td><code>upsEstimatedMinutesRemaining</code></td><td>זמן פעולה בדקות</td></tr>
+                <tr><td><code>1.3.6.1.2.1.33.1.2.4.0</code></td><td><code>upsEstimatedChargeRemaining</code></td><td>טעינה באחוזים</td></tr>
+                <tr><td><code>1.3.6.1.2.1.33.1.2.5.0</code></td><td><code>upsBatteryVoltage</code></td><td>מתח הסוללה בעשיריות וולט</td></tr>
+                <tr><td><code>1.3.6.1.2.1.33.1.2.7.0</code></td><td><code>upsBatteryTemperature</code></td><td>טמפרטורת הסוללה במעלות צלזיוס</td></tr>
+                <tr><td><code>1.3.6.1.2.1.33.1.3.3.1.2</code></td><td><code>upsInputFrequency</code></td><td>תדר הכניסה בעשיריות הרץ</td></tr>
+                <tr><td><code>1.3.6.1.2.1.33.1.3.3.1.3</code></td><td><code>upsInputVoltage</code></td><td>מתח הכניסה בוולט</td></tr>
+                <tr><td><code>1.3.6.1.2.1.33.1.4.1.0</code></td><td><code>upsOutputSource</code></td><td>רגיל, עקיפה, סוללה, booster או reducer</td></tr>
+                <tr><td><code>1.3.6.1.2.1.33.1.4.4.1.4</code></td><td><code>upsOutputPower</code></td><td>הספק היציאה בוואט</td></tr>
+                <tr><td><code>1.3.6.1.2.1.33.1.4.4.1.5</code></td><td><code>upsOutputPercentLoad</code></td><td>עומס באחוזים</td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="test">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">קובצי NUT</div><h2 class="sec-title">איך בודקים אם הכרטיס שלי מדבר את ה-UPS-MIB?</h2><p class="sec-desc">הריצו את זה בכל מחשב עם כלי Net-SNMP. אם אתם רואים ערכים, לדרייבר הכללי של UPSight יש מה לקרוא.</p></div>
+            <pre class="conf">snmpwalk -v2c -c your-read-community 192.0.2.20 1.3.6.1.2.1.33</pre>
+        </div>
+    </section>
+
+    <section id="traps" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">נתונים</div><h2 class="sec-title">מה גורם לקריאות להשתבש?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>עשיריות</h4><p>מתח הסוללה והתדר נשלחים בעשיריות. תוכנה ששוכחת זאת מציגה 600 Hz. ‏UPSight 2.1.0 קוראת כל ערך כזה בעשיריות.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>אובייקטים ריקים</h4><p>יצרנים משמיטים את מה שהם לא מודדים. ערך חסר אינו תקלה של הכרטיס.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>MIB פרטיים</h4><p>רוב היצרנים מוסיפים MIB משלהם עם פירוט רב יותר. UPSight מכירה את אלה של CyberPower, APC, Eaton ו-Liebert.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="app">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">האפליקציה</div><h2 class="sec-title">מה מקבלים עם UPSight?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>התראות</h4><p>UPSight מתריעה על הפסקת חשמל, סוללה חלשה, עומס גבוה ותקלות כשהאפליקציה פתוחה. החל מגרסה 2.1.0 היא בודקת גם ברקע: בערך כל 15 דקות ב-Android, כשהמערכת מאפשרת זאת ב-iPhone וב-iPad, ובזמן שהאפליקציה פועלת ב-Mac. ב-Windows אין בדיקות ברקע.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>הרשת שלכם, בלי חשבון</h4><p>UPSight מדברת ישירות עם ה-UPS או עם שרת ה-NUT שלכם. אין חשבון ואין ענן ביניהם. לגישה מבחוץ השתמשו ב-VPN.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>מחיר אחד</h4><p>$9.99 פעם אחת בכל חנות. בלי מנוי, בלי פרסומות ובלי רכישות בתוך האפליקציה.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>חומרה שנבדקה</h4><p>UPSight נבדקה עם CyberPower PR1500RTXL2UC דרך SNMP v1 ו-v2c, ועם CyberPower PR1500RT2U דרך שרת NUT על Synology NAS. שתי הבדיקות נעשו עם אפליקציית ה-Android.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">שאלות נפוצות (FAQ)</div><h2 class="sec-title">שאלות נפוצות.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">מה פירוש OID? <span class="arw">+</span></div><div class="a"><div class="a-in">מזהה אובייקט: מספר עם נקודות שמציין ערך אחד. המספר זהה בכל כרטיס שעומד בתקן.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">אילו מותגי UPS משתמשים ב-RFC 1628? <span class="arw">+</span></div><div class="a"><div class="a-in">Tripp Lite, ‏Vertiv, ‏Riello, ‏Legrand, ‏PowerWalker ו-Salicru מציינים אותו במסמכים לחלק מהכרטיסים שלהם, וכרטיסי Eaton מספקים אותו לצד ה-MIB שלהם.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">האם APC תומכת ב-RFC 1628? <span class="arw">+</span></div><div class="a"><div class="a-in">ל-Schneider Electric יש מאמר תמיכה על כך עבור Network Management Card 2. ‏UPSight משתמשת ב-PowerNet MIB עבור APC, כי הוא מחזיק יותר ערכים.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">האם ה-UPS-MIB מפרט שקעים? <span class="arw">+</span></div><div class="a"><div class="a-in">לא. הוא מכסה את ה-UPS כולו. שקעים, שמות וקבוצות נמצאים ב-MIB פרטיים.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">אפשר להפעיל בדיקת סוללה דרך ה-UPS-MIB? <span class="arw">+</span></div><div class="a"><div class="a-in">בתקן יש אובייקטים לכך. UPSight יכולה להפעיל בדיקה עצמית בכרטיס שמשתמש בדרייבר הכללי, אם ל-community שאתם מזינים בשדה הראשי יש גישת כתיבה, או שלמשתמש v3 יש אותה.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">למה snmpwalk עובד כש-UPSight לא? <span class="arw">+</span></div><div class="a"><div class="a-in">השוו את הגרסה ואת ה-community בשניהם. אחר כך ודאו שהטלפון ברשימת הגישה של הכרטיס, כי ייתכן שהמחשב שממנו בדקתם הוא היחיד שמורשה.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">למה שם הדגם משונה? <span class="arw">+</span></div><div class="a"><div class="a-in">UPSight מציגה את מה שהכרטיס שולח. כרטיסים מסוימים שולחים את שם הכרטיס ולא את שם ה-UPS. אפשר לתת למכשיר שם משלכם באפליקציה.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">יש תקן חדש יותר? <span class="arw">+</span></div><div class="a"><div class="a-in">אין בשימוש נרחב תקן UPS כללי חדש יותר. היצרנים מוסיפים פונקציות חדשות ב-MIB הפרטיים שלהם.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">מהו ה-OID של הבדיקה העצמית האחרונה? <span class="arw">+</span></div><div class="a"><div class="a-in">קבוצת הבדיקות מתחילה ב-1.3.6.1.2.1.33.1.7. סיכום התוצאה הוא מספר 3 בקבוצה הזו.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">להמשך קריאה</div><h2 class="sec-title">מדריכים קשורים</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/he/snmp-ups-monitor/">אפליקציית ניטור UPS ב-SNMP: גרסאות v1, v2c, v3</a></h4><p>נטרו כרטיס רשת של UPS דרך SNMP מטלפון או ממחשב. הסבר על כתובת, community, פורט UDP 161 וגרסאות.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/he/tripp-lite-ups-monitor/">אפליקציית ניטור UPS של Tripp Lite: ‏SNMP, ‏USB</a></h4><p>קראו UPS של Tripp Lite עם WEBCARDLX או SNMPWEBCARD דרך SNMP, או דגם SMART ב-USB דרך שרת NUT.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/he/ups-glossary/">מילון מונחי UPS: ‏VA, ‏AVR, זמן פעולה ועוד</a></h4><p>הגדרות קצרות למונחי UPS: ‏VA, ווואט, AVR, ‏line-interactive, המרה כפולה, זמן פעולה, MIB, ‏OID, ‏NUT ועוד.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/he/snmp-ups-not-responding/">UPS לא עונה ל-SNMP: תיקון צעד אחר צעד</a></h4><p>כרטיס ה-UPS נפתח בדפדפן אבל לא עונה ל-SNMP? בדקו גישת SNMP, community, רשימת כתובות, פורט ורשת.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">מאותו מפתח</div><h2 class="sec-title">אפליקציות נוספות מבית MiyaraHub</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/he/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>דירוג <span class="dev-rate" data-app="avr-maestro">4.8 מתוך 424 דירוגים</span> ב-Google Play, ב-App Store וב-Microsoft Store, נכון לדצמבר 2026.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/he/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>דירוג <span class="dev-rate" data-app="projector-pilot">5.0 מתוך 2 דירוגים</span> ב-App Store וב-Microsoft Store, נכון לדצמבר 2026.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/he/synology-manager/">Syno Manager</a></h4><p>דירוג <span class="dev-rate" data-app="synology-manager">4.5 מתוך 14 דירוגים</span> ב-App Store, נכון לדצמבר 2026.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>הודעה משפטית &amp; על סימנים מסחריים</h3>
+            <p>UPSight היא אפליקציה עצמאית של צד שלישי שפותחה ופורסמה על ידי MiyaraHub Technologies LLC. היא אינה נוצרת על ידי CyberPower, Eaton, APC, Schneider Electric, Tripp Lite, Vertiv, Synology או כל יצרן אחר, אינה קשורה אליהם, אינה מאושרת על ידם, אינה ממומנת על ידם ואינה מחוברת אליהם רשמית.</p>
+            <p>“CyberPower”, “Eaton”, “APC”, “Back-UPS”, “Smart-UPS”, “Tripp Lite”, “Vertiv”, “Liebert”, “Synology”, “DiskStation” וכל שמות המוצרים והסמלים הקשורים הם סימנים מסחריים או סימנים מסחריים רשומים של בעליהם, ונעשה בהם שימוש כאן למטרות זיהוי ותאימות בלבד.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>מוכנים לעקוב אחר החשמל שלכם?</h2>
+            <p>הורידו את UPSight בפלטפורמה שלכם - רכישה חד-פעמית של $9.99, ללא מנוי.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dups-mib-rfc-1628" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. כל הזכויות שמורות.</div>
+            <ul>
+                <li><a href="/he/">בית</a></li>
+                <li><a href="/he/support/">תמיכה</a></li>
+                <li><a href="/he/privacy.html">פרטיות</a></li>
+                <li><a href="/he/terms.html">תנאים</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="אפליקציות MiyaraHub"><span class="fa-h">אפליקציות</span><a href="/he/avr-maestro/">AVR Maestro</a><a href="/he/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/he/synology-manager/">Syno Manager</a><a href="/he/upsight/">UPSight</a><a href="/he/fury-path/">FuryPath</a><a href="/he/uc-remote/">UC Remote</a><a href="/he/almanox/">Almanox</a><a href="/he/nexus-deck/">NexusDeck</a><a href="/he/avr-maestro-mc/">AVR Maestro MC</a><a href="/he/network-deck/">Network Deck</a><a href="/he/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/he/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/he/elan-audio-lab/">Elan Audio Lab</a><a href="/he/support/">תמיכה</a></div>
+    <p class="foot-tm">אפליקציות MiyaraHub הן עצמאיות ואינן קשורות ליצרני החומרה והשירותים שהן עובדות איתם, אינן מאושרות על ידם ואינן ממומנות על ידם. כל סימני המסחר שייכים לבעליהם בהתאמה. <a href="/he/#legal">הודעת סימני מסחר</a> &middot; <a href="/he/accessibility.html">נגישות</a> &middot; <a href="/he/legal-notice.html">הודעה משפטית</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

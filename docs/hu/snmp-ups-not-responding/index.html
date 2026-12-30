@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="hu" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nem válaszol az SNMP UPS: javítás lépésről lépésre</title>
+    <meta name="description" content="Az UPS-kártya megnyílik a böngészőben, de SNMP-n nem válaszol? Ellenőrizze az SNMP-hozzáférést, a community nevet, a címlistát, a portot és a hálózatot.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="hu_HU">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="Nem válaszol az SNMP UPS: javítás lépésről lépésre">
+    <meta property="og:description" content="Az UPS-kártya megnyílik a böngészőben, de SNMP-n nem válaszol? Ellenőrizze az SNMP-hozzáférést, a community nevet, a címlistát, a portot és a hálózatot.">
+    <meta property="og:url" content="https://miyarahub.com/hu/snmp-ups-not-responding/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Nem válaszol az SNMP UPS: javítás lépésről lépésre">
+    <meta name="twitter:description" content="Az UPS-kártya megnyílik a böngészőben, de SNMP-n nem válaszol? Ellenőrizze az SNMP-hozzáférést, a community nevet, a címlistát, a portot és a hálózatot.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="SNMP UPS not responding, no SNMP response, SNMP timeout UPS, UPS community wrong, UDP 161 blocked">
+    <link rel="canonical" href="https://miyarahub.com/hu/snmp-ups-not-responding/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/snmp-ups-not-responding/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/snmp-ups-not-responding/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Kis, független szoftverstúdió, amely natív alkalmazásokat, teljes körű webes és e-kereskedelmi platformokat, rendszer- és felügyeleti eszközöket, eszközintegrációkat és DevOps-folyamatokat fejleszt.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "hu", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/snmp-ups-not-responding/#webpage", "url": "https://miyarahub.com/snmp-ups-not-responding/", "name": "Nem válaszol az SNMP UPS: javítás lépésről lépésre", "description": "Az UPS-kártya megnyílik a böngészőben, de SNMP-n nem válaszol? Ellenőrizze az SNMP-hozzáférést, a community nevet, a címlistát, a portot és a hálózatot.", "inLanguage": "hu", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/snmp-ups-not-responding/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/snmp-ups-not-responding/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/snmp-ups-monitor/", "https://miyarahub.com/enable-snmp-cyberpower-rmcard/", "https://miyarahub.com/nut-connection-refused/", "https://miyarahub.com/upsight-help/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/snmp-ups-not-responding/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Kezdőlap", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "Nincs SNMP-válasz", "item": "https://miyarahub.com/snmp-ups-not-responding/"}]}, {"@type": "HowTo", "@id": "https://miyarahub.com/snmp-ups-not-responding/#howto", "name": "Mit ellenőrizzek, és milyen sorrendben?", "step": [{"@type": "HowToStep", "position": 1, "name": "Nyissa meg a kártyát böngészőben", "text": "Azt a telefont használja, amelyen az UPSight fut. Ha az oldal nem nyílik meg, a hiba a hálózatban vagy a címben van, nem az SNMP-ben.", "url": "https://miyarahub.com/snmp-ups-not-responding/#fix"}, {"@type": "HowToStep", "position": 2, "name": "Ellenőrizze, hogy be van-e kapcsolva az SNMP", "text": "A weboldal ezt nem bizonyítja. Keresse meg a kártyán az SNMP beállítást, és engedélyezze azt a verziót, amelyet használ.", "url": "https://miyarahub.com/snmp-ups-not-responding/#fix"}, {"@type": "HowToStep", "position": 3, "name": "Vesse össze a community nevet", "text": "A kis- és nagybetű számít. Beillesztéskor figyeljen a végén lévő szóközre.", "url": "https://miyarahub.com/snmp-ups-not-responding/#fix"}, {"@type": "HowToStep", "position": 4, "name": "Ellenőrizze a hozzáférési listát", "text": "Sok kártya csak a listázott címeknek válaszol. Vegye fel a telefont, vagy egy azt lefedő tartományt.", "url": "https://miyarahub.com/snmp-ups-not-responding/#fix"}, {"@type": "HowToStep", "position": 5, "name": "Ellenőrizze a verziót", "text": "Próbálja a v2c-t, majd a v1-et. Egy régi kártya talán csak a v1-et ismeri, egy új pedig talán csak a v3-at engedi.", "url": "https://miyarahub.com/snmp-ups-not-responding/#fix"}, {"@type": "HowToStep", "position": 6, "name": "Ellenőrizze az UDP 161-es portot", "text": "Két hálózat között a tűzfal gyakran átengedi a weboldalt, de az UDP-t megállítja.", "url": "https://miyarahub.com/snmp-ups-not-responding/#fix"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/snmp-ups-not-responding/#faq", "url": "https://miyarahub.com/snmp-ups-not-responding/", "mainEntity": [{"@type": "Question", "name": "Miért nincs hibaüzenet rossz community név esetén?", "acceptedAnswer": {"@type": "Answer", "text": "Az SNMP v1 és v2c így épül fel. Az a kártya, amely nem ismeri a community nevet, eldobja a kérdést. Az app csak azt tudja jelenteni, hogy semmi nem jött vissza."}}, {"@type": "Question", "name": "Mit ír ki az UPSight, ha egy kártya nem válaszol?", "acceptedAnswer": {"@type": "Answer", "text": "Azt írja, hogy nem érte el a címet, vagy hogy nincs SNMP-válasz, és megnevezi, mit ellenőrizzen, például a címet, a portot és a community nevet."}}, {"@type": "Question", "name": "Mit jelent, ha az UPS válaszol, de nem közöl UPS-adatokat?", "acceptedAnswer": {"@type": "Answer", "text": "Az eszköz beszéli az SNMP-t, de egyik olyan MIB-et sem, amelyet az UPSight olvas. Lehet, hogy egy switch címét írta be, vagy a kártyának csak privát MIB-je van. Ilyenkor egy NUT-szerver segíthet."}}, {"@type": "Question", "name": "Lehet a telefonom az oka?", "acceptedAnswer": {"@type": "Answer", "text": "Igen. iPhone-on és iPaden az UPSightnak helyi hálózati engedély kell. Nézze meg a rendszerbeállításokban az Adatvédelem, Helyi hálózat alatt."}}, {"@type": "Question", "name": "Hogyan akadályozom meg, hogy a címek változzanak?", "acceptedAnswer": {"@type": "Answer", "text": "Foglaljon le címet az útválasztóban a kártyának és a telefonnak. Kapcsolja ki ennél a hálózatnál a telefon privát WiFi-címét, különben az útválasztó új eszközt lát."}}, {"@type": "Question", "name": "Működik az UPSight vendéghálózatról?", "acceptedAnswer": {"@type": "Answer", "text": "Általában nem. A vendéghálózatok elkülönítik az eszközöket. Csatlakoztassa a telefont a fő hálózathoz."}}, {"@type": "Question", "name": "Hogyan küldöm el a naplókat?", "acceptedAnswer": {"@type": "Answer", "text": "A Beállításokban nyissa meg a Támogatást, és hozza létre a naplófájlt. A címek maszkolva vannak, hacsak bele nem veszi őket, a community név pedig nincs benne a fájlban."}}, {"@type": "Question", "name": "Az SNMPv3 nem csatlakozik, pedig a felhasználó helyes. Miért?", "acceptedAnswer": {"@type": "Answer", "text": "Nézze meg a kártyán beállított algoritmusokat. Az UPSight a bejelentkezéshez MD5-öt és SHA-t, a titkosításhoz DES-t és AES-t ismer, ezért a SHA-256-ra vagy AES-256-ra állított kártya nem fog csatlakozni."}}, {"@type": "Question", "name": "Módosítás után újra kell indítanom a kártyát?", "acceptedAnswer": {"@type": "Answer", "text": "Egyes kártyák azonnal alkalmazzák a módosítást, mások újraindítás után. Ha semmi nem segít, indítsa újra a kártyát. Ez normál eszközökön nem kapcsolja le a kimenetet, de előtte olvassa el a kézikönyvet."}}, {"@type": "Question", "name": "Leblokkolhatja a kártyát a túl sok app?", "acceptedAnswer": {"@type": "Answer", "text": "Igen. A kis kártyák egyszerre csak néhány kérdést kezelnek. Egy próba idejére állítsa le a többi figyelést, és ha segít, válasszon hosszabb lekérdezési időközt."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/hu/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="MiyaraHub logó"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="Menü"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="Nyelv">
+            <li><a href="/hu/" onclick="closeNav()">Kezdőlap</a></li>
+            <li><a href="/hu/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#fix" onclick="closeNav()">Megoldás</a></li>
+            <li><a href="#faq" onclick="closeNav()">GYIK</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/hu/">MiyaraHub</a> / <a href="/hu/upsight/">UPSight</a> / Nincs SNMP-válasz</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · SNMP hibaelhárítás</span><span class="h1t">Nem válaszol az SNMP UPS? Kezdje itt.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">Az a kártya, amely SNMP-n elutasítja Önt, nem mondja meg, miért. Néma marad. Ezért néz ki minden ok ugyanúgy, és ezért számít az ellenőrzések sorrendje.</p>
+            <div class="store-row"><a class="btn primary" href="/hu/upsight/">Az UPSight megtekintése</a></div>
+        </div>
+    </header>
+
+    <section id="fix" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Megoldás</div><h2 class="sec-title">Mit ellenőrizzek, és milyen sorrendben?</h2><p class="sec-desc">Álljon meg az első sikertelen lépésnél.</p></div>
+            <div class="steps">
+                <div class="step fade"><div class="n">1</div><h3>Nyissa meg a kártyát böngészőben</h3><p>Azt a telefont használja, amelyen az UPSight fut. Ha az oldal nem nyílik meg, a hiba a hálózatban vagy a címben van, nem az SNMP-ben.</p></div>
+                <div class="step fade"><div class="n">2</div><h3>Ellenőrizze, hogy be van-e kapcsolva az SNMP</h3><p>A weboldal ezt nem bizonyítja. Keresse meg a kártyán az SNMP beállítást, és engedélyezze azt a verziót, amelyet használ.</p></div>
+                <div class="step fade"><div class="n">3</div><h3>Vesse össze a community nevet</h3><p>A kis- és nagybetű számít. Beillesztéskor figyeljen a végén lévő szóközre.</p></div>
+                <div class="step fade"><div class="n">4</div><h3>Ellenőrizze a hozzáférési listát</h3><p>Sok kártya csak a listázott címeknek válaszol. Vegye fel a telefont, vagy egy azt lefedő tartományt.</p></div>
+                <div class="step fade"><div class="n">5</div><h3>Ellenőrizze a verziót</h3><p>Próbálja a v2c-t, majd a v1-et. Egy régi kártya talán csak a v1-et ismeri, egy új pedig talán csak a v3-at engedi.</p></div>
+                <div class="step fade"><div class="n">6</div><h3>Ellenőrizze az UDP 161-es portot</h3><p>Két hálózat között a tűzfal gyakran átengedi a weboldalt, de az UDP-t megállítja.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="symptoms">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Tünetek</div><h2 class="sec-title">Mit árul el a tünet?</h2></div>
+            <div class="tbl"><table>
+                <thead><tr><th>Amit lát</th><th>Valószínű ok</th></tr></thead>
+                <tbody>
+                <tr><td>Tegnap még működött</td><td>A telefon vagy a kártya új IP-címet kapott</td></tr>
+                <tr><td>Csak a telefonon nem megy, számítógépen működik</td><td>A hozzáférési lista csak a számítógépet tartalmazza</td></tr>
+                <tr><td>Az UPSight azt válaszolja, hogy nincs UPS-adat</td><td>A kártya beszéli az SNMP-t, de nem az UPSight által olvasott MIB-et</td></tr>
+                <tr><td>Az értékek jönnek-mennek</td><td>Gyenge WiFi, vagy túl sok program kérdezi a kártyát</td></tr>
+                <tr><td>A v3 nem megy, a v2c működik</td><td>Eltér a felhasználó, valamelyik módszer vagy jelszó</td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="app" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Az app</div><h2 class="sec-title">Mit kapok az UPSighttal?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Értesítések</h4><p>Az UPSight riaszt áramkimaradásról, alacsony akkumulátorszintről, nagy terhelésről és hibákról, amíg az app nyitva van. A 2.1.0-s verziótól a háttérben is ellenőriz: Androidon nagyjából 15 percenként, iPhone-on és iPaden akkor, amikor a rendszer engedi, Macen pedig az app futása közben. Windowson nincs háttérellenőrzés.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Az Ön hálózata, fiók nélkül</h4><p>Az UPSight közvetlenül kommunikál az UPS-ével vagy a NUT-szerverével. Nincs köztük fiók és felhő. Kívülről való eléréshez használjon VPN-t.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Egyetlen ár</h4><p>$9.99 áruházanként egyszer. Nincs előfizetés, nincs hirdetés, és nincs vásárlás az alkalmazáson belül.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>Tesztelt hardver</h4><p>Az UPSightot egy CyberPower PR1500RTXL2UC eszközzel SNMP v1 és v2c protokollon, valamint egy CyberPower PR1500RT2U eszközzel egy Synology NAS-on futó NUT-szerveren keresztül teszteltük. Mindkét teszt az Android appal történt.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">GYIK</div><h2 class="sec-title">Gyakran ismételt kérdések.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Miért nincs hibaüzenet rossz community név esetén? <span class="arw">+</span></div><div class="a"><div class="a-in">Az SNMP v1 és v2c így épül fel. Az a kártya, amely nem ismeri a community nevet, eldobja a kérdést. Az app csak azt tudja jelenteni, hogy semmi nem jött vissza.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Mit ír ki az UPSight, ha egy kártya nem válaszol? <span class="arw">+</span></div><div class="a"><div class="a-in">Azt írja, hogy nem érte el a címet, vagy hogy nincs SNMP-válasz, és megnevezi, mit ellenőrizzen, például a címet, a portot és a community nevet.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Mit jelent, ha az UPS válaszol, de nem közöl UPS-adatokat? <span class="arw">+</span></div><div class="a"><div class="a-in">Az eszköz beszéli az SNMP-t, de egyik olyan MIB-et sem, amelyet az UPSight olvas. Lehet, hogy egy switch címét írta be, vagy a kártyának csak privát MIB-je van. Ilyenkor egy NUT-szerver segíthet.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Lehet a telefonom az oka? <span class="arw">+</span></div><div class="a"><div class="a-in">Igen. iPhone-on és iPaden az UPSightnak helyi hálózati engedély kell. Nézze meg a rendszerbeállításokban az Adatvédelem, Helyi hálózat alatt.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Hogyan akadályozom meg, hogy a címek változzanak? <span class="arw">+</span></div><div class="a"><div class="a-in">Foglaljon le címet az útválasztóban a kártyának és a telefonnak. Kapcsolja ki ennél a hálózatnál a telefon privát WiFi-címét, különben az útválasztó új eszközt lát.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Működik az UPSight vendéghálózatról? <span class="arw">+</span></div><div class="a"><div class="a-in">Általában nem. A vendéghálózatok elkülönítik az eszközöket. Csatlakoztassa a telefont a fő hálózathoz.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Hogyan küldöm el a naplókat? <span class="arw">+</span></div><div class="a"><div class="a-in">A Beállításokban nyissa meg a Támogatást, és hozza létre a naplófájlt. A címek maszkolva vannak, hacsak bele nem veszi őket, a community név pedig nincs benne a fájlban.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Az SNMPv3 nem csatlakozik, pedig a felhasználó helyes. Miért? <span class="arw">+</span></div><div class="a"><div class="a-in">Nézze meg a kártyán beállított algoritmusokat. Az UPSight a bejelentkezéshez MD5-öt és SHA-t, a titkosításhoz DES-t és AES-t ismer, ezért a SHA-256-ra vagy AES-256-ra állított kártya nem fog csatlakozni.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Módosítás után újra kell indítanom a kártyát? <span class="arw">+</span></div><div class="a"><div class="a-in">Egyes kártyák azonnal alkalmazzák a módosítást, mások újraindítás után. Ha semmi nem segít, indítsa újra a kártyát. Ez normál eszközökön nem kapcsolja le a kimenetet, de előtte olvassa el a kézikönyvet.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Leblokkolhatja a kártyát a túl sok app? <span class="arw">+</span></div><div class="a"><div class="a-in">Igen. A kis kártyák egyszerre csak néhány kérdést kezelnek. Egy próba idejére állítsa le a többi figyelést, és ha segít, válasszon hosszabb lekérdezési időközt.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Tovább</div><h2 class="sec-title">Kapcsolódó útmutatók</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/hu/snmp-ups-monitor/">SNMP UPS-figyelő app: v1, v2c, v3</a></h4><p>UPS hálózati kártya figyelése SNMP-n telefonról vagy számítógépről. Cím, community, UDP 161-es port és verziók magyarázata.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/hu/enable-snmp-cyberpower-rmcard/">SNMP engedélyezése CyberPower RMCARD-on</a></h4><p>Lépésről lépésre: SNMP v1, v2c vagy v3 bekapcsolása CyberPower RMCARD205 vagy RMCARD305 kártyán, biztonságos, csak olvasási community névvel.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/hu/nut-connection-refused/">NUT Connection Refused: a javítás módja</a></h4><p>NUT-hibák javítása UPS-appban: kapcsolat elutasítva, hozzáférés megtagadva, elavult adat, nem kapcsolódó illesztőprogram, ismeretlen UPS.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/hu/upsight-help/">UPSight súgó: üzenetek és javítások</a></h4><p>Mit jelentenek az UPSight üzenetei, mit próbáljon először, és hogyan küldjön naplót a címei megmutatása nélkül.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Ugyanattól a fejlesztőtől</div><h2 class="sec-title">A MiyaraHub további appjai</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/hu/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>Értékelése <span class="dev-rate" data-app="avr-maestro">4,8, 424 értékelés alapján</span> a Google Playen, az App Store-ban és a Microsoft Store-ban, 2026 decemberi állapot.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/hu/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>Értékelése <span class="dev-rate" data-app="projector-pilot">5,0, 2 értékelés alapján</span> az App Store-ban és a Microsoft Store-ban, 2026 decemberi állapot.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/hu/synology-manager/">Syno Manager</a></h4><p>Értékelése <span class="dev-rate" data-app="synology-manager">4,5, 14 értékelés alapján</span> az App Store-ban, 2026 decemberi állapot.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>Jogi &amp; védjegyközlemény</h3>
+            <p>Az UPSight független, harmadik féltől származó alkalmazás, amelyet a MiyaraHub Technologies LLC fejlesztett és publikált. Nem a CyberPower, az Eaton, az APC, a Schneider Electric, a Tripp Lite, a Vertiv, a Synology vagy bármely más gyártó hozta létre, nem áll kapcsolatban velük, azok nem támogatják és nem szponzorálják, és nincs velük hivatalos kapcsolatban.</p>
+            <p>A „CyberPower”, az „Eaton”, az „APC”, a „Back-UPS”, a „Smart-UPS”, a „Tripp Lite”, a „Vertiv”, a „Liebert”, a „Synology”, a „DiskStation” és minden kapcsolódó terméknév és logó a megfelelő tulajdonosaik védjegye vagy bejegyzett védjegye, és itt kizárólag azonosítási és kompatibilitási célból szerepel.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>Készen áll, hogy szemmel tartsa az áramellátását?</h2>
+            <p>Töltse le az UPSight alkalmazást az Ön platformjára - egyszeri vásárlás $9.99 áron, előfizetés nélkül.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dsnmp-ups-not-responding" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. Minden jog fenntartva.</div>
+            <ul>
+                <li><a href="/hu/">Kezdőlap</a></li>
+                <li><a href="/hu/support/">Támogatás</a></li>
+                <li><a href="/hu/privacy.html">Adatvédelem</a></li>
+                <li><a href="/hu/terms.html">Feltételek</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="MiyaraHub alkalmazások"><span class="fa-h">Alkalmazások</span><a href="/hu/avr-maestro/">AVR Maestro</a><a href="/hu/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/hu/synology-manager/">Syno Manager</a><a href="/hu/upsight/">UPSight</a><a href="/hu/fury-path/">FuryPath</a><a href="/hu/uc-remote/">UC Remote</a><a href="/hu/almanox/">Almanox</a><a href="/hu/nexus-deck/">NexusDeck</a><a href="/hu/avr-maestro-mc/">AVR Maestro MC</a><a href="/hu/network-deck/">Network Deck</a><a href="/hu/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/hu/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/hu/elan-audio-lab/">Elan Audio Lab</a><a href="/hu/support/">Támogatás</a></div>
+    <p class="foot-tm">A MiyaraHub alkalmazások függetlenek, és nem állnak kapcsolatban azokkal a gyártókkal és szolgáltatásokkal, amelyekkel együttműködnek, azok nem támogatják, nem szponzorálják és nem hagyták jóvá őket. Minden védjegy a megfelelő tulajdonosáé. <a href="/hu/#legal">Védjegyközlemény</a> &middot; <a href="/hu/accessibility.html">Akadálymentesség</a> &middot; <a href="/hu/legal-notice.html">Jogi közlemény</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

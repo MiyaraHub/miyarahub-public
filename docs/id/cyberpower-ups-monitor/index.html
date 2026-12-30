@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aplikasi UPS CyberPower RMCARD: iPhone, Android - UPSight</title>
-    <meta name="description" content="Baca UPS CyberPower berkartu jaringan RMCARD di iPhone, iPad, Android, Mac, atau Windows. Aktifkan SNMP di kartu, lalu tambahkan alamat IP-nya di UPSight.">
+    <title>Aplikasi UPS CyberPower untuk RMCARD - UPSight</title>
+    <meta name="description" content="Baca UPS CyberPower lewat kartu jaringan RMCARD atau server NUT di iPhone, iPad, Android, Mac, atau Windows.">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta property="og:site_name" content="MiyaraHub">
     <meta property="og:type" content="website">
@@ -38,8 +38,8 @@
 <meta property="og:locale:alternate" content="vi_VN" />
 <meta property="og:locale:alternate" content="zh_CN" />
 <meta property="og:locale:alternate" content="zh_TW" />
-    <meta property="og:title" content="Aplikasi UPS CyberPower RMCARD: iPhone, Android - UPSight">
-    <meta property="og:description" content="Baca UPS CyberPower berkartu jaringan RMCARD di iPhone, iPad, Android, Mac, atau Windows. Aktifkan SNMP di kartu, lalu tambahkan alamat IP-nya di UPSight.">
+    <meta property="og:title" content="Aplikasi UPS CyberPower untuk RMCARD - UPSight">
+    <meta property="og:description" content="Baca UPS CyberPower lewat kartu jaringan RMCARD atau server NUT di iPhone, iPad, Android, Mac, atau Windows.">
     <meta property="og:url" content="https://miyarahub.com/id/cyberpower-ups-monitor/">
     <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
     <meta property="og:image:type" content="image/png">
@@ -47,11 +47,11 @@
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Aplikasi UPS CyberPower RMCARD: iPhone, Android - UPSight">
-    <meta name="twitter:description" content="Baca UPS CyberPower berkartu jaringan RMCARD di iPhone, iPad, Android, Mac, atau Windows. Aktifkan SNMP di kartu, lalu tambahkan alamat IP-nya di UPSight.">
+    <meta name="twitter:title" content="Aplikasi UPS CyberPower untuk RMCARD - UPSight">
+    <meta name="twitter:description" content="Baca UPS CyberPower lewat kartu jaringan RMCARD atau server NUT di iPhone, iPad, Android, Mac, atau Windows.">
     <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
     <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
-    <meta name="keywords" content="CyberPower UPS app, CyberPower RMCARD app, RMCARD205, CyberPower UPS iPhone, CyberPower UPS Android, CyberPower SNMP monitor, UPS monitor app">
+    <meta name="keywords" content="CyberPower UPS app, CyberPower RMCARD app, RMCARD205, RMCARD305, CyberPower UPS iPhone, CyberPower UPS Android, CyberPower SNMP monitor, PR1500RTXL2UC, OR1500LCDRT2U, CP1500">
     <link rel="canonical" href="https://miyarahub.com/id/cyberpower-ups-monitor/">
 <!--hreflang-->
 <link rel="alternate" hreflang="en" href="https://miyarahub.com/cyberpower-ups-monitor/" />
@@ -118,8 +118,17 @@
         .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
         .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
         .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
     </style>
-    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Studio software independen berskala kecil yang membangun aplikasi native, platform web full-stack dan e-commerce, sistem dan alat pemantauan, integrasi perangkat, serta pipeline DevOps.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "id", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/cyberpower-ups-monitor/#webpage", "url": "https://miyarahub.com/cyberpower-ups-monitor/", "name": "Aplikasi UPS CyberPower RMCARD: iPhone, Android - UPSight", "description": "Baca UPS CyberPower berkartu jaringan RMCARD di iPhone, iPad, Android, Mac, atau Windows. Aktifkan SNMP di kartu, lalu tambahkan alamat IP-nya di UPSight.", "inLanguage": "id", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/cyberpower-ups-monitor/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/cyberpower-ups-monitor/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/cyberpower-ups-monitor/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "CyberPower RMCARD", "item": "https://miyarahub.com/cyberpower-ups-monitor/"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/cyberpower-ups-monitor/#faq", "url": "https://miyarahub.com/cyberpower-ups-monitor/", "mainEntity": [{"@type": "Question", "name": "Apakah UPSight bisa dipakai dengan CyberPower RMCARD?", "acceptedAnswer": {"@type": "Answer", "text": "Ya. UPSight membaca data UPS CyberPower yang disediakan kartu melalui SNMP. Ini sudah diuji dengan CyberPower PR1500RTXL2UC, dibaca oleh aplikasi Android melalui SNMP v1 dan v2c. Kartu jaringan di UPS tersebut hanya melaporkan dirinya sebagai UPS SNMP Card, firmware 1.6.0, sehingga kami tidak bisa mengatakan model RMCARD yang mana. Kartu lain mungkin melaporkan lebih sedikit atau lebih banyak nilai."}}, {"@type": "Question", "name": "Mengapa kartu tidak menjawab?", "acceptedAnswer": {"@type": "Answer", "text": "SNMP nonaktif di kartu, community di UPSight bukan yang diatur di kartu, atau kartu hanya mengizinkan alamat IP lain. Periksa ketiganya di System, Network Service, SNMPv1 Service."}}, {"@type": "Question", "name": "Bisakah saya menghidupkan dan mematikan outlet?", "acceptedAnswer": {"@type": "Answer", "text": "UPSight dapat mengalihkan outlet pada unit CyberPower melalui SNMP, atau melalui server NUT yang mengizinkannya. Diperlukan community dengan jenis akses Write/Read, dan UPS dengan outlet yang bisa dihidupkan dan dimatikan. Pada UPS yang diuji, menampilkan daftar dan mengganti nama outlet berhasil. Mematikannya tidak dicoba, karena UPS tersebut memasok daya ke peralatan yang sedang dipakai."}}, {"@type": "Question", "name": "Apakah UPSight mendukung SNMPv3 pada kartu?", "acceptedAnswer": {"@type": "Answer", "text": "UPSight mendukung SNMP v1, v2c, dan v3. Hanya v1 dan v2c yang diperiksa terhadap UPS CyberPower asli, jadi uji koneksi sebelum mengandalkan v3."}}, {"@type": "Question", "name": "Bisakah UPSight membaca UPS CyberPower tanpa kartu jaringan?", "acceptedAnswer": {"@type": "Answer", "text": "Ya, melalui NUT. Colokkan UPS lewat USB ke server, NAS, atau Raspberry Pi yang menjalankan server Network UPS Tools (NUT), lalu tambahkan server tersebut di UPSight."}}, {"@type": "Question", "name": "Apakah saya diperingatkan saat aplikasi ditutup?", "acceptedAnswer": {"@type": "Answer", "text": "Versi 2.0.1 memperingatkan Anda hanya selama UPSight terbuka. Mulai versi 2.1.0, aplikasi ini juga memeriksa UPS Anda di latar belakang: kira-kira setiap 15 menit di Android, saat sistem mengizinkannya di iPhone dan iPad, dan selama UPSight berjalan di Mac. Windows tidak memiliki pemeriksaan latar belakang. Peringatan untuk perangkat yang offline atau kembali online memerlukan aplikasi yang terbuka."}}]}]}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Studio software independen berskala kecil yang membangun aplikasi native, platform web full-stack dan e-commerce, sistem dan alat pemantauan, integrasi perangkat, serta pipeline DevOps.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "id", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/cyberpower-ups-monitor/#webpage", "url": "https://miyarahub.com/cyberpower-ups-monitor/", "name": "Aplikasi UPS CyberPower untuk RMCARD - UPSight", "description": "Baca UPS CyberPower lewat kartu jaringan RMCARD atau server NUT di iPhone, iPad, Android, Mac, atau Windows.", "inLanguage": "id", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/cyberpower-ups-monitor/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/cyberpower-ups-monitor/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/enable-snmp-cyberpower-rmcard/", "https://miyarahub.com/snmp-ups-not-responding/", "https://miyarahub.com/powerchute-powerpanel-alternative/", "https://miyarahub.com/synology-ups-monitor/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/cyberpower-ups-monitor/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "CyberPower RMCARD", "item": "https://miyarahub.com/cyberpower-ups-monitor/"}]}, {"@type": "HowTo", "@id": "https://miyarahub.com/cyberpower-ups-monitor/#howto", "name": "Bagaimana cara menyambungkan UPSight ke CyberPower RMCARD?", "step": [{"@type": "HowToStep", "position": 1, "name": "Aktifkan SNMP di kartu", "text": "Buka alamat IP kartu di browser lalu masuk. Buka System, Network Service, SNMPv1 Service dan atur Allow Access ke Enable.", "url": "https://miyarahub.com/cyberpower-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 2, "name": "Periksa community", "text": "Di halaman yang sama, catat community dengan jenis akses Read Only. Jika entri tersebut memiliki alamat IP, alamat itu harus mencakup ponsel atau komputer Anda. Gunakan nama community Anda sendiri, bukan yang umum.", "url": "https://miyarahub.com/cyberpower-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 3, "name": "Tambahkan kartu di UPSight", "text": "Tambahkan perangkat, pilih SNMP v2c atau v1, lalu masukkan alamat IP kartu dan community. Jalankan Uji koneksi, lalu simpan. UPSight mendeteksi merek dan modelnya.", "url": "https://miyarahub.com/cyberpower-ups-monitor/#setup"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/cyberpower-ups-monitor/#faq", "url": "https://miyarahub.com/cyberpower-ups-monitor/", "mainEntity": [{"@type": "Question", "name": "Apakah UPSight bisa dipakai dengan CyberPower RMCARD?", "acceptedAnswer": {"@type": "Answer", "text": "Ya. UPSight membaca data UPS CyberPower yang disediakan kartu melalui SNMP. Ini sudah diuji dengan CyberPower PR1500RTXL2UC, dibaca oleh aplikasi Android melalui SNMP v1 dan v2c. Kartu jaringan di UPS tersebut hanya melaporkan dirinya sebagai UPS SNMP Card, firmware 1.6.0, sehingga kami tidak bisa mengatakan model RMCARD yang mana. Kartu lain mungkin melaporkan lebih sedikit atau lebih banyak nilai."}}, {"@type": "Question", "name": "Mengapa kartu tidak menjawab?", "acceptedAnswer": {"@type": "Answer", "text": "SNMP nonaktif di kartu, community di UPSight bukan yang diatur di kartu, atau kartu hanya mengizinkan alamat IP lain. Periksa ketiganya di System, Network Service, SNMPv1 Service."}}, {"@type": "Question", "name": "Bisakah saya menghidupkan dan mematikan outlet?", "acceptedAnswer": {"@type": "Answer", "text": "Tidak. UPSight tidak menyalakan atau mematikan outlet. Gunakan halaman web kartu jaringan untuk itu, dan baca nama outlet di UPSight."}}, {"@type": "Question", "name": "Apakah UPSight mendukung SNMPv3 pada kartu?", "acceptedAnswer": {"@type": "Answer", "text": "UPSight mendukung SNMP v1, v2c, dan v3. Hanya v1 dan v2c yang diperiksa terhadap UPS CyberPower asli, jadi uji koneksi sebelum mengandalkan v3."}}, {"@type": "Question", "name": "Bisakah UPSight membaca UPS CyberPower tanpa kartu jaringan?", "acceptedAnswer": {"@type": "Answer", "text": "Ya, melalui NUT. Colokkan UPS lewat USB ke server, NAS, atau Raspberry Pi yang menjalankan server Network UPS Tools (NUT), lalu tambahkan server tersebut di UPSight."}}, {"@type": "Question", "name": "Seri CyberPower mana yang bisa dipasangi kartu jaringan?", "acceptedAnswer": {"@type": "Answer", "text": "Sebagian besar model rack dan tower untuk bisnis, seperti seri PR, OL, dan OR. Cari slot kartu di bagian belakang, dan periksa lembar data untuk kartu yang diterima."}}, {"@type": "Question", "name": "Bisakah saya memantau CP1500 atau CP1350 untuk rumah?", "acceptedAnswer": {"@type": "Answer", "text": "Model ini punya USB dan tidak ada slot untuk kartu. Gunakan server NUT atau NAS. Tabel di halaman ini menunjukkan driver untuk setiap model yang tercantum di NUT."}}, {"@type": "Question", "name": "Apa yang salah dengan suhu baterai di versi 2.0.1?", "acceptedAnswer": {"@type": "Answer", "text": "Versi itu menampilkan tegangan nominal baterai di tempat suhu. Versi 2.1.0 memperbaikinya, juga gangguan palsu saat UPS menaikkan tegangan rendah."}}, {"@type": "Question", "name": "Model UPS mana yang Anda hubungkan?", "acceptedAnswer": {"@type": "Answer", "text": "PR1500RTXL2UC dengan kartu jaringannya, dan PR1500RT2U pada port USB sebuah NAS Synology. Model CyberPower lain seharusnya berfungsi dengan cara yang sama, tetapi kami belum mencobanya."}}, {"@type": "Question", "name": "Apakah saya perlu akun PowerPanel?", "acceptedAnswer": {"@type": "Answer", "text": "Tidak. UPSight membaca kartu di jaringan Anda sendiri. PowerPanel adalah perangkat lunak terpisah dari CyberPower."}}, {"@type": "Question", "name": "Apakah UPSight dibuat oleh CyberPower?", "acceptedAnswer": {"@type": "Answer", "text": "Tidak. Ini aplikasi independen. CyberPower adalah merek dagang pemiliknya, dan kami memakai nama itu hanya untuk menyebut UPS mana yang dibaca aplikasi."}}]}]}</script>
 </head>
 <body>
 
@@ -137,7 +146,7 @@
     <header class="hero">
         <div class="wrap">
             <div class="crumb"><a href="/id/">MiyaraHub</a> / <a href="/id/upsight/">UPSight</a> / CyberPower RMCARD</div>
-            <h1 class="hk"><span class="kicker h1k">UPSight &middot; CyberPower RMCARD dan SNMP</span><span class="h1t">Pantau UPS CyberPower Anda dari ponsel.<span class="stargl">&#10022;</span></span></h1>
+            <h1 class="hk"><span class="kicker h1k">UPSight · CyberPower RMCARD dan SNMP</span><span class="h1t">Pantau UPS CyberPower Anda dari ponsel.<span class="stargl">&#10022;</span></span></h1>
             <p class="hero-sub" style="margin-top:1.4rem">UPS CyberPower dengan kartu jaringan bisa dibaca dari ponsel, tablet, atau komputer Anda. Kartu menjawab melalui SNMP, dan UPSight membacanya langsung melalui jaringan Anda, tanpa akun cloud di antaranya.</p>
             <div class="store-row"><a class="btn primary" href="/id/upsight/">Lihat UPSight</a></div>
         </div>
@@ -159,7 +168,9 @@
             <div class="sec-head"><div class="kicker">Yang Anda lihat</div><h2 class="sec-title">Apa yang dilaporkan UPS CyberPower?</h2><p class="sec-desc">Data yang dikirim CyberPower PR1500RTXL2UC yang diuji. UPS Anda dan kartunya yang menentukan apa yang dilaporkan.</p></div>
             <div class="priv">
                 <div class="p"><span class="g">&#9673;</span><div><h4>Daya dan baterai</h4><p>Status, muatan baterai, waktu tahan, tegangan dan suhu baterai, tegangan masukan dan keluaran, frekuensi, beban, arus, dan daya keluaran.</p></div></div>
-                <div class="p"><span class="g">&#9635;</span><div><h4>Outlet dan identitas</h4><p>Nama dan status 15 outletnya, model, nomor seri, dan versi firmware.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Identitas</h4><p>Model, nomor seri, dan versi firmware.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Uji mandiri terakhir</h4><p>Hasil uji baterai terakhir. Anda juga bisa memulainya, jika Anda memberi UPSight community dengan akses tulis.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>Daftar outlet</h4><p>Nama outlet yang dicantumkan kartu. UPSight tidak menyalakan atau mematikan outlet.</p></div></div>
             </div>
         </div>
     </section>
@@ -168,23 +179,142 @@
         <div class="wrap">
             <div class="sec-head"><div class="kicker">Jika tidak bisa tersambung</div><h2 class="sec-title">Mengapa UPSight tidak bisa membaca kartu?</h2><p class="sec-desc">Tiga hal yang perlu diperiksa.</p></div>
             <div class="priv">
-                <div class="p"><span class="g">&#9888;</span><div><h4>SNMP nonaktif</h4><p>Halaman web kartu terbuka, tetapi kartu tidak menjawab UPSight. Atur Allow Access ke Enable di SNMPv1 Service.</p></div></div>
-                <div class="p"><span class="g">&#9678;</span><div><h4>Community tidak cocok</h4><p>Kartu tidak memberi tahu bahwa community salah. Kartu hanya diam, jadi bandingkan kedua entri huruf demi huruf.</p></div></div>
-                <div class="p"><span class="g">&#9634;</span><div><h4>Jaringan lain</h4><p>SNMP menggunakan port UDP 161. Jaringan tamu atau firewall di antara ponsel Anda dan kartu dapat memblokirnya.</p></div></div>
+                <div class="p"><span class="g">&#9673;</span><div><h4>SNMP nonaktif</h4><p>Halaman web kartu terbuka, tetapi kartu tidak menjawab UPSight. Atur Allow Access ke Enable di SNMPv1 Service.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Community tidak cocok</h4><p>Kartu tidak memberi tahu bahwa community salah. Kartu hanya diam, jadi bandingkan kedua entri huruf demi huruf.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Jaringan lain</h4><p>SNMP menggunakan port UDP 161. Jaringan tamu atau firewall di antara ponsel Anda dan kartu dapat memblokirnya.</p></div></div>
             </div>
         </div>
     </section>
 
-    <section id="faq">
+    <section id="models">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Model</div><h2 class="sec-title">Model CyberPower mana yang tercantum di NUT?</h2><p class="sec-desc">Model CyberPower dengan port USB dapat dibaca lewat server NUT. NUT mengelompokkan merek ini di bawah Cyber Power Systems.</p></div>
+            <div class="tbl long"><table data-nut-models="58">
+                <thead><tr><th>Model</th><th>Koneksi</th><th>Driver NUT</th></tr></thead>
+                <tbody>
+                <tr><td><code>550SL</code></td><td>Serial</td><td><code>genericups upstype=7</code></td></tr>
+                <tr><td><code>725SL</code></td><td>Serial</td><td><code>genericups upstype=7</code></td></tr>
+                <tr><td><code>CPS1100AVR</code></td><td>Tidak disebutkan</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>CPS1200AVR</code></td><td>Tidak disebutkan</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>CPS1250AVR</code></td><td>Tidak disebutkan</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>CPS1500AVR</code></td><td>Tidak disebutkan</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>CPS1500AVR-HO</code></td><td>Tidak disebutkan</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>CPS320AVR</code></td><td>Tidak disebutkan</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>CPS500AVR</code></td><td>Tidak disebutkan</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>CPS650AVR</code></td><td>Tidak disebutkan</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>CPS700AVR</code></td><td>Tidak disebutkan</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>CPS800AVR</code></td><td>Tidak disebutkan</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>CPS825VA</code></td><td>Tidak disebutkan</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>CPS850AVR</code></td><td>Tidak disebutkan</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>CPS900AVR</code></td><td>Tidak disebutkan</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>PR2200</code></td><td>Tidak disebutkan</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>Power99</code></td><td>Serial</td><td><code>genericups upstype=7</code></td></tr>
+                <tr><td><code>AE550</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>BL1250U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>BR1000ELCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CP1350AVRLCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CP1500AVRLCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CP850PFCLCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CP1350PFCLCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CP1350EPFCLCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CP1500PFCLCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CPJ500</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CP900AVR</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CPS685AVR</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CPS800AVR</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>OL3000RMXL2U</code></td><td>Tidak disebutkan</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>PR3000E</code></td><td>Tidak disebutkan</td><td><code>powerpanel</code></td></tr>
+                <tr><td><code>Value 1500ELCD-RU</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Value 400E</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Value 600E</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Value 800E</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>VP1200ELCD (ValueII_1200E)</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CP 1500C</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CP1000PFCLCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CP1500EPFCLCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>CP825AVR-G / LE825G</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>EC350G</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>EC750G</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>EC850LCD</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>OR1500ERM1U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>OR2200LCDRM2U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>OR700LCDRM1U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>OR500LCDRM1U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>RT650EI</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>UT2200E</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>PR1500RT2U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>PR6000LCDRTXL5U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>PR2200LCDRT2U</code></td><td>Kartu jaringan</td><td><code>snmp-ups</code></td></tr>
+                <tr><td><code>RMCARD100</code></td><td>Kartu jaringan</td><td><code>snmp-ups</code></td></tr>
+                <tr><td><code>RMCARD201</code></td><td>Kartu jaringan</td><td><code>snmp-ups</code></td></tr>
+                <tr><td><code>RMCARD202</code></td><td>Kartu jaringan</td><td><code>snmp-ups</code></td></tr>
+                <tr><td><code>RMCARD205</code></td><td>Kartu jaringan</td><td><code>snmp-ups</code></td></tr>
+                <tr><td><code>RMCARD301</code></td><td>Kartu jaringan</td><td><code>snmp-ups</code></td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="proof" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Seberapa pasti informasi ini?</div><h2 class="sec-title">Apa yang kami uji, dan apa yang tidak?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Bukti untuk merek ini</h4><p>Diuji dengan UPS CyberPower lewat SNMP v1 dan v2c serta lewat server NUT.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Apa yang kami hubungkan</h4><p>UPSight diuji dengan CyberPower PR1500RTXL2UC lewat SNMP v1 dan v2c, serta dengan CyberPower PR1500RT2U lewat server NUT pada NAS Synology. Kedua pengujian memakai aplikasi Android.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Dari mana daftar model ini berasal</h4><p>Daftar di halaman ini disalin dari daftar driver NUT 2.8.5. Daftar ini menunjukkan driver mana yang dipakai dengan NUT. Ini bukan daftar model yang kami coba.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="app">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Aplikasi</div><h2 class="sec-title">Apa yang saya dapat dengan UPSight?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Peringatan</h4><p>UPSight memperingatkan Anda tentang listrik padam, baterai lemah, beban tinggi, dan gangguan saat aplikasi terbuka. Mulai versi 2.1.0, aplikasi juga memeriksa di latar belakang: sekitar setiap 15 menit di Android, saat sistem mengizinkannya di iPhone dan iPad, dan selama aplikasi berjalan di Mac. Windows tidak memiliki pemeriksaan latar belakang.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Jaringan Anda, tanpa akun</h4><p>UPSight berkomunikasi langsung dengan UPS atau server NUT Anda. Tidak ada akun dan tidak ada cloud di antaranya. Untuk akses dari luar, gunakan VPN.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Satu harga</h4><p>$9.99 sekali per toko. Tanpa langganan, tanpa iklan, dan tanpa pembelian dalam aplikasi.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="sec-band">
         <div class="wrap">
             <div class="sec-head"><div class="kicker">FAQ</div><h2 class="sec-title">Pertanyaan yang sering diajukan.</h2></div>
             <div class="faq">
                 <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Apakah UPSight bisa dipakai dengan CyberPower RMCARD? <span class="arw">+</span></div><div class="a"><div class="a-in">Ya. UPSight membaca data UPS CyberPower yang disediakan kartu melalui SNMP. Ini sudah diuji dengan CyberPower PR1500RTXL2UC, dibaca oleh aplikasi Android melalui SNMP v1 dan v2c. Kartu jaringan di UPS tersebut hanya melaporkan dirinya sebagai UPS SNMP Card, firmware 1.6.0, sehingga kami tidak bisa mengatakan model RMCARD yang mana. Kartu lain mungkin melaporkan lebih sedikit atau lebih banyak nilai.</div></div></div>
                 <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Mengapa kartu tidak menjawab? <span class="arw">+</span></div><div class="a"><div class="a-in">SNMP nonaktif di kartu, community di UPSight bukan yang diatur di kartu, atau kartu hanya mengizinkan alamat IP lain. Periksa ketiganya di System, Network Service, SNMPv1 Service.</div></div></div>
-                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Bisakah saya menghidupkan dan mematikan outlet? <span class="arw">+</span></div><div class="a"><div class="a-in">UPSight dapat mengalihkan outlet pada unit CyberPower melalui SNMP, atau melalui server NUT yang mengizinkannya. Diperlukan community dengan jenis akses Write/Read, dan UPS dengan outlet yang bisa dihidupkan dan dimatikan. Pada UPS yang diuji, menampilkan daftar dan mengganti nama outlet berhasil. Mematikannya tidak dicoba, karena UPS tersebut memasok daya ke peralatan yang sedang dipakai.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Bisakah saya menghidupkan dan mematikan outlet? <span class="arw">+</span></div><div class="a"><div class="a-in">Tidak. UPSight tidak menyalakan atau mematikan outlet. Gunakan halaman web kartu jaringan untuk itu, dan baca nama outlet di UPSight.</div></div></div>
                 <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Apakah UPSight mendukung SNMPv3 pada kartu? <span class="arw">+</span></div><div class="a"><div class="a-in">UPSight mendukung SNMP v1, v2c, dan v3. Hanya v1 dan v2c yang diperiksa terhadap UPS CyberPower asli, jadi uji koneksi sebelum mengandalkan v3.</div></div></div>
                 <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Bisakah UPSight membaca UPS CyberPower tanpa kartu jaringan? <span class="arw">+</span></div><div class="a"><div class="a-in">Ya, melalui NUT. Colokkan UPS lewat USB ke server, NAS, atau Raspberry Pi yang menjalankan server Network UPS Tools (NUT), lalu tambahkan server tersebut di UPSight.</div></div></div>
-                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Apakah saya diperingatkan saat aplikasi ditutup? <span class="arw">+</span></div><div class="a"><div class="a-in">Versi 2.0.1 memperingatkan Anda hanya selama UPSight terbuka. Mulai versi 2.1.0, aplikasi ini juga memeriksa UPS Anda di latar belakang: kira-kira setiap 15 menit di Android, saat sistem mengizinkannya di iPhone dan iPad, dan selama UPSight berjalan di Mac. Windows tidak memiliki pemeriksaan latar belakang. Peringatan untuk perangkat yang offline atau kembali online memerlukan aplikasi yang terbuka.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Seri CyberPower mana yang bisa dipasangi kartu jaringan? <span class="arw">+</span></div><div class="a"><div class="a-in">Sebagian besar model rack dan tower untuk bisnis, seperti seri PR, OL, dan OR. Cari slot kartu di bagian belakang, dan periksa lembar data untuk kartu yang diterima.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Bisakah saya memantau CP1500 atau CP1350 untuk rumah? <span class="arw">+</span></div><div class="a"><div class="a-in">Model ini punya USB dan tidak ada slot untuk kartu. Gunakan server NUT atau NAS. Tabel di halaman ini menunjukkan driver untuk setiap model yang tercantum di NUT.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Apa yang salah dengan suhu baterai di versi 2.0.1? <span class="arw">+</span></div><div class="a"><div class="a-in">Versi itu menampilkan tegangan nominal baterai di tempat suhu. Versi 2.1.0 memperbaikinya, juga gangguan palsu saat UPS menaikkan tegangan rendah.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Model UPS mana yang Anda hubungkan? <span class="arw">+</span></div><div class="a"><div class="a-in">PR1500RTXL2UC dengan kartu jaringannya, dan PR1500RT2U pada port USB sebuah NAS Synology. Model CyberPower lain seharusnya berfungsi dengan cara yang sama, tetapi kami belum mencobanya.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Apakah saya perlu akun PowerPanel? <span class="arw">+</span></div><div class="a"><div class="a-in">Tidak. UPSight membaca kartu di jaringan Anda sendiri. PowerPanel adalah perangkat lunak terpisah dari CyberPower.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Apakah UPSight dibuat oleh CyberPower? <span class="arw">+</span></div><div class="a"><div class="a-in">Tidak. Ini aplikasi independen. CyberPower adalah merek dagang pemiliknya, dan kami memakai nama itu hanya untuk menyebut UPS mana yang dibaca aplikasi.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Baca selengkapnya</div><h2 class="sec-title">Panduan terkait</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/id/enable-snmp-cyberpower-rmcard/">Aktifkan SNMP di CyberPower RMCARD</a></h4><p>Langkah demi langkah: aktifkan SNMP v1, v2c, atau v3 di CyberPower RMCARD205 atau RMCARD305 dan atur community baca-saja yang aman.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/id/snmp-ups-not-responding/">UPS SNMP Tidak Merespons: Perbaiki Langkah demi Langkah</a></h4><p>Kartu UPS terbuka di browser tetapi SNMP tidak merespons? Periksa akses SNMP, community, daftar alamat, port, dan jaringan.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/id/powerchute-powerpanel-alternative/">Aplikasi Alternatif PowerChute dan PowerPanel</a></h4><p>Apa yang bisa diambil alih UPSight dari APC PowerChute atau CyberPower PowerPanel, apa yang tidak, dan kapan memakai keduanya.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/id/synology-ups-monitor/">Aplikasi Monitor UPS NAS Synology</a></h4><p>Lihat UPS di NAS Synology Anda dari ponsel, tablet, atau komputer. Aktifkan server UPS di DSM, izinkan perangkat, tambahkan.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Dari pengembang yang sama</div><h2 class="sec-title">Aplikasi lain dari MiyaraHub</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/id/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>Diberi nilai <span class="dev-rate" data-app="avr-maestro">4.8 dari 424 rating</span> di Google Play, App Store, dan Microsoft Store, per Desember 2026.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/id/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>Diberi nilai <span class="dev-rate" data-app="projector-pilot">5.0 dari 2 rating</span> di App Store dan Microsoft Store, per Desember 2026.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/id/synology-manager/">Syno Manager</a></h4><p>Diberi nilai <span class="dev-rate" data-app="synology-manager">4.5 dari 14 rating</span> di App Store, per Desember 2026.</p></div></div>
             </div>
         </div>
     </section>

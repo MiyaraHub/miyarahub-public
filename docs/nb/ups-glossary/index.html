@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="nb" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UPS-ordliste: VA, AVR, driftstid og mer</title>
+    <meta name="description" content="Korte forklaringer av UPS-ord: VA, watt, AVR, line-interactive, dobbeltkonvertering, driftstid, MIB, OID, NUT og mer.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="nb_NO">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="UPS-ordliste: VA, AVR, driftstid og mer">
+    <meta property="og:description" content="Korte forklaringer av UPS-ord: VA, watt, AVR, line-interactive, dobbeltkonvertering, driftstid, MIB, OID, NUT og mer.">
+    <meta property="og:url" content="https://miyarahub.com/nb/ups-glossary/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="UPS-ordliste: VA, AVR, driftstid og mer">
+    <meta name="twitter:description" content="Korte forklaringer av UPS-ord: VA, watt, AVR, line-interactive, dobbeltkonvertering, driftstid, MIB, OID, NUT og mer.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="UPS glossary, UPS terms, what is AVR UPS, line interactive vs online UPS, what is a UPS MIB">
+    <link rel="canonical" href="https://miyarahub.com/nb/ups-glossary/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/ups-glossary/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/ups-glossary/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/ups-glossary/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/ups-glossary/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/ups-glossary/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/ups-glossary/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/ups-glossary/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/ups-glossary/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/ups-glossary/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/ups-glossary/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/ups-glossary/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/ups-glossary/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/ups-glossary/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/ups-glossary/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/ups-glossary/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/ups-glossary/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/ups-glossary/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/ups-glossary/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/ups-glossary/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/ups-glossary/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/ups-glossary/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/ups-glossary/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/ups-glossary/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/ups-glossary/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/ups-glossary/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/ups-glossary/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/ups-glossary/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/ups-glossary/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/ups-glossary/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/ups-glossary/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/ups-glossary/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Et lite, uavhengig programvarestudio som bygger native apper, fullstack-nettløsninger og e-handelsplattformer, system- og overvåkingsverktøy, enhetsintegrasjoner og DevOps-pipelines.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "nb", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/ups-glossary/#webpage", "url": "https://miyarahub.com/ups-glossary/", "name": "UPS-ordliste: VA, AVR, driftstid og mer", "description": "Korte forklaringer av UPS-ord: VA, watt, AVR, line-interactive, dobbeltkonvertering, driftstid, MIB, OID, NUT og mer.", "inLanguage": "nb", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/ups-glossary/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/ups-glossary/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/ups-status-codes/", "https://miyarahub.com/ups-battery-runtime-and-load/", "https://miyarahub.com/ups-mib-rfc-1628/", "https://miyarahub.com/snmp-vs-nut/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/ups-glossary/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Hjem", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "Ordliste", "item": "https://miyarahub.com/ups-glossary/"}]}, {"@type": "DefinedTermSet", "@id": "https://miyarahub.com/ups-glossary/#terms", "name": "Hva betyr UPS-ordene?", "hasDefinedTerm": [{"@type": "DefinedTerm", "name": "UPS", "description": "Avbruddsfri strømforsyning (UPS): et batteri med elektronikk som holder enhetene på når strømmen går."}, {"@type": "DefinedTerm", "name": "Standby-UPS", "description": "Den enkleste typen. Enhetene går på strøm fra veggen, og UPS-en bytter til batteri ved strømbrudd."}, {"@type": "DefinedTerm", "name": "Line-interactive UPS", "description": "En UPS som også korrigerer lav og høy spenning uten å bruke batteriet."}, {"@type": "DefinedTerm", "name": "Online UPS", "description": "Også kalt dobbeltkonvertering. Enhetene går alltid på strøm laget av UPS-en, så det blir ikke noe opphold når strømmen går."}, {"@type": "DefinedTerm", "name": "AVR", "description": "Automatisk spenningsregulering: delen som hever eller senker spenningen. UPSight viser ikke når den er i arbeid."}, {"@type": "DefinedTerm", "name": "Bypass", "description": "Enhetene får strøm direkte fra veggen, forbi elektronikken i UPS-en."}, {"@type": "DefinedTerm", "name": "Belastning", "description": "Hvor mye av maksimal effekt UPS-en gir akkurat nå, i prosent."}, {"@type": "DefinedTerm", "name": "Watt", "description": "Den reelle effekten en enhet bruker."}, {"@type": "DefinedTerm", "name": "VA", "description": "Voltampere: spenning ganger strøm. Den er lik eller høyere enn watt."}, {"@type": "DefinedTerm", "name": "Effektfaktor", "description": "Watt delt på VA. En UPS på 1500 VA med en faktor på 0.9 gir opptil 1350 watt."}, {"@type": "DefinedTerm", "name": "Driftstid", "description": "Den anslåtte tiden på batteri ved den nåværende belastningen."}, {"@type": "DefinedTerm", "name": "Selvtest", "description": "En kort test på batteri som viser om batteriet kan bære belastningen."}, {"@type": "DefinedTerm", "name": "Kalibrering", "description": "En lang utlading som lærer UPS-en den virkelige driftstiden."}, {"@type": "DefinedTerm", "name": "Overføringsspenning", "description": "Grensen der en UPS slutter å bruke strøm fra veggen og bruker batteriet."}, {"@type": "DefinedTerm", "name": "SNMP", "description": "En protokoll for å spørre nettverksenheter om verdier. UPS-nettverkskort bruker den."}, {"@type": "DefinedTerm", "name": "Community-streng", "description": "Det delte passordet i SNMP v1 og v2c."}, {"@type": "DefinedTerm", "name": "MIB", "description": "Listen over verdier en enhet tilbyr over SNMP."}, {"@type": "DefinedTerm", "name": "OID", "description": "Nummeret til én verdi i en MIB."}, {"@type": "DefinedTerm", "name": "Trap", "description": "En melding et kort sender av seg selv når noe skjer. UPSight spør i stedet og mottar ikke traps."}, {"@type": "DefinedTerm", "name": "NUT", "description": "Network UPS Tools: programmer med åpen kildekode som leser en UPS og deler den i nettverket."}, {"@type": "DefinedTerm", "name": "Nettverkskort", "description": "En liten datamaskin i et spor på UPS-en som gir den en nettside og SNMP."}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/ups-glossary/#faq", "url": "https://miyarahub.com/ups-glossary/", "mainEntity": [{"@type": "Question", "name": "Hvilken type UPS er best for et hjem?", "acceptedAnswer": {"@type": "Answer", "text": "En line-interactive UPS er en god mellomting for en ruter, en NAS og en datamaskin. En online UPS beskytter bedre, men koster mer og viften går hele tiden."}}, {"@type": "Question", "name": "Hva betyr 1500 VA / 900 W på etiketten?", "acceptedAnswer": {"@type": "Answer", "text": "Enhetene til sammen kan bruke opptil 900 watt og opptil 1500 VA. Sjekk begge tallene, og la det være litt å gå på."}}, {"@type": "Question", "name": "Er AVR det samme som overspenningsvern?", "acceptedAnswer": {"@type": "Answer", "text": "Nei. AVR korrigerer en spenning som er for lav eller for høy over lengre tid. Et overspenningsvern stopper svært korte topper. Mange UPS-er har begge deler."}}, {"@type": "Question", "name": "Hva er en UPS med ren sinusbølge?", "acceptedAnswer": {"@type": "Answer", "text": "På batteri lager den den samme jevne bølgen som veggen. Noen strømforsyninger i datamaskiner trenger dette. Billige modeller lager en trinnformet bølge."}}, {"@type": "Question", "name": "Må jeg kunne alt dette for å bruke UPSight?", "acceptedAnswer": {"@type": "Answer", "text": "Nei. Du trenger en adresse og et navn eller en community. Ordene hjelper når du leser verdiene eller menyen til et kort."}}, {"@type": "Question", "name": "Hva er forskjellen på belastning og kapasitet?", "acceptedAnswer": {"@type": "Answer", "text": "Kapasitet er det meste UPS-en kan gi. Belastning er den delen av det som enhetene dine bruker. En belastning på 80% gir lite plass til en enhet til."}}, {"@type": "Question", "name": "Hva er en NUT-driver?", "acceptedAnswer": {"@type": "Answer", "text": "Et lite program for én familie av UPS-er. Den snakker med UPS-en over USB, seriell kabel eller SNMP og gir verdiene til NUT-serveren."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/nb/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="MiyaraHub-logo"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="Meny"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="Språk">
+            <li><a href="/nb/" onclick="closeNav()">Hjem</a></li>
+            <li><a href="/nb/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#terms" onclick="closeNav()">Ord</a></li>
+            <li><a href="#faq" onclick="closeNav()">FAQ</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/nb/">MiyaraHub</a> / <a href="/nb/upsight/">UPSight</a> / Ordliste</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · UPS-ord forklart</span><span class="h1t">En UPS-ordliste i klartekst.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">UPS-menyer og datablader er fulle av forkortelser. Dette er de du møter i UPSight og på et nettverkskort.</p>
+            <div class="store-row"><a class="btn primary" href="/nb/upsight/">Se UPSight</a></div>
+        </div>
+    </header>
+
+    <section id="terms" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Ord</div><h2 class="sec-title">Hva betyr UPS-ordene?</h2></div>
+            <dl class="terms">
+                <dt>UPS</dt><dd>Avbruddsfri strømforsyning (UPS): et batteri med elektronikk som holder enhetene på når strømmen går.</dd>
+                <dt>Standby-UPS</dt><dd>Den enkleste typen. Enhetene går på strøm fra veggen, og UPS-en bytter til batteri ved strømbrudd.</dd>
+                <dt>Line-interactive UPS</dt><dd>En UPS som også korrigerer lav og høy spenning uten å bruke batteriet.</dd>
+                <dt>Online UPS</dt><dd>Også kalt dobbeltkonvertering. Enhetene går alltid på strøm laget av UPS-en, så det blir ikke noe opphold når strømmen går.</dd>
+                <dt>AVR</dt><dd>Automatisk spenningsregulering: delen som hever eller senker spenningen. UPSight viser ikke når den er i arbeid.</dd>
+                <dt>Bypass</dt><dd>Enhetene får strøm direkte fra veggen, forbi elektronikken i UPS-en.</dd>
+                <dt>Belastning</dt><dd>Hvor mye av maksimal effekt UPS-en gir akkurat nå, i prosent.</dd>
+                <dt>Watt</dt><dd>Den reelle effekten en enhet bruker.</dd>
+                <dt>VA</dt><dd>Voltampere: spenning ganger strøm. Den er lik eller høyere enn watt.</dd>
+                <dt>Effektfaktor</dt><dd>Watt delt på VA. En UPS på 1500 VA med en faktor på 0.9 gir opptil 1350 watt.</dd>
+                <dt>Driftstid</dt><dd>Den anslåtte tiden på batteri ved den nåværende belastningen.</dd>
+                <dt>Selvtest</dt><dd>En kort test på batteri som viser om batteriet kan bære belastningen.</dd>
+                <dt>Kalibrering</dt><dd>En lang utlading som lærer UPS-en den virkelige driftstiden.</dd>
+                <dt>Overføringsspenning</dt><dd>Grensen der en UPS slutter å bruke strøm fra veggen og bruker batteriet.</dd>
+                <dt>SNMP</dt><dd>En protokoll for å spørre nettverksenheter om verdier. UPS-nettverkskort bruker den.</dd>
+                <dt>Community-streng</dt><dd>Det delte passordet i SNMP v1 og v2c.</dd>
+                <dt>MIB</dt><dd>Listen over verdier en enhet tilbyr over SNMP.</dd>
+                <dt>OID</dt><dd>Nummeret til én verdi i en MIB.</dd>
+                <dt>Trap</dt><dd>En melding et kort sender av seg selv når noe skjer. UPSight spør i stedet og mottar ikke traps.</dd>
+                <dt>NUT</dt><dd>Network UPS Tools: programmer med åpen kildekode som leser en UPS og deler den i nettverket.</dd>
+                <dt>Nettverkskort</dt><dd>En liten datamaskin i et spor på UPS-en som gir den en nettside og SNMP.</dd>
+            </dl>
+        </div>
+    </section>
+
+    <section id="app">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Appen</div><h2 class="sec-title">Hva får jeg med UPSight?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Varsler</h4><p>UPSight varsler deg om strømbrudd, lavt batteri, høy belastning og feil mens appen er åpen. Fra versjon 2.1.0 sjekker den også i bakgrunnen: omtrent hvert 15. minutt på Android, når systemet tillater det på iPhone og iPad, og mens appen kjører på en Mac. Windows har ingen bakgrunnssjekk.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Nettverket ditt, ingen konto</h4><p>UPSight snakker direkte med UPS-en eller NUT-serveren. Det er ingen konto og ingen sky imellom. Bruk VPN for tilgang utenfra.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Én pris</h4><p>$9.99 én gang per butikk. Ingen abonnement, ingen reklame og ingen kjøp inne i appen.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>Testet maskinvare</h4><p>UPSight er testet med en CyberPower PR1500RTXL2UC over SNMP v1 og v2c, og med en CyberPower PR1500RT2U via en NUT-server på en Synology NAS. Begge testene ble gjort med Android-appen.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">FAQ</div><h2 class="sec-title">Ofte stilte spørsmål.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Hvilken type UPS er best for et hjem? <span class="arw">+</span></div><div class="a"><div class="a-in">En line-interactive UPS er en god mellomting for en ruter, en NAS og en datamaskin. En online UPS beskytter bedre, men koster mer og viften går hele tiden.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Hva betyr 1500 VA / 900 W på etiketten? <span class="arw">+</span></div><div class="a"><div class="a-in">Enhetene til sammen kan bruke opptil 900 watt og opptil 1500 VA. Sjekk begge tallene, og la det være litt å gå på.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Er AVR det samme som overspenningsvern? <span class="arw">+</span></div><div class="a"><div class="a-in">Nei. AVR korrigerer en spenning som er for lav eller for høy over lengre tid. Et overspenningsvern stopper svært korte topper. Mange UPS-er har begge deler.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Hva er en UPS med ren sinusbølge? <span class="arw">+</span></div><div class="a"><div class="a-in">På batteri lager den den samme jevne bølgen som veggen. Noen strømforsyninger i datamaskiner trenger dette. Billige modeller lager en trinnformet bølge.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Må jeg kunne alt dette for å bruke UPSight? <span class="arw">+</span></div><div class="a"><div class="a-in">Nei. Du trenger en adresse og et navn eller en community. Ordene hjelper når du leser verdiene eller menyen til et kort.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Hva er forskjellen på belastning og kapasitet? <span class="arw">+</span></div><div class="a"><div class="a-in">Kapasitet er det meste UPS-en kan gi. Belastning er den delen av det som enhetene dine bruker. En belastning på 80% gir lite plass til en enhet til.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Hva er en NUT-driver? <span class="arw">+</span></div><div class="a"><div class="a-in">Et lite program for én familie av UPS-er. Den snakker med UPS-en over USB, seriell kabel eller SNMP og gir verdiene til NUT-serveren.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Les mer</div><h2 class="sec-title">Relaterte guider</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/nb/ups-status-codes/">UPS-statuskoder: OL, OB, LB, RB forklart</a></h4><p>Hva OL, OB, LB, RB, CHRG, BYPASS og andre NUT-statuskoder betyr, og hva du bør gjøre med hver av dem.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/nb/ups-battery-runtime-and-load/">UPS-driftstid, belastning og batteri forklart</a></h4><p>Hvor lenge varer en UPS? Hva ladenivå, driftstid, belastning, VA og watt betyr, og hvorfor driftstiden hopper.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/nb/ups-mib-rfc-1628/">UPS-MIB (RFC 1628) forklart med OID-er</a></h4><p>Hva standarden UPS-MIB er, de viktigste OID-ene for batteri, inngang, utgang og belastning, og hvordan du tester et kort med snmpwalk.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/nb/snmp-vs-nut/">SNMP eller NUT for UPS-overvåking: hva velger du?</a></h4><p>SNMP krever nettverkskort i UPS-en. NUT krever datamaskin og USB-kabel. Kostnad, verdier, porter og sikkerhet sammenlignet.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Fra samme utvikler</div><h2 class="sec-title">Andre apper fra MiyaraHub</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/nb/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>Vurdert til <span class="dev-rate" data-app="avr-maestro">4.8 av 424 vurderinger</span> samlet på Google Play, App Store og Microsoft Store, per desember 2026.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/nb/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>Vurdert til <span class="dev-rate" data-app="projector-pilot">5.0 av 2 vurderinger</span> samlet på App Store og Microsoft Store, per desember 2026.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/nb/synology-manager/">Syno Manager</a></h4><p>Vurdert til <span class="dev-rate" data-app="synology-manager">4.5 av 14 vurderinger</span> på App Store, per desember 2026.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>Juridisk merknad &amp; varemerker</h3>
+            <p>UPSight er en uavhengig tredjepartsapp utviklet og utgitt av MiyaraHub Technologies LLC. Den er ikke laget av, tilknyttet, godkjent av, sponset av eller offisielt knyttet til CyberPower, Eaton, APC, Schneider Electric, Tripp Lite, Vertiv, Synology eller noen annen produsent.</p>
+            <p>«CyberPower», «Eaton», «APC», «Back-UPS», «Smart-UPS», «Tripp Lite», «Vertiv», «Liebert», «Synology», «DiskStation» og alle tilhørende produktnavn og logoer er varemerker eller registrerte varemerker som tilhører sine respektive eiere, og brukes her utelukkende for identifikasjon og kompatibilitet.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>Klar til å holde øye med strømmen?</h2>
+            <p>Få UPSight på plattformen du foretrekker - et engangskjøp på $9.99, uten abonnement.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dups-glossary" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. Med enerett.</div>
+            <ul>
+                <li><a href="/nb/">Hjem</a></li>
+                <li><a href="/nb/support/">Support</a></li>
+                <li><a href="/nb/privacy.html">Personvern</a></li>
+                <li><a href="/nb/terms.html">Vilkår</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="MiyaraHub-apper"><span class="fa-h">Apper</span><a href="/nb/avr-maestro/">AVR Maestro</a><a href="/nb/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/nb/synology-manager/">Syno Manager</a><a href="/nb/upsight/">UPSight</a><a href="/nb/fury-path/">FuryPath</a><a href="/nb/uc-remote/">UC Remote</a><a href="/nb/almanox/">Almanox</a><a href="/nb/nexus-deck/">NexusDeck</a><a href="/nb/avr-maestro-mc/">AVR Maestro MC</a><a href="/nb/network-deck/">Network Deck</a><a href="/nb/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/nb/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/nb/elan-audio-lab/">Elan Audio Lab</a><a href="/nb/support/">Support</a></div>
+    <p class="foot-tm">MiyaraHub-appene er uavhengige og er ikke tilknyttet, godkjent eller sponset av produsentene av maskinvaren og tjenestene de fungerer sammen med. Alle varemerker tilhører sine respektive eiere. <a href="/nb/#legal">Varemerkemerknad</a> &middot; <a href="/nb/accessibility.html">Tilgjengelighet</a> &middot; <a href="/nb/legal-notice.html">Juridisk merknad</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

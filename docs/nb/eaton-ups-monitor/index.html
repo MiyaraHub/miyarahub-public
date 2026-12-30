@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="nb" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eaton UPS-overvåkingsapp: 5P, 9PX, 9SX - UPSight</title>
+    <meta name="description" content="Les en Eaton UPS over SNMP via et Network-M2- eller M3-kort, eller over USB via en NUT-server. Telefon, nettbrett og datamaskin.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="nb_NO">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="Eaton UPS-overvåkingsapp: 5P, 9PX, 9SX - UPSight">
+    <meta property="og:description" content="Les en Eaton UPS over SNMP via et Network-M2- eller M3-kort, eller over USB via en NUT-server. Telefon, nettbrett og datamaskin.">
+    <meta property="og:url" content="https://miyarahub.com/nb/eaton-ups-monitor/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Eaton UPS-overvåkingsapp: 5P, 9PX, 9SX - UPSight">
+    <meta name="twitter:description" content="Les en Eaton UPS over SNMP via et Network-M2- eller M3-kort, eller over USB via en NUT-server. Telefon, nettbrett og datamaskin.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="Eaton UPS monitor app, Eaton Network-M2 SNMP, Network-M3, Eaton 5P, 9PX, 9SX, MGE UPS, Powerware, XUPS-MIB">
+    <link rel="canonical" href="https://miyarahub.com/nb/eaton-ups-monitor/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/eaton-ups-monitor/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/eaton-ups-monitor/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/eaton-ups-monitor/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/eaton-ups-monitor/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/eaton-ups-monitor/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/eaton-ups-monitor/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/eaton-ups-monitor/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/eaton-ups-monitor/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/eaton-ups-monitor/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/eaton-ups-monitor/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/eaton-ups-monitor/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/eaton-ups-monitor/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/eaton-ups-monitor/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/eaton-ups-monitor/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/eaton-ups-monitor/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/eaton-ups-monitor/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/eaton-ups-monitor/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/eaton-ups-monitor/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/eaton-ups-monitor/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/eaton-ups-monitor/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/eaton-ups-monitor/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/eaton-ups-monitor/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/eaton-ups-monitor/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/eaton-ups-monitor/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/eaton-ups-monitor/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/eaton-ups-monitor/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/eaton-ups-monitor/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/eaton-ups-monitor/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/eaton-ups-monitor/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/eaton-ups-monitor/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/eaton-ups-monitor/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Et lite, uavhengig programvarestudio som bygger native apper, fullstack-nettløsninger og e-handelsplattformer, system- og overvåkingsverktøy, enhetsintegrasjoner og DevOps-pipelines.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "nb", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/eaton-ups-monitor/#webpage", "url": "https://miyarahub.com/eaton-ups-monitor/", "name": "Eaton UPS-overvåkingsapp: 5P, 9PX, 9SX - UPSight", "description": "Les en Eaton UPS over SNMP via et Network-M2- eller M3-kort, eller over USB via en NUT-server. Telefon, nettbrett og datamaskin.", "inLanguage": "nb", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/eaton-ups-monitor/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/eaton-ups-monitor/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/ups-mib-rfc-1628/", "https://miyarahub.com/snmp-ups-monitor/", "https://miyarahub.com/tripp-lite-ups-monitor/", "https://miyarahub.com/usb-ups-monitor/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/eaton-ups-monitor/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Hjem", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "Eaton", "item": "https://miyarahub.com/eaton-ups-monitor/"}]}, {"@type": "HowTo", "@id": "https://miyarahub.com/eaton-ups-monitor/#howto", "name": "Hvordan slår jeg på SNMP på et Eaton-nettverkskort?", "step": [{"@type": "HowToStep", "position": 1, "name": "Slå på SNMP på kortet", "text": "Logg inn på nettsiden til kortet og åpne Settings, SNMP. Velg SNMP V1, eller V1 og V3.", "url": "https://miyarahub.com/eaton-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 2, "name": "Angi community med kun lesetilgang", "text": "Skriv inn din egen tekst som Community Read-Only-streng og lagre. Standardporten er 161. La skrive-community være avslått med mindre du trenger den.", "url": "https://miyarahub.com/eaton-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 3, "name": "Legg til kortet i UPSight", "text": "Legg til en enhet, velg SNMP-versjon, og skriv inn kortets IP-adresse og community for lesing. Kjør Test tilkobling, og lagre deretter.", "url": "https://miyarahub.com/eaton-ups-monitor/#setup"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/eaton-ups-monitor/#faq", "url": "https://miyarahub.com/eaton-ups-monitor/", "mainEntity": [{"@type": "Question", "name": "Fungerer UPSight med Eaton Network-M2-kortet?", "acceptedAnswer": {"@type": "Answer", "text": "Eatons veiledning oppgir XUPS MIB og standarden UPS MIB for dette kortet, og UPSight leser begge. Vi har ikke testet det på en Eaton UPS. Fra versjon 2.1.0 er avlesningene kontrollert mot de publiserte MIB-filene."}}, {"@type": "Question", "name": "Hva med det nyere Network-M3-kortet?", "acceptedAnswer": {"@type": "Answer", "text": "Eaton selger M3 som erstatningen for M2. UPSight bruker de samme SNMP-objektene for begge, så det finnes ingen egen innstilling. Test tilkoblingen, for vi har ikke hatt noe M3 å prøve."}}, {"@type": "Question", "name": "Hvorfor svarer ikke Eaton-kortet mitt på SNMP v1 eller v2c?", "acceptedAnswer": {"@type": "Answer", "text": "Network-M2 leveres med SNMP v1 deaktivert og SNMP v3 aktivert. Slå på v1 under Settings, SNMP, eller legg til UPS-en i UPSight med SNMP v3."}}, {"@type": "Question", "name": "Bør jeg bruke SNMP v3 med et Eaton-kort?", "acceptedAnswer": {"@type": "Answer", "text": "Det er det tryggeste valget, fordi v1 sender community uten kryptering. UPSight støtter v3. Den er ikke kontrollert mot en virkelig UPS, så bekreft med Test tilkobling før du slår av v1."}}, {"@type": "Question", "name": "Kan jeg lese en Ellipse, 3S eller 5E uten nettverkskort?", "acceptedAnswer": {"@type": "Answer", "text": "Disse mindre modellene har USB. Koble en til en datamaskin eller NAS som kjører NUT, så leser UPSight den serveren."}}, {"@type": "Question", "name": "Støttes min gamle MGE eller Powerware UPS?", "acceptedAnswer": {"@type": "Answer", "text": "NUT har over hundre modeller på listen under disse navnene. Hvis din har et nettverkskort med XUPS-MIB eller standarden UPS-MIB, kan UPSight også spørre den direkte. Med bare én av de to kan noen verdier forbli tomme."}}, {"@type": "Question", "name": "Viste UPSight 2.0.1 feil frekvens på Eaton?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. Versjon 2.0.1 kunne vise feil frekvens, serienummer og batterispenning på Eaton-enheter. Versjon 2.1.0 retter alle tre. Oppdater appen før du sammenligner avlesninger."}}, {"@type": "Question", "name": "Erstatter UPSight Eaton Intelligent Power Manager?", "acceptedAnswer": {"@type": "Answer", "text": "Nei. Intelligent Power Manager kan slå av servere og administrere mange kort. UPSight viser tilstanden til en UPS og sender varsler."}}, {"@type": "Question", "name": "Hvilken NUT-driver passer til en Eaton 5P, 9SX eller 9PX?", "acceptedAnswer": {"@type": "Answer", "text": "Bruk usbhid-ups for USB og mge-shut for den serielle porten. NUT har også 9PX på listen med netxml-ups for nettverkskortet."}}, {"@type": "Question", "name": "Kan jeg se uttaksgruppene på Eaton UPS-en min?", "acceptedAnswer": {"@type": "Answer", "text": "Nei. UPSight viser ingen uttak for Eaton over SNMP. Bruk nettsiden til nettverkskortet for gruppene."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/nb/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="MiyaraHub-logo"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="Meny"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="Språk">
+            <li><a href="/nb/" onclick="closeNav()">Hjem</a></li>
+            <li><a href="/nb/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#setup" onclick="closeNav()">Oppsett</a></li>
+            <li><a href="#faq" onclick="closeNav()">FAQ</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/nb/">MiyaraHub</a> / <a href="/nb/upsight/">UPSight</a> / Eaton</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · Eaton, MGE og Powerware</span><span class="h1t">Overvåk Eaton UPS-en fra telefonen.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">Eatons nettverkskort leverer to MIB-er: Eaton XUPS-MIB og standarden UPS-MIB. UPSight leser begge, og den kan lese USB-modeller via en NUT-server.</p>
+            <div class="store-row"><a class="btn primary" href="/nb/upsight/">Se UPSight</a></div>
+        </div>
+    </header>
+
+    <section id="setup" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Oppsett</div><h2 class="sec-title">Hvordan slår jeg på SNMP på et Eaton-nettverkskort?</h2><p class="sec-desc">Trinnene følger Eatons brukerveiledning for Gigabit Network Card (Network-M2). SNMP v1 er avslått på det kortet til du aktiverer det.</p></div>
+            <div class="steps">
+                <div class="step fade"><div class="n">1</div><h3>Slå på SNMP på kortet</h3><p>Logg inn på nettsiden til kortet og åpne Settings, SNMP. Velg SNMP V1, eller V1 og V3.</p></div>
+                <div class="step fade"><div class="n">2</div><h3>Angi community med kun lesetilgang</h3><p>Skriv inn din egen tekst som Community Read-Only-streng og lagre. Standardporten er 161. La skrive-community være avslått med mindre du trenger den.</p></div>
+                <div class="step fade"><div class="n">3</div><h3>Legg til kortet i UPSight</h3><p>Legg til en enhet, velg SNMP-versjon, og skriv inn kortets IP-adresse og community for lesing. Kjør Test tilkobling, og lagre deretter.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="values">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Hva du ser</div><h2 class="sec-title">Hva leser UPSight fra en Eaton UPS?</h2><p class="sec-desc">UPSight leser batteriverdier, frekvens og identitet fra Eaton XUPS-MIB, og strømtilstand og spenning fra standarden UPS-MIB.</p></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Effekt</h4><p>Strømtilstand, inngangs- og utgangsspenning, inngangs- og utgangsfrekvens og belastning.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Batteri</h4><p>Ladenivå, beregnet driftstid, batteritilstand, batterispenning og resultatet av den siste selvtesten.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Identitet</h4><p>Modellnavn, serienummer og fastvareversjon.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>Vises ikke over SNMP</h4><p>Batteritemperatur, utgangsstrøm og utgangseffekt i watt. UPSight starter ikke selvtest på en Eaton UPS over SNMP.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="models" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Modeller</div><h2 class="sec-title">Hvilke Eaton-modeller står på NUT-listen?</h2><p class="sec-desc">Listen dekker oppføringer som NUT fører under Eaton, MGE UPS SYSTEMS, MGE Office Protection Systems og Powerware. Eaton eier eller har eid disse navnene.</p></div>
+            <div class="tbl long"><table data-nut-models="210">
+                <thead><tr><th>Modell</th><th>Tilkobling</th><th>NUT-driver</th></tr></thead>
+                <tbody>
+                <tr><td><code>3S</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Protection Station 500/650/800 VA</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Ellipse ECO 650/800/1200/1600 VA</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Ellipse ASR USBS 600/750/1000/1500 VA</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Ellipse MAX USBS 600/850/1100/1500 VA</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Ellipse PRO 650 VA</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Evolution 650/850/1150/1550/2000 VA</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Evolution S 1250/1750/2500/3000 VA</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>EX 700/1000/1500 VA</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>EX 2200/3000/3000 XL VA</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>EX 1000 RT2U / 1500 RT2U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>MX 5/8/10/15/20 kVA</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>5 PX</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Nova AVR 625/1250</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>5E650iUSB</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>5E1100iUSB</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>5E2200</code></td><td>USB</td><td><code>nutdrv_qx</code></td></tr>
+                <tr><td><code>5S</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>5SC</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>5P</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>9E</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>9SX</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>9PX</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>9PX Split Phase 6/8/10 kVA</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Ellipse ASR USBS 600/750/1000/1500 VA</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Ellipse MAX USBS 600/850/1100/1500 VA</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Evolution 650/850/1150/1550/2000 VA</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Evolution S 1250/1750/2500/3000 VA</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>EX 700/1000/1500 VA</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>EX 2200/3000/3000 XL VA</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>EX 1000 RT2U / 1500 RT2U</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>MX 5/8/10/15/20 kVA</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>5 PX</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>EX RT 1:1 7/11 kVA</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>EX RT 3:1 5/7/11 kVA</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>5SC</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>5P</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>9SX</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>9PX</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>9PX 2000 RT</code></td><td>USB</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>9PX Split Phase 6/8/10 kVA</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>9PX</code></td><td>Nettverkskort</td><td><code>netxml-ups</code></td></tr>
+                <tr><td><code>9PX Split Phase 6/8/10 kVA</code></td><td>Nettverkskort</td><td><code>netxml-ups</code></td></tr>
+                <tr><td><code>EX RT (XML/HTTP)</code></td><td>Nettverkskort</td><td><code>netxml-ups (experimental)</code></td></tr>
+                <tr><td><code>EX RT (SNMP)</code></td><td>Nettverkskort</td><td><code>snmp-ups (experimental)</code></td></tr>
+                <tr><td><code>E Series NV UPS 400-2000 VA</code></td><td>USB</td><td><code>blazer_usb</code></td></tr>
+                <tr><td><code>E Series DX UPS 1-20 kVA</code></td><td>Seriell</td><td><code>blazer_ser</code></td></tr>
+                <tr><td><code>NetUPS SE 450/700/1000/1500</code></td><td>Seriell</td><td><code>upscode2</code></td></tr>
+                <tr><td><code>BladeUPS (SNMP)</code></td><td>Nettverkskort</td><td><code>snmp-ups (experimental)</code></td></tr>
+                <tr><td><code>various models (SNMP mode)</code></td><td>Nettverkskort</td><td><code>snmp-ups (experimental)</code></td></tr>
+                <tr><td><code>various models (XML/HTTP mode)</code></td><td>Nettverkskort</td><td><code>netxml-ups (experimental)</code></td></tr>
+                <tr><td><code>various models (SNMP mode)</code></td><td>Nettverkskort</td><td><code>snmp-ups (experimental)</code></td></tr>
+                <tr><td><code>various models (XML/HTTP mode)</code></td><td>Nettverkskort</td><td><code>netxml-ups (experimental)</code></td></tr>
+                <tr><td><code>various models (SNMP mode)</code></td><td>Nettverkskort</td><td><code>snmp-ups (experimental)</code></td></tr>
+                <tr><td><code>various models (SNMP mode)</code></td><td>Nettverkskort</td><td><code>snmp-ups (experimental)</code></td></tr>
+                <tr><td><code>various models (serial mode)</code></td><td>Seriell</td><td><code>mge-shut or mge-utalk</code></td></tr>
+                <tr><td><code>ePDU EMSV0001</code></td><td>Nettverkskort</td><td><code>snmp-ups</code></td></tr>
+                <tr><td><code>Powerware 3105</code></td><td>USB</td><td><code>bcmxcp_usb</code></td></tr>
+                <tr><td><code>Powerware 9125</code></td><td>USB</td><td><code>bcmxcp_usb</code></td></tr>
+                <tr><td><code>Powerware 9130</code></td><td>Seriell</td><td><code>bcmxcp or usbhid-ups</code></td></tr>
+                <tr><td><code>Powerware 9140</code></td><td>Seriell</td><td><code>bcmxcp or usbhid-ups</code></td></tr>
+                <tr><td><code>Powerware 5130</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>9395</code></td><td>Seriell</td><td><code>bcmxcp</code></td></tr>
+                <tr><td><code>Best Ferrups</code></td><td>Nettverkskort</td><td><code>snmp-ups</code></td></tr>
+                <tr><td><code>ConnectUPS X / BD / E Slot</code></td><td>Seriell</td><td><code>bcmxcp</code></td></tr>
+                <tr><td><code>ConnectUPS X / BD / E Slot</code></td><td>Nettverkskort</td><td><code>snmp-ups</code></td></tr>
+                <tr><td><code>Management Card Contact</code></td><td>Seriell</td><td><code>genericups upstype=7</code></td></tr>
+                <tr><td><code>Protection Center 500/675 VA</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Protection Station 500/650/800 VA</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Ellipse ASR USBS 600/750/1000/1500 VA</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Ellipse MAX USBS 600/850/1100/1500 VA</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Evolution 650/850/1150/1550/2000 VA</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Evolution S 1250/1750/2500/3000 VA</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Pulsar 700/1000/1500 VA</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Pulsar M 2200/3000 VA</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Pulsar MX 5/8/10/15/20 kVA</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Ellipse ASR USBS 600/750/1000/1500 VA</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Ellipse MAX USBS 600/850/1100/1500 VA</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Evolution 650/850/1150/1550/2000 VA</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Evolution S 1250/1750/2500/3000 VA</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Pulsar 700/1000/1500 VA</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Pulsar M 2200/3000 VA</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Pulsar MX 5/8/10/15/20 kVA</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Comet EX RT 1:1 7/11 kVA</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Comet EX RT 3:1 5/7/11 kVA</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Comet EX RT (XML/HTTP)</code></td><td>Nettverkskort</td><td><code>netxml-ups (experimental)</code></td></tr>
+                <tr><td><code>Comet EX RT (SNMP)</code></td><td>Nettverkskort</td><td><code>snmp-ups (experimental)</code></td></tr>
+                <tr><td><code>various models (XML/HTTP mode)</code></td><td>Nettverkskort</td><td><code>netxml-ups (experimental)</code></td></tr>
+                <tr><td><code>various models (SNMP mode)</code></td><td>Nettverkskort</td><td><code>snmp-ups (experimental)</code></td></tr>
+                <tr><td><code>various models (XML/HTTP mode)</code></td><td>Nettverkskort</td><td><code>netxml-ups (experimental)</code></td></tr>
+                <tr><td><code>various models (SNMP mode)</code></td><td>Nettverkskort</td><td><code>snmp-ups (experimental)</code></td></tr>
+                <tr><td><code>Comet EX RT</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Comet EX RT 3:1</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Protection Center 420</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Protection Center 500</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Protection Center 675</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>NOVA AVR 600 USB</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>NOVA AVR 1100 USB</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Pulsar Ellipse USBS</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Pulsar Ellipse USB</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Pulsar Ellipse Premium USBS</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Pulsar Ellipse Premium USB</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Ellipse Office 600</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Ellipse Office 750</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Ellipse Office 1000</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Ellipse Office 1500</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Ellipse MAX 600</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Ellipse MAX 850</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Ellipse MAX 1100</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Ellipse MAX 1500</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Pulsar Evolution</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Evolution 650</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Evolution 850</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Evolution 1150</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Evolution S 1250</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Evolution 1550</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Evolution S 1750</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Evolution 2000</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Evolution S 2500</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Evolution S 3000</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Pulsar M 2200</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Pulsar M 3000</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Pulsar M 3000 XL</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Pulsar 700</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Pulsar 1000</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Pulsar 1500</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Pulsar 1000 RT2U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Pulsar 1500 RT2U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Pulsar MX 4000 RT</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Pulsar MX 5000 RT</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Comet / Galaxy (USB)</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>NOVA AVR 600 Serial</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>NOVA AVR 1100 Serial</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Pulsar Ellipse USBS</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Pulsar Ellipse S</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Pulsar Ellipse Premium USBS</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Pulsar Ellipse Premium S</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Ellipse Office 600</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Ellipse Office 750</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Ellipse Office 1000</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Ellipse Office 1500</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Ellipse MAX 600</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Ellipse MAX 850</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Ellipse MAX 1100</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Ellipse MAX 1500</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Pulsar EXtreme C / EX RT</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Comet EX RT</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Comet EX RT 3:1</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Pulsar Esprit</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Evolution 650</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Evolution 850</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Evolution 1150</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Evolution S 1250</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Evolution 1550</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Evolution S 1750</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Evolution 2000</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Evolution S 2500</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Evolution S 3000</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Pulsar M 2200</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Pulsar M 3000</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Pulsar M 3000 XL</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Pulsar 700</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Pulsar 1000</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Pulsar 1500</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Pulsar 1000 RT2U</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Pulsar 1500 RT2U</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Pulsar MX 4000 RT</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Pulsar MX 5000 RT</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Pulsar Evolution</code></td><td>Seriell</td><td><code>mge-shut or mge-utalk</code></td></tr>
+                <tr><td><code>Pulsar EXtreme C</code></td><td>Seriell</td><td><code>mge-shut or mge-utalk</code></td></tr>
+                <tr><td><code>Pulsar ES+</code></td><td>Seriell</td><td><code>mge-utalk</code></td></tr>
+                <tr><td><code>Pulsar ESV+</code></td><td>Seriell</td><td><code>mge-utalk</code></td></tr>
+                <tr><td><code>Pulsar SV</code></td><td>Seriell</td><td><code>mge-utalk</code></td></tr>
+                <tr><td><code>Pulsar ESV</code></td><td>Seriell</td><td><code>mge-utalk</code></td></tr>
+                <tr><td><code>Pulsar EX</code></td><td>Seriell</td><td><code>mge-utalk</code></td></tr>
+                <tr><td><code>Pulsar EXL</code></td><td>Seriell</td><td><code>mge-utalk</code></td></tr>
+                <tr><td><code>Pulsar PSX</code></td><td>Seriell</td><td><code>mge-utalk</code></td></tr>
+                <tr><td><code>Pulsar SX</code></td><td>Seriell</td><td><code>mge-utalk</code></td></tr>
+                <tr><td><code>Pulsar EXtreme</code></td><td>Seriell</td><td><code>mge-utalk</code></td></tr>
+                <tr><td><code>Comet EXtreme</code></td><td>Seriell</td><td><code>mge-utalk</code></td></tr>
+                <tr><td><code>Comet / Galaxy (Serial)</code></td><td>Seriell</td><td><code>mge-utalk</code></td></tr>
+                <tr><td><code>Comet / Galaxy (Serial)</code></td><td>Seriell</td><td><code>mge-shut</code></td></tr>
+                <tr><td><code>Pulsar / Comet / Galaxy (SNMP)</code></td><td>Nettverkskort</td><td><code>snmp-ups (experimental)</code></td></tr>
+                <tr><td><code>various models (XML/HTTP mode)</code></td><td>Nettverkskort</td><td><code>netxml-ups (experimental)</code></td></tr>
+                <tr><td><code>various models (SNMP mode)</code></td><td>Nettverkskort</td><td><code>snmp-ups (experimental)</code></td></tr>
+                <tr><td><code>Pulsar (XML/HTTP mode)</code></td><td>Nettverkskort</td><td><code>netxml-ups (experimental)</code></td></tr>
+                <tr><td><code>Pulsar (SNMP mode)</code></td><td>Nettverkskort</td><td><code>snmp-ups (experimental)</code></td></tr>
+                <tr><td><code>Pulsar / Comet / Galaxy (SNMP)</code></td><td>Nettverkskort</td><td><code>snmp-ups (experimental)</code></td></tr>
+                <tr><td><code>Pulsar (SNMP)</code></td><td>Nettverkskort</td><td><code>snmp-ups (experimental)</code></td></tr>
+                <tr><td><code>UM-Link (SNMP)</code></td><td>Nettverkskort</td><td><code>snmp-ups (experimental)</code></td></tr>
+                <tr><td><code>3110</code></td><td>Seriell</td><td><code>genericups upstype=7</code></td></tr>
+                <tr><td><code>3115</code></td><td>Seriell</td><td><code>genericups upstype=11</code></td></tr>
+                <tr><td><code>5119, 5125</code></td><td>Seriell</td><td><code>genericups upstype=15</code></td></tr>
+                <tr><td><code>5119 RM</code></td><td>Seriell</td><td><code>genericups upstype=20</code></td></tr>
+                <tr><td><code>5119 RM</code></td><td>Seriell</td><td><code>upscode2</code></td></tr>
+                <tr><td><code>PW3105</code></td><td>USB</td><td><code>bcmxcp_usb</code></td></tr>
+                <tr><td><code>PW5110</code></td><td>USB</td><td><code>bcmxcp_usb</code></td></tr>
+                <tr><td><code>PW5115</code></td><td>Seriell</td><td><code>bcmxcp</code></td></tr>
+                <tr><td><code>PW5115</code></td><td>USB</td><td><code>bcmxcp_usb</code></td></tr>
+                <tr><td><code>PW5125</code></td><td>Seriell</td><td><code>bcmxcp</code></td></tr>
+                <tr><td><code>PW9120</code></td><td>Seriell</td><td><code>bcmxcp</code></td></tr>
+                <tr><td><code>PW9120</code></td><td>USB</td><td><code>bcmxcp_usb</code></td></tr>
+                <tr><td><code>PW9125</code></td><td>Seriell</td><td><code>bcmxcp</code></td></tr>
+                <tr><td><code>PW9315</code></td><td>Seriell</td><td><code>bcmxcp</code></td></tr>
+                <tr><td><code>9110</code></td><td>Seriell</td><td><code>upscode2</code></td></tr>
+                <tr><td><code>9120</code></td><td>Seriell</td><td><code>upscode2</code></td></tr>
+                <tr><td><code>9150</code></td><td>Seriell</td><td><code>upscode2</code></td></tr>
+                <tr><td><code>9305</code></td><td>Seriell</td><td><code>upscode2</code></td></tr>
+                <tr><td><code>BladeUPS (SNMP)</code></td><td>Nettverkskort</td><td><code>snmp-ups (experimental)</code></td></tr>
+                <tr><td><code>(various)</code></td><td>Nettverkskort</td><td><code>snmp-ups (experimental)</code></td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="nut-config">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">NUT-filer</div><h2 class="sec-title">Hvordan ser oppføringen i ups.conf ut?</h2><p class="sec-desc">De fleste Eaton-modeller med USB-port bruker driveren usbhid-ups.</p></div>
+            <pre class="conf">[eaton]
+    driver = usbhid-ups
+    port = auto
+    desc = "Eaton 5P"</pre>
+        </div>
+    </section>
+
+    <section id="proof" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Hvor sikkert er dette?</div><h2 class="sec-title">Hva har vi testet, og hva har vi ikke testet?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Dokumentasjon for dette merket</h4><p>UPSight leser MIB-en til dette merket. Den er ikke testet på en UPS av dette merket.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Hva vi koblet til</h4><p>UPSight er testet med en CyberPower PR1500RTXL2UC over SNMP v1 og v2c, og med en CyberPower PR1500RT2U via en NUT-server på en Synology NAS. Begge testene ble gjort med Android-appen.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Hvor modellisten kommer fra</h4><p>Listen på denne siden er kopiert fra driverlisten til NUT 2.8.5. Den viser hvilken driver du skal bruke med NUT. Det er ikke en liste over modeller vi har prøvd.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="app">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Appen</div><h2 class="sec-title">Hva får jeg med UPSight?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Varsler</h4><p>UPSight varsler deg om strømbrudd, lavt batteri, høy belastning og feil mens appen er åpen. Fra versjon 2.1.0 sjekker den også i bakgrunnen: omtrent hvert 15. minutt på Android, når systemet tillater det på iPhone og iPad, og mens appen kjører på en Mac. Windows har ingen bakgrunnssjekk.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Nettverket ditt, ingen konto</h4><p>UPSight snakker direkte med UPS-en eller NUT-serveren. Det er ingen konto og ingen sky imellom. Bruk VPN for tilgang utenfra.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Én pris</h4><p>$9.99 én gang per butikk. Ingen abonnement, ingen reklame og ingen kjøp inne i appen.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">FAQ</div><h2 class="sec-title">Ofte stilte spørsmål.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Fungerer UPSight med Eaton Network-M2-kortet? <span class="arw">+</span></div><div class="a"><div class="a-in">Eatons veiledning oppgir XUPS MIB og standarden UPS MIB for dette kortet, og UPSight leser begge. Vi har ikke testet det på en Eaton UPS. Fra versjon 2.1.0 er avlesningene kontrollert mot de publiserte MIB-filene.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Hva med det nyere Network-M3-kortet? <span class="arw">+</span></div><div class="a"><div class="a-in">Eaton selger M3 som erstatningen for M2. UPSight bruker de samme SNMP-objektene for begge, så det finnes ingen egen innstilling. Test tilkoblingen, for vi har ikke hatt noe M3 å prøve.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Hvorfor svarer ikke Eaton-kortet mitt på SNMP v1 eller v2c? <span class="arw">+</span></div><div class="a"><div class="a-in">Network-M2 leveres med SNMP v1 deaktivert og SNMP v3 aktivert. Slå på v1 under Settings, SNMP, eller legg til UPS-en i UPSight med SNMP v3.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Bør jeg bruke SNMP v3 med et Eaton-kort? <span class="arw">+</span></div><div class="a"><div class="a-in">Det er det tryggeste valget, fordi v1 sender community uten kryptering. UPSight støtter v3. Den er ikke kontrollert mot en virkelig UPS, så bekreft med Test tilkobling før du slår av v1.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Kan jeg lese en Ellipse, 3S eller 5E uten nettverkskort? <span class="arw">+</span></div><div class="a"><div class="a-in">Disse mindre modellene har USB. Koble en til en datamaskin eller NAS som kjører NUT, så leser UPSight den serveren.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Støttes min gamle MGE eller Powerware UPS? <span class="arw">+</span></div><div class="a"><div class="a-in">NUT har over hundre modeller på listen under disse navnene. Hvis din har et nettverkskort med XUPS-MIB eller standarden UPS-MIB, kan UPSight også spørre den direkte. Med bare én av de to kan noen verdier forbli tomme.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Viste UPSight 2.0.1 feil frekvens på Eaton? <span class="arw">+</span></div><div class="a"><div class="a-in">Ja. Versjon 2.0.1 kunne vise feil frekvens, serienummer og batterispenning på Eaton-enheter. Versjon 2.1.0 retter alle tre. Oppdater appen før du sammenligner avlesninger.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Erstatter UPSight Eaton Intelligent Power Manager? <span class="arw">+</span></div><div class="a"><div class="a-in">Nei. Intelligent Power Manager kan slå av servere og administrere mange kort. UPSight viser tilstanden til en UPS og sender varsler.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Hvilken NUT-driver passer til en Eaton 5P, 9SX eller 9PX? <span class="arw">+</span></div><div class="a"><div class="a-in">Bruk usbhid-ups for USB og mge-shut for den serielle porten. NUT har også 9PX på listen med netxml-ups for nettverkskortet.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Kan jeg se uttaksgruppene på Eaton UPS-en min? <span class="arw">+</span></div><div class="a"><div class="a-in">Nei. UPSight viser ingen uttak for Eaton over SNMP. Bruk nettsiden til nettverkskortet for gruppene.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Les mer</div><h2 class="sec-title">Relaterte guider</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/nb/ups-mib-rfc-1628/">UPS-MIB (RFC 1628) forklart med OID-er</a></h4><p>Hva standarden UPS-MIB er, de viktigste OID-ene for batteri, inngang, utgang og belastning, og hvordan du tester et kort med snmpwalk.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/nb/snmp-ups-monitor/">SNMP UPS-overvåkingsapp: v1, v2c, v3</a></h4><p>Overvåk et UPS-nettverkskort over SNMP fra telefon eller datamaskin. Adresse, community, UDP-port 161 og versjoner forklart.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/nb/tripp-lite-ups-monitor/">Tripp Lite UPS-overvåkingsapp: SNMP, USB</a></h4><p>Les en Tripp Lite UPS med WEBCARDLX eller SNMPWEBCARD over SNMP, eller en USB SMART-modell via en NUT-server.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/nb/usb-ups-monitor/">Overvåk en USB-UPS fra telefonen</a></h4><p>En telefon kan ikke lese en UPS på USB-kabel. Del den med en NUT-server eller NAS, og følg med på telefonen med UPSight.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Fra samme utvikler</div><h2 class="sec-title">Andre apper fra MiyaraHub</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/nb/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>Vurdert til <span class="dev-rate" data-app="avr-maestro">4.8 av 424 vurderinger</span> samlet på Google Play, App Store og Microsoft Store, per desember 2026.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/nb/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>Vurdert til <span class="dev-rate" data-app="projector-pilot">5.0 av 2 vurderinger</span> samlet på App Store og Microsoft Store, per desember 2026.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/nb/synology-manager/">Syno Manager</a></h4><p>Vurdert til <span class="dev-rate" data-app="synology-manager">4.5 av 14 vurderinger</span> på App Store, per desember 2026.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>Juridisk merknad &amp; varemerker</h3>
+            <p>UPSight er en uavhengig tredjepartsapp utviklet og utgitt av MiyaraHub Technologies LLC. Den er ikke laget av, tilknyttet, godkjent av, sponset av eller offisielt knyttet til CyberPower, Eaton, APC, Schneider Electric, Tripp Lite, Vertiv, Synology eller noen annen produsent.</p>
+            <p>«CyberPower», «Eaton», «APC», «Back-UPS», «Smart-UPS», «Tripp Lite», «Vertiv», «Liebert», «Synology», «DiskStation» og alle tilhørende produktnavn og logoer er varemerker eller registrerte varemerker som tilhører sine respektive eiere, og brukes her utelukkende for identifikasjon og kompatibilitet.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>Klar til å holde øye med strømmen?</h2>
+            <p>Få UPSight på plattformen du foretrekker - et engangskjøp på $9.99, uten abonnement.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Deaton-ups-monitor" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. Med enerett.</div>
+            <ul>
+                <li><a href="/nb/">Hjem</a></li>
+                <li><a href="/nb/support/">Support</a></li>
+                <li><a href="/nb/privacy.html">Personvern</a></li>
+                <li><a href="/nb/terms.html">Vilkår</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="MiyaraHub-apper"><span class="fa-h">Apper</span><a href="/nb/avr-maestro/">AVR Maestro</a><a href="/nb/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/nb/synology-manager/">Syno Manager</a><a href="/nb/upsight/">UPSight</a><a href="/nb/fury-path/">FuryPath</a><a href="/nb/uc-remote/">UC Remote</a><a href="/nb/almanox/">Almanox</a><a href="/nb/nexus-deck/">NexusDeck</a><a href="/nb/avr-maestro-mc/">AVR Maestro MC</a><a href="/nb/network-deck/">Network Deck</a><a href="/nb/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/nb/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/nb/elan-audio-lab/">Elan Audio Lab</a><a href="/nb/support/">Support</a></div>
+    <p class="foot-tm">MiyaraHub-appene er uavhengige og er ikke tilknyttet, godkjent eller sponset av produsentene av maskinvaren og tjenestene de fungerer sammen med. Alle varemerker tilhører sine respektive eiere. <a href="/nb/#legal">Varemerkemerknad</a> &middot; <a href="/nb/accessibility.html">Tilgjengelighet</a> &middot; <a href="/nb/legal-notice.html">Juridisk merknad</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

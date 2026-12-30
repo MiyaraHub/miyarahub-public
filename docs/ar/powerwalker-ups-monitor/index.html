@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تطبيق مراقبة UPS من PowerWalker: ‏VI وVFI - UPSight</title>
+    <meta name="description" content="اقرأ PowerWalker UPS عبر SNMP ببطاقة NMC، أو طراز VI أو VFI عبر USB بخادم NUT.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ar_AR">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="تطبيق مراقبة UPS من PowerWalker: ‏VI وVFI - UPSight">
+    <meta property="og:description" content="اقرأ PowerWalker UPS عبر SNMP ببطاقة NMC، أو طراز VI أو VFI عبر USB بخادم NUT.">
+    <meta property="og:url" content="https://miyarahub.com/ar/powerwalker-ups-monitor/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="تطبيق مراقبة UPS من PowerWalker: ‏VI وVFI - UPSight">
+    <meta name="twitter:description" content="اقرأ PowerWalker UPS عبر SNMP ببطاقة NMC، أو طراز VI أو VFI عبر USB بخادم NUT.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="PowerWalker UPS monitor app, BlueWalker, PowerWalker VI, PowerWalker VFI, PowerWalker NMC card">
+    <link rel="canonical" href="https://miyarahub.com/ar/powerwalker-ups-monitor/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/powerwalker-ups-monitor/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/powerwalker-ups-monitor/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/powerwalker-ups-monitor/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/powerwalker-ups-monitor/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/powerwalker-ups-monitor/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/powerwalker-ups-monitor/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/powerwalker-ups-monitor/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/powerwalker-ups-monitor/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/powerwalker-ups-monitor/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/powerwalker-ups-monitor/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/powerwalker-ups-monitor/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/powerwalker-ups-monitor/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/powerwalker-ups-monitor/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/powerwalker-ups-monitor/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/powerwalker-ups-monitor/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/powerwalker-ups-monitor/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/powerwalker-ups-monitor/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/powerwalker-ups-monitor/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/powerwalker-ups-monitor/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/powerwalker-ups-monitor/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/powerwalker-ups-monitor/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/powerwalker-ups-monitor/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/powerwalker-ups-monitor/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/powerwalker-ups-monitor/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/powerwalker-ups-monitor/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/powerwalker-ups-monitor/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/powerwalker-ups-monitor/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/powerwalker-ups-monitor/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/powerwalker-ups-monitor/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/powerwalker-ups-monitor/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/powerwalker-ups-monitor/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "استوديو برمجيات صغير ومستقل يبني تطبيقات أصلية ومنصات ويب متكاملة ومنصات تجارة إلكترونية وأنظمة وأدوات مراقبة وتكاملات أجهزة ومسارات DevOps.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "ar", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/powerwalker-ups-monitor/#webpage", "url": "https://miyarahub.com/powerwalker-ups-monitor/", "name": "تطبيق مراقبة UPS من PowerWalker: ‏VI وVFI - UPSight", "description": "اقرأ PowerWalker UPS عبر SNMP ببطاقة NMC، أو طراز VI أو VFI عبر USB بخادم NUT.", "inLanguage": "ar", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/powerwalker-ups-monitor/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/powerwalker-ups-monitor/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/nut-server-setup/", "https://miyarahub.com/ups-battery-runtime-and-load/", "https://miyarahub.com/salicru-ups-monitor/", "https://miyarahub.com/usb-ups-monitor/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/powerwalker-ups-monitor/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "PowerWalker", "item": "https://miyarahub.com/powerwalker-ups-monitor/"}]}, {"@type": "HowTo", "@id": "https://miyarahub.com/powerwalker-ups-monitor/#howto", "name": "كيف أقرأ PowerWalker UPS عبر USB؟", "step": [{"@type": "HowToStep", "position": 1, "name": "توصيل UPS بخادم NUT", "text": "وصّل UPS بحاسوب أو NAS أو لوحة Linux صغيرة بالكابل الذي يستخدمه طرازك، وثبّت Network UPS Tools (NUT) هناك.", "url": "https://miyarahub.com/powerwalker-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 2, "name": "ضبط برنامج التشغيل", "text": "أضف UPS إلى ملف ups.conf مع برنامج التشغيل المذكور في الجدول في هذه الصفحة، ثم شغّل برنامج تشغيل NUT والخادم.", "url": "https://miyarahub.com/powerwalker-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 3, "name": "السماح لشبكتك بالوصول", "text": "لا ينصت NUT في البداية إلا على حاسوبه نفسه. أضف سطر LISTEN إلى upsd.conf وافتح منفذ TCP 3493 على ذلك الحاسوب.", "url": "https://miyarahub.com/powerwalker-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 4, "name": "إضافة الخادم في UPSight", "text": "أضف جهازًا، واختر NUT، وأدخل عنوان IP للخادم والمنفذ 3493 واسم UPS من ups.conf. شغّل «اختبار الاتصال»، ثم احفظ.", "url": "https://miyarahub.com/powerwalker-ups-monitor/#setup"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/powerwalker-ups-monitor/#faq", "url": "https://miyarahub.com/powerwalker-ups-monitor/", "mainEntity": [{"@type": "Question", "name": "هل يعمل UPSight مع PowerWalker؟", "acceptedAnswer": {"@type": "Answer", "text": "يستطيع UPSight قراءة PowerWalker UPS يقدمه خادم NUT، أو بطاقة شبكة تتبع RFC 1628. لم نختبر أيًا من الطريقتين على PowerWalker UPS."}}, {"@type": "Question", "name": "أي بطاقة PowerWalker أحتاج؟", "acceptedAnswer": {"@type": "Answer", "text": "تدرج PowerWalker بطاقة NMC لطرازات VFI RT وVFI T. أُوقف إنتاج أول بطاقة NMC، فاسأل البائع عن البطاقة الحالية التي تناسب فتحتك."}}, {"@type": "Question", "name": "هل BlueWalker وPowerWalker الشيء نفسه؟", "acceptedAnswer": {"@type": "Answer", "text": "BlueWalker هي الشركة وPowerWalker هي العلامة على جهاز UPS. في قائمة NUT، ابحث عن PowerWalker."}}, {"@type": "Question", "name": "يعرض طراز VI لدي الشحن دون مدة التشغيل. لماذا؟", "acceptedAnswer": {"@type": "Answer", "text": "كثير من الطرازات التفاعلية مع الخط ذات بروتوكول USB البسيط لا ترسل مدة التشغيل. يستطيع NUT تقديرها إذا أضفت قيم معايرة مدة التشغيل إلى ups.conf."}}, {"@type": "Question", "name": "هل يمكنني استخدام برنامج PowerWalker وUPSight معًا؟", "acceptedAnswer": {"@type": "Answer", "text": "فقط إذا لم يحتج كلاهما إلى منفذ USB نفسه. برنامج واحد يملك اتصال USB. وعندما يتولاه NUT، تستطيع التطبيقات الأخرى القراءة من خادم NUT."}}, {"@type": "Question", "name": "هل يظهر وضع ECO في UPSight؟", "acceptedAnswer": {"@type": "Answer", "text": "يعرض UPSight حالة الطاقة التي يُبلغ عنها UPS. إذا أبلغ برنامج التشغيل عن ECO على أنه طاقة خط عادية فقط، فلا يستطيع UPSight التمييز."}}, {"@type": "Question", "name": "أي برنامج تشغيل يناسب PowerWalker VI 1200 SHL؟", "acceptedAnswer": {"@type": "Answer", "text": "يدرجه NUT مع usbhid-ups. أما طرازات VI الأقدم التي ليس في اسمها SH فتُدرج في الغالب مع برامج تشغيل blazer."}}, {"@type": "Question", "name": "هل يستطيع UPSight قراءة PowerWalker عبر Synology NAS؟", "acceptedAnswer": {"@type": "Answer", "text": "إذا تعرّف NAS على UPS، فنعم. عندئذ يشاركه NAS بوصفه خادم NUT بالاسم ups."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/ar/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="شعار MiyaraHub"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="القائمة"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="اللغة">
+            <li><a href="/ar/" onclick="closeNav()">الرئيسية</a></li>
+            <li><a href="/ar/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#setup" onclick="closeNav()">الإعداد</a></li>
+            <li><a href="#faq" onclick="closeNav()">الأسئلة الشائعة</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/ar/">MiyaraHub</a> / <a href="/ar/upsight/">UPSight</a> / PowerWalker</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · PowerWalker VI وVFI</span><span class="h1t">راقب PowerWalker UPS من هاتفك.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">تبيع PowerWalker، التي تصنعها BlueWalker، بطاقات شبكة تذكر RFC 1628، أي قاعدة UPS-MIB القياسية. وفي الطرازات المنزلية منفذ USB ويمكن قراءتها عبر NUT.</p>
+            <div class="store-row"><a class="btn primary" href="/ar/upsight/">اطّلع على UPSight</a></div>
+        </div>
+    </header>
+
+    <section id="setup" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">الإعداد</div><h2 class="sec-title">كيف أقرأ PowerWalker UPS عبر USB؟</h2><p class="sec-desc">معظم مالكي PowerWalker لديهم طراز USB، وهذه طريقة NUT.</p></div>
+            <div class="steps">
+                <div class="step fade"><div class="n">1</div><h3>توصيل UPS بخادم NUT</h3><p>وصّل UPS بحاسوب أو NAS أو لوحة Linux صغيرة بالكابل الذي يستخدمه طرازك، وثبّت Network UPS Tools (NUT) هناك.</p></div>
+                <div class="step fade"><div class="n">2</div><h3>ضبط برنامج التشغيل</h3><p>أضف UPS إلى ملف ups.conf مع برنامج التشغيل المذكور في الجدول في هذه الصفحة، ثم شغّل برنامج تشغيل NUT والخادم.</p></div>
+                <div class="step fade"><div class="n">3</div><h3>السماح لشبكتك بالوصول</h3><p>لا ينصت NUT في البداية إلا على حاسوبه نفسه. أضف سطر LISTEN إلى upsd.conf وافتح منفذ TCP 3493 على ذلك الحاسوب.</p></div>
+                <div class="step fade"><div class="n">4</div><h3>إضافة الخادم في UPSight</h3><p>أضف جهازًا، واختر NUT، وأدخل عنوان IP للخادم والمنفذ 3493 واسم UPS من ups.conf. شغّل «اختبار الاتصال»، ثم احفظ.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="card">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">بطاقة شبكة</div><h2 class="sec-title">هل يستطيع UPSight قراءة بطاقة PowerWalker NMC مباشرةً؟</h2><p class="sec-desc">تذكر أوراق بيانات PowerWalker لبطاقات NMC وMini NMC وSNMP Manager الأقدم جميعها RFC 1628.</p></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>نظريًا، نعم</h4><p>لدى UPSight برنامج تشغيل عام لـ RFC 1628. فعّل SNMP على البطاقة، واضبط سلسلة مجتمع للقراءة، وأضف عنوان البطاقة. لم نختبر أي واحدة.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>انتبه إلى إصدار SNMP</h4><p>تذكر أوراق بيانات NMC وMini NMC الإصدارين SNMP v1 وv3. ويذكر SNMP Manager الأقدم v1 وv2. اختر إصدارًا يعرفه الطرفان.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="models" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">الطرازات</div><h2 class="sec-title">ما طرازات PowerWalker التي يدرجها NUT؟</h2><p class="sec-desc">يشير الاسمان VI وVFI إلى الطرازات التفاعلية مع الخط وطرازات أونلاين.</p></div>
+            <div class="tbl"><table data-nut-models="23">
+                <thead><tr><th>الطراز</th><th>الاتصال</th><th>برنامج تشغيل NUT</th></tr></thead>
+                <tbody>
+                <tr><td><code>Line-Interactive VI 1000</code></td><td>تسلسلي</td><td><code>blazer_ser</code></td></tr>
+                <tr><td><code>Line-Interactive VI 400/800</code></td><td>تسلسلي</td><td><code>blazer_ser</code></td></tr>
+                <tr><td><code>Line-Interactive VI 600</code></td><td>تسلسلي</td><td><code>blazer_ser</code></td></tr>
+                <tr><td><code>Line-Interactive VI 600 SE</code></td><td>USB</td><td><code>blazer_usb</code></td></tr>
+                <tr><td><code>Line-Interactive VI 800 SE</code></td><td>USB</td><td><code>blazer_usb</code></td></tr>
+                <tr><td><code>Line-Interactive VI 1400</code></td><td>USB</td><td><code>blazer_usb</code></td></tr>
+                <tr><td><code>Line-Interactive VI 2000</code></td><td>USB</td><td><code>blazer_usb</code></td></tr>
+                <tr><td><code>Line-Interactive VI 850 LCD</code></td><td>USB</td><td><code>blazer_usb</code></td></tr>
+                <tr><td><code>Online VFI 1000RT/1500RT/2000RT/3000RT/6000RT/10000RT LCD</code></td><td>USB</td><td><code>blazer_usb</code></td></tr>
+                <tr><td><code>Line-Interactive VI 1000RT/1500RT/2000RT/3000RT LCD</code></td><td>USB</td><td><code>blazer_usb</code></td></tr>
+                <tr><td><code>VFI 1000 CG PF1</code></td><td>غير مذكور</td><td><code>nutdrv_qx</code></td></tr>
+                <tr><td><code>VFI 2000 TGS</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>VI 650 SH</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>VI 650/850 SHL</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>VI 1200 SHL</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>VI 2200 SHL</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>VI 1200 SH</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>VI 2200 SH</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>Basic VI 1000 SB</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>PR1500LCDRT2U</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>VI 3000 SCL</code></td><td>USB</td><td><code>blazer_usb</code></td></tr>
+                <tr><td><code>VI 750T/HID</code></td><td>USB</td><td><code>usbhid-ups</code></td></tr>
+                <tr><td><code>(various)</code></td><td>تسلسلي</td><td><code>nutdrv_hashx</code></td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="nut-config">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">ملفات NUT</div><h2 class="sec-title">كيف يبدو الإدخال في ups.conf؟</h2><p class="sec-desc">تتوزع طرازات VI وVFI على عدة برامج تشغيل NUT، لذا انسخ برنامج التشغيل من الجدول.</p></div>
+            <pre class="conf">[powerwalker]
+    driver = usbhid-ups
+    port = auto
+    desc = "PowerWalker VI 1200 SHL"</pre>
+        </div>
+    </section>
+
+    <section id="proof" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">ما مدى التأكد من هذا؟</div><h2 class="sec-title">ما الذي اختبرناه، وما الذي لم نختبره؟</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>الأدلة الخاصة بهذه العلامة</h4><p>توثّق الشركة المصنّعة قاعدة UPS-MIB القياسية لبطاقة الشبكة الخاصة بها، ويقرأ UPSight تلك القاعدة. ولم يُختبر على UPS من هذه العلامة.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>ما الذي وصّلناه</h4><p>اختُبر UPSight مع CyberPower PR1500RTXL2UC عبر SNMP v1 وv2c، ومع CyberPower PR1500RT2U عبر خادم NUT على Synology NAS. استخدم كلا الاختبارين تطبيق Android.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>من أين تأتي قائمة الطرازات</h4><p>القائمة في هذه الصفحة منسوخة من قائمة برامج التشغيل في NUT 2.8.5. وهي تبين أي برنامج تشغيل تستخدمه مع NUT. وليست قائمة بطرازات جرّبناها.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="app">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">التطبيق</div><h2 class="sec-title">ما الذي أحصل عليه مع UPSight؟</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>التنبيهات</h4><p>ينبهك UPSight إلى انقطاع الطاقة وانخفاض البطارية وارتفاع الحمل والأعطال أثناء فتح التطبيق. وابتداءً من الإصدار 2.1.0 يفحص أيضًا في الخلفية: كل 15 دقيقة تقريبًا على Android، وعندما يسمح النظام بذلك على iPhone وiPad، وأثناء تشغيل التطبيق على Mac. أما Windows فلا يدعم الفحص في الخلفية.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>شبكتك، دون حساب</h4><p>يتحدث UPSight مع UPS أو خادم NUT مباشرةً. لا يوجد حساب ولا سحابة بينهما. وللوصول من الخارج استخدم VPN.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>سعر واحد</h4><p>$9.99 مرة واحدة لكل متجر. لا اشتراك، ولا إعلانات، ولا عمليات شراء داخل التطبيق.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">الأسئلة الشائعة</div><h2 class="sec-title">الأسئلة الشائعة.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">هل يعمل UPSight مع PowerWalker؟ <span class="arw">+</span></div><div class="a"><div class="a-in">يستطيع UPSight قراءة PowerWalker UPS يقدمه خادم NUT، أو بطاقة شبكة تتبع RFC 1628. لم نختبر أيًا من الطريقتين على PowerWalker UPS.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">أي بطاقة PowerWalker أحتاج؟ <span class="arw">+</span></div><div class="a"><div class="a-in">تدرج PowerWalker بطاقة NMC لطرازات VFI RT وVFI T. أُوقف إنتاج أول بطاقة NMC، فاسأل البائع عن البطاقة الحالية التي تناسب فتحتك.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">هل BlueWalker وPowerWalker الشيء نفسه؟ <span class="arw">+</span></div><div class="a"><div class="a-in">BlueWalker هي الشركة وPowerWalker هي العلامة على جهاز UPS. في قائمة NUT، ابحث عن PowerWalker.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">يعرض طراز VI لدي الشحن دون مدة التشغيل. لماذا؟ <span class="arw">+</span></div><div class="a"><div class="a-in">كثير من الطرازات التفاعلية مع الخط ذات بروتوكول USB البسيط لا ترسل مدة التشغيل. يستطيع NUT تقديرها إذا أضفت قيم معايرة مدة التشغيل إلى ups.conf.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">هل يمكنني استخدام برنامج PowerWalker وUPSight معًا؟ <span class="arw">+</span></div><div class="a"><div class="a-in">فقط إذا لم يحتج كلاهما إلى منفذ USB نفسه. برنامج واحد يملك اتصال USB. وعندما يتولاه NUT، تستطيع التطبيقات الأخرى القراءة من خادم NUT.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">هل يظهر وضع ECO في UPSight؟ <span class="arw">+</span></div><div class="a"><div class="a-in">يعرض UPSight حالة الطاقة التي يُبلغ عنها UPS. إذا أبلغ برنامج التشغيل عن ECO على أنه طاقة خط عادية فقط، فلا يستطيع UPSight التمييز.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">أي برنامج تشغيل يناسب PowerWalker VI 1200 SHL؟ <span class="arw">+</span></div><div class="a"><div class="a-in">يدرجه NUT مع usbhid-ups. أما طرازات VI الأقدم التي ليس في اسمها SH فتُدرج في الغالب مع برامج تشغيل blazer.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">هل يستطيع UPSight قراءة PowerWalker عبر Synology NAS؟ <span class="arw">+</span></div><div class="a"><div class="a-in">إذا تعرّف NAS على UPS، فنعم. عندئذ يشاركه NAS بوصفه خادم NUT بالاسم ups.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">اقرأ المزيد</div><h2 class="sec-title">أدلة ذات صلة</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/ar/nut-server-setup/">إعداد خادم NUT لتطبيق UPS</a></h4><p>أعدّ خادم NUT على Linux ليتمكن تطبيق من قراءة UPS: ups.conf وupsd.conf وLISTEN والمنفذ 3493 ومستخدم للقراءة فقط.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/ar/ups-battery-runtime-and-load/">شرح مدة تشغيل UPS والحمل والبطارية</a></h4><p>كم يدوم UPS؟ ما معنى الشحن ومدة التشغيل والحمل وVA والواط، ولماذا يقفز رقم مدة التشغيل.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/ar/salicru-ups-monitor/">تطبيق مراقبة UPS من Salicru: ‏SPS وSLC TWIN</a></h4><p>اقرأ Salicru SLC TWIN عبر SNMP ببطاقة NIMBUS، أو طراز SPS عبر USB بخادم NUT.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/ar/usb-ups-monitor/">راقب UPS بوصلة USB من هاتفك</a></h4><p>لا يستطيع الهاتف قراءة UPS عبر كابل USB. شاركه عبر خادم NUT أو NAS، ثم راقبه على هاتفك باستخدام UPSight.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">من المطوّر نفسه</div><h2 class="sec-title">تطبيقات أخرى من MiyaraHub</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/ar/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>التقييم <span class="dev-rate" data-app="avr-maestro">4.8 من 424 تقييمًا</span> عبر Google Play وApp Store وMicrosoft Store، حتى ديسمبر 2026.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/ar/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>التقييم <span class="dev-rate" data-app="projector-pilot">5.0 من 2 من التقييمات</span> عبر App Store وMicrosoft Store، حتى ديسمبر 2026.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/ar/synology-manager/">Syno Manager</a></h4><p>التقييم <span class="dev-rate" data-app="synology-manager">4.5 من 14 تقييمًا</span> على App Store، حتى ديسمبر 2026.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>إشعار قانوني وإشعار العلامات التجارية</h3>
+            <p>UPSight تطبيق مستقل من طرف ثالث، طوّرته ونشرته MiyaraHub Technologies LLC. لم تُنشئه BlueWalker ولا CyberPower ولا Eaton ولا APC ولا Schneider Electric ولا Tripp Lite ولا Vertiv ولا Synology ولا أي شركة مصنّعة أخرى، وليس تابعًا لها ولا معتمدًا منها ولا برعايتها ولا مرتبطًا بها رسميًا.</p>
+            <p>«PowerWalker» و«CyberPower» و«Eaton» و«APC» و«Back-UPS» و«Smart-UPS» و«Tripp Lite» و«Vertiv» و«Liebert» و«Synology» و«DiskStation» وجميع أسماء المنتجات والشعارات ذات الصلة هي علامات تجارية أو علامات تجارية مسجّلة لأصحابها، وتُستخدم هنا لأغراض التعريف والتوافق فقط.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>هل أنت مستعد لمراقبة طاقتك؟</h2>
+            <p>احصل على UPSight على منصتك المفضلة - عملية شراء لمرة واحدة بسعر $9.99، دون اشتراك.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dpowerwalker-ups-monitor" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. جميع الحقوق محفوظة.</div>
+            <ul>
+                <li><a href="/ar/">الرئيسية</a></li>
+                <li><a href="/ar/support/">الدعم</a></li>
+                <li><a href="/ar/privacy.html">الخصوصية</a></li>
+                <li><a href="/ar/terms.html">الشروط</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="تطبيقات MiyaraHub"><span class="fa-h">التطبيقات</span><a href="/ar/avr-maestro/">AVR Maestro</a><a href="/ar/avr-maestro-onkyo-pioneer/">AVR Maestro لأجهزة Onkyo وPioneer</a><a href="/ar/synology-manager/">Syno Manager</a><a href="/ar/upsight/">UPSight</a><a href="/ar/fury-path/">FuryPath</a><a href="/ar/uc-remote/">UC Remote</a><a href="/ar/almanox/">Almanox</a><a href="/ar/nexus-deck/">NexusDeck</a><a href="/ar/avr-maestro-mc/">AVR Maestro MC</a><a href="/ar/network-deck/">Network Deck</a><a href="/ar/projector-pilot/">Projector Pilot PJLink & VP21</a><a href="/ar/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/ar/elan-audio-lab/">Elan Audio Lab</a><a href="/ar/support/">الدعم</a></div>
+    <p class="foot-tm">تطبيقات MiyaraHub مستقلة، وهي غير تابعة لمصنّعي الأجهزة والخدمات التي تعمل معها ولا معتمدة منهم ولا مرعية من جانبهم. جميع العلامات التجارية مملوكة لأصحابها. <a href="/ar/#legal">إشعار العلامات التجارية</a> &middot; <a href="/ar/accessibility.html">إمكانية الوصول</a> &middot; <a href="/ar/legal-notice.html">الإشعار القانوني</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

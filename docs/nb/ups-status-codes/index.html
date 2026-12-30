@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="nb" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UPS-statuskoder: OL, OB, LB, RB forklart</title>
+    <meta name="description" content="Hva OL, OB, LB, RB, CHRG, BYPASS og andre NUT-statuskoder betyr, og hva du bør gjøre med hver av dem.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="nb_NO">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="UPS-statuskoder: OL, OB, LB, RB forklart">
+    <meta property="og:description" content="Hva OL, OB, LB, RB, CHRG, BYPASS og andre NUT-statuskoder betyr, og hva du bør gjøre med hver av dem.">
+    <meta property="og:url" content="https://miyarahub.com/nb/ups-status-codes/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="UPS-statuskoder: OL, OB, LB, RB forklart">
+    <meta name="twitter:description" content="Hva OL, OB, LB, RB, CHRG, BYPASS og andre NUT-statuskoder betyr, og hva du bør gjøre med hver av dem.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="UPS status OL, UPS status OB, OL CHRG, OB DISCHRG, LB low battery, RB replace battery, NUT ups.status">
+    <link rel="canonical" href="https://miyarahub.com/nb/ups-status-codes/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/ups-status-codes/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/ups-status-codes/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/ups-status-codes/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/ups-status-codes/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/ups-status-codes/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/ups-status-codes/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/ups-status-codes/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/ups-status-codes/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/ups-status-codes/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/ups-status-codes/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/ups-status-codes/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/ups-status-codes/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/ups-status-codes/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/ups-status-codes/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/ups-status-codes/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/ups-status-codes/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/ups-status-codes/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/ups-status-codes/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/ups-status-codes/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/ups-status-codes/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/ups-status-codes/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/ups-status-codes/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/ups-status-codes/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/ups-status-codes/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/ups-status-codes/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/ups-status-codes/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/ups-status-codes/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/ups-status-codes/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/ups-status-codes/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/ups-status-codes/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/ups-status-codes/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Et lite, uavhengig programvarestudio som bygger native apper, fullstack-nettløsninger og e-handelsplattformer, system- og overvåkingsverktøy, enhetsintegrasjoner og DevOps-pipelines.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "nb", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/ups-status-codes/#webpage", "url": "https://miyarahub.com/ups-status-codes/", "name": "UPS-statuskoder: OL, OB, LB, RB forklart", "description": "Hva OL, OB, LB, RB, CHRG, BYPASS og andre NUT-statuskoder betyr, og hva du bør gjøre med hver av dem.", "inLanguage": "nb", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/ups-status-codes/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/ups-status-codes/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/ups-glossary/", "https://miyarahub.com/ups-power-failure-alerts/", "https://miyarahub.com/nut-client-app/", "https://miyarahub.com/ups-battery-runtime-and-load/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/ups-status-codes/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Hjem", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "Statuskoder", "item": "https://miyarahub.com/ups-status-codes/"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/ups-status-codes/#faq", "url": "https://miyarahub.com/ups-status-codes/", "mainEntity": [{"@type": "Question", "name": "Hva betyr OL CHRG?", "acceptedAnswer": {"@type": "Answer", "text": "UPS-en har strøm fra veggen og lader batteriet. Du ser det etter et strømbrudd. Det bør gå over til bare OL etter noen timer."}}, {"@type": "Question", "name": "Hva betyr OB DISCHRG?", "acceptedAnswer": {"@type": "Answer", "text": "UPS-en går på batteri, og batteriet blir tommere. Dette er et virkelig strømbrudd, eller noen har trukket ut pluggen."}}, {"@type": "Question", "name": "Hva er forskjellen på LB og OB?", "acceptedAnswer": {"@type": "Answer", "text": "OB sier at UPS-en går på batteri. LB sier at batteriet er nesten tomt. OB LB sammen betyr at du har svært lite tid."}}, {"@type": "Question", "name": "UPS-en min viser RB, men den virker. Kan jeg overse det?", "acceptedAnswer": {"@type": "Answer", "text": "Nei. Den virker fordi strømmen er på. RB betyr at den siste testen fant et svakt batteri, og UPS-en kan slå seg av ved neste strømbrudd."}}, {"@type": "Question", "name": "Hvorfor viser UPS-en min BOOST hver kveld?", "acceptedAnswer": {"@type": "Answer", "text": "Spenningen i området ditt faller når mange bruker strøm. UPS-en løfter den uten å bruke batteriet. Skjer det hele tiden, bør du si fra til strømselskapet."}}, {"@type": "Question", "name": "Hvordan ser jeg selve koden?", "acceptedAnswer": {"@type": "Answer", "text": "Kjør upsc med navnet på UPS-en på NUT-serveren og se etter ups.status."}}, {"@type": "Question", "name": "Sender en statusendring et varsel?", "acceptedAnswer": {"@type": "Answer", "text": "Strømbrudd, strømmen tilbake, lavt batteri, høy belastning, feil og alarmer kan gjøre det. Boost og trim gjør det ikke. Det er normalt arbeid for en UPS, og UPSight viser den som online."}}, {"@type": "Question", "name": "Hvorfor ser jeg ALARM i statusen?", "acceptedAnswer": {"@type": "Answer", "text": "UPS-en melder et problem som ikke har en egen kode. Verdien ups.alarm på NUT-serveren har teksten. UPSight viser ikke denne teksten."}}, {"@type": "Question", "name": "Er OL TRIM et problem?", "acceptedAnswer": {"@type": "Answer", "text": "Ikke i seg selv. Spenningen fra veggen er høy, og UPS-en senker den. Varer det i flere dager, bør du spørre en elektriker."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/nb/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="MiyaraHub-logo"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="Meny"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="Språk">
+            <li><a href="/nb/" onclick="closeNav()">Hjem</a></li>
+            <li><a href="/nb/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#codes" onclick="closeNav()">Koder</a></li>
+            <li><a href="#faq" onclick="closeNav()">FAQ</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/nb/">MiyaraHub</a> / <a href="/nb/upsight/">UPSight</a> / Statuskoder</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · NUT ups.status</span><span class="h1t">UPS-statuskoder: hva OL, OB og LB betyr.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">En NUT-server beskriver en UPS med korte koder i verdien ups.status. Det kan være flere samtidig, for eksempel OL CHRG. UPSight leser de viktigste: OL, OB, LB, RB, CHRG og FSD.</p>
+            <div class="store-row"><a class="btn primary" href="/nb/upsight/">Se UPSight</a></div>
+        </div>
+    </header>
+
+    <section id="codes" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Koder</div><h2 class="sec-title">Hva betyr hver kode?</h2><p class="sec-desc">Kodene er definert av Network UPS Tools-prosjektet.</p></div>
+            <div class="tbl"><table>
+                <thead><tr><th>Kode</th><th>Betydning</th><th>Hva du gjør</th></tr></thead>
+                <tbody>
+                <tr><td><code>OL</code></td><td>På nett: UPS-en har strøm fra veggen</td><td>Ingenting</td></tr>
+                <tr><td><code>OB</code></td><td>På batteri: strømmen fra veggen er borte eller dårlig</td><td>Lagre arbeidet og følg med på driftstiden</td></tr>
+                <tr><td><code>LB</code></td><td>Lavt batteri</td><td>Slå av enhetene nå</td></tr>
+                <tr><td><code>HB</code></td><td>Høyt batteri: ladenivået er over øvre grense</td><td>Sjekk UPS-en hvis det vedvarer</td></tr>
+                <tr><td><code>RB</code></td><td>Bytt batteriet</td><td>Test på nytt, og bestill deretter et nytt batteri</td></tr>
+                <tr><td><code>CHRG</code></td><td>Batteriet lades</td><td>Ingenting</td></tr>
+                <tr><td><code>DISCHRG</code></td><td>Batteriet utlades</td><td>Normalt sammen med OB</td></tr>
+                <tr><td><code>BYPASS</code></td><td>Strømmen går forbi elektronikken i UPS-en, uten beskyttelse</td><td>Finn ut hvorfor, med mindre du slo det på selv</td></tr>
+                <tr><td><code>CAL</code></td><td>En driftstidskalibrering pågår</td><td>Vent til den er ferdig</td></tr>
+                <tr><td><code>OVER</code></td><td>Overbelastning</td><td>Koble fra en enhet</td></tr>
+                <tr><td><code>TRIM</code></td><td>UPS-en senker en høy spenning</td><td>Normalt i kort tid</td></tr>
+                <tr><td><code>BOOST</code></td><td>UPS-en hever en lav spenning</td><td>Normalt i kort tid</td></tr>
+                <tr><td><code>OFF</code></td><td>Utgangen på UPS-en er av</td><td>Slå den på på UPS-en</td></tr>
+                <tr><td><code>FSD</code></td><td>Tvungen avslåing: serveren ber klientene sine om å stoppe</td><td>Ingenting, avslåingen har startet</td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="snmp">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Over SNMP</div><h2 class="sec-title">Hva med kort som ikke bruker disse kodene?</h2><p class="sec-desc">Et nettverkskort sender tall i stedet for bokstaver.</p></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Samme idé, annen form</h4><p><a href="/nb/ups-mib-rfc-1628/">Standarden UPS-MIB</a> har normal, bypass, batteri, booster og reducer for kilden til utgangen. UPSight viser begge typene som online, på batteri, feil, standby eller ukjent. Den navngir ikke bypass, boost eller trim.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Ukjent er også en tilstand</h4><p>Fra versjon 2.1.0 vises en status som ikke ble lest, som ukjent og aldri som frisk.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="app" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Appen</div><h2 class="sec-title">Hva får jeg med UPSight?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Varsler</h4><p>UPSight varsler deg om strømbrudd, lavt batteri, høy belastning og feil mens appen er åpen. Fra versjon 2.1.0 sjekker den også i bakgrunnen: omtrent hvert 15. minutt på Android, når systemet tillater det på iPhone og iPad, og mens appen kjører på en Mac. Windows har ingen bakgrunnssjekk.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Nettverket ditt, ingen konto</h4><p>UPSight snakker direkte med UPS-en eller NUT-serveren. Det er ingen konto og ingen sky imellom. Bruk VPN for tilgang utenfra.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Én pris</h4><p>$9.99 én gang per butikk. Ingen abonnement, ingen reklame og ingen kjøp inne i appen.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>Testet maskinvare</h4><p>UPSight er testet med en CyberPower PR1500RTXL2UC over SNMP v1 og v2c, og med en CyberPower PR1500RT2U via en NUT-server på en Synology NAS. Begge testene ble gjort med Android-appen.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">FAQ</div><h2 class="sec-title">Ofte stilte spørsmål.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Hva betyr OL CHRG? <span class="arw">+</span></div><div class="a"><div class="a-in">UPS-en har strøm fra veggen og lader batteriet. Du ser det etter et strømbrudd. Det bør gå over til bare OL etter noen timer.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Hva betyr OB DISCHRG? <span class="arw">+</span></div><div class="a"><div class="a-in">UPS-en går på batteri, og batteriet blir tommere. Dette er et virkelig strømbrudd, eller noen har trukket ut pluggen.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Hva er forskjellen på LB og OB? <span class="arw">+</span></div><div class="a"><div class="a-in">OB sier at UPS-en går på batteri. LB sier at batteriet er nesten tomt. OB LB sammen betyr at du har svært lite tid.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">UPS-en min viser RB, men den virker. Kan jeg overse det? <span class="arw">+</span></div><div class="a"><div class="a-in">Nei. Den virker fordi strømmen er på. RB betyr at den siste testen fant et svakt batteri, og UPS-en kan slå seg av ved neste strømbrudd.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Hvorfor viser UPS-en min BOOST hver kveld? <span class="arw">+</span></div><div class="a"><div class="a-in">Spenningen i området ditt faller når mange bruker strøm. UPS-en løfter den uten å bruke batteriet. Skjer det hele tiden, bør du si fra til strømselskapet.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Hvordan ser jeg selve koden? <span class="arw">+</span></div><div class="a"><div class="a-in">Kjør upsc med navnet på UPS-en på NUT-serveren og se etter ups.status.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Sender en statusendring et varsel? <span class="arw">+</span></div><div class="a"><div class="a-in">Strømbrudd, strømmen tilbake, lavt batteri, høy belastning, feil og alarmer kan gjøre det. Boost og trim gjør det ikke. Det er normalt arbeid for en UPS, og UPSight viser den som online.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Hvorfor ser jeg ALARM i statusen? <span class="arw">+</span></div><div class="a"><div class="a-in">UPS-en melder et problem som ikke har en egen kode. Verdien ups.alarm på NUT-serveren har teksten. UPSight viser ikke denne teksten.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Er OL TRIM et problem? <span class="arw">+</span></div><div class="a"><div class="a-in">Ikke i seg selv. Spenningen fra veggen er høy, og UPS-en senker den. Varer det i flere dager, bør du spørre en elektriker.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Les mer</div><h2 class="sec-title">Relaterte guider</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/nb/ups-glossary/">UPS-ordliste: VA, AVR, driftstid og mer</a></h4><p>Korte forklaringer av UPS-ord: VA, watt, AVR, line-interactive, dobbeltkonvertering, driftstid, MIB, OID, NUT og mer.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/nb/ups-power-failure-alerts/">UPS-varsler om strømbrudd på telefonen</a></h4><p>Hvilke UPS-varsler UPSight sender, når de kommer på Android, iPhone, Mac og Windows, og hvordan du angir grensene.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/nb/nut-client-app/">NUT-klientapp for telefon og PC</a></h4><p>NUT-klient for iPhone, iPad, Android, Mac og Windows. Legg til en Network UPS Tools-server med IP, port 3493 og UPS-navn.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/nb/ups-battery-runtime-and-load/">UPS-driftstid, belastning og batteri forklart</a></h4><p>Hvor lenge varer en UPS? Hva ladenivå, driftstid, belastning, VA og watt betyr, og hvorfor driftstiden hopper.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Fra samme utvikler</div><h2 class="sec-title">Andre apper fra MiyaraHub</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/nb/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>Vurdert til <span class="dev-rate" data-app="avr-maestro">4.8 av 424 vurderinger</span> samlet på Google Play, App Store og Microsoft Store, per desember 2026.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/nb/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>Vurdert til <span class="dev-rate" data-app="projector-pilot">5.0 av 2 vurderinger</span> samlet på App Store og Microsoft Store, per desember 2026.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/nb/synology-manager/">Syno Manager</a></h4><p>Vurdert til <span class="dev-rate" data-app="synology-manager">4.5 av 14 vurderinger</span> på App Store, per desember 2026.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>Juridisk merknad &amp; varemerker</h3>
+            <p>UPSight er en uavhengig tredjepartsapp utviklet og utgitt av MiyaraHub Technologies LLC. Den er ikke laget av, tilknyttet, godkjent av, sponset av eller offisielt knyttet til CyberPower, Eaton, APC, Schneider Electric, Tripp Lite, Vertiv, Synology eller noen annen produsent.</p>
+            <p>«CyberPower», «Eaton», «APC», «Back-UPS», «Smart-UPS», «Tripp Lite», «Vertiv», «Liebert», «Synology», «DiskStation» og alle tilhørende produktnavn og logoer er varemerker eller registrerte varemerker som tilhører sine respektive eiere, og brukes her utelukkende for identifikasjon og kompatibilitet.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>Klar til å holde øye med strømmen?</h2>
+            <p>Få UPSight på plattformen du foretrekker - et engangskjøp på $9.99, uten abonnement.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dups-status-codes" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. Med enerett.</div>
+            <ul>
+                <li><a href="/nb/">Hjem</a></li>
+                <li><a href="/nb/support/">Support</a></li>
+                <li><a href="/nb/privacy.html">Personvern</a></li>
+                <li><a href="/nb/terms.html">Vilkår</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="MiyaraHub-apper"><span class="fa-h">Apper</span><a href="/nb/avr-maestro/">AVR Maestro</a><a href="/nb/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/nb/synology-manager/">Syno Manager</a><a href="/nb/upsight/">UPSight</a><a href="/nb/fury-path/">FuryPath</a><a href="/nb/uc-remote/">UC Remote</a><a href="/nb/almanox/">Almanox</a><a href="/nb/nexus-deck/">NexusDeck</a><a href="/nb/avr-maestro-mc/">AVR Maestro MC</a><a href="/nb/network-deck/">Network Deck</a><a href="/nb/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/nb/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/nb/elan-audio-lab/">Elan Audio Lab</a><a href="/nb/support/">Support</a></div>
+    <p class="foot-tm">MiyaraHub-appene er uavhengige og er ikke tilknyttet, godkjent eller sponset av produsentene av maskinvaren og tjenestene de fungerer sammen med. Alle varemerker tilhører sine respektive eiere. <a href="/nb/#legal">Varemerkemerknad</a> &middot; <a href="/nb/accessibility.html">Tilgjengelighet</a> &middot; <a href="/nb/legal-notice.html">Juridisk merknad</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

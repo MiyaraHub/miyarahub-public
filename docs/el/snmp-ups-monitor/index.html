@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="el" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Εφαρμογή παρακολούθησης UPS SNMP v1, v2c, v3 - UPSight</title>
+    <meta name="description" content="Παρακολουθήστε κάρτα δικτύου UPS μέσω SNMP από τηλέφωνο ή υπολογιστή. Εξηγούνται διεύθυνση, community, θύρα UDP 161 και εκδόσεις.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="el_GR">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="Εφαρμογή παρακολούθησης UPS SNMP v1, v2c, v3 - UPSight">
+    <meta property="og:description" content="Παρακολουθήστε κάρτα δικτύου UPS μέσω SNMP από τηλέφωνο ή υπολογιστή. Εξηγούνται διεύθυνση, community, θύρα UDP 161 και εκδόσεις.">
+    <meta property="og:url" content="https://miyarahub.com/el/snmp-ups-monitor/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Εφαρμογή παρακολούθησης UPS SNMP v1, v2c, v3 - UPSight">
+    <meta name="twitter:description" content="Παρακολουθήστε κάρτα δικτύου UPS μέσω SNMP από τηλέφωνο ή υπολογιστή. Εξηγούνται διεύθυνση, community, θύρα UDP 161 και εκδόσεις.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="SNMP UPS monitor, UPS SNMP app, SNMP v3 UPS, UPS community string, UDP 161, UPS network card">
+    <link rel="canonical" href="https://miyarahub.com/el/snmp-ups-monitor/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/snmp-ups-monitor/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/snmp-ups-monitor/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Μικρό, ανεξάρτητο στούντιο λογισμικού που δημιουργεί native εφαρμογές, full-stack web πλατφόρμες και πλατφόρμες ηλεκτρονικού εμπορίου, εργαλεία συστημάτων και παρακολούθησης, ενσωματώσεις συσκευών και pipelines DevOps.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "el", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/snmp-ups-monitor/#webpage", "url": "https://miyarahub.com/snmp-ups-monitor/", "name": "Εφαρμογή παρακολούθησης UPS SNMP v1, v2c, v3 - UPSight", "description": "Παρακολουθήστε κάρτα δικτύου UPS μέσω SNMP από τηλέφωνο ή υπολογιστή. Εξηγούνται διεύθυνση, community, θύρα UDP 161 και εκδόσεις.", "inLanguage": "el", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/snmp-ups-monitor/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/snmp-ups-monitor/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/ups-mib-rfc-1628/", "https://miyarahub.com/snmp-ups-not-responding/", "https://miyarahub.com/enable-snmp-cyberpower-rmcard/", "https://miyarahub.com/snmp-vs-nut/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/snmp-ups-monitor/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Αρχική", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "SNMP", "item": "https://miyarahub.com/snmp-ups-monitor/"}]}, {"@type": "HowTo", "@id": "https://miyarahub.com/snmp-ups-monitor/#howto", "name": "Πώς προσθέτω ένα UPS μέσω SNMP;", "step": [{"@type": "HowToStep", "position": 1, "name": "Ενεργοποιήστε το SNMP στην κάρτα", "text": "Πολλές κάρτες παραδίδονται με το SNMP ανενεργό ή επιτρέπουν μόνο τις διευθύνσεις της λίστας. Ανοίξτε την ιστοσελίδα της κάρτας και ενεργοποιήστε την πρόσβαση ανάγνωσης.", "url": "https://miyarahub.com/snmp-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 2, "name": "Σημειώστε τρία πράγματα", "text": "Χρειάζεστε τη διεύθυνση IP της κάρτας, την έκδοση SNMP και την community ανάγνωσης. Για v3 χρειάζεστε τον χρήστη και τα κλειδιά του αντί για community.", "url": "https://miyarahub.com/snmp-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 3, "name": "Προσθέστε τη συσκευή", "text": "Στο UPSight προσθέστε μια συσκευή, επιλέξτε την έκδοση και εισαγάγετε τις τιμές. Αφήστε τη θύρα στο 161, εκτός αν την αλλάξατε στην κάρτα.", "url": "https://miyarahub.com/snmp-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 4, "name": "Δοκιμή και αποθήκευση", "text": "Η «Δοκιμή σύνδεσης» βρίσκει τη μάρκα και επιλέγει το πρόγραμμα οδήγησης. Αποθηκεύστε και το UPS εμφανίζεται στον πίνακα ελέγχου.", "url": "https://miyarahub.com/snmp-ups-monitor/#setup"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/snmp-ups-monitor/#faq", "url": "https://miyarahub.com/snmp-ups-monitor/", "mainEntity": [{"@type": "Question", "name": "Τι είναι μια SNMP community;", "acceptedAnswer": {"@type": "Answer", "text": "Ένα σύντομο κείμενο που λειτουργεί σαν κοινόχρηστος κωδικός για v1 και v2c. Μια community ανάγνωσης επιτρέπει σε μια εφαρμογή να βλέπει τιμές. Μια community εγγραφής της επιτρέπει να αλλάζει πράγματα και το UPSight δεν τη χρειάζεται για παρακολούθηση."}}, {"@type": "Question", "name": "Να κρατήσω την community με όνομα public;", "acceptedAnswer": {"@type": "Answer", "text": "Όχι. Είναι το πρώτο όνομα που δοκιμάζει ο καθένας. Επιλέξτε δικό σας κείμενο στην κάρτα και μετά εισαγάγετε το ίδιο στο UPSight."}}, {"@type": "Question", "name": "Ποια θύρα χρησιμοποιεί το SNMP;", "acceptedAnswer": {"@type": "Answer", "text": "Τη θύρα UDP 161 για ερωτήσεις. Η θύρα 162 είναι για traps, δηλαδή μηνύματα που στέλνει μια κάρτα από μόνη της. Το UPSight δεν λαμβάνει traps."}}, {"@type": "Question", "name": "Δοκιμάστηκε το SNMP v3 σε πραγματικό UPS;", "acceptedAnswer": {"@type": "Answer", "text": "Όχι. Το UPSight υποστηρίζει v3 και δοκιμάστηκε με λογισμικό. Οι δοκιμές μας σε UPS έγιναν με v1 και v2c. Ελέγξτε το δικό σας με τη «Δοκιμή σύνδεσης»."}}, {"@type": "Question", "name": "Πόσο συχνά ρωτά το UPSight την κάρτα;", "acceptedAnswer": {"@type": "Answer", "text": "Κάθε 30 δευτερόλεπτα όσο το UPSight είναι ανοιχτό, εκτός αν αλλάξετε το διάστημα ανίχνευσης για τη συσκευή. Μια αργή κάρτα μπορεί να λειτουργεί καλύτερα με μεγαλύτερο διάστημα."}}, {"@type": "Question", "name": "Μπορεί η ανίχνευση SNMP να βλάψει το UPS μου;", "acceptedAnswer": {"@type": "Answer", "text": "Όχι. Η ανάγνωση τιμών δεν αλλάζει τίποτα. Πολύ παλιές κάρτες μπορεί να γίνουν αργές αν πολλά προγράμματα ρωτούν ταυτόχρονα, γι' αυτό σταματήστε όσα δεν χρησιμοποιείτε."}}, {"@type": "Question", "name": "Μπορεί η εφαρμογή να βρει το UPS μου από μόνη της;", "acceptedAnswer": {"@type": "Answer", "text": "Όχι. Προσθέτετε κάθε UPS με τη διεύθυνση IP του. Αν δεν τη γνωρίζετε, δείτε τη λίστα συσκευών του router σας."}}, {"@type": "Question", "name": "Λειτουργεί μέσω VPN;", "acceptedAnswer": {"@type": "Answer", "text": "Ναι, αν το VPN δίνει στο τηλέφωνό σας πρόσβαση στο δίκτυο της κάρτας και περνά UDP. Μην ανοίγετε ποτέ τη θύρα 161 στο διαδίκτυο."}}, {"@type": "Question", "name": "Μπορώ να χρησιμοποιήσω community εγγραφής για ανάγνωση;", "acceptedAnswer": {"@type": "Answer", "text": "Λειτουργεί στις περισσότερες κάρτες, αλλά δεν είναι καλή ιδέα. Χρησιμοποιήστε την community ανάγνωσης, ώστε κανείς να μην μπορεί να αλλάξει το UPS με όσα είναι αποθηκευμένα στην εφαρμογή."}}, {"@type": "Question", "name": "Κι αν η μάρκα δεν ανιχνευτεί;", "acceptedAnswer": {"@type": "Answer", "text": "Τότε το UPSight χρησιμοποιεί το γενικό πρόγραμμα οδήγησης UPS-MIB. Για να ανιχνεύσετε ξανά τη μάρκα, εκτελέστε τη «Δοκιμή σύνδεσης» στις ρυθμίσεις της συσκευής."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/el/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="Λογότυπο MiyaraHub"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="Μενού"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="Γλώσσα">
+            <li><a href="/el/" onclick="closeNav()">Αρχική</a></li>
+            <li><a href="/el/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#setup" onclick="closeNav()">Ρύθμιση</a></li>
+            <li><a href="#faq" onclick="closeNav()">FAQ</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/el/">MiyaraHub</a> / <a href="/el/upsight/">UPSight</a> / SNMP</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · Παρακολούθηση UPS μέσω SNMP</span><span class="h1t">Παρακολούθηση UPS με SNMP για τηλέφωνο και υπολογιστή.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">Ένα UPS με κάρτα δικτύου είναι ένας μικρός διακομιστής που απαντά σε ερωτήσεις μέσω SNMP. Το UPSight κάνει αυτές τις ερωτήσεις και μετατρέπει τις απαντήσεις σε πίνακα ελέγχου.</p>
+            <div class="store-row"><a class="btn primary" href="/el/upsight/">Δείτε το UPSight</a></div>
+        </div>
+    </header>
+
+    <section id="setup" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Ρύθμιση</div><h2 class="sec-title">Πώς προσθέτω ένα UPS μέσω SNMP;</h2><p class="sec-desc">Χρειάζεται λίγα λεπτά, αν μπορείτε να συνδεθείτε στην κάρτα.</p></div>
+            <div class="steps">
+                <div class="step fade"><div class="n">1</div><h3>Ενεργοποιήστε το SNMP στην κάρτα</h3><p>Πολλές κάρτες παραδίδονται με το SNMP ανενεργό ή επιτρέπουν μόνο τις διευθύνσεις της λίστας. Ανοίξτε την ιστοσελίδα της κάρτας και ενεργοποιήστε την πρόσβαση ανάγνωσης.</p></div>
+                <div class="step fade"><div class="n">2</div><h3>Σημειώστε τρία πράγματα</h3><p>Χρειάζεστε τη διεύθυνση IP της κάρτας, την έκδοση SNMP και την community ανάγνωσης. Για v3 χρειάζεστε τον χρήστη και τα κλειδιά του αντί για community.</p></div>
+                <div class="step fade"><div class="n">3</div><h3>Προσθέστε τη συσκευή</h3><p>Στο UPSight προσθέστε μια συσκευή, επιλέξτε την έκδοση και εισαγάγετε τις τιμές. Αφήστε τη θύρα στο 161, εκτός αν την αλλάξατε στην κάρτα.</p></div>
+                <div class="step fade"><div class="n">4</div><h3>Δοκιμή και αποθήκευση</h3><p>Η «Δοκιμή σύνδεσης» βρίσκει τη μάρκα και επιλέγει το πρόγραμμα οδήγησης. Αποθηκεύστε και το UPS εμφανίζεται στον πίνακα ελέγχου.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="versions">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Εκδόσεις</div><h2 class="sec-title">SNMP v1, v2c ή v3: ποια να χρησιμοποιήσω;</h2></div>
+            <div class="tbl"><table>
+                <thead><tr><th>Έκδοση</th><th>Προστασία</th><th>Πότε να τη χρησιμοποιήσετε</th></tr></thead>
+                <tbody>
+                <tr><td>v1</td><td>Καμία, η community διαβάζεται στο δίκτυο</td><td>Παλιές κάρτες</td></tr>
+                <tr><td>v2c</td><td>Καμία, όπως και στην v1</td><td>Οι περισσότερες κάρτες σε οικιακό δίκτυο</td></tr>
+                <tr><td>v3</td><td>Χρήστης, κωδικός και κρυπτογράφηση</td><td>Κοινόχρηστα ή εταιρικά δίκτυα</td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="drivers" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Προγράμματα οδήγησης</div><h2 class="sec-title">Ποια MIB γνωρίζει το UPSight;</h2><p class="sec-desc">Ένα MIB είναι η λίστα των ερωτήσεων που καταλαβαίνει μια κάρτα.</p></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>CyberPower</h4><p>Το CyberPower MIB. Αυτό <a href="/el/cyberpower-ups-monitor/">δοκιμάστηκε σε υλικό</a>.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>APC, Eaton, Tripp Lite, Vertiv</h4><p>Το PowerNet MIB, το XUPS-MIB και το τυπικό MIB, με το Liebert MIB για δύο τιμές. Δεν δοκιμάστηκαν σε υλικό.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Όλες οι άλλες</h4><p>Το <a href="/el/ups-mib-rfc-1628/">τυπικό UPS-MIB</a>, RFC 1628, για κάθε κάρτα που το ακολουθεί.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="app">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Η εφαρμογή</div><h2 class="sec-title">Τι κερδίζω με το UPSight;</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Ειδοποιήσεις</h4><p>Το UPSight σας ειδοποιεί για διακοπή ρεύματος, χαμηλή μπαταρία, υψηλό φορτίο και βλάβες όσο η εφαρμογή είναι ανοιχτή. Από την έκδοση 2.1.0 ελέγχει και στο παρασκήνιο: περίπου κάθε 15 λεπτά στο Android, όταν το επιτρέπει το σύστημα σε iPhone και iPad, και όσο εκτελείται η εφαρμογή σε Mac. Τα Windows δεν έχουν ελέγχους στο παρασκήνιο.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Το δικό σας δίκτυο, χωρίς λογαριασμό</h4><p>Το UPSight μιλά απευθείας με το UPS σας ή τον διακομιστή NUT. Δεν υπάρχει ανάμεσά τους λογαριασμός ούτε cloud. Για πρόσβαση από έξω, χρησιμοποιήστε VPN.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Μία τιμή</h4><p>$9.99 εφάπαξ ανά κατάστημα. Χωρίς συνδρομή, χωρίς διαφημίσεις και χωρίς αγορές μέσα στην εφαρμογή.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>Δοκιμασμένο υλικό</h4><p>Το UPSight δοκιμάστηκε με ένα CyberPower PR1500RTXL2UC μέσω SNMP v1 και v2c, και με ένα CyberPower PR1500RT2U μέσω διακομιστή NUT σε Synology NAS. Και στις δύο δοκιμές χρησιμοποιήθηκε η εφαρμογή Android.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">FAQ</div><h2 class="sec-title">Συχνές ερωτήσεις.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Τι είναι μια SNMP community; <span class="arw">+</span></div><div class="a"><div class="a-in">Ένα σύντομο κείμενο που λειτουργεί σαν κοινόχρηστος κωδικός για v1 και v2c. Μια community ανάγνωσης επιτρέπει σε μια εφαρμογή να βλέπει τιμές. Μια community εγγραφής της επιτρέπει να αλλάζει πράγματα και το UPSight δεν τη χρειάζεται για παρακολούθηση.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Να κρατήσω την community με όνομα public; <span class="arw">+</span></div><div class="a"><div class="a-in">Όχι. Είναι το πρώτο όνομα που δοκιμάζει ο καθένας. Επιλέξτε δικό σας κείμενο στην κάρτα και μετά εισαγάγετε το ίδιο στο UPSight.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Ποια θύρα χρησιμοποιεί το SNMP; <span class="arw">+</span></div><div class="a"><div class="a-in">Τη θύρα UDP 161 για ερωτήσεις. Η θύρα 162 είναι για traps, δηλαδή μηνύματα που στέλνει μια κάρτα από μόνη της. Το UPSight δεν λαμβάνει traps.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Δοκιμάστηκε το SNMP v3 σε πραγματικό UPS; <span class="arw">+</span></div><div class="a"><div class="a-in">Όχι. Το UPSight υποστηρίζει v3 και δοκιμάστηκε με λογισμικό. Οι δοκιμές μας σε UPS έγιναν με v1 και v2c. Ελέγξτε το δικό σας με τη «Δοκιμή σύνδεσης».</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Πόσο συχνά ρωτά το UPSight την κάρτα; <span class="arw">+</span></div><div class="a"><div class="a-in">Κάθε 30 δευτερόλεπτα όσο το UPSight είναι ανοιχτό, εκτός αν αλλάξετε το διάστημα ανίχνευσης για τη συσκευή. Μια αργή κάρτα μπορεί να λειτουργεί καλύτερα με μεγαλύτερο διάστημα.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Μπορεί η ανίχνευση SNMP να βλάψει το UPS μου; <span class="arw">+</span></div><div class="a"><div class="a-in">Όχι. Η ανάγνωση τιμών δεν αλλάζει τίποτα. Πολύ παλιές κάρτες μπορεί να γίνουν αργές αν πολλά προγράμματα ρωτούν ταυτόχρονα, γι' αυτό σταματήστε όσα δεν χρησιμοποιείτε.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Μπορεί η εφαρμογή να βρει το UPS μου από μόνη της; <span class="arw">+</span></div><div class="a"><div class="a-in">Όχι. Προσθέτετε κάθε UPS με τη διεύθυνση IP του. Αν δεν τη γνωρίζετε, δείτε τη λίστα συσκευών του router σας.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Λειτουργεί μέσω VPN; <span class="arw">+</span></div><div class="a"><div class="a-in">Ναι, αν το VPN δίνει στο τηλέφωνό σας πρόσβαση στο δίκτυο της κάρτας και περνά UDP. Μην ανοίγετε ποτέ τη θύρα 161 στο διαδίκτυο.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Μπορώ να χρησιμοποιήσω community εγγραφής για ανάγνωση; <span class="arw">+</span></div><div class="a"><div class="a-in">Λειτουργεί στις περισσότερες κάρτες, αλλά δεν είναι καλή ιδέα. Χρησιμοποιήστε την community ανάγνωσης, ώστε κανείς να μην μπορεί να αλλάξει το UPS με όσα είναι αποθηκευμένα στην εφαρμογή.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Κι αν η μάρκα δεν ανιχνευτεί; <span class="arw">+</span></div><div class="a"><div class="a-in">Τότε το UPSight χρησιμοποιεί το γενικό πρόγραμμα οδήγησης UPS-MIB. Για να ανιχνεύσετε ξανά τη μάρκα, εκτελέστε τη «Δοκιμή σύνδεσης» στις ρυθμίσεις της συσκευής.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Διαβάστε περισσότερα</div><h2 class="sec-title">Σχετικοί οδηγοί</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/el/ups-mib-rfc-1628/">Το UPS-MIB (RFC 1628) εξηγημένο με OID</a></h4><p>Τι είναι το τυπικό UPS-MIB, τα βασικά OID για μπαταρία, είσοδο, έξοδο και φορτίο, και πώς να δοκιμάσετε μια κάρτα με snmpwalk.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/el/snmp-ups-not-responding/">Το SNMP του UPS δεν απαντά: διόρθωση βήμα προς βήμα</a></h4><p>Η κάρτα του UPS ανοίγει στον browser αλλά δεν δίνει απάντηση SNMP; Ελέγξτε πρόσβαση SNMP, community, λίστα διευθύνσεων, θύρα και δίκτυο.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/el/enable-snmp-cyberpower-rmcard/">Ενεργοποίηση SNMP σε CyberPower RMCARD</a></h4><p>Βήμα προς βήμα: ενεργοποιήστε SNMP v1, v2c ή v3 σε CyberPower RMCARD205 ή RMCARD305 και ορίστε ασφαλή community μόνο ανάγνωσης.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/el/snmp-vs-nut/">SNMP ή NUT για παρακολούθηση UPS: ποιο;</a></h4><p>Το SNMP θέλει κάρτα δικτύου στο UPS. Το NUT θέλει υπολογιστή και καλώδιο USB. Σύγκριση κόστους, τιμών, θυρών και ασφάλειας.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Από τον ίδιο δημιουργό</div><h2 class="sec-title">Άλλες εφαρμογές της MiyaraHub</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/el/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>Βαθμολογία <span class="dev-rate" data-app="avr-maestro">4.8 από 424 αξιολογήσεις</span> σε Google Play, App Store και Microsoft Store, τον Δεκέμβριο του 2026.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/el/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>Βαθμολογία <span class="dev-rate" data-app="projector-pilot">5.0 από 2 αξιολογήσεις</span> σε App Store και Microsoft Store, τον Δεκέμβριο του 2026.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/el/synology-manager/">Syno Manager</a></h4><p>Βαθμολογία <span class="dev-rate" data-app="synology-manager">4.5 από 14 αξιολογήσεις</span> στο App Store, τον Δεκέμβριο του 2026.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>Νομική ειδοποίηση &amp; ειδοποίηση εμπορικών σημάτων</h3>
+            <p>Το UPSight είναι ανεξάρτητη εφαρμογή τρίτου μέρους που αναπτύσσεται και εκδίδεται από τη MiyaraHub Technologies LLC. Δεν έχει δημιουργηθεί από τις CyberPower, Eaton, APC, Schneider Electric, Tripp Lite, Vertiv, Synology ή οποιονδήποτε άλλο κατασκευαστή, ούτε σχετίζεται, εγκρίνεται, χορηγείται ή συνδέεται επίσημα με αυτούς.</p>
+            <p>Τα «CyberPower», «Eaton», «APC», «Back-UPS», «Smart-UPS», «Tripp Lite», «Vertiv», «Liebert», «Synology», «DiskStation» και όλες οι σχετικές ονομασίες προϊόντων και λογότυπα είναι εμπορικά σήματα ή σήματα κατατεθέντα των αντίστοιχων κατόχων τους και χρησιμοποιούνται εδώ μόνο για σκοπούς αναγνώρισης και συμβατότητας.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>Έτοιμοι να παρακολουθείτε την ισχύ σας;</h2>
+            <p>Αποκτήστε το UPSight στην πλατφόρμα της επιλογής σας - μία αγορά των $9.99, χωρίς συνδρομή.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dsnmp-ups-monitor" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. Με επιφύλαξη παντός δικαιώματος.</div>
+            <ul>
+                <li><a href="/el/">Αρχική</a></li>
+                <li><a href="/el/support/">Υποστήριξη</a></li>
+                <li><a href="/el/privacy.html">Απόρρητο</a></li>
+                <li><a href="/el/terms.html">Όροι</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="Εφαρμογές MiyaraHub"><span class="fa-h">Εφαρμογές</span><a href="/el/avr-maestro/">AVR Maestro</a><a href="/el/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/el/synology-manager/">Syno Manager</a><a href="/el/upsight/">UPSight</a><a href="/el/fury-path/">FuryPath</a><a href="/el/uc-remote/">UC Remote</a><a href="/el/almanox/">Almanox</a><a href="/el/nexus-deck/">NexusDeck</a><a href="/el/avr-maestro-mc/">AVR Maestro MC</a><a href="/el/network-deck/">Network Deck</a><a href="/el/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/el/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/el/elan-audio-lab/">Elan Audio Lab</a><a href="/el/support/">Υποστήριξη</a></div>
+    <p class="foot-tm">Οι εφαρμογές MiyaraHub είναι ανεξάρτητες και δεν σχετίζονται με τους κατασκευαστές του υλικού και των υπηρεσιών με τα οποία λειτουργούν, ούτε εγκρίνονται ή χορηγούνται από αυτούς. Όλα τα εμπορικά σήματα ανήκουν στους αντίστοιχους κατόχους τους. <a href="/el/#legal">Ειδοποίηση εμπορικών σημάτων</a> &middot; <a href="/el/accessibility.html">Προσβασιμότητα</a> &middot; <a href="/el/legal-notice.html">Νομική ειδοποίηση</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

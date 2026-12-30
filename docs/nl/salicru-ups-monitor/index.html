@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="nl" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salicru UPS-monitor app: SPS, SLC TWIN - UPSight</title>
+    <meta name="description" content="Lees een Salicru SLC TWIN uit via SNMP met een NIMBUS-kaart, of een SPS-model via USB met een NUT-server.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="nl_NL">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="Salicru UPS-monitor app: SPS, SLC TWIN - UPSight">
+    <meta property="og:description" content="Lees een Salicru SLC TWIN uit via SNMP met een NIMBUS-kaart, of een SPS-model via USB met een NUT-server.">
+    <meta property="og:url" content="https://miyarahub.com/nl/salicru-ups-monitor/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Salicru UPS-monitor app: SPS, SLC TWIN - UPSight">
+    <meta name="twitter:description" content="Lees een Salicru SLC TWIN uit via SNMP met een NIMBUS-kaart, of een SPS-model via USB met een NUT-server.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="Salicru UPS monitor app, Salicru SPS ONE, SLC TWIN PRO2, SLC TWIN RT3, NIMBUS card, Salicru SNMP">
+    <link rel="canonical" href="https://miyarahub.com/nl/salicru-ups-monitor/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/salicru-ups-monitor/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/salicru-ups-monitor/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/salicru-ups-monitor/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/salicru-ups-monitor/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/salicru-ups-monitor/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/salicru-ups-monitor/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/salicru-ups-monitor/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/salicru-ups-monitor/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/salicru-ups-monitor/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/salicru-ups-monitor/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/salicru-ups-monitor/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/salicru-ups-monitor/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/salicru-ups-monitor/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/salicru-ups-monitor/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/salicru-ups-monitor/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/salicru-ups-monitor/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/salicru-ups-monitor/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/salicru-ups-monitor/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/salicru-ups-monitor/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/salicru-ups-monitor/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/salicru-ups-monitor/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/salicru-ups-monitor/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/salicru-ups-monitor/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/salicru-ups-monitor/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/salicru-ups-monitor/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/salicru-ups-monitor/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/salicru-ups-monitor/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/salicru-ups-monitor/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/salicru-ups-monitor/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/salicru-ups-monitor/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/salicru-ups-monitor/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Kleine, onafhankelijke softwarestudio die native apps, full-stack web- en e-commerceplatforms, systeem- en monitoringtools, apparaatintegraties en DevOps-pipelines bouwt.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "nl", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/salicru-ups-monitor/#webpage", "url": "https://miyarahub.com/salicru-ups-monitor/", "name": "Salicru UPS-monitor app: SPS, SLC TWIN - UPSight", "description": "Lees een Salicru SLC TWIN uit via SNMP met een NIMBUS-kaart, of een SPS-model via USB met een NUT-server.", "inLanguage": "nl", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/salicru-ups-monitor/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/salicru-ups-monitor/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/ups-mib-rfc-1628/", "https://miyarahub.com/powerwalker-ups-monitor/", "https://miyarahub.com/nut-connection-refused/", "https://miyarahub.com/snmp-vs-nut/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/salicru-ups-monitor/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Start", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "Salicru", "item": "https://miyarahub.com/salicru-ups-monitor/"}]}, {"@type": "HowTo", "@id": "https://miyarahub.com/salicru-ups-monitor/#howto", "name": "Hoe lees ik een Salicru UPS via USB uit?", "step": [{"@type": "HowToStep", "position": 1, "name": "Sluit de UPS aan op een NUT-server", "text": "Sluit de UPS met de kabel van jouw model aan op een computer, NAS of klein Linux-bordje en installeer daar Network UPS Tools (NUT).", "url": "https://miyarahub.com/salicru-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 2, "name": "Stel de driver in", "text": "Voeg de UPS toe aan het bestand ups.conf met de driver uit de tabel op deze pagina en start daarna de NUT-driver en -server.", "url": "https://miyarahub.com/salicru-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 3, "name": "Laat je netwerk toe", "text": "NUT luistert eerst alleen op de eigen computer. Voeg een LISTEN-regel toe aan upsd.conf en open TCP-poort 3493 op die computer.", "url": "https://miyarahub.com/salicru-ups-monitor/#setup"}, {"@type": "HowToStep", "position": 4, "name": "Voeg de server toe in UPSight", "text": "Voeg een apparaat toe, kies NUT en voer het IP-adres van de server, poort 3493 en de UPS-naam uit ups.conf in. Voer Test de verbinding uit en sla daarna op.", "url": "https://miyarahub.com/salicru-ups-monitor/#setup"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/salicru-ups-monitor/#faq", "url": "https://miyarahub.com/salicru-ups-monitor/", "mainEntity": [{"@type": "Question", "name": "Werkt UPSight met een Salicru SPS ONE?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, als een NUT-server hem kan uitlezen. NUT vermeldt SPS ONE-modellen van 700, 900 en 2000 VA via USB. We hebben ze niet zelf geprobeerd."}}, {"@type": "Question", "name": "Wat betekent experimenteel in de NUT-lijst?", "acceptedAnswer": {"@type": "Answer", "text": "De ontwikkelaars van NUT hebben het model met weinig tests toegevoegd. Het kan volledig werken, of sommige waarden kunnen ontbreken of fout zijn. Vergelijk de meetwaarden met het display van de UPS."}}, {"@type": "Question", "name": "Welke NIMBUS-kaart past in de SLC TWIN RT3?", "acceptedAnswer": {"@type": "Answer", "text": "De handleiding van de SLC TWIN RT3 noemt de NIMBUS MINI SNMP en de SNMP MINI. Vraag het na bij Salicru voordat je koopt."}}, {"@type": "Question", "name": "Gebruikt UPSight de Salicru-cloud?", "acceptedAnswer": {"@type": "Answer", "text": "Nee. NIMBUS-kaarten kunnen gegevens naar een dienst van Salicru sturen, maar UPSight leest de kaart of de NUT-server op je eigen netwerk."}}, {"@type": "Question", "name": "Mijn SPS HOME wordt niet herkend. Wat kan ik proberen?", "acceptedAnswer": {"@type": "Answer", "text": "De SPS 650 en 850 HOME staan in de lijst met usbhid-ups, gemarkeerd als experimenteel. Gebruik een recente NUT-versie, want oudere hebben deze rijen niet."}}, {"@type": "Question", "name": "Is er een Spaanse versie van UPSight?", "acceptedAnswer": {"@type": "Answer", "text": "Ja. UPSight is er in het Spaans, Portugees en 27 andere talen, en volgt de taal van je telefoon of een keuze in Instellingen."}}, {"@type": "Question", "name": "Heb ik een kaart nodig voor een SPS ADV?", "acceptedAnswer": {"@type": "Answer", "text": "Nee. NUT vermeldt SPS ADV-modellen via USB met usbhid-ups. Een kaart is alleen nuttig als geen computer bij de UPS aan blijft staan."}}, {"@type": "Question", "name": "Kan de NIMBUS-kaart mij zelf waarschuwen?", "acceptedAnswer": {"@type": "Answer", "text": "Netwerkkaarten sturen vaak e-mail of traps. Kijk in de handleiding van je NIMBUS-kaart. UPSight ontvangt geen traps."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/nl/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="MiyaraHub-logo"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="Menu"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="Taal">
+            <li><a href="/nl/" onclick="closeNav()">Start</a></li>
+            <li><a href="/nl/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#setup" onclick="closeNav()">Installatie</a></li>
+            <li><a href="#faq" onclick="closeNav()">FAQ</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/nl/">MiyaraHub</a> / <a href="/nl/upsight/">UPSight</a> / Salicru</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · Salicru SPS en SLC TWIN</span><span class="h1t">Bewaak je Salicru UPS vanaf je telefoon.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">Salicru beschrijft de SNMP-service van zijn NIMBUS-kaarten als conform RFC 1628. De SPS-modellen voor thuis en kantoor gebruiken USB, en NUT heeft er drivers voor.</p>
+            <div class="store-row"><a class="btn primary" href="/nl/upsight/">Bekijk UPSight</a></div>
+        </div>
+    </header>
+
+    <section id="setup" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Installatie</div><h2 class="sec-title">Hoe lees ik een Salicru UPS via USB uit?</h2><p class="sec-desc">Dit is de weg voor SPS-modellen en voor een SLC TWIN zonder netwerkkaart.</p></div>
+            <div class="steps">
+                <div class="step fade"><div class="n">1</div><h3>Sluit de UPS aan op een NUT-server</h3><p>Sluit de UPS met de kabel van jouw model aan op een computer, NAS of klein Linux-bordje en installeer daar Network UPS Tools (NUT).</p></div>
+                <div class="step fade"><div class="n">2</div><h3>Stel de driver in</h3><p>Voeg de UPS toe aan het bestand ups.conf met de driver uit de tabel op deze pagina en start daarna de NUT-driver en -server.</p></div>
+                <div class="step fade"><div class="n">3</div><h3>Laat je netwerk toe</h3><p>NUT luistert eerst alleen op de eigen computer. Voeg een LISTEN-regel toe aan upsd.conf en open TCP-poort 3493 op die computer.</p></div>
+                <div class="step fade"><div class="n">4</div><h3>Voeg de server toe in UPSight</h3><p>Voeg een apparaat toe, kies NUT en voer het IP-adres van de server, poort 3493 en de UPS-naam uit ups.conf in. Voer Test de verbinding uit en sla daarna op.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="card">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Netwerkkaart</div><h2 class="sec-title">Kan UPSight een NIMBUS-kaart rechtstreeks uitlezen?</h2><p class="sec-desc">NIMBUS-kaarten zijn er in verschillende formaten voor verschillende series.</p></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Wat Salicru zegt</h4><p>De NIMBUS-handleiding noemt compatibiliteit met de standaard RFC 1628 voor monitoring met hulpmiddelen zoals Nagios en Zabbix. UPSight leest dezelfde MIB.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Wat we niet weten</h4><p>We hebben geen NIMBUS-kaart getest. Voeg het adres toe met je lees-community en voer Test de verbinding uit om het te weten te komen.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="models" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Modellen</div><h2 class="sec-title">Welke Salicru-modellen staan in de lijst van NUT?</h2><p class="sec-desc">Meerdere nieuwere rijen voor SLC TWIN en SPS ADV zijn door het NUT-project als experimenteel gemarkeerd.</p></div>
+            <div class="tbl"><table data-nut-models="12">
+                <thead><tr><th>Model</th><th>Verbinding</th><th>NUT-driver</th></tr></thead>
+                <tbody>
+                <tr><td><code>SPS ONE 700VA</code></td><td>USB</td><td><code>blazer_usb</code></td></tr>
+                <tr><td><code>SPS ONE 900VA</code></td><td>USB</td><td><code>nutdrv_qx</code></td></tr>
+                <tr><td><code>SPS 500 ONE</code></td><td>USB</td><td><code>nutdrv_qx (USB ID 0665:5161)</code></td></tr>
+                <tr><td><code>SPS ONE 2000VA</code></td><td>USB</td><td><code>nutdrv_qx</code></td></tr>
+                <tr><td><code>SPS 650/850 HOME</code></td><td>USB</td><td><code>usbhid-ups (experimental)</code></td></tr>
+                <tr><td><code>SLC TWIN PRO2</code></td><td>USB</td><td><code>usbhid-ups (experimental)</code></td></tr>
+                <tr><td><code>SLC-1500-TWIN PRO3</code></td><td>USB</td><td><code>usbhid-ups (experimental)</code></td></tr>
+                <tr><td><code>SLC TWINPRO3</code></td><td>USB</td><td><code>usbhid-ups (experimental)</code></td></tr>
+                <tr><td><code>SLC TWIN RT3</code></td><td>USB</td><td><code>usbhid-ups (experimental)</code></td></tr>
+                <tr><td><code>SPS 850 ADV T</code></td><td>USB</td><td><code>usbhid-ups (experimental)</code></td></tr>
+                <tr><td><code>SPS 3000 ADV RT2</code></td><td>USB</td><td><code>usbhid-ups (experimental)</code></td></tr>
+                <tr><td><code>(various)</code></td><td>Serieel</td><td><code>nutdrv_hashx</code></td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="nut-config">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">NUT-bestanden</div><h2 class="sec-title">Hoe ziet de vermelding in ups.conf eruit?</h2><p class="sec-desc">SLC TWIN- en SPS ADV-modellen staan vermeld met usbhid-ups. De meeste SPS ONE-modellen staan vermeld met nutdrv_qx.</p></div>
+            <pre class="conf">[salicru]
+    driver = nutdrv_qx
+    port = auto
+    desc = "Salicru SPS ONE"</pre>
+        </div>
+    </section>
+
+    <section id="proof" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Hoe zeker is dit?</div><h2 class="sec-title">Wat hebben we getest, en wat niet?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Onderbouwing voor dit merk</h4><p>De fabrikant documenteert de standaard UPS-MIB voor zijn netwerkkaart, en UPSight leest die MIB. Het is niet getest op een UPS van dit merk.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Wat we hebben aangesloten</h4><p>UPSight is getest met een CyberPower PR1500RTXL2UC via SNMP v1 en v2c, en met een CyberPower PR1500RT2U via een NUT-server op een Synology NAS. Beide tests gebruikten de Android-app.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Waar de modellenlijst vandaan komt</h4><p>De lijst op deze pagina is overgenomen uit de driverlijst van NUT 2.8.5. Ze zegt welke driver je met NUT gebruikt. Het is geen lijst van modellen die we hebben geprobeerd.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="app">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">De app</div><h2 class="sec-title">Wat krijg ik met UPSight?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Meldingen</h4><p>UPSight waarschuwt je bij stroomuitval, een lage accu, een hoge belasting en storingen zolang de app open is. Vanaf versie 2.1.0 controleert het ook op de achtergrond: ongeveer om de 15 minuten op Android, op iPhone en iPad wanneer het systeem dat toestaat, en op een Mac zolang de app draait. Windows heeft geen controles op de achtergrond.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Je eigen netwerk, geen account</h4><p>UPSight praat rechtstreeks met je UPS of NUT-server. Er zit geen account en geen cloud tussen. Gebruik voor toegang van buitenaf een VPN.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Eén prijs</h4><p>$9.99 eenmalig per winkel. Geen abonnement, geen advertenties en geen aankopen in de app.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">FAQ</div><h2 class="sec-title">Veelgestelde vragen.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Werkt UPSight met een Salicru SPS ONE? <span class="arw">+</span></div><div class="a"><div class="a-in">Ja, als een NUT-server hem kan uitlezen. NUT vermeldt SPS ONE-modellen van 700, 900 en 2000 VA via USB. We hebben ze niet zelf geprobeerd.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Wat betekent experimenteel in de NUT-lijst? <span class="arw">+</span></div><div class="a"><div class="a-in">De ontwikkelaars van NUT hebben het model met weinig tests toegevoegd. Het kan volledig werken, of sommige waarden kunnen ontbreken of fout zijn. Vergelijk de meetwaarden met het display van de UPS.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Welke NIMBUS-kaart past in de SLC TWIN RT3? <span class="arw">+</span></div><div class="a"><div class="a-in">De handleiding van de SLC TWIN RT3 noemt de NIMBUS MINI SNMP en de SNMP MINI. Vraag het na bij Salicru voordat je koopt.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Gebruikt UPSight de Salicru-cloud? <span class="arw">+</span></div><div class="a"><div class="a-in">Nee. NIMBUS-kaarten kunnen gegevens naar een dienst van Salicru sturen, maar UPSight leest de kaart of de NUT-server op je eigen netwerk.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Mijn SPS HOME wordt niet herkend. Wat kan ik proberen? <span class="arw">+</span></div><div class="a"><div class="a-in">De SPS 650 en 850 HOME staan in de lijst met usbhid-ups, gemarkeerd als experimenteel. Gebruik een recente NUT-versie, want oudere hebben deze rijen niet.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Is er een Spaanse versie van UPSight? <span class="arw">+</span></div><div class="a"><div class="a-in">Ja. UPSight is er in het Spaans, Portugees en 27 andere talen, en volgt de taal van je telefoon of een keuze in Instellingen.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Heb ik een kaart nodig voor een SPS ADV? <span class="arw">+</span></div><div class="a"><div class="a-in">Nee. NUT vermeldt SPS ADV-modellen via USB met usbhid-ups. Een kaart is alleen nuttig als geen computer bij de UPS aan blijft staan.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Kan de NIMBUS-kaart mij zelf waarschuwen? <span class="arw">+</span></div><div class="a"><div class="a-in">Netwerkkaarten sturen vaak e-mail of traps. Kijk in de handleiding van je NIMBUS-kaart. UPSight ontvangt geen traps.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Meer lezen</div><h2 class="sec-title">Gerelateerde gidsen</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/nl/ups-mib-rfc-1628/">UPS-MIB (RFC 1628) uitgelegd met OID's</a></h4><p>Wat de standaard UPS-MIB is, de belangrijkste OID's voor accu, ingang, uitgang en belasting, en hoe je een kaart test met snmpwalk.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/nl/powerwalker-ups-monitor/">PowerWalker UPS-monitor app: VI, VFI</a></h4><p>Lees een PowerWalker UPS uit via SNMP met een NMC-kaart, of een VI- of VFI-model via USB met een NUT-server.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/nl/nut-connection-refused/">NUT: verbinding geweigerd, zo los je het op</a></h4><p>Los NUT-fouten in een UPS-app op: verbinding geweigerd, toegang geweigerd, data stale, driver niet verbonden en onbekende UPS.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/nl/snmp-vs-nut/">SNMP of NUT voor UPS-monitoring: welke kies je?</a></h4><p>SNMP vereist een netwerkkaart in de UPS. NUT vereist een computer en een USB-kabel. Kosten, waarden, poorten en veiligheid vergeleken.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Van dezelfde ontwikkelaar</div><h2 class="sec-title">Andere apps van MiyaraHub</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/nl/avr-maestro/">AVR Maestro voor Denon Marantz</a></h4><p>Beoordeeld met <span class="dev-rate" data-app="avr-maestro">4.8 uit 424 beoordelingen</span> op Google Play, de App Store en de Microsoft Store samen, stand december 2026.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/nl/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>Beoordeeld met <span class="dev-rate" data-app="projector-pilot">5.0 uit 2 beoordelingen</span> op de App Store en de Microsoft Store samen, stand december 2026.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/nl/synology-manager/">Syno Manager</a></h4><p>Beoordeeld met <span class="dev-rate" data-app="synology-manager">4.5 uit 14 beoordelingen</span> in de App Store, stand december 2026.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>Juridische kennisgeving &amp; handelsmerken</h3>
+            <p>UPSight is een onafhankelijke applicatie van derden, ontwikkeld en uitgegeven door MiyaraHub Technologies LLC. Ze is niet gemaakt door, verbonden aan, goedgekeurd door, gesponsord door of officieel gelieerd met Salicru, CyberPower, Eaton, APC, Schneider Electric, Tripp Lite, Vertiv, Synology of een andere fabrikant.</p>
+            <p>“Salicru”, “CyberPower”, “Eaton”, “APC”, “Back-UPS”, “Smart-UPS”, “Tripp Lite”, “Vertiv”, “Liebert”, “Synology”, “DiskStation” en alle verwante productnamen en logo's zijn handelsmerken of gedeponeerde handelsmerken van hun respectieve eigenaren en worden hier uitsluitend ter identificatie en voor compatibiliteit gebruikt.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>Klaar om je stroom in de gaten te houden?</h2>
+            <p>Haal UPSight op het platform van je keuze - een eenmalige aankoop van $9.99, geen abonnement.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dsalicru-ups-monitor" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. Alle rechten voorbehouden.</div>
+            <ul>
+                <li><a href="/nl/">Start</a></li>
+                <li><a href="/nl/support/">Support</a></li>
+                <li><a href="/nl/privacy.html">Privacy</a></li>
+                <li><a href="/nl/terms.html">Voorwaarden</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="MiyaraHub-apps"><span class="fa-h">Apps</span><a href="/nl/avr-maestro/">AVR Maestro</a><a href="/nl/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/nl/synology-manager/">Syno Manager</a><a href="/nl/upsight/">UPSight</a><a href="/nl/fury-path/">FuryPath</a><a href="/nl/uc-remote/">UC Remote</a><a href="/nl/almanox/">Almanox</a><a href="/nl/nexus-deck/">NexusDeck</a><a href="/nl/avr-maestro-mc/">AVR Maestro MC</a><a href="/nl/network-deck/">Network Deck</a><a href="/nl/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/nl/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/nl/elan-audio-lab/">Elan Audio Lab</a><a href="/nl/support/">Support</a></div>
+    <p class="foot-tm">MiyaraHub-apps zijn onafhankelijk en zijn niet gelieerd aan, goedgekeurd door of gesponsord door de makers van de hardware en diensten waarmee ze werken. Alle handelsmerken zijn eigendom van hun respectieve eigenaren. <a href="/nl/#legal">Handelsmerkvermelding</a> &middot; <a href="/nl/accessibility.html">Toegankelijkheid</a> &middot; <a href="/nl/legal-notice.html">Juridische kennisgeving</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

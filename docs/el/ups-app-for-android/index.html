@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="el" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Εφαρμογή παρακολούθησης UPS για Android - UPSight</title>
+    <meta name="description" content="UPSight για τηλέφωνα και tablet Android: διαβάστε UPS μέσω SNMP ή NUT, με ειδοποιήσεις για διακοπή ρεύματος και χαμηλή μπαταρία.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="el_GR">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="Εφαρμογή παρακολούθησης UPS για Android - UPSight">
+    <meta property="og:description" content="UPSight για τηλέφωνα και tablet Android: διαβάστε UPS μέσω SNMP ή NUT, με ειδοποιήσεις για διακοπή ρεύματος και χαμηλή μπαταρία.">
+    <meta property="og:url" content="https://miyarahub.com/el/ups-app-for-android/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Εφαρμογή παρακολούθησης UPS για Android - UPSight">
+    <meta name="twitter:description" content="UPSight για τηλέφωνα και tablet Android: διαβάστε UPS μέσω SNMP ή NUT, με ειδοποιήσεις για διακοπή ρεύματος και χαμηλή μπαταρία.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="UPS app Android, UPS monitor Android, NUT client Android, SNMP UPS Android, UPS tablet dashboard">
+    <link rel="canonical" href="https://miyarahub.com/el/ups-app-for-android/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/ups-app-for-android/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/ups-app-for-android/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/ups-app-for-android/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/ups-app-for-android/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/ups-app-for-android/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/ups-app-for-android/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/ups-app-for-android/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/ups-app-for-android/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/ups-app-for-android/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/ups-app-for-android/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/ups-app-for-android/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/ups-app-for-android/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/ups-app-for-android/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/ups-app-for-android/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/ups-app-for-android/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/ups-app-for-android/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/ups-app-for-android/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/ups-app-for-android/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/ups-app-for-android/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/ups-app-for-android/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/ups-app-for-android/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/ups-app-for-android/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/ups-app-for-android/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/ups-app-for-android/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/ups-app-for-android/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/ups-app-for-android/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/ups-app-for-android/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/ups-app-for-android/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/ups-app-for-android/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/ups-app-for-android/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/ups-app-for-android/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Μικρό, ανεξάρτητο στούντιο λογισμικού που δημιουργεί native εφαρμογές, full-stack web πλατφόρμες και πλατφόρμες ηλεκτρονικού εμπορίου, εργαλεία συστημάτων και παρακολούθησης, ενσωματώσεις συσκευών και pipelines DevOps.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "el", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/ups-app-for-android/#webpage", "url": "https://miyarahub.com/ups-app-for-android/", "name": "Εφαρμογή παρακολούθησης UPS για Android - UPSight", "description": "UPSight για τηλέφωνα και tablet Android: διαβάστε UPS μέσω SNMP ή NUT, με ειδοποιήσεις για διακοπή ρεύματος και χαμηλή μπαταρία.", "inLanguage": "el", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/ups-app-for-android/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/ups-app-for-android/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/ups-power-failure-alerts/", "https://miyarahub.com/upsight-getting-started/", "https://miyarahub.com/upsight-pricing/", "https://miyarahub.com/ups-app-for-iphone/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/ups-app-for-android/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Αρχική", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "Android", "item": "https://miyarahub.com/ups-app-for-android/"}]}, {"@type": "HowTo", "@id": "https://miyarahub.com/ups-app-for-android/#howto", "name": "Πώς το εγκαθιστώ;", "step": [{"@type": "HowToStep", "position": 1, "name": "Εγκαταστήστε από το Google Play", "text": "Το UPSight είναι εφάπαξ αγορά των $9.99. Η τιμή στη χώρα σας μπορεί να διαφέρει.", "url": "https://miyarahub.com/ups-app-for-android/#setup"}, {"@type": "HowToStep", "position": 2, "name": "Ακολουθήστε τον οδηγό ρύθμισης", "text": "Από την έκδοση 2.1.0 ανοίγει ένας σύντομος οδηγός σε νέα εγκατάσταση. Κάθε βήμα μπορεί να παραλειφθεί.", "url": "https://miyarahub.com/ups-app-for-android/#setup"}, {"@type": "HowToStep", "position": 3, "name": "Προσθέστε το UPS σας", "text": "Εισαγάγετε τη διεύθυνση και επιλέξτε SNMP ή NUT. Μετά εκτελέστε τη «Δοκιμή σύνδεσης».", "url": "https://miyarahub.com/ups-app-for-android/#setup"}, {"@type": "HowToStep", "position": 4, "name": "Επιτρέψτε τις ειδοποιήσεις", "text": "Αποδεχτείτε την ερώτηση του Android και εξαιρέστε το UPSight από την εξοικονόμηση μπαταρίας, αν το τηλέφωνό σας σταματά εφαρμογές.", "url": "https://miyarahub.com/ups-app-for-android/#setup"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/ups-app-for-android/#faq", "url": "https://miyarahub.com/ups-app-for-android/", "mainEntity": [{"@type": "Question", "name": "Ποια έκδοση Android χρειάζομαι;", "acceptedAnswer": {"@type": "Answer", "text": "Το Google Play εμφανίζει την εφαρμογή μόνο σε συσκευές που μπορούν να την εκτελέσουν. Αν βλέπετε το κουμπί Εγκατάσταση ή Αγορά, η έκδοσή σας είναι αρκετά νέα."}}, {"@type": "Question", "name": "Χρειάζεται το UPSight λογαριασμό;", "acceptedAnswer": {"@type": "Answer", "text": "Όχι. Δεν υπάρχει σύνδεση. Η αγορά ανήκει στον λογαριασμό σας Google, όπως σε κάθε εφαρμογή επί πληρωμή."}}, {"@type": "Question", "name": "Γιατί οι έλεγχοι στο παρασκήνιο εκτελούνται μόνο κάθε 15 λεπτά;", "acceptedAnswer": {"@type": "Answer", "text": "Το Android δεν επιτρέπει στις κανονικές εφαρμογές να εκτελούν τακτικές εργασίες πιο συχνά από αυτό. Ο χρόνος μπορεί να είναι μεγαλύτερος όταν το τηλέφωνο κοιμάται ή εξοικονομεί μπαταρία."}}, {"@type": "Question", "name": "Μπορώ να χρησιμοποιήσω ένα παλιό tablet ως οθόνη UPS;", "acceptedAnswer": {"@type": "Answer", "text": "Ναι, αν το Google Play προσφέρει το UPSight για αυτό. Κρατήστε την εφαρμογή ανοιχτή και το tablet στο ρεύμα, και οι ενδείξεις ανανεώνονται σε κάθε ανίχνευση."}}, {"@type": "Question", "name": "Υπάρχει widget για την αρχική οθόνη;", "acceptedAnswer": {"@type": "Answer", "text": "Όχι. Το UPSight δεν έχει widget. Ανοίξτε την εφαρμογή για να δείτε τις τρέχουσες τιμές."}}, {"@type": "Question", "name": "Μπορώ να το αγοράσω μία φορά για Android και iPhone;", "acceptedAnswer": {"@type": "Answer", "text": "Όχι. Κάθε κατάστημα πουλά το δικό του αντίτυπο και τα καταστήματα δεν μοιράζονται αγορές."}}, {"@type": "Question", "name": "Δοκιμάστηκε η εφαρμογή Android με πραγματικό UPS;", "acceptedAnswer": {"@type": "Answer", "text": "Ναι: με ένα CyberPower PR1500RTXL2UC μέσω SNMP και με ένα CyberPower PR1500RT2U μέσω Synology NAS."}}, {"@type": "Question", "name": "Λειτουργεί σε Android TV ή tablet Fire;", "acceptedAnswer": {"@type": "Answer", "text": "Δεν τα δοκιμάζουμε. Το Google Play καθορίζει ποιες συσκευές μπορούν να εγκαταστήσουν την εφαρμογή και τα tablet της Amazon δεν έχουν Google Play."}}, {"@type": "Question", "name": "Ποιες άδειες χρησιμοποιεί;", "acceptedAnswer": {"@type": "Answer", "text": "Το δίκτυο, για να φτάνει στο UPS σας, και τις ειδοποιήσεις, αν τις επιτρέψετε. Δεν ζητά την τοποθεσία ή τις επαφές σας."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/el/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="Λογότυπο MiyaraHub"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="Μενού"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="Γλώσσα">
+            <li><a href="/el/" onclick="closeNav()">Αρχική</a></li>
+            <li><a href="/el/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#get" onclick="closeNav()">Τι παίρνετε</a></li>
+            <li><a href="#faq" onclick="closeNav()">FAQ</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/el/">MiyaraHub</a> / <a href="/el/upsight/">UPSight</a> / Android</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · Τηλέφωνα και tablet Android</span><span class="h1t">Εφαρμογή παρακολούθησης UPS για Android.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">Το UPSight διαβάζει το UPS σας μέσω του οικιακού δικτύου και το δείχνει σε τηλέφωνο ή σε tablet στον τοίχο. Αυτή είναι η έκδοση που χρησιμοποιούμε για τις δοκιμές μας με πραγματικό υλικό UPS.</p>
+            <div class="store-row"><a class="btn primary" href="/el/upsight/">Δείτε το UPSight</a></div>
+        </div>
+    </header>
+
+    <section id="get" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Τι παίρνετε</div><h2 class="sec-title">Τι κάνει η εφαρμογή Android;</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Απευθείας ενδείξεις</h4><p>Κατάσταση τροφοδοσίας, φόρτιση, αυτονομία, φορτίο και τάση από κάρτα δικτύου μέσω SNMP ή από διακομιστή NUT.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Έλεγχοι στο παρασκήνιο</h4><p>Από την έκδοση 2.1.0 το Android ελέγχει περίπου κάθε 15 λεπτά στο παρασκήνιο και μπορεί να στείλει ειδοποίηση ρεύματος.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Διάταξη για tablet</h4><p>Σε φαρδιά οθόνη το μενού μετακινείται στο πλάι και ο πίνακας ελέγχου δείχνει περισσότερες συσκευές ταυτόχρονα.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>Ασφαλής αποθήκευση</h4><p>Από την έκδοση 2.1.0 οι community και οι κωδικοί φυλάσσονται με το Android Keystore και δεν περιλαμβάνονται στο αυτόματο αντίγραφο ασφαλείας.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="setup">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Ρύθμιση</div><h2 class="sec-title">Πώς το εγκαθιστώ;</h2></div>
+            <div class="steps">
+                <div class="step fade"><div class="n">1</div><h3>Εγκαταστήστε από το Google Play</h3><p>Το UPSight είναι εφάπαξ αγορά των $9.99. Η τιμή στη χώρα σας μπορεί να διαφέρει.</p></div>
+                <div class="step fade"><div class="n">2</div><h3>Ακολουθήστε τον οδηγό ρύθμισης</h3><p>Από την έκδοση 2.1.0 ανοίγει ένας σύντομος οδηγός σε νέα εγκατάσταση. Κάθε βήμα μπορεί να παραλειφθεί.</p></div>
+                <div class="step fade"><div class="n">3</div><h3>Προσθέστε το UPS σας</h3><p>Εισαγάγετε τη διεύθυνση και επιλέξτε SNMP ή NUT. Μετά εκτελέστε τη «Δοκιμή σύνδεσης».</p></div>
+                <div class="step fade"><div class="n">4</div><h3>Επιτρέψτε τις ειδοποιήσεις</h3><p>Αποδεχτείτε την ερώτηση του Android και εξαιρέστε το UPSight από την εξοικονόμηση μπαταρίας, αν το τηλέφωνό σας σταματά εφαρμογές.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="app" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Η εφαρμογή</div><h2 class="sec-title">Τι κερδίζω με το UPSight;</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Ειδοποιήσεις</h4><p>Το UPSight σας ειδοποιεί για διακοπή ρεύματος, χαμηλή μπαταρία, υψηλό φορτίο και βλάβες όσο η εφαρμογή είναι ανοιχτή. Από την έκδοση 2.1.0 ελέγχει και στο παρασκήνιο: περίπου κάθε 15 λεπτά στο Android, όταν το επιτρέπει το σύστημα σε iPhone και iPad, και όσο εκτελείται η εφαρμογή σε Mac. Τα Windows δεν έχουν ελέγχους στο παρασκήνιο.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Το δικό σας δίκτυο, χωρίς λογαριασμό</h4><p>Το UPSight μιλά απευθείας με το UPS σας ή τον διακομιστή NUT. Δεν υπάρχει ανάμεσά τους λογαριασμός ούτε cloud. Για πρόσβαση από έξω, χρησιμοποιήστε VPN.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Μία τιμή</h4><p>$9.99 εφάπαξ ανά κατάστημα. Χωρίς συνδρομή, χωρίς διαφημίσεις και χωρίς αγορές μέσα στην εφαρμογή.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>Δοκιμασμένο υλικό</h4><p>Το UPSight δοκιμάστηκε με ένα CyberPower PR1500RTXL2UC μέσω SNMP v1 και v2c, και με ένα CyberPower PR1500RT2U μέσω διακομιστή NUT σε Synology NAS. Και στις δύο δοκιμές χρησιμοποιήθηκε η εφαρμογή Android.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">FAQ</div><h2 class="sec-title">Συχνές ερωτήσεις.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Ποια έκδοση Android χρειάζομαι; <span class="arw">+</span></div><div class="a"><div class="a-in">Το Google Play εμφανίζει την εφαρμογή μόνο σε συσκευές που μπορούν να την εκτελέσουν. Αν βλέπετε το κουμπί Εγκατάσταση ή Αγορά, η έκδοσή σας είναι αρκετά νέα.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Χρειάζεται το UPSight λογαριασμό; <span class="arw">+</span></div><div class="a"><div class="a-in">Όχι. Δεν υπάρχει σύνδεση. Η αγορά ανήκει στον λογαριασμό σας Google, όπως σε κάθε εφαρμογή επί πληρωμή.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Γιατί οι έλεγχοι στο παρασκήνιο εκτελούνται μόνο κάθε 15 λεπτά; <span class="arw">+</span></div><div class="a"><div class="a-in">Το Android δεν επιτρέπει στις κανονικές εφαρμογές να εκτελούν τακτικές εργασίες πιο συχνά από αυτό. Ο χρόνος μπορεί να είναι μεγαλύτερος όταν το τηλέφωνο κοιμάται ή εξοικονομεί μπαταρία.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Μπορώ να χρησιμοποιήσω ένα παλιό tablet ως οθόνη UPS; <span class="arw">+</span></div><div class="a"><div class="a-in">Ναι, αν το Google Play προσφέρει το UPSight για αυτό. Κρατήστε την εφαρμογή ανοιχτή και το tablet στο ρεύμα, και οι ενδείξεις ανανεώνονται σε κάθε ανίχνευση.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Υπάρχει widget για την αρχική οθόνη; <span class="arw">+</span></div><div class="a"><div class="a-in">Όχι. Το UPSight δεν έχει widget. Ανοίξτε την εφαρμογή για να δείτε τις τρέχουσες τιμές.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Μπορώ να το αγοράσω μία φορά για Android και iPhone; <span class="arw">+</span></div><div class="a"><div class="a-in">Όχι. Κάθε κατάστημα πουλά το δικό του αντίτυπο και τα καταστήματα δεν μοιράζονται αγορές.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Δοκιμάστηκε η εφαρμογή Android με πραγματικό UPS; <span class="arw">+</span></div><div class="a"><div class="a-in">Ναι: με ένα CyberPower PR1500RTXL2UC μέσω SNMP και με ένα CyberPower PR1500RT2U μέσω Synology NAS.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Λειτουργεί σε Android TV ή tablet Fire; <span class="arw">+</span></div><div class="a"><div class="a-in">Δεν τα δοκιμάζουμε. Το Google Play καθορίζει ποιες συσκευές μπορούν να εγκαταστήσουν την εφαρμογή και τα tablet της Amazon δεν έχουν Google Play.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Ποιες άδειες χρησιμοποιεί; <span class="arw">+</span></div><div class="a"><div class="a-in">Το δίκτυο, για να φτάνει στο UPS σας, και τις ειδοποιήσεις, αν τις επιτρέψετε. Δεν ζητά την τοποθεσία ή τις επαφές σας.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Διαβάστε περισσότερα</div><h2 class="sec-title">Σχετικοί οδηγοί</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/el/ups-power-failure-alerts/">Ειδοποιήσεις διακοπής ρεύματος UPS στο κινητό</a></h4><p>Ποιες ειδοποιήσεις UPS στέλνει το UPSight, πότε φτάνουν σε Android, iPhone, Mac και Windows, και πώς ορίζετε τα όρια.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/el/upsight-getting-started/">Ξεκινώντας με το UPSight: προσθέστε το UPS</a></h4><p>Από την εγκατάσταση έως την πρώτη ένδειξη: τι χρειάζεστε, πώς προσθέτετε UPS μέσω SNMP ή NUT και τι δείχνουν οι καρτέλες.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/el/upsight-pricing/">Τιμή UPSight: μία πληρωμή, χωρίς συνδρομή</a></h4><p>Το UPSight κοστίζει $9.99 εφάπαξ ανά κατάστημα. Χωρίς συνδρομή, διαφημίσεις ή λογαριασμό. Τι περιλαμβάνει και τι κάνουν τα καταστήματα.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/el/ups-app-for-iphone/">Παρακολούθηση UPS σε iPhone και iPad</a></h4><p>Το UPSight για iPhone και iPad διαβάζει UPS μέσω SNMP ή NUT στο δικό σας δίκτυο. Χωρίς λογαριασμό και συνδρομή.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Από τον ίδιο δημιουργό</div><h2 class="sec-title">Άλλες εφαρμογές της MiyaraHub</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/el/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>Βαθμολογία <span class="dev-rate" data-app="avr-maestro">4.8 από 424 αξιολογήσεις</span> σε Google Play, App Store και Microsoft Store, τον Δεκέμβριο του 2026.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/el/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>Βαθμολογία <span class="dev-rate" data-app="projector-pilot">5.0 από 2 αξιολογήσεις</span> σε App Store και Microsoft Store, τον Δεκέμβριο του 2026.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/el/synology-manager/">Syno Manager</a></h4><p>Βαθμολογία <span class="dev-rate" data-app="synology-manager">4.5 από 14 αξιολογήσεις</span> στο App Store, τον Δεκέμβριο του 2026.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>Νομική ειδοποίηση &amp; ειδοποίηση εμπορικών σημάτων</h3>
+            <p>Το UPSight είναι ανεξάρτητη εφαρμογή τρίτου μέρους που αναπτύσσεται και εκδίδεται από τη MiyaraHub Technologies LLC. Δεν έχει δημιουργηθεί από τις CyberPower, Eaton, APC, Schneider Electric, Tripp Lite, Vertiv, Synology ή οποιονδήποτε άλλο κατασκευαστή, ούτε σχετίζεται, εγκρίνεται, χορηγείται ή συνδέεται επίσημα με αυτούς.</p>
+            <p>Τα «CyberPower», «Eaton», «APC», «Back-UPS», «Smart-UPS», «Tripp Lite», «Vertiv», «Liebert», «Synology», «DiskStation» και όλες οι σχετικές ονομασίες προϊόντων και λογότυπα είναι εμπορικά σήματα ή σήματα κατατεθέντα των αντίστοιχων κατόχων τους και χρησιμοποιούνται εδώ μόνο για σκοπούς αναγνώρισης και συμβατότητας.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>Έτοιμοι να παρακολουθείτε την ισχύ σας;</h2>
+            <p>Αποκτήστε το UPSight στην πλατφόρμα της επιλογής σας - μία αγορά των $9.99, χωρίς συνδρομή.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dups-app-for-android" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. Με επιφύλαξη παντός δικαιώματος.</div>
+            <ul>
+                <li><a href="/el/">Αρχική</a></li>
+                <li><a href="/el/support/">Υποστήριξη</a></li>
+                <li><a href="/el/privacy.html">Απόρρητο</a></li>
+                <li><a href="/el/terms.html">Όροι</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="Εφαρμογές MiyaraHub"><span class="fa-h">Εφαρμογές</span><a href="/el/avr-maestro/">AVR Maestro</a><a href="/el/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/el/synology-manager/">Syno Manager</a><a href="/el/upsight/">UPSight</a><a href="/el/fury-path/">FuryPath</a><a href="/el/uc-remote/">UC Remote</a><a href="/el/almanox/">Almanox</a><a href="/el/nexus-deck/">NexusDeck</a><a href="/el/avr-maestro-mc/">AVR Maestro MC</a><a href="/el/network-deck/">Network Deck</a><a href="/el/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/el/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/el/elan-audio-lab/">Elan Audio Lab</a><a href="/el/support/">Υποστήριξη</a></div>
+    <p class="foot-tm">Οι εφαρμογές MiyaraHub είναι ανεξάρτητες και δεν σχετίζονται με τους κατασκευαστές του υλικού και των υπηρεσιών με τα οποία λειτουργούν, ούτε εγκρίνονται ή χορηγούνται από αυτούς. Όλα τα εμπορικά σήματα ανήκουν στους αντίστοιχους κατόχους τους. <a href="/el/#legal">Ειδοποίηση εμπορικών σημάτων</a> &middot; <a href="/el/accessibility.html">Προσβασιμότητα</a> &middot; <a href="/el/legal-notice.html">Νομική ειδοποίηση</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

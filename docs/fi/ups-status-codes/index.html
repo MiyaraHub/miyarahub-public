@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="fi" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UPS-tilakoodit: OL, OB, LB, RB selitettyinä</title>
+    <meta name="description" content="Mitä OL, OB, LB, RB, CHRG, BYPASS ja muut NUT:n UPS-tilakoodit tarkoittavat ja mitä kunkin kohdalla pitää tehdä.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="fi_FI">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="UPS-tilakoodit: OL, OB, LB, RB selitettyinä">
+    <meta property="og:description" content="Mitä OL, OB, LB, RB, CHRG, BYPASS ja muut NUT:n UPS-tilakoodit tarkoittavat ja mitä kunkin kohdalla pitää tehdä.">
+    <meta property="og:url" content="https://miyarahub.com/fi/ups-status-codes/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="UPS-tilakoodit: OL, OB, LB, RB selitettyinä">
+    <meta name="twitter:description" content="Mitä OL, OB, LB, RB, CHRG, BYPASS ja muut NUT:n UPS-tilakoodit tarkoittavat ja mitä kunkin kohdalla pitää tehdä.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="UPS status OL, UPS status OB, OL CHRG, OB DISCHRG, LB low battery, RB replace battery, NUT ups.status">
+    <link rel="canonical" href="https://miyarahub.com/fi/ups-status-codes/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/ups-status-codes/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/ups-status-codes/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/ups-status-codes/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/ups-status-codes/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/ups-status-codes/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/ups-status-codes/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/ups-status-codes/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/ups-status-codes/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/ups-status-codes/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/ups-status-codes/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/ups-status-codes/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/ups-status-codes/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/ups-status-codes/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/ups-status-codes/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/ups-status-codes/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/ups-status-codes/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/ups-status-codes/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/ups-status-codes/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/ups-status-codes/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/ups-status-codes/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/ups-status-codes/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/ups-status-codes/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/ups-status-codes/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/ups-status-codes/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/ups-status-codes/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/ups-status-codes/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/ups-status-codes/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/ups-status-codes/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/ups-status-codes/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/ups-status-codes/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/ups-status-codes/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Pieni, itsenäinen ohjelmistotalo, joka rakentaa natiivisovelluksia, full-stack-verkko- ja verkkokauppa-alustoja, järjestelmä- ja valvontatyökaluja, laiteintegraatioita ja DevOps-putkia.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "fi", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/ups-status-codes/#webpage", "url": "https://miyarahub.com/ups-status-codes/", "name": "UPS-tilakoodit: OL, OB, LB, RB selitettyinä", "description": "Mitä OL, OB, LB, RB, CHRG, BYPASS ja muut NUT:n UPS-tilakoodit tarkoittavat ja mitä kunkin kohdalla pitää tehdä.", "inLanguage": "fi", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/ups-status-codes/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/ups-status-codes/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/ups-glossary/", "https://miyarahub.com/ups-power-failure-alerts/", "https://miyarahub.com/nut-client-app/", "https://miyarahub.com/ups-battery-runtime-and-load/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/ups-status-codes/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Etusivu", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "Tilakoodit", "item": "https://miyarahub.com/ups-status-codes/"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/ups-status-codes/#faq", "url": "https://miyarahub.com/ups-status-codes/", "mainEntity": [{"@type": "Question", "name": "Mitä OL CHRG tarkoittaa?", "acceptedAnswer": {"@type": "Answer", "text": "UPS saa virtaa seinästä ja lataa akkuaan. Näet sen sähkökatkon jälkeen. Sen pitäisi muuttua pelkäksi OL:ksi muutaman tunnin kuluttua."}}, {"@type": "Question", "name": "Mitä OB DISCHRG tarkoittaa?", "acceptedAnswer": {"@type": "Answer", "text": "UPS toimii akulla ja akku tyhjenee. Kyseessä on todellinen sähkökatko, tai joku veti pistokkeen irti."}}, {"@type": "Question", "name": "Mitä eroa on LB:llä ja OB:llä?", "acceptedAnswer": {"@type": "Answer", "text": "OB kertoo, että UPS toimii akulla. LB kertoo, että akku on melkein tyhjä. OB LB yhdessä tarkoittaa, että sinulla on hyvin vähän aikaa."}}, {"@type": "Question", "name": "UPS-laitteeni näyttää RB, mutta se toimii. Voinko jättää sen huomiotta?", "acceptedAnswer": {"@type": "Answer", "text": "Et. Se toimii, koska sähköt ovat päällä. RB tarkoittaa, että viimeisin testi löysi heikon akun, ja UPS voi sammua seuraavan sähkökatkon aikana."}}, {"@type": "Question", "name": "Miksi UPS näyttää BOOST joka ilta?", "acceptedAnswer": {"@type": "Answer", "text": "Alueesi jännite laskee, kun monet käyttävät sähköä. UPS nostaa sen käyttämättä akkua. Jos sitä tapahtuu jatkuvasti, kerro sähköyhtiöllesi."}}, {"@type": "Question", "name": "Miten näen itse koodin?", "acceptedAnswer": {"@type": "Answer", "text": "Suorita upsc UPS-laitteesi nimellä NUT-palvelimella ja etsi ups.status."}}, {"@type": "Question", "name": "Lähettääkö tilan muutos hälytyksen?", "acceptedAnswer": {"@type": "Answer", "text": "Sähkökatko, sähköjen palaaminen, akun vähyys, suuri kuorma, viat ja hälytykset voivat lähettää. Jännitteen nosto ja lasku eivät lähetä. Ne ovat UPS-laitteelle normaalia työtä, ja UPSight näyttää sen online-tilassa."}}, {"@type": "Question", "name": "Miksi tilassa näkyy ALARM?", "acceptedAnswer": {"@type": "Answer", "text": "UPS ilmoittaa ongelmasta, jolla ei ole omaa koodia. NUT-palvelimen arvossa ups.alarm on teksti. UPSight ei näytä tätä tekstiä."}}, {"@type": "Question", "name": "Onko OL TRIM ongelma?", "acceptedAnswer": {"@type": "Answer", "text": "Ei sinänsä. Seinästä tuleva jännite on korkea, ja UPS laskee sitä. Jos tila jatkuu päiväkausia, kysy sähköasentajalta."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/fi/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="MiyaraHub-logo"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="Valikko"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="Kieli">
+            <li><a href="/fi/" onclick="closeNav()">Etusivu</a></li>
+            <li><a href="/fi/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#codes" onclick="closeNav()">Koodit</a></li>
+            <li><a href="#faq" onclick="closeNav()">FAQ</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/fi/">MiyaraHub</a> / <a href="/fi/upsight/">UPSight</a> / Tilakoodit</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · NUT ups.status</span><span class="h1t">UPS-tilakoodit: mitä OL, OB ja LB tarkoittavat.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">NUT-palvelin kuvaa UPS-laitetta lyhyillä koodeilla arvossa ups.status. Niitä voi olla useita kerralla, kuten OL CHRG. UPSight lukee tärkeimmät: OL, OB, LB, RB, CHRG ja FSD.</p>
+            <div class="store-row"><a class="btn primary" href="/fi/upsight/">Tutustu UPSightiin</a></div>
+        </div>
+    </header>
+
+    <section id="codes" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Koodit</div><h2 class="sec-title">Mitä kukin koodi tarkoittaa?</h2><p class="sec-desc">Koodit on määritellyt Network UPS Tools -projekti.</p></div>
+            <div class="tbl"><table>
+                <thead><tr><th>Koodi</th><th>Merkitys</th><th>Mitä tehdä</th></tr></thead>
+                <tbody>
+                <tr><td><code>OL</code></td><td>On line: UPS saa virtaa seinästä</td><td>Ei mitään</td></tr>
+                <tr><td><code>OB</code></td><td>Akulla: seinästä tuleva virta on poikki tai huonoa</td><td>Tallenna työsi ja seuraa käyttöaikaa</td></tr>
+                <tr><td><code>LB</code></td><td>Akku vähissä</td><td>Sammuta laitteet nyt</td></tr>
+                <tr><td><code>HB</code></td><td>Akku korkea: varaus ylittää ylärajan</td><td>Tarkista UPS, jos tila jatkuu</td></tr>
+                <tr><td><code>RB</code></td><td>Vaihda akku</td><td>Testaa uudelleen ja tilaa sitten uusi akku</td></tr>
+                <tr><td><code>CHRG</code></td><td>Akku latautuu</td><td>Ei mitään</td></tr>
+                <tr><td><code>DISCHRG</code></td><td>Akku purkautuu</td><td>Normaalia yhdessä OB:n kanssa</td></tr>
+                <tr><td><code>BYPASS</code></td><td>Virta kulkee UPS-laitteen elektroniikan ohi ilman suojausta</td><td>Selvitä miksi, ellet itse kytkenyt sitä päälle</td></tr>
+                <tr><td><code>CAL</code></td><td>Käyttöajan kalibrointi on käynnissä</td><td>Odota, kunnes se päättyy</td></tr>
+                <tr><td><code>OVER</code></td><td>Ylikuormitus</td><td>Irrota jokin laite</td></tr>
+                <tr><td><code>TRIM</code></td><td>UPS laskee korkeaa jännitettä</td><td>Normaalia lyhyen aikaa</td></tr>
+                <tr><td><code>BOOST</code></td><td>UPS nostaa matalaa jännitettä</td><td>Normaalia lyhyen aikaa</td></tr>
+                <tr><td><code>OFF</code></td><td>UPS-laitteen lähtö on pois päältä</td><td>Kytke se päälle UPS-laitteesta</td></tr>
+                <tr><td><code>FSD</code></td><td>Pakotettu sammutus: palvelin käskee asiakkaitaan sammumaan</td><td>Ei mitään, sammutus on alkanut</td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="snmp">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">SNMP:llä</div><h2 class="sec-title">Entä kortit, jotka eivät käytä näitä koodeja?</h2><p class="sec-desc">Verkkokortti lähettää numeroita kirjainten sijaan.</p></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Sama ajatus, eri muoto</h4><p><a href="/fi/ups-mib-rfc-1628/">Standardissa UPS-MIB:ssä</a> on lähdön lähteelle arvot normaali, ohitus, akku, jännitteen nosto ja lasku. UPSight näyttää molemmat lajit tiloina online, akulla, vika, valmiustila tai tuntematon. Se ei nimeä ohitusta, jännitteen nostoa eikä laskua.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Tuntematon on myös tila</h4><p>Versiosta 2.1.0 alkaen tila, jota ei luettu, näytetään tuntemattomana eikä koskaan kunnossa olevana.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="app" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Sovellus</div><h2 class="sec-title">Mitä saan UPSightilla?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Hälytykset</h4><p>UPSight hälyttää sähkökatkoksesta, akun vähyydestä, suuresta kuormasta ja vioista, kun sovellus on auki. Versiosta 2.1.0 alkaen se tarkistaa tilan myös taustalla: Androidilla noin 15 minuutin välein, iPhonella ja iPadilla silloin, kun järjestelmä sen sallii, ja Macilla sovelluksen ollessa käynnissä. Windowsissa ei ole taustatarkistuksia.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Oma verkkosi, ei tiliä</h4><p>UPSight keskustelee suoraan UPS-laitteesi tai NUT-palvelimen kanssa. Niiden välissä ei ole tiliä eikä pilveä. Käytä ulkopuoliseen yhteyteen VPN:ää.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Yksi hinta</h4><p>$9.99 kertamaksu kauppaa kohti. Ei tilausta, ei mainoksia eikä sovelluksen sisäisiä ostoksia.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>Testattu laitteisto</h4><p>UPSight testattiin CyberPower PR1500RTXL2UC -laitteella SNMP v1:llä ja v2c:llä sekä CyberPower PR1500RT2U -laitteella NUT-palvelimen kautta Synology NAS -laitteessa. Molemmissa testeissä käytettiin Android-sovellusta.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">FAQ</div><h2 class="sec-title">Usein kysytyt kysymykset.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Mitä OL CHRG tarkoittaa? <span class="arw">+</span></div><div class="a"><div class="a-in">UPS saa virtaa seinästä ja lataa akkuaan. Näet sen sähkökatkon jälkeen. Sen pitäisi muuttua pelkäksi OL:ksi muutaman tunnin kuluttua.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Mitä OB DISCHRG tarkoittaa? <span class="arw">+</span></div><div class="a"><div class="a-in">UPS toimii akulla ja akku tyhjenee. Kyseessä on todellinen sähkökatko, tai joku veti pistokkeen irti.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Mitä eroa on LB:llä ja OB:llä? <span class="arw">+</span></div><div class="a"><div class="a-in">OB kertoo, että UPS toimii akulla. LB kertoo, että akku on melkein tyhjä. OB LB yhdessä tarkoittaa, että sinulla on hyvin vähän aikaa.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">UPS-laitteeni näyttää RB, mutta se toimii. Voinko jättää sen huomiotta? <span class="arw">+</span></div><div class="a"><div class="a-in">Et. Se toimii, koska sähköt ovat päällä. RB tarkoittaa, että viimeisin testi löysi heikon akun, ja UPS voi sammua seuraavan sähkökatkon aikana.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Miksi UPS näyttää BOOST joka ilta? <span class="arw">+</span></div><div class="a"><div class="a-in">Alueesi jännite laskee, kun monet käyttävät sähköä. UPS nostaa sen käyttämättä akkua. Jos sitä tapahtuu jatkuvasti, kerro sähköyhtiöllesi.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Miten näen itse koodin? <span class="arw">+</span></div><div class="a"><div class="a-in">Suorita upsc UPS-laitteesi nimellä NUT-palvelimella ja etsi ups.status.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Lähettääkö tilan muutos hälytyksen? <span class="arw">+</span></div><div class="a"><div class="a-in">Sähkökatko, sähköjen palaaminen, akun vähyys, suuri kuorma, viat ja hälytykset voivat lähettää. Jännitteen nosto ja lasku eivät lähetä. Ne ovat UPS-laitteelle normaalia työtä, ja UPSight näyttää sen online-tilassa.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Miksi tilassa näkyy ALARM? <span class="arw">+</span></div><div class="a"><div class="a-in">UPS ilmoittaa ongelmasta, jolla ei ole omaa koodia. NUT-palvelimen arvossa ups.alarm on teksti. UPSight ei näytä tätä tekstiä.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Onko OL TRIM ongelma? <span class="arw">+</span></div><div class="a"><div class="a-in">Ei sinänsä. Seinästä tuleva jännite on korkea, ja UPS laskee sitä. Jos tila jatkuu päiväkausia, kysy sähköasentajalta.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Lue lisää</div><h2 class="sec-title">Aiheeseen liittyvät oppaat</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/fi/ups-glossary/">UPS-sanasto: VA, AVR, käyttöaika ja muut</a></h4><p>Lyhyet määritelmät UPS-sanoille: VA, watit, AVR, line-interactive, kaksoismuunnos, käyttöaika, MIB, OID, NUT ja muut.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/fi/ups-power-failure-alerts/">UPS-sähkökatkoshälytykset puhelimeen</a></h4><p>Mitä UPS-hälytyksiä UPSight lähettää, milloin ne saapuvat Androidissa, iPhonessa, Macissa ja Windowsissa ja miten raja-arvot asetetaan.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/fi/nut-client-app/">NUT-asiakassovellus puhelimelle ja PC:lle</a></h4><p>NUT-asiakas iPhonelle, iPadille, Androidille, Macille ja Windowsille. Lisää Network UPS Tools -palvelin IP:llä, portilla 3493 ja UPS-nimellä.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/fi/ups-battery-runtime-and-load/">UPS:n käyttöaika, kuorma ja akku selitettyinä</a></h4><p>Kuinka kauan UPS kestää? Mitä varaus, käyttöaika, kuorma, VA ja watit tarkoittavat ja miksi käyttöaikaluku heittelee.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Samalta kehittäjältä</div><h2 class="sec-title">Muut MiyaraHubin sovellukset</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/fi/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>Arvosana <span class="dev-rate" data-app="avr-maestro">4.8, 424 arviota</span> Google Playssa, App Storessa ja Microsoft Storessa yhteensä, joulukuussa 2026.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/fi/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>Arvosana <span class="dev-rate" data-app="projector-pilot">5.0, 2 arviota</span> App Storessa ja Microsoft Storessa yhteensä, joulukuussa 2026.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/fi/synology-manager/">Syno Manager</a></h4><p>Arvosana <span class="dev-rate" data-app="synology-manager">4.5, 14 arviota</span> App Storessa, joulukuussa 2026.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>Lakiasiat &amp; tavaramerkki-ilmoitus</h3>
+            <p>UPSight on riippumaton kolmannen osapuolen sovellus, jonka on kehittänyt ja julkaissut MiyaraHub Technologies LLC. CyberPower, Eaton, APC, Schneider Electric, Tripp Lite, Vertiv, Synology tai mikään muu valmistaja ei ole luonut, hyväksynyt tai sponsoroinut sitä, eikä se ole sidoksissa niihin tai virallisesti yhteydessä niihin.</p>
+            <p>”CyberPower”, ”Eaton”, ”APC”, ”Back-UPS”, ”Smart-UPS”, ”Tripp Lite”, ”Vertiv”, ”Liebert”, ”Synology”, ”DiskStation” ja kaikki niihin liittyvät tuotenimet ja logot ovat omistajiensa tavaramerkkejä tai rekisteröityjä tavaramerkkejä, joita käytetään tässä vain tunnistamis- ja yhteensopivuustarkoituksessa.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>Valmis pitämään virtasi silmällä?</h2>
+            <p>Hanki UPSight haluamallesi alustalle - kertaosto $9.99, ei tilausta.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dups-status-codes" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. Kaikki oikeudet pidätetään.</div>
+            <ul>
+                <li><a href="/fi/">Etusivu</a></li>
+                <li><a href="/fi/support/">Tuki</a></li>
+                <li><a href="/fi/privacy.html">Tietosuoja</a></li>
+                <li><a href="/fi/terms.html">Ehdot</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="MiyaraHubin sovellukset"><span class="fa-h">Sovellukset</span><a href="/fi/avr-maestro/">AVR Maestro</a><a href="/fi/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/fi/synology-manager/">Syno Manager</a><a href="/fi/upsight/">UPSight</a><a href="/fi/fury-path/">FuryPath</a><a href="/fi/uc-remote/">UC Remote</a><a href="/fi/almanox/">Almanox</a><a href="/fi/nexus-deck/">NexusDeck</a><a href="/fi/avr-maestro-mc/">AVR Maestro MC</a><a href="/fi/network-deck/">Network Deck</a><a href="/fi/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/fi/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/fi/elan-audio-lab/">Elan Audio Lab</a><a href="/fi/support/">Tuki</a></div>
+    <p class="foot-tm">Sovellukset, joiden julkaisija on MiyaraHub, ovat riippumattomia, eikä niillä ole yhteyttä niiden kanssa toimivien laitteiden ja palvelujen valmistajiin, eivätkä nämä valmistajat tue tai sponsoroi niitä. Kaikki tavaramerkit kuuluvat omistajilleen. <a href="/fi/#legal">Tavaramerkki-ilmoitus</a> &middot; <a href="/fi/accessibility.html">Saavutettavuus</a> &middot; <a href="/fi/legal-notice.html">Oikeudellinen ilmoitus</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

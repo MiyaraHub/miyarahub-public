@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Самотест ИБП: запуск и результат</title>
+    <meta name="description" content="Что делает самотест батареи ИБП, как запустить его из приложения, какие ИБП это позволяют и что значит результат.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ru_RU">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="Самотест ИБП: запуск и результат">
+    <meta property="og:description" content="Что делает самотест батареи ИБП, как запустить его из приложения, какие ИБП это позволяют и что значит результат.">
+    <meta property="og:url" content="https://miyarahub.com/ru/ups-self-test/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Самотест ИБП: запуск и результат">
+    <meta name="twitter:description" content="Что делает самотест батареи ИБП, как запустить его из приложения, какие ИБП это позволяют и что значит результат.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="UPS self-test, UPS battery test, start UPS self-test remotely, UPS self-test failed, test.battery.start">
+    <link rel="canonical" href="https://miyarahub.com/ru/ups-self-test/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/ups-self-test/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/ups-self-test/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/ups-self-test/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/ups-self-test/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/ups-self-test/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/ups-self-test/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/ups-self-test/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/ups-self-test/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/ups-self-test/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/ups-self-test/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/ups-self-test/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/ups-self-test/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/ups-self-test/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/ups-self-test/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/ups-self-test/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/ups-self-test/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/ups-self-test/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/ups-self-test/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/ups-self-test/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/ups-self-test/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/ups-self-test/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/ups-self-test/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/ups-self-test/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/ups-self-test/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/ups-self-test/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/ups-self-test/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/ups-self-test/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/ups-self-test/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/ups-self-test/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/ups-self-test/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/ups-self-test/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Небольшая независимая студия: нативные приложения, веб-платформы и интернет-магазины, системные инструменты и мониторинг, интеграции устройств и DevOps-конвейеры.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "ru", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/ups-self-test/#webpage", "url": "https://miyarahub.com/ups-self-test/", "name": "Самотест ИБП: запуск и результат", "description": "Что делает самотест батареи ИБП, как запустить его из приложения, какие ИБП это позволяют и что значит результат.", "inLanguage": "ru", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/ups-self-test/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/ups-self-test/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/ups-battery-runtime-and-load/", "https://miyarahub.com/cyberpower-ups-monitor/", "https://miyarahub.com/ups-status-codes/", "https://miyarahub.com/nut-server-setup/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/ups-self-test/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Главная", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "Самотестирование", "item": "https://miyarahub.com/ups-self-test/"}]}, {"@type": "HowTo", "@id": "https://miyarahub.com/ups-self-test/#howto", "name": "Как запустить самотестирование из приложения?", "step": [{"@type": "HowToStep", "position": 1, "name": "Сначала проверьте батарею", "text": "Заряд должен быть близок к 100 процентам. Сохраните работу на устройствах, подключённых к ИБП.", "url": "https://miyarahub.com/ups-self-test/#setup"}, {"@type": "HowToStep", "position": 2, "name": "Дайте право записи", "text": "Для ИБП CyberPower по SNMP v1 или v2c введите для устройства community для записи. Для карты с общим драйвером право записи должно быть у основного community. Для v3 дайте пользователю право записи на карте. Для NUT используйте логин, которому разрешена команда теста.", "url": "https://miyarahub.com/ups-self-test/#setup"}, {"@type": "HowToStep", "position": 3, "name": "Запустите тест", "text": "Откройте ИБП и выберите «Запустить самотестирование». ИБП на мгновение переключится на батарею.", "url": "https://miyarahub.com/ups-self-test/#setup"}, {"@type": "HowToStep", "position": 4, "name": "Прочитайте результат", "text": "Начиная с версии 2.1.0 последний результат показывается на вкладке «Батарея».", "url": "https://miyarahub.com/ups-self-test/#setup"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/ups-self-test/#faq", "url": "https://miyarahub.com/ups-self-test/", "mainEntity": [{"@type": "Question", "name": "Опасно ли самотестирование для моих устройств?", "acceptedAnswer": {"@type": "Answer", "text": "Исправный ИБП не даст им выключиться. При очень слабой батарее ИБП может отключиться во время теста. Сначала сохраните работу."}}, {"@type": "Question", "name": "Как часто проверять ИБП?", "acceptedAnswer": {"@type": "Answer", "text": "Многие модели проверяют себя сами каждые две недели. Для большинства домов достаточно ручного теста раз в несколько месяцев и одного после замены батареи."}}, {"@type": "Question", "name": "Самотестирование не пройдено. Что делать?", "acceptedAnswer": {"@type": "Answer", "text": "Заряжайте ИБП сутки и повторите тест. Если он снова не пройден, замените батарею. Если и новая батарея не проходит тест, обратитесь к производителю ИБП."}}, {"@type": "Question", "name": "Почему приложение пишет, что для самотестирования нужно право записи?", "acceptedAnswer": {"@type": "Answer", "text": "Тест: это команда, а не чтение. Карта принимает команды только с community для записи или от пользователя v3 с правом записи."}}, {"@type": "Question", "name": "Почему я не могу запустить тест на ИБП APC или Eaton?", "acceptedAnswer": {"@type": "Answer", "text": "Для этих марок UPSight не отправляет команду по SNMP. Запустите тест на веб-странице карты. Затем UPSight покажет результат."}}, {"@type": "Question", "name": "Самотестирование и калибровка времени работы: это одно и то же?", "acceptedAnswer": {"@type": "Answer", "text": "Нет. Самотестирование занимает секунды. Калибровка разряжает батарею, чтобы измерить время работы, идёт гораздо дольше и изнашивает батарею. UPSight её не запускает."}}, {"@type": "Question", "name": "Работает ли самотестирование через Synology NAS?", "acceptedAnswer": {"@type": "Answer", "text": "Сервер в NAS сделан для чтения. Для запуска теста нужен пользователь NUT с таким правом, а меню NAS такого не предлагает."}}, {"@type": "Question", "name": "Можно ли запланировать самотестирование на каждый месяц?", "acceptedAnswer": {"@type": "Answer", "text": "В UPSight нет. У многих ИБП и сетевых карт есть своё расписание. Настройте его там, а результат смотрите в UPSight."}}, {"@type": "Question", "name": "Почему на вкладке «Батарея» нет результата?", "acceptedAnswer": {"@type": "Answer", "text": "ИБП не выполнял тест с момента запуска или не сообщает результат. Запустите тест на ИБП и посмотрите снова."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/ru/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="Логотип MiyaraHub"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="Меню"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="Язык">
+            <li><a href="/ru/" onclick="closeNav()">Главная</a></li>
+            <li><a href="/ru/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#who" onclick="closeNav()">Поддержка</a></li>
+            <li><a href="#faq" onclick="closeNav()">FAQ</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/ru/">MiyaraHub</a> / <a href="/ru/upsight/">UPSight</a> / Самотестирование</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · Самотест батареи</span><span class="h1t">Самотест ИБП: как запустить и прочитать результат.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">Самотестирование на несколько секунд переводит нагрузку на батарею и проверяет, как она справляется. Это самый простой способ найти слабую батарею до того, как это сделает отключение.</p>
+            <div class="store-row"><a class="btn primary" href="/ru/upsight/">Подробнее о UPSight</a></div>
+        </div>
+    </header>
+
+    <section id="who" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Поддержка</div><h2 class="sec-title">Где UPSight может запустить самотестирование?</h2><p class="sec-desc">Чтение последнего результата работает на большем числе моделей, чем запуск теста.</p></div>
+            <div class="tbl"><table>
+                <thead><tr><th>Подключение</th><th>Запуск самотестирования</th><th>Показ последнего результата</th></tr></thead>
+                <tbody>
+                <tr><td>CyberPower по SNMP</td><td>Да, с правом записи</td><td>Да</td></tr>
+                <tr><td>Стандартная UPS-MIB по SNMP</td><td>Да, с правом записи</td><td>Да</td></tr>
+                <tr><td>Сервер NUT</td><td>Да, если это разрешают драйвер и пользователь</td><td>Да</td></tr>
+                <tr><td>APC по SNMP</td><td>Нет</td><td>Да</td></tr>
+                <tr><td>Eaton по SNMP</td><td>Нет</td><td>Да</td></tr>
+                <tr><td>Tripp Lite по SNMP</td><td>Нет</td><td>Да</td></tr>
+                <tr><td>Vertiv Liebert по SNMP</td><td>Нет</td><td>Да</td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="setup">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Инструкция</div><h2 class="sec-title">Как запустить самотестирование из приложения?</h2></div>
+            <div class="steps">
+                <div class="step fade"><div class="n">1</div><h3>Сначала проверьте батарею</h3><p>Заряд должен быть близок к 100 процентам. Сохраните работу на устройствах, подключённых к ИБП.</p></div>
+                <div class="step fade"><div class="n">2</div><h3>Дайте право записи</h3><p>Для ИБП CyberPower по SNMP v1 или v2c введите для устройства community для записи. Для карты с общим драйвером право записи должно быть у основного community. Для v3 дайте пользователю право записи на карте. Для NUT используйте логин, которому разрешена команда теста.</p></div>
+                <div class="step fade"><div class="n">3</div><h3>Запустите тест</h3><p>Откройте ИБП и выберите «Запустить самотестирование». ИБП на мгновение переключится на батарею.</p></div>
+                <div class="step fade"><div class="n">4</div><h3>Прочитайте результат</h3><p>Начиная с версии 2.1.0 последний результат показывается на вкладке «Батарея».</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="results" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Результаты</div><h2 class="sec-title">Что значит каждый результат?</h2></div>
+            <div class="tbl"><table>
+                <thead><tr><th>Результат</th><th>Значение</th></tr></thead>
+                <tbody>
+                <tr><td>Пройден</td><td>Батарея выдержала нагрузку</td></tr>
+                <tr><td>Не пройден</td><td>Есть проблема с батареей или ИБП</td></tr>
+                <tr><td>Предупреждение</td><td>Тест завершён, но что-то было не так</td></tr>
+                <tr><td>Прерван</td><td>Тест остановлен, например из-за сбоя питания</td></tr>
+                <tr><td>Выполняется</td><td>Тест идёт</td></tr>
+                <tr><td>Тест ещё не проводился</td><td>У ИБП нет результата с момента запуска</td></tr>
+                <tr><td>Неизвестно</td><td>ИБП не дал результата</td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="app">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Приложение</div><h2 class="sec-title">Что даёт UPSight?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Уведомления</h4><p>UPSight оповещает о сбое питания, разряде батареи, высокой нагрузке и неисправностях, пока приложение открыто. Начиная с версии 2.1.0 оно проверяет и в фоне: примерно каждые 15 минут на Android, на iPhone и iPad, когда это позволяет система, и пока приложение запущено на Mac. В Windows фоновых проверок нет.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Ваша сеть, без учётной записи</h4><p>UPSight обращается к вашему ИБП или серверу NUT напрямую. Между ними нет ни учётной записи, ни облака. Для доступа извне используйте VPN.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Одна цена</h4><p>$9.99 один раз в каждом магазине. Без подписки, рекламы и покупок внутри приложения.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>Проверенное оборудование</h4><p>UPSight тестировался с CyberPower PR1500RTXL2UC по SNMP v1 и v2c и с CyberPower PR1500RT2U через сервер NUT на Synology NAS. В обоих тестах использовалось приложение для Android.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">FAQ</div><h2 class="sec-title">Частые вопросы.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Опасно ли самотестирование для моих устройств? <span class="arw">+</span></div><div class="a"><div class="a-in">Исправный ИБП не даст им выключиться. При очень слабой батарее ИБП может отключиться во время теста. Сначала сохраните работу.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Как часто проверять ИБП? <span class="arw">+</span></div><div class="a"><div class="a-in">Многие модели проверяют себя сами каждые две недели. Для большинства домов достаточно ручного теста раз в несколько месяцев и одного после замены батареи.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Самотестирование не пройдено. Что делать? <span class="arw">+</span></div><div class="a"><div class="a-in">Заряжайте ИБП сутки и повторите тест. Если он снова не пройден, замените батарею. Если и новая батарея не проходит тест, обратитесь к производителю ИБП.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Почему приложение пишет, что для самотестирования нужно право записи? <span class="arw">+</span></div><div class="a"><div class="a-in">Тест: это команда, а не чтение. Карта принимает команды только с community для записи или от пользователя v3 с правом записи.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Почему я не могу запустить тест на ИБП APC или Eaton? <span class="arw">+</span></div><div class="a"><div class="a-in">Для этих марок UPSight не отправляет команду по SNMP. Запустите тест на веб-странице карты. Затем UPSight покажет результат.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Самотестирование и калибровка времени работы: это одно и то же? <span class="arw">+</span></div><div class="a"><div class="a-in">Нет. Самотестирование занимает секунды. Калибровка разряжает батарею, чтобы измерить время работы, идёт гораздо дольше и изнашивает батарею. UPSight её не запускает.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Работает ли самотестирование через Synology NAS? <span class="arw">+</span></div><div class="a"><div class="a-in">Сервер в NAS сделан для чтения. Для запуска теста нужен пользователь NUT с таким правом, а меню NAS такого не предлагает.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Можно ли запланировать самотестирование на каждый месяц? <span class="arw">+</span></div><div class="a"><div class="a-in">В UPSight нет. У многих ИБП и сетевых карт есть своё расписание. Настройте его там, а результат смотрите в UPSight.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Почему на вкладке «Батарея» нет результата? <span class="arw">+</span></div><div class="a"><div class="a-in">ИБП не выполнял тест с момента запуска или не сообщает результат. Запустите тест на ИБП и посмотрите снова.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Подробнее</div><h2 class="sec-title">Связанные руководства</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/ru/ups-battery-runtime-and-load/">Время работы, нагрузка и батарея ИБП</a></h4><p>Сколько проработает ИБП? Что значат заряд, время работы, нагрузка, ВА и ватты и почему время работы скачет.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/ru/cyberpower-ups-monitor/">Приложение для ИБП CyberPower с картой RMCARD</a></h4><p>Читайте ИБП CyberPower через сетевую карту RMCARD или сервер NUT на iPhone, iPad, Android, Mac или Windows.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/ru/ups-status-codes/">Коды состояния ИБП: OL, OB, LB, RB</a></h4><p>Что значат OL, OB, LB, RB, CHRG, BYPASS и другие коды состояния ИБП в NUT и что делать в каждом случае.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/ru/nut-server-setup/">Настройка сервера NUT для приложения ИБП</a></h4><p>Настройте сервер NUT на Linux, чтобы приложение читало ИБП: ups.conf, upsd.conf, LISTEN, порт 3493 и пользователь только для чтения.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">От того же разработчика</div><h2 class="sec-title">Другие приложения MiyaraHub</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/ru/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>Оценка <span class="dev-rate" data-app="avr-maestro">4.8 по 424 отзывам</span> в Google Play, App Store и Microsoft Store по состоянию на декабрь 2026 года.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/ru/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>Оценка <span class="dev-rate" data-app="projector-pilot">5.0 по 2 отзывам</span> в App Store и Microsoft Store по состоянию на декабрь 2026 года.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/ru/synology-manager/">Syno Manager</a></h4><p>Оценка <span class="dev-rate" data-app="synology-manager">4.5 по 14 отзывам</span> в App Store по состоянию на декабрь 2026 года.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>Юридическое уведомление &amp; о товарных знаках</h3>
+            <p>UPSight - независимое стороннее приложение, разработанное и опубликованное MiyaraHub Technologies LLC. Оно не создано CyberPower, Eaton, APC, Schneider Electric, Tripp Lite, Vertiv, Synology или любым другим производителем, не связано с ними, не одобрено, не спонсируется и не имеет с ними официальной связи.</p>
+            <p>"CyberPower", "Eaton", "APC", "Back-UPS", "Smart-UPS", "Tripp Lite", "Vertiv", "Liebert", "Synology", "DiskStation" и все связанные названия продуктов и логотипы являются товарными знаками или зарегистрированными товарными знаками их владельцев и используются здесь только для идентификации и указания совместимости.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>Готовы следить за питанием?</h2>
+            <p>Установите UPSight на вашу платформу - разовая покупка за $9.99, без подписки.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dups-self-test" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. Все права защищены.</div>
+            <ul>
+                <li><a href="/ru/">Главная</a></li>
+                <li><a href="/ru/support/">Поддержка</a></li>
+                <li><a href="/ru/privacy.html">Конфиденциальность</a></li>
+                <li><a href="/ru/terms.html">Условия</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="Приложения MiyaraHub"><span class="fa-h">Приложения</span><a href="/ru/avr-maestro/">AVR Maestro</a><a href="/ru/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/ru/synology-manager/">Syno Manager</a><a href="/ru/upsight/">UPSight</a><a href="/ru/fury-path/">FuryPath</a><a href="/ru/uc-remote/">UC Remote</a><a href="/ru/almanox/">Almanox</a><a href="/ru/nexus-deck/">NexusDeck</a><a href="/ru/avr-maestro-mc/">AVR Maestro MC</a><a href="/ru/network-deck/">Network Deck</a><a href="/ru/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/ru/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/ru/elan-audio-lab/">Elan Audio Lab</a><a href="/ru/support/">Поддержка</a></div>
+    <p class="foot-tm">Приложения MiyaraHub независимы и не связаны с производителями оборудования и сервисов, с которыми они работают, не одобрены и не спонсируются ими. Все товарные знаки принадлежат их владельцам. <a href="/ru/#legal">Уведомление о товарных знаках</a> &middot; <a href="/ru/accessibility.html">Доступность</a> &middot; <a href="/ru/legal-notice.html">Правовое уведомление</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

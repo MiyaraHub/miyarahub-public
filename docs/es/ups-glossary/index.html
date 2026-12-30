@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glosario de SAI: VA, AVR, autonomía y más</title>
+    <meta name="description" content="Definiciones breves de términos de SAI: VA, vatios, AVR, line-interactive, doble conversión, autonomía, MIB, OID, NUT y más.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_ES">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="Glosario de SAI: VA, AVR, autonomía y más">
+    <meta property="og:description" content="Definiciones breves de términos de SAI: VA, vatios, AVR, line-interactive, doble conversión, autonomía, MIB, OID, NUT y más.">
+    <meta property="og:url" content="https://miyarahub.com/es/ups-glossary/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Glosario de SAI: VA, AVR, autonomía y más">
+    <meta name="twitter:description" content="Definiciones breves de términos de SAI: VA, vatios, AVR, line-interactive, doble conversión, autonomía, MIB, OID, NUT y más.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="UPS glossary, UPS terms, what is AVR UPS, line interactive vs online UPS, what is a UPS MIB">
+    <link rel="canonical" href="https://miyarahub.com/es/ups-glossary/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/ups-glossary/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/ups-glossary/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/ups-glossary/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/ups-glossary/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/ups-glossary/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/ups-glossary/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/ups-glossary/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/ups-glossary/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/ups-glossary/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/ups-glossary/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/ups-glossary/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/ups-glossary/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/ups-glossary/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/ups-glossary/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/ups-glossary/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/ups-glossary/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/ups-glossary/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/ups-glossary/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/ups-glossary/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/ups-glossary/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/ups-glossary/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/ups-glossary/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/ups-glossary/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/ups-glossary/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/ups-glossary/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/ups-glossary/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/ups-glossary/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/ups-glossary/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/ups-glossary/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/ups-glossary/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/ups-glossary/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Estudio de software pequeño e independiente que crea apps nativas, plataformas web y de comercio electrónico full-stack, herramientas de sistemas y monitorización, integraciones de dispositivos y pipelines de DevOps.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "es", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/ups-glossary/#webpage", "url": "https://miyarahub.com/ups-glossary/", "name": "Glosario de SAI: VA, AVR, autonomía y más", "description": "Definiciones breves de términos de SAI: VA, vatios, AVR, line-interactive, doble conversión, autonomía, MIB, OID, NUT y más.", "inLanguage": "es", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/ups-glossary/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/ups-glossary/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/ups-status-codes/", "https://miyarahub.com/ups-battery-runtime-and-load/", "https://miyarahub.com/ups-mib-rfc-1628/", "https://miyarahub.com/snmp-vs-nut/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/ups-glossary/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "Glosario", "item": "https://miyarahub.com/ups-glossary/"}]}, {"@type": "DefinedTermSet", "@id": "https://miyarahub.com/ups-glossary/#terms", "name": "¿Qué significan los términos de SAI?", "hasDefinedTerm": [{"@type": "DefinedTerm", "name": "SAI", "description": "Sistema de alimentación ininterrumpida: una batería con electrónica que mantiene encendidos los dispositivos cuando falla la corriente."}, {"@type": "DefinedTerm", "name": "SAI standby", "description": "El tipo más sencillo. Los dispositivos funcionan con la corriente de la pared y el SAI pasa a batería en un corte."}, {"@type": "DefinedTerm", "name": "SAI line-interactive", "description": "Un SAI que además corrige el voltaje bajo y alto sin usar la batería."}, {"@type": "DefinedTerm", "name": "SAI online", "description": "También llamado de doble conversión. Los dispositivos funcionan siempre con energía generada por el SAI, así que no hay interrupción cuando falla la corriente."}, {"@type": "DefinedTerm", "name": "AVR", "description": "Regulación automática de voltaje: la parte que sube o baja el voltaje. UPSight no muestra cuándo actúa."}, {"@type": "DefinedTerm", "name": "Bypass", "description": "Los dispositivos reciben la corriente de la pared directamente, sin pasar por la electrónica del SAI."}, {"@type": "DefinedTerm", "name": "Carga", "description": "Qué parte de su potencia máxima está dando el SAI ahora mismo, en porcentaje."}, {"@type": "DefinedTerm", "name": "Vatio", "description": "La potencia real que usa un dispositivo."}, {"@type": "DefinedTerm", "name": "VA", "description": "Voltiamperio: voltaje por corriente. Es igual o mayor que los vatios."}, {"@type": "DefinedTerm", "name": "Factor de potencia", "description": "Vatios divididos entre VA. Un SAI de 1500 VA y un factor de 0.9 da hasta 1350 vatios."}, {"@type": "DefinedTerm", "name": "Autonomía", "description": "El tiempo estimado con batería con el consumo actual."}, {"@type": "DefinedTerm", "name": "Autodiagnóstico", "description": "Una prueba corta con batería que muestra si la batería puede soportar el consumo."}, {"@type": "DefinedTerm", "name": "Calibración", "description": "Una descarga larga que enseña al SAI su autonomía real."}, {"@type": "DefinedTerm", "name": "Voltaje de transferencia", "description": "El límite en el que un SAI deja de usar la corriente de la pared y recurre a la batería."}, {"@type": "DefinedTerm", "name": "SNMP", "description": "Un protocolo para pedir valores a dispositivos de red. Las tarjetas de red de SAI lo usan."}, {"@type": "DefinedTerm", "name": "Cadena de comunidad", "description": "La contraseña compartida de SNMP v1 y v2c."}, {"@type": "DefinedTerm", "name": "MIB", "description": "La lista de valores que un dispositivo ofrece por SNMP."}, {"@type": "DefinedTerm", "name": "OID", "description": "El número de un valor dentro de un MIB."}, {"@type": "DefinedTerm", "name": "Trap", "description": "Un mensaje que una tarjeta envía por sí sola cuando ocurre algo. UPSight pregunta en su lugar y no recibe traps."}, {"@type": "DefinedTerm", "name": "NUT", "description": "Network UPS Tools: programas de código abierto que leen un SAI y lo comparten en la red."}, {"@type": "DefinedTerm", "name": "Tarjeta de red", "description": "Un pequeño ordenador en una ranura del SAI que le da una página web y SNMP."}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/ups-glossary/#faq", "url": "https://miyarahub.com/ups-glossary/", "mainEntity": [{"@type": "Question", "name": "¿Qué tipo de SAI es mejor para casa?", "acceptedAnswer": {"@type": "Answer", "text": "Un SAI line-interactive es un buen término medio para un router, un NAS y un ordenador. Un SAI online protege mejor, pero cuesta más y su ventilador funciona todo el tiempo."}}, {"@type": "Question", "name": "¿Qué significa 1500 VA / 900 W en la etiqueta?", "acceptedAnswer": {"@type": "Answer", "text": "Los dispositivos juntos pueden usar hasta 900 vatios y hasta 1500 VA. Comprueba ambas cifras y deja algo de margen."}}, {"@type": "Question", "name": "¿Es lo mismo AVR que un protector contra sobretensiones?", "acceptedAnswer": {"@type": "Answer", "text": "No. AVR corrige un voltaje demasiado bajo o demasiado alto durante más tiempo. Un protector contra sobretensiones frena picos muy cortos. Muchos SAI tienen ambos."}}, {"@type": "Question", "name": "¿Qué es un SAI de onda senoidal pura?", "acceptedAnswer": {"@type": "Answer", "text": "Con batería genera la misma onda suave que la red eléctrica. Algunas fuentes de alimentación de ordenador la necesitan. Los modelos baratos generan una onda escalonada."}}, {"@type": "Question", "name": "¿Necesito saber todo esto para usar UPSight?", "acceptedAnswer": {"@type": "Answer", "text": "No. Necesitas una dirección y un nombre o comunidad. Los términos ayudan cuando lees los valores o el menú de una tarjeta."}}, {"@type": "Question", "name": "¿Qué diferencia hay entre carga y capacidad?", "acceptedAnswer": {"@type": "Answer", "text": "La capacidad es lo máximo que puede dar el SAI. La carga es la parte que usan tus dispositivos. Una carga del 80% deja poco margen para un dispositivo más."}}, {"@type": "Question", "name": "¿Qué es un driver de NUT?", "acceptedAnswer": {"@type": "Answer", "text": "Un pequeño programa para una familia de SAI. Habla con el SAI por USB, puerto serie o SNMP y entrega los valores al servidor NUT."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/es/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="Logotipo de MiyaraHub"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="Menú"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="Idioma">
+            <li><a href="/es/" onclick="closeNav()">Inicio</a></li>
+            <li><a href="/es/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#terms" onclick="closeNav()">Términos</a></li>
+            <li><a href="#faq" onclick="closeNav()">Preguntas frecuentes</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/es/">MiyaraHub</a> / <a href="/es/upsight/">UPSight</a> / Glosario</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · Términos de SAI explicados</span><span class="h1t">Un glosario de SAI en palabras sencillas.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">Los menús y las fichas técnicas de los SAI están llenos de siglas. Estas son las que encontrarás en UPSight y en una tarjeta de red.</p>
+            <div class="store-row"><a class="btn primary" href="/es/upsight/">Ver UPSight</a></div>
+        </div>
+    </header>
+
+    <section id="terms" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Términos</div><h2 class="sec-title">¿Qué significan los términos de SAI?</h2></div>
+            <dl class="terms">
+                <dt>SAI</dt><dd>Sistema de alimentación ininterrumpida: una batería con electrónica que mantiene encendidos los dispositivos cuando falla la corriente.</dd>
+                <dt>SAI standby</dt><dd>El tipo más sencillo. Los dispositivos funcionan con la corriente de la pared y el SAI pasa a batería en un corte.</dd>
+                <dt>SAI line-interactive</dt><dd>Un SAI que además corrige el voltaje bajo y alto sin usar la batería.</dd>
+                <dt>SAI online</dt><dd>También llamado de doble conversión. Los dispositivos funcionan siempre con energía generada por el SAI, así que no hay interrupción cuando falla la corriente.</dd>
+                <dt>AVR</dt><dd>Regulación automática de voltaje: la parte que sube o baja el voltaje. UPSight no muestra cuándo actúa.</dd>
+                <dt>Bypass</dt><dd>Los dispositivos reciben la corriente de la pared directamente, sin pasar por la electrónica del SAI.</dd>
+                <dt>Carga</dt><dd>Qué parte de su potencia máxima está dando el SAI ahora mismo, en porcentaje.</dd>
+                <dt>Vatio</dt><dd>La potencia real que usa un dispositivo.</dd>
+                <dt>VA</dt><dd>Voltiamperio: voltaje por corriente. Es igual o mayor que los vatios.</dd>
+                <dt>Factor de potencia</dt><dd>Vatios divididos entre VA. Un SAI de 1500 VA y un factor de 0.9 da hasta 1350 vatios.</dd>
+                <dt>Autonomía</dt><dd>El tiempo estimado con batería con el consumo actual.</dd>
+                <dt>Autodiagnóstico</dt><dd>Una prueba corta con batería que muestra si la batería puede soportar el consumo.</dd>
+                <dt>Calibración</dt><dd>Una descarga larga que enseña al SAI su autonomía real.</dd>
+                <dt>Voltaje de transferencia</dt><dd>El límite en el que un SAI deja de usar la corriente de la pared y recurre a la batería.</dd>
+                <dt>SNMP</dt><dd>Un protocolo para pedir valores a dispositivos de red. Las tarjetas de red de SAI lo usan.</dd>
+                <dt>Cadena de comunidad</dt><dd>La contraseña compartida de SNMP v1 y v2c.</dd>
+                <dt>MIB</dt><dd>La lista de valores que un dispositivo ofrece por SNMP.</dd>
+                <dt>OID</dt><dd>El número de un valor dentro de un MIB.</dd>
+                <dt>Trap</dt><dd>Un mensaje que una tarjeta envía por sí sola cuando ocurre algo. UPSight pregunta en su lugar y no recibe traps.</dd>
+                <dt>NUT</dt><dd>Network UPS Tools: programas de código abierto que leen un SAI y lo comparten en la red.</dd>
+                <dt>Tarjeta de red</dt><dd>Un pequeño ordenador en una ranura del SAI que le da una página web y SNMP.</dd>
+            </dl>
+        </div>
+    </section>
+
+    <section id="app">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">La app</div><h2 class="sec-title">¿Qué obtengo con UPSight?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Alertas</h4><p>UPSight te avisa de un corte de corriente, batería baja, carga alta y fallos mientras la app está abierta. Desde la versión 2.1.0 también comprueba en segundo plano: aproximadamente cada 15 minutos en Android, cuando el sistema lo permite en iPhone y iPad, y mientras la app está en ejecución en un Mac. Windows no tiene comprobaciones en segundo plano.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Tu red, sin cuenta</h4><p>UPSight habla directamente con tu SAI o servidor NUT. No hay cuenta ni nube entre ellos. Para acceder desde fuera, usa una VPN.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Un solo precio</h4><p>$9.99 una vez por tienda. Sin suscripción, sin anuncios y sin compras dentro de la app.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>Hardware probado</h4><p>UPSight se probó con un CyberPower PR1500RTXL2UC por SNMP v1 y v2c, y con un CyberPower PR1500RT2U a través de un servidor NUT en un NAS Synology. Ambas pruebas usaron la app de Android.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Preguntas frecuentes</div><h2 class="sec-title">Preguntas frecuentes.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">¿Qué tipo de SAI es mejor para casa? <span class="arw">+</span></div><div class="a"><div class="a-in">Un SAI line-interactive es un buen término medio para un router, un NAS y un ordenador. Un SAI online protege mejor, pero cuesta más y su ventilador funciona todo el tiempo.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">¿Qué significa 1500 VA / 900 W en la etiqueta? <span class="arw">+</span></div><div class="a"><div class="a-in">Los dispositivos juntos pueden usar hasta 900 vatios y hasta 1500 VA. Comprueba ambas cifras y deja algo de margen.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">¿Es lo mismo AVR que un protector contra sobretensiones? <span class="arw">+</span></div><div class="a"><div class="a-in">No. AVR corrige un voltaje demasiado bajo o demasiado alto durante más tiempo. Un protector contra sobretensiones frena picos muy cortos. Muchos SAI tienen ambos.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">¿Qué es un SAI de onda senoidal pura? <span class="arw">+</span></div><div class="a"><div class="a-in">Con batería genera la misma onda suave que la red eléctrica. Algunas fuentes de alimentación de ordenador la necesitan. Los modelos baratos generan una onda escalonada.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">¿Necesito saber todo esto para usar UPSight? <span class="arw">+</span></div><div class="a"><div class="a-in">No. Necesitas una dirección y un nombre o comunidad. Los términos ayudan cuando lees los valores o el menú de una tarjeta.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">¿Qué diferencia hay entre carga y capacidad? <span class="arw">+</span></div><div class="a"><div class="a-in">La capacidad es lo máximo que puede dar el SAI. La carga es la parte que usan tus dispositivos. Una carga del 80% deja poco margen para un dispositivo más.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">¿Qué es un driver de NUT? <span class="arw">+</span></div><div class="a"><div class="a-in">Un pequeño programa para una familia de SAI. Habla con el SAI por USB, puerto serie o SNMP y entrega los valores al servidor NUT.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Leer más</div><h2 class="sec-title">Guías relacionadas</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/es/ups-status-codes/">Códigos de estado del SAI: OL, OB, LB y RB explicados</a></h4><p>Qué significan OL, OB, LB, RB, CHRG, BYPASS y otros códigos de estado de SAI de NUT, y qué hacer con cada uno.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/es/ups-battery-runtime-and-load/">Autonomía, carga y batería de un SAI</a></h4><p>¿Cuánto dura un SAI? Qué significan carga de batería, autonomía, consumo, VA y vatios, y por qué la autonomía salta.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/es/ups-mib-rfc-1628/">UPS-MIB (RFC 1628) explicado con OIDs</a></h4><p>Qué es el UPS-MIB estándar, sus OIDs principales de batería, entrada, salida y carga, y cómo probar una tarjeta con snmpwalk.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/es/snmp-vs-nut/">SNMP o NUT para monitorizar un SAI: ¿cuál elegir?</a></h4><p>SNMP necesita una tarjeta de red en el SAI. NUT, un ordenador y un cable USB. Coste, valores, puertos y seguridad.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Del mismo desarrollador</div><h2 class="sec-title">Otras apps de MiyaraHub</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/es/avr-maestro/">AVR Maestro para Denon Marantz</a></h4><p>Valoración de <span class="dev-rate" data-app="avr-maestro">4.8 sobre 424 opiniones</span> entre Google Play, App Store y Microsoft Store, a diciembre de 2026.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/es/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>Valoración de <span class="dev-rate" data-app="projector-pilot">5.0 sobre 2 opiniones</span> entre App Store y Microsoft Store, a diciembre de 2026.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/es/synology-manager/">Syno Manager</a></h4><p>Valoración de <span class="dev-rate" data-app="synology-manager">4.5 sobre 14 opiniones</span> en App Store, a diciembre de 2026.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>Aviso legal &amp; de marcas</h3>
+            <p>UPSight es una aplicación independiente de terceros desarrollada y publicada por MiyaraHub Technologies LLC. No ha sido creada por CyberPower, Eaton, APC, Schneider Electric, Tripp Lite, Vertiv, Synology ni ningún otro fabricante, ni está afiliada, respaldada, patrocinada u oficialmente conectada con ellos.</p>
+            <p>«CyberPower», «Eaton», «APC», «Back-UPS», «Smart-UPS», «Tripp Lite», «Vertiv», «Liebert», «Synology», «DiskStation» y todos los nombres de productos y logotipos relacionados son marcas comerciales o marcas registradas de sus respectivos propietarios, usadas aquí únicamente con fines de identificación y compatibilidad.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>¿Listo para vigilar tu energía?</h2>
+            <p>Consigue UPSight en la plataforma que prefieras - una compra única de $9.99, sin suscripción.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dups-glossary" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. Todos los derechos reservados.</div>
+            <ul>
+                <li><a href="/es/">Inicio</a></li>
+                <li><a href="/es/support/">Soporte</a></li>
+                <li><a href="/es/privacy.html">Privacidad</a></li>
+                <li><a href="/es/terms.html">Términos</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="Apps de MiyaraHub"><span class="fa-h">Apps</span><a href="/es/avr-maestro/">AVR Maestro</a><a href="/es/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/es/synology-manager/">Syno Manager</a><a href="/es/upsight/">UPSight</a><a href="/es/fury-path/">FuryPath</a><a href="/es/uc-remote/">UC Remote</a><a href="/es/almanox/">Almanox</a><a href="/es/nexus-deck/">NexusDeck</a><a href="/es/avr-maestro-mc/">AVR Maestro MC</a><a href="/es/network-deck/">Network Deck</a><a href="/es/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/es/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/es/elan-audio-lab/">Elan Audio Lab</a><a href="/es/support/">Soporte</a></div>
+    <p class="foot-tm">Las apps de MiyaraHub son independientes y no están afiliadas, respaldadas ni patrocinadas por los fabricantes del hardware y de los servicios con los que funcionan. Todas las marcas comerciales pertenecen a sus respectivos propietarios. <a href="/es/#legal">Aviso de marcas comerciales</a> &middot; <a href="/es/accessibility.html">Accesibilidad</a> &middot; <a href="/es/legal-notice.html">Aviso legal</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

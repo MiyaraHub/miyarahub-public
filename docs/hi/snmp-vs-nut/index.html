@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="hi" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UPS मॉनिटरिंग के लिए SNMP या NUT: कौन-सा?</title>
+    <meta name="description" content="SNMP को UPS में नेटवर्क कार्ड चाहिए। NUT को कंप्यूटर और USB केबल। लागत, वैल्यू, पोर्ट और सुरक्षा की तुलना।">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="hi_IN">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="id_ID" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="UPS मॉनिटरिंग के लिए SNMP या NUT: कौन-सा?">
+    <meta property="og:description" content="SNMP को UPS में नेटवर्क कार्ड चाहिए। NUT को कंप्यूटर और USB केबल। लागत, वैल्यू, पोर्ट और सुरक्षा की तुलना।">
+    <meta property="og:url" content="https://miyarahub.com/hi/snmp-vs-nut/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="UPS मॉनिटरिंग के लिए SNMP या NUT: कौन-सा?">
+    <meta name="twitter:description" content="SNMP को UPS में नेटवर्क कार्ड चाहिए। NUT को कंप्यूटर और USB केबल। लागत, वैल्यू, पोर्ट और सुरक्षा की तुलना।">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="SNMP vs NUT, UPS network card or USB, NUT or SNMP Synology, UPS monitoring protocol">
+    <link rel="canonical" href="https://miyarahub.com/hi/snmp-vs-nut/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/snmp-vs-nut/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/snmp-vs-nut/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/snmp-vs-nut/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/snmp-vs-nut/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/snmp-vs-nut/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/snmp-vs-nut/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/snmp-vs-nut/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/snmp-vs-nut/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/snmp-vs-nut/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/snmp-vs-nut/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/snmp-vs-nut/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/snmp-vs-nut/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/snmp-vs-nut/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/snmp-vs-nut/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/snmp-vs-nut/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/snmp-vs-nut/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/snmp-vs-nut/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/snmp-vs-nut/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/snmp-vs-nut/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/snmp-vs-nut/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/snmp-vs-nut/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/snmp-vs-nut/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/snmp-vs-nut/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/snmp-vs-nut/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/snmp-vs-nut/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/snmp-vs-nut/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/snmp-vs-nut/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/snmp-vs-nut/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/snmp-vs-nut/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/snmp-vs-nut/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/snmp-vs-nut/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "एक छोटा, स्वतंत्र सॉफ़्टवेयर स्टूडियो, जो नेटिव ऐप्स, फ़ुल-स्टैक वेब और ई-कॉमर्स प्लैटफ़ॉर्म, सिस्टम और मॉनिटरिंग टूल, डिवाइस इंटीग्रेशन और DevOps पाइपलाइन बनाता है।", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "hi", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/snmp-vs-nut/#webpage", "url": "https://miyarahub.com/snmp-vs-nut/", "name": "UPS मॉनिटरिंग के लिए SNMP या NUT: कौन-सा?", "description": "SNMP को UPS में नेटवर्क कार्ड चाहिए। NUT को कंप्यूटर और USB केबल। लागत, वैल्यू, पोर्ट और सुरक्षा की तुलना।", "inLanguage": "hi", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/snmp-vs-nut/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/snmp-vs-nut/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/snmp-ups-monitor/", "https://miyarahub.com/nut-client-app/", "https://miyarahub.com/usb-ups-monitor/", "https://miyarahub.com/compatible-ups/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/snmp-vs-nut/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "होम", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "SNMP या NUT", "item": "https://miyarahub.com/snmp-vs-nut/"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/snmp-vs-nut/#faq", "url": "https://miyarahub.com/snmp-vs-nut/", "mainEntity": [{"@type": "Question", "name": "क्या SNMP, NUT से बेहतर है?", "acceptedAnswer": {"@type": "Answer", "text": "कार्ड वाले UPS के लिए यह आसान है। USB वाले घरेलू UPS के लिए कोई विकल्प नहीं, क्योंकि उसमें कार्ड नहीं होता। रीडिंग काफ़ी हद तक एक जैसी होती हैं।"}}, {"@type": "Question", "name": "क्या एक ही UPS के लिए दोनों इस्तेमाल कर सकता हूँ?", "acceptedAnswer": {"@type": "Answer", "text": "हाँ, अगर UPS में कार्ड और USB पोर्ट हो। तब UPSight दो उपकरण दिखाता है, क्योंकि उसे पता नहीं कि वे एक ही यूनिट हैं।"}}, {"@type": "Question", "name": "क्या नेटवर्क कार्ड अपनी कीमत के लायक है?", "acceptedAnswer": {"@type": "Answer", "text": "एक घरेलू UPS के लिए अक्सर नहीं। NUT वाला छोटा बोर्ड कम खर्चीला है। जिस रैक तक सर्वर बंद होने पर भी पहुँचना हो, उसके लिए हाँ।"}}, {"@type": "Question", "name": "कौन-सा ज़्यादा सुरक्षित है?", "acceptedAnswer": {"@type": "Answer", "text": "SNMP v3 जो भेजता है उसे एन्क्रिप्ट करता है। SNMP v1, v2c और सादा NUT नहीं करते। घरेलू नेटवर्क पर आम तौर पर यह ठीक है, पर इनमें से कोई इंटरनेट पर नहीं होना चाहिए।"}}, {"@type": "Question", "name": "कौन-सा ज़्यादा वैल्यू देता है?", "acceptedAnswer": {"@type": "Answer", "text": "ज़्यादातर मामलों में कार्ड। उसे UPS निर्माता ने इसी मॉडल के लिए बनाया है। NUT के साथ यह ड्राइवर और USB प्रोटोकॉल पर निर्भर है।"}}, {"@type": "Question", "name": "क्या यह चुनाव अलर्ट बदलता है?", "acceptedAnswer": {"@type": "Answer", "text": "नहीं। UPSight दोनों के लिए वही सीमाएँ और वही समय इस्तेमाल करता है।"}}, {"@type": "Question", "name": "क्या परखा गया?", "acceptedAnswer": {"@type": "Answer", "text": "दोनों तरीके, हर एक CyberPower UPS के साथ: एक SNMP v1 और v2c पर, एक Synology NAS के NUT सर्वर के ज़रिए।"}}, {"@type": "Question", "name": "क्या NUT मेरे लिए नेटवर्क कार्ड पढ़ सकता है?", "acceptedAnswer": {"@type": "Answer", "text": "हाँ। NUT का snmp-ups ड्राइवर कार्ड पढ़ता है और वैल्यू को किसी भी दूसरे UPS की तरह साझा करता है। इससे कम्युनिटी फ़ोन से छिपी भी रहती है।"}}, {"@type": "Question", "name": "कौन-सा सेट करना तेज़ है?", "acceptedAnswer": {"@type": "Answer", "text": "SNMP, अगर कार्ड पहले से नेटवर्क में है। Synology NAS पर NUT में लगभग उतना ही काम है। Linux पर NUT में ज़्यादा समय लगता है।"}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/hi/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="MiyaraHub लोगो"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="मेन्यू"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="भाषा">
+            <li><a href="/hi/" onclick="closeNav()">होम</a></li>
+            <li><a href="/hi/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#compare" onclick="closeNav()">तुलना</a></li>
+            <li><a href="#faq" onclick="closeNav()">FAQ</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/hi/">MiyaraHub</a> / <a href="/hi/upsight/">UPSight</a> / SNMP या NUT</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · कनेक्शन चुनना</span><span class="h1t">SNMP या NUT: आपके UPS के लिए कौन-सा?<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">दोनों एक ही UPS को आपके फ़ोन तक लाते हैं। अंतर यह है कि UPS से कौन पूछता है: उसके अंदर का कार्ड, या उसके बगल का कंप्यूटर।</p>
+            <div class="store-row"><a class="btn primary" href="/hi/upsight/">UPSight देखें</a></div>
+        </div>
+    </header>
+
+    <section id="compare" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">तुलना</div><h2 class="sec-title">SNMP और NUT की तुलना कैसी है?</h2></div>
+            <div class="tbl"><table>
+                <thead><tr><th>विषय</th><th>SNMP</th><th>NUT</th></tr></thead>
+                <tbody>
+                <tr><td>ज़रूरत</td><td>UPS में नेटवर्क कार्ड</td><td>USB केबल वाला कंप्यूटर या NAS</td></tr>
+                <tr><td>Port</td><td>UDP 161</td><td>TCP 3493</td></tr>
+                <tr><td>कंप्यूटर बंद होने पर काम करता है</td><td>हाँ</td><td>नहीं</td></tr>
+                <tr><td>UPSight में एन्क्रिप्शन</td><td>v3 के साथ</td><td>नहीं</td></tr>
+                <tr><td>UPS मॉडल की संख्या</td><td>ऐसे MIB वाले कार्ड जिन्हें UPSight पढ़ता है</td><td>NUT 2.8.5 में 1,381 प्रविष्टियाँ</td></tr>
+                <tr><td>कंप्यूटर बंद कर सकता है</td><td>अतिरिक्त सॉफ़्टवेयर के साथ</td><td>हाँ, upsmon के साथ</td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="pick">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">चुनें</div><h2 class="sec-title">मेरे लिए कौन-सा ठीक है?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>आपके पास Synology NAS और USB UPS है</h4><p>NUT लें। वह पहले से NAS में है। <a href="/hi/synology-ups-monitor/">Synology गाइड</a> देखें।</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>आपके UPS में नेटवर्क कार्ड है</h4><p>SNMP लें। बीच में कोई कंप्यूटर नहीं जो विफल हो सके।</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>कार्ड में सिर्फ़ निजी MIB है</h4><p>snmp-ups ड्राइवर के साथ NUT लें। वह UPSight से ज़्यादा निजी MIB जानता है।</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>आपके पास दोनों हैं</h4><p>UPSight के लिए कार्ड इस्तेमाल करें, और शटडाउन के लिए सर्वर पर NUT।</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="app" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">ऐप</div><h2 class="sec-title">UPSight के साथ मुझे क्या मिलता है?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>अलर्ट</h4><p>ऐप खुला होने पर UPSight आपको बिजली गुल, कम बैटरी, ज़्यादा लोड और खराबी का अलर्ट देता है। वर्शन 2.1.0 से यह बैकग्राउंड में भी जाँच करता है: Android पर लगभग हर 15 मिनट में, iPhone और iPad पर जब सिस्टम अनुमति दे, और Mac पर जब तक ऐप चल रहा हो। Windows पर बैकग्राउंड जाँच नहीं होती।</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>आपका नेटवर्क, कोई खाता नहीं</h4><p>UPSight सीधे आपके UPS या NUT सर्वर से बात करता है। उनके बीच न कोई खाता है, न क्लाउड। बाहर से एक्सेस के लिए VPN इस्तेमाल करें।</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>एक ही कीमत</h4><p>हर स्टोर पर एक बार $9.99। न सब्सक्रिप्शन, न विज्ञापन, न ऐप के अंदर कोई खरीदारी।</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>परखा गया हार्डवेयर</h4><p>UPSight को CyberPower PR1500RTXL2UC के साथ SNMP v1 और v2c पर, और CyberPower PR1500RT2U के साथ Synology NAS पर चल रहे NUT सर्वर के ज़रिए परखा गया। दोनों परीक्षणों में Android ऐप इस्तेमाल हुआ।</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">FAQ</div><h2 class="sec-title">अक्सर पूछे जाने वाले सवाल।</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">क्या SNMP, NUT से बेहतर है? <span class="arw">+</span></div><div class="a"><div class="a-in">कार्ड वाले UPS के लिए यह आसान है। USB वाले घरेलू UPS के लिए कोई विकल्प नहीं, क्योंकि उसमें कार्ड नहीं होता। रीडिंग काफ़ी हद तक एक जैसी होती हैं।</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">क्या एक ही UPS के लिए दोनों इस्तेमाल कर सकता हूँ? <span class="arw">+</span></div><div class="a"><div class="a-in">हाँ, अगर UPS में कार्ड और USB पोर्ट हो। तब UPSight दो उपकरण दिखाता है, क्योंकि उसे पता नहीं कि वे एक ही यूनिट हैं।</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">क्या नेटवर्क कार्ड अपनी कीमत के लायक है? <span class="arw">+</span></div><div class="a"><div class="a-in">एक घरेलू UPS के लिए अक्सर नहीं। NUT वाला छोटा बोर्ड कम खर्चीला है। जिस रैक तक सर्वर बंद होने पर भी पहुँचना हो, उसके लिए हाँ।</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">कौन-सा ज़्यादा सुरक्षित है? <span class="arw">+</span></div><div class="a"><div class="a-in">SNMP v3 जो भेजता है उसे एन्क्रिप्ट करता है। SNMP v1, v2c और सादा NUT नहीं करते। घरेलू नेटवर्क पर आम तौर पर यह ठीक है, पर इनमें से कोई इंटरनेट पर नहीं होना चाहिए।</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">कौन-सा ज़्यादा वैल्यू देता है? <span class="arw">+</span></div><div class="a"><div class="a-in">ज़्यादातर मामलों में कार्ड। उसे UPS निर्माता ने इसी मॉडल के लिए बनाया है। NUT के साथ यह ड्राइवर और USB प्रोटोकॉल पर निर्भर है।</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">क्या यह चुनाव अलर्ट बदलता है? <span class="arw">+</span></div><div class="a"><div class="a-in">नहीं। UPSight दोनों के लिए वही सीमाएँ और वही समय इस्तेमाल करता है।</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">क्या परखा गया? <span class="arw">+</span></div><div class="a"><div class="a-in">दोनों तरीके, हर एक CyberPower UPS के साथ: एक SNMP v1 और v2c पर, एक Synology NAS के NUT सर्वर के ज़रिए।</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">क्या NUT मेरे लिए नेटवर्क कार्ड पढ़ सकता है? <span class="arw">+</span></div><div class="a"><div class="a-in">हाँ। NUT का snmp-ups ड्राइवर कार्ड पढ़ता है और वैल्यू को किसी भी दूसरे UPS की तरह साझा करता है। इससे कम्युनिटी फ़ोन से छिपी भी रहती है।</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">कौन-सा सेट करना तेज़ है? <span class="arw">+</span></div><div class="a"><div class="a-in">SNMP, अगर कार्ड पहले से नेटवर्क में है। Synology NAS पर NUT में लगभग उतना ही काम है। Linux पर NUT में ज़्यादा समय लगता है।</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">और पढ़ें</div><h2 class="sec-title">संबंधित गाइड</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/hi/snmp-ups-monitor/">SNMP UPS मॉनिटर ऐप: v1, v2c, v3</a></h4><p>फ़ोन या कंप्यूटर से SNMP पर UPS नेटवर्क कार्ड मॉनिटर करें। पता, कम्युनिटी, UDP पोर्ट 161 और वर्शन की व्याख्या।</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/hi/nut-client-app/">फ़ोन और PC के लिए NUT क्लाइंट ऐप</a></h4><p>iPhone, iPad, Android, Mac और Windows के लिए NUT क्लाइंट। IP, पोर्ट 3493 और UPS नाम से Network UPS Tools सर्वर जोड़ें।</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/hi/usb-ups-monitor/">अपने फ़ोन से USB UPS मॉनिटर करें</a></h4><p>फ़ोन USB केबल वाले UPS को नहीं पढ़ सकता। उसे NUT सर्वर या NAS से साझा करें, फिर UPSight से फ़ोन पर देखें।</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/hi/compatible-ups/">अनुकूल UPS ब्रांड और मॉडल</a></h4><p>UPSight के साथ कौन-से UPS ब्रांड चलते हैं: परखे मॉडल, SNMP से पढ़े जाने वाले नेटवर्क कार्ड और NUT के 1,381 मॉडल।</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">इसी डेवलपर की ओर से</div><h2 class="sec-title">MiyaraHub के अन्य ऐप</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/hi/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>दिसंबर 2026 तक Google Play, App Store और Microsoft Store पर कुल <span class="dev-rate" data-app="avr-maestro">424 रेटिंग में से 4.8 रेटिंग</span>।</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/hi/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>दिसंबर 2026 तक App Store और Microsoft Store पर कुल <span class="dev-rate" data-app="projector-pilot">2 रेटिंग में से 5.0 रेटिंग</span>।</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/hi/synology-manager/">Syno Manager</a></h4><p>दिसंबर 2026 तक App Store पर <span class="dev-rate" data-app="synology-manager">14 रेटिंग में से 4.5 रेटिंग</span>।</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>क़ानूनी &amp; ट्रेडमार्क सूचना</h3>
+            <p>UPSight MiyaraHub Technologies LLC द्वारा विकसित और प्रकाशित एक स्वतंत्र, थर्ड-पार्टी ऐप्लिकेशन है। इसे CyberPower, Eaton, APC, Schneider Electric, Tripp Lite, Vertiv, Synology या किसी अन्य निर्माता ने नहीं बनाया है, न ही यह उनसे संबद्ध, उनके द्वारा समर्थित, प्रायोजित या आधिकारिक रूप से जुड़ा है।</p>
+            <p>"CyberPower," "Eaton," "APC," "Back-UPS," "Smart-UPS," "Tripp Lite," "Vertiv," "Liebert," "Synology," "DiskStation" और सभी संबंधित उत्पादों के नाम और लोगो अपने-अपने स्वामियों के ट्रेडमार्क या पंजीकृत ट्रेडमार्क हैं, जिनका उपयोग यहाँ केवल पहचान और संगतता के उद्देश्य से किया गया है।</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>अपनी बिजली पर नज़र रखने के लिए तैयार हैं?</h2>
+            <p>UPSight को अपनी पसंद के प्लेटफ़ॉर्म पर पाएं - $9.99 की एक बार की खरीदारी, कोई सब्सक्रिप्शन नहीं।</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dsnmp-vs-nut" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX। सर्वाधिकार सुरक्षित।</div>
+            <ul>
+                <li><a href="/hi/">होम</a></li>
+                <li><a href="/hi/support/">सपोर्ट</a></li>
+                <li><a href="/hi/privacy.html">गोपनीयता</a></li>
+                <li><a href="/hi/terms.html">शर्तें</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="MiyaraHub ऐप्स"><span class="fa-h">ऐप्स</span><a href="/hi/avr-maestro/">AVR Maestro</a><a href="/hi/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/hi/synology-manager/">Syno Manager</a><a href="/hi/upsight/">UPSight</a><a href="/hi/fury-path/">FuryPath</a><a href="/hi/uc-remote/">UC Remote</a><a href="/hi/almanox/">Almanox</a><a href="/hi/nexus-deck/">NexusDeck</a><a href="/hi/avr-maestro-mc/">AVR Maestro MC</a><a href="/hi/network-deck/">Network Deck</a><a href="/hi/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/hi/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/hi/elan-audio-lab/">Elan Audio Lab</a><a href="/hi/support/">सपोर्ट</a></div>
+    <p class="foot-tm">MiyaraHub ऐप स्वतंत्र हैं और जिन हार्डवेयर और सेवाओं के साथ वे काम करते हैं, उनके निर्माताओं से संबद्ध नहीं हैं, उनके द्वारा समर्थित नहीं हैं और उनके द्वारा प्रायोजित नहीं हैं। सभी ट्रेडमार्क उनके संबंधित स्वामियों के हैं। <a href="/hi/#legal">ट्रेडमार्क सूचना</a> &middot; <a href="/hi/accessibility.html">एक्सेसिबिलिटी</a> &middot; <a href="/hi/legal-notice.html">कानूनी सूचना</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

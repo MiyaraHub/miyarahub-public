@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="id" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uji Mandiri UPS: Jalankan dan Baca Hasilnya</title>
+    <meta name="description" content="Fungsi uji mandiri baterai UPS, cara memulainya dari aplikasi, UPS mana yang mengizinkan, dan arti lulus atau gagal.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta property="og:site_name" content="MiyaraHub">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="id_ID">
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:locale:alternate" content="cs_CZ" />
+<meta property="og:locale:alternate" content="da_DK" />
+<meta property="og:locale:alternate" content="de_DE" />
+<meta property="og:locale:alternate" content="el_GR" />
+<meta property="og:locale:alternate" content="es_ES" />
+<meta property="og:locale:alternate" content="fi_FI" />
+<meta property="og:locale:alternate" content="fr_FR" />
+<meta property="og:locale:alternate" content="he_IL" />
+<meta property="og:locale:alternate" content="hi_IN" />
+<meta property="og:locale:alternate" content="hu_HU" />
+<meta property="og:locale:alternate" content="it_IT" />
+<meta property="og:locale:alternate" content="ja_JP" />
+<meta property="og:locale:alternate" content="ko_KR" />
+<meta property="og:locale:alternate" content="nb_NO" />
+<meta property="og:locale:alternate" content="nl_NL" />
+<meta property="og:locale:alternate" content="pl_PL" />
+<meta property="og:locale:alternate" content="pt_PT" />
+<meta property="og:locale:alternate" content="pt_BR" />
+<meta property="og:locale:alternate" content="ro_RO" />
+<meta property="og:locale:alternate" content="ru_RU" />
+<meta property="og:locale:alternate" content="sv_SE" />
+<meta property="og:locale:alternate" content="th_TH" />
+<meta property="og:locale:alternate" content="tr_TR" />
+<meta property="og:locale:alternate" content="uk_UA" />
+<meta property="og:locale:alternate" content="vi_VN" />
+<meta property="og:locale:alternate" content="zh_CN" />
+<meta property="og:locale:alternate" content="zh_TW" />
+    <meta property="og:title" content="Uji Mandiri UPS: Jalankan dan Baca Hasilnya">
+    <meta property="og:description" content="Fungsi uji mandiri baterai UPS, cara memulainya dari aplikasi, UPS mana yang mengizinkan, dan arti lulus atau gagal.">
+    <meta property="og:url" content="https://miyarahub.com/id/ups-self-test/">
+    <meta property="og:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Uji Mandiri UPS: Jalankan dan Baca Hasilnya">
+    <meta name="twitter:description" content="Fungsi uji mandiri baterai UPS, cara memulainya dari aplikasi, UPS mana yang mengizinkan, dan arti lulus atau gagal.">
+    <meta name="twitter:image" content="https://miyarahub.com/assets/og/upsight.png">
+    <meta name="twitter:image:alt" content="UPSight, UPS monitoring over SNMP and NUT for CyberPower, Eaton, APC and more. An independent app, not affiliated with any UPS maker.">
+    <meta name="keywords" content="UPS self-test, UPS battery test, start UPS self-test remotely, UPS self-test failed, test.battery.start">
+    <link rel="canonical" href="https://miyarahub.com/id/ups-self-test/">
+<!--hreflang-->
+<link rel="alternate" hreflang="en" href="https://miyarahub.com/ups-self-test/" />
+<link rel="alternate" hreflang="ar" href="https://miyarahub.com/ar/ups-self-test/" />
+<link rel="alternate" hreflang="cs" href="https://miyarahub.com/cs/ups-self-test/" />
+<link rel="alternate" hreflang="da" href="https://miyarahub.com/da/ups-self-test/" />
+<link rel="alternate" hreflang="de" href="https://miyarahub.com/de/ups-self-test/" />
+<link rel="alternate" hreflang="el" href="https://miyarahub.com/el/ups-self-test/" />
+<link rel="alternate" hreflang="es" href="https://miyarahub.com/es/ups-self-test/" />
+<link rel="alternate" hreflang="fi" href="https://miyarahub.com/fi/ups-self-test/" />
+<link rel="alternate" hreflang="fr" href="https://miyarahub.com/fr/ups-self-test/" />
+<link rel="alternate" hreflang="he" href="https://miyarahub.com/he/ups-self-test/" />
+<link rel="alternate" hreflang="hi" href="https://miyarahub.com/hi/ups-self-test/" />
+<link rel="alternate" hreflang="hu" href="https://miyarahub.com/hu/ups-self-test/" />
+<link rel="alternate" hreflang="id" href="https://miyarahub.com/id/ups-self-test/" />
+<link rel="alternate" hreflang="it" href="https://miyarahub.com/it/ups-self-test/" />
+<link rel="alternate" hreflang="ja" href="https://miyarahub.com/ja/ups-self-test/" />
+<link rel="alternate" hreflang="ko" href="https://miyarahub.com/ko/ups-self-test/" />
+<link rel="alternate" hreflang="nb" href="https://miyarahub.com/nb/ups-self-test/" />
+<link rel="alternate" hreflang="nl" href="https://miyarahub.com/nl/ups-self-test/" />
+<link rel="alternate" hreflang="pl" href="https://miyarahub.com/pl/ups-self-test/" />
+<link rel="alternate" hreflang="pt" href="https://miyarahub.com/pt/ups-self-test/" />
+<link rel="alternate" hreflang="pt-BR" href="https://miyarahub.com/pt-br/ups-self-test/" />
+<link rel="alternate" hreflang="ro" href="https://miyarahub.com/ro/ups-self-test/" />
+<link rel="alternate" hreflang="ru" href="https://miyarahub.com/ru/ups-self-test/" />
+<link rel="alternate" hreflang="sv" href="https://miyarahub.com/sv/ups-self-test/" />
+<link rel="alternate" hreflang="th" href="https://miyarahub.com/th/ups-self-test/" />
+<link rel="alternate" hreflang="tr" href="https://miyarahub.com/tr/ups-self-test/" />
+<link rel="alternate" hreflang="uk" href="https://miyarahub.com/uk/ups-self-test/" />
+<link rel="alternate" hreflang="vi" href="https://miyarahub.com/vi/ups-self-test/" />
+<link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/ups-self-test/" />
+<link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/ups-self-test/" />
+<link rel="alternate" hreflang="x-default" href="https://miyarahub.com/ups-self-test/" />
+<!--/hreflang-->
+    <meta name="author" content="MiyaraHub Technologies LLC">
+    <link rel="icon" type="image/png" sizes="32x32" href="/assets/upsight-icon.png">
+    <link rel="apple-touch-icon" href="/assets/upsight-icon.png">
+    <link rel="preload" href="/assets/fonts/archivo-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/fonts/fonts.css">
+    <link rel="stylesheet" href="/assets/site.css">
+    <style>
+        :root{ --accent:#22c55e; --accent-deep:#4ade80; --accent-soft:rgba(34,197,94,.12); --accent-star:rgba(34,197,94,.34); }
+        .crumb{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-bottom:1.4rem}
+        .crumb a{color:var(--faint); text-decoration:none} .crumb a:hover{color:var(--accent)}
+        .p-hero{display:grid; grid-template-columns:1.1fr .9fr; gap:3.5rem; align-items:center}
+        .p-hero .ico{width:66px; height:66px; border-radius:16px; border:1px solid var(--line); margin-bottom:1.2rem}
+        .price-hero{display:inline-flex; align-items:baseline; gap:.6rem; margin:1.2rem 0 1.4rem; font-family:'IBM Plex Mono',monospace; font-size:.8rem; color:var(--muted)}
+        .price-hero b{font-family:'Fraunces',serif; font-size:1.5rem; font-weight:600; color:var(--accent)}
+        .store-row{display:flex; gap:.7rem; flex-wrap:wrap; margin-bottom:0}
+        .store-row .btn svg{fill:var(--accent)}
+        .platforms{display:flex; align-items:center; gap:.55rem; flex-wrap:wrap; margin-top:1.1rem}
+        .platforms .pl-lbl{font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--faint)}
+        .platforms .pl{font-family:'IBM Plex Mono',monospace; font-size:.68rem; letter-spacing:.04em; color:var(--muted); border:1px solid var(--line-strong); border-radius:3px; padding:.22rem .6rem}
+        .device .screen{border:1px solid var(--line-strong); border-radius:32px; padding:9px; background:linear-gradient(180deg,#0f1a2c,#0b1322); box-shadow:0 30px 85px rgba(0,0,0,.55); max-width:315px; margin:0 auto}
+        .device .screen img{width:100%; display:block; border-radius:24px; cursor:zoom-in}
+        .device .cap{text-align:center; font-family:'IBM Plex Mono',monospace; font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); margin-top:.9rem}
+        .gallery{display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem}
+        .gallery a{display:block; border:1px solid var(--line); border-radius:8px; overflow:hidden; transition:border-color .3s, transform .3s}
+        .gallery a:hover{border-color:var(--accent-star); transform:translateY(-4px)}
+        .gallery img{width:100%; display:block; cursor:zoom-in}
+        @media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.p-hero{grid-template-columns:1fr; gap:2.4rem}.device{order:-1}}
+        @media(max-width:460px){.gallery{grid-template-columns:1fr}}
+        .legal{border:1px solid var(--line); border-radius:5px; background:rgba(11,19,34,.5); padding:1.6rem 1.8rem}
+        .legal h3{font-family:'IBM Plex Mono',monospace; font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--muted); margin-bottom:.7rem}
+        .legal p{color:var(--faint); font-size:.84rem; line-height:1.7} .legal p+p{margin-top:.7rem}
+        .priv h4 a, .priv p a, .steps p a, .a-in a, .tbl a, .sec-desc a{color:var(--accent)}
+        .tbl{overflow-x:auto; border:1px solid var(--line); border-radius:8px}
+        .tbl.long{max-height:34rem; overflow-y:auto}
+        .tbl table{width:100%; border-collapse:collapse; font-size:.9rem}
+        .tbl th,.tbl td{text-align:start; padding:.7rem .9rem; border-bottom:1px solid var(--line); vertical-align:top; color:var(--muted)}
+        .tbl th{position:sticky; top:0; background:#0b1322; color:#e8eef8; font-weight:600}
+        .tbl code,.priv code,.steps code,.a-in code{font-family:'IBM Plex Mono',monospace; font-size:.86em}
+        .conf{direction:ltr; text-align:left; overflow-x:auto; border:1px solid var(--line); border-radius:8px; padding:1.1rem 1.3rem; background:rgba(11,19,34,.6); font-family:'IBM Plex Mono',monospace; font-size:.84rem; line-height:1.6; color:var(--muted)}
+        .terms dt{font-weight:600; margin-top:1.1rem} .terms dd{margin:.3rem 0 0; color:var(--muted)}
+    </style>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://miyarahub.com/#organization", "name": "MiyaraHub Technologies LLC", "alternateName": "MiyaraHub", "url": "https://miyarahub.com/", "logo": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/logo-square.jpg", "width": 2048, "height": 2048}, "image": "https://miyarahub.com/assets/og/miyarahub.png", "description": "Studio software independen berskala kecil yang membangun aplikasi native, platform web full-stack dan e-commerce, sistem dan alat pemantauan, integrasi perangkat, serta pipeline DevOps.", "email": "admin@miyarahub.com", "founder": {"@type": "Person", "name": "Meir Miyara", "sameAs": ["https://github.com/mase1981"]}, "address": {"@type": "PostalAddress", "addressLocality": "Van Alstyne", "addressRegion": "TX", "addressCountry": "US"}, "sameAs": ["https://github.com/MiyaraHub", "https://apps.apple.com/us/developer/miyarahub-technologies-llc/id1883545892", "https://play.google.com/store/apps/dev?id=5430508146048197775"]}, {"@type": "WebSite", "@id": "https://miyarahub.com/#website", "name": "MiyaraHub", "alternateName": "MiyaraHub Technologies", "url": "https://miyarahub.com/", "inLanguage": "id", "publisher": {"@id": "https://miyarahub.com/#organization"}}, {"@type": "WebPage", "@id": "https://miyarahub.com/ups-self-test/#webpage", "url": "https://miyarahub.com/ups-self-test/", "name": "Uji Mandiri UPS: Jalankan dan Baca Hasilnya", "description": "Fungsi uji mandiri baterai UPS, cara memulainya dari aplikasi, UPS mana yang mengizinkan, dan arti lulus atau gagal.", "inLanguage": "id", "isPartOf": {"@id": "https://miyarahub.com/#website"}, "primaryImageOfPage": {"@type": "ImageObject", "url": "https://miyarahub.com/assets/og/upsight.png", "width": 1200, "height": 630}, "breadcrumb": {"@id": "https://miyarahub.com/ups-self-test/#breadcrumb"}, "mainEntity": {"@id": "https://miyarahub.com/ups-self-test/#faq"}, "about": {"@id": "https://miyarahub.com/upsight/#app"}, "publisher": {"@id": "https://miyarahub.com/#organization"}, "relatedLink": ["https://miyarahub.com/ups-battery-runtime-and-load/", "https://miyarahub.com/cyberpower-ups-monitor/", "https://miyarahub.com/ups-status-codes/", "https://miyarahub.com/nut-server-setup/"]}, {"@type": "BreadcrumbList", "@id": "https://miyarahub.com/ups-self-test/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://miyarahub.com/"}, {"@type": "ListItem", "position": 2, "name": "UPSight", "item": "https://miyarahub.com/upsight/"}, {"@type": "ListItem", "position": 3, "name": "Uji mandiri", "item": "https://miyarahub.com/ups-self-test/"}]}, {"@type": "HowTo", "@id": "https://miyarahub.com/ups-self-test/#howto", "name": "Bagaimana cara memulai uji mandiri dari aplikasi?", "step": [{"@type": "HowToStep", "position": 1, "name": "Periksa baterai dulu", "text": "Muatan sebaiknya mendekati 100 persen. Simpan pekerjaan Anda di perangkat yang berada di belakang UPS.", "url": "https://miyarahub.com/ups-self-test/#setup"}, {"@type": "HowToStep", "position": 2, "name": "Beri akses tulis", "text": "Untuk UPS CyberPower lewat SNMP v1 atau v2c, masukkan community tulis untuk perangkat. Untuk kartu dengan driver umum, community utama harus punya akses tulis. Untuk v3, beri pengguna akses tulis di kartu. Untuk NUT, gunakan login yang boleh menjalankan perintah uji.", "url": "https://miyarahub.com/ups-self-test/#setup"}, {"@type": "HowToStep", "position": 3, "name": "Mulai uji", "text": "Buka UPS dan pilih Jalankan Uji Mandiri. UPS beralih ke baterai sesaat.", "url": "https://miyarahub.com/ups-self-test/#setup"}, {"@type": "HowToStep", "position": 4, "name": "Baca hasilnya", "text": "Tab Baterai menampilkan hasil terakhir mulai versi 2.1.0.", "url": "https://miyarahub.com/ups-self-test/#setup"}]}, {"@type": "FAQPage", "@id": "https://miyarahub.com/ups-self-test/#faq", "url": "https://miyarahub.com/ups-self-test/", "mainEntity": [{"@type": "Question", "name": "Apakah uji mandiri berbahaya bagi perangkat saya?", "acceptedAnswer": {"@type": "Answer", "text": "UPS yang sehat menjaga perangkat tetap menyala. Dengan baterai yang sangat lemah, UPS bisa mati selama pengujian. Simpan pekerjaan Anda dulu."}}, {"@type": "Question", "name": "Seberapa sering saya harus menguji UPS?", "acceptedAnswer": {"@type": "Answer", "text": "Banyak model menguji diri setiap dua minggu. Uji manual setiap beberapa bulan, dan sekali setelah baterai baru, sudah cukup untuk sebagian besar rumah."}}, {"@type": "Question", "name": "Uji mandiri gagal. Lalu bagaimana?", "acceptedAnswer": {"@type": "Answer", "text": "Isi daya UPS selama sehari lalu uji lagi. Jika gagal lagi, ganti baterainya. Jika baterai baru juga gagal, hubungi produsen UPS."}}, {"@type": "Question", "name": "Mengapa aplikasi mengatakan uji mandiri memerlukan akses tulis?", "acceptedAnswer": {"@type": "Answer", "text": "Uji adalah perintah, bukan pembacaan. Kartu hanya menerima perintah dengan community tulis atau pengguna v3 dengan hak tulis."}}, {"@type": "Question", "name": "Mengapa saya tidak bisa memulai uji pada UPS APC atau Eaton?", "acceptedAnswer": {"@type": "Answer", "text": "UPSight tidak mengirim perintah lewat SNMP untuk merek ini. Mulai uji dari halaman web kartu. UPSight lalu menampilkan hasilnya."}}, {"@type": "Question", "name": "Apakah uji mandiri sama dengan kalibrasi waktu cadangan?", "acceptedAnswer": {"@type": "Answer", "text": "Tidak. Uji mandiri berlangsung beberapa detik. Kalibrasi menguras baterai untuk mengukur waktu cadangan, jauh lebih lama, dan membuat baterai aus. UPSight tidak memulai kalibrasi."}}, {"@type": "Question", "name": "Apakah uji mandiri berfungsi lewat NAS Synology?", "acceptedAnswer": {"@type": "Answer", "text": "Server di NAS dibuat untuk membaca. Memulai uji memerlukan pengguna NUT yang punya hak itu, dan menu NAS tidak menyediakannya."}}, {"@type": "Question", "name": "Bisakah saya menjadwalkan uji mandiri setiap bulan?", "acceptedAnswer": {"@type": "Answer", "text": "Tidak di UPSight. Banyak unit UPS dan kartu jaringan punya jadwal sendiri. Atur di sana, dan baca hasilnya di UPSight."}}, {"@type": "Question", "name": "Mengapa tidak ada hasil di tab Baterai?", "acceptedAnswer": {"@type": "Answer", "text": "UPS belum menjalankan uji sejak dinyalakan, atau tidak melaporkan hasilnya. Mulai satu uji di UPS lalu lihat lagi."}}]}]}</script>
+</head>
+<body>
+
+    <nav>
+        <a href="/id/" class="nav-brand"><img decoding="async" width="96" height="96" src="/assets/icons/logo-96.png" alt="Logo MiyaraHub"><span class="nav-brand-text">MiyaraHub</span></a>
+        <button class="nav-toggle" id="nav-toggle" onclick="document.getElementById('nav-menu').classList.toggle('open'); this.classList.toggle('open')" aria-label="Menu"><span></span><span></span><span></span></button>
+        <ul class="nav-links" id="nav-menu" data-i18n-language="Bahasa">
+            <li><a href="/id/" onclick="closeNav()">Beranda</a></li>
+            <li><a href="/id/upsight/" onclick="closeNav()">UPSight</a></li>
+            <li><a href="#who" onclick="closeNav()">Dukungan</a></li>
+            <li><a href="#faq" onclick="closeNav()">FAQ</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap">
+            <div class="crumb"><a href="/id/">MiyaraHub</a> / <a href="/id/upsight/">UPSight</a> / Uji mandiri</div>
+            <h1 class="hk"><span class="kicker h1k">UPSight · Uji mandiri baterai</span><span class="h1t">Uji mandiri UPS: mulai dan baca hasilnya.<span class="stargl">&#10022;</span></span></h1>
+            <p class="hero-sub" style="margin-top:1.4rem">Uji mandiri menaruh beban pada baterai selama beberapa detik dan memeriksa bagaimana baterai menanggungnya. Ini cara paling sederhana untuk menemukan baterai lemah sebelum pemadaman melakukannya.</p>
+            <div class="store-row"><a class="btn primary" href="/id/upsight/">Lihat UPSight</a></div>
+        </div>
+    </header>
+
+    <section id="who" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Dukungan</div><h2 class="sec-title">Di mana UPSight bisa memulai uji mandiri?</h2><p class="sec-desc">Membaca hasil terakhir berfungsi pada lebih banyak model daripada memulai uji.</p></div>
+            <div class="tbl"><table>
+                <thead><tr><th>Koneksi</th><th>Memulai uji mandiri</th><th>Menampilkan hasil terakhir</th></tr></thead>
+                <tbody>
+                <tr><td>CyberPower lewat SNMP</td><td>Ya, dengan akses tulis</td><td>Ya</td></tr>
+                <tr><td>UPS-MIB standar lewat SNMP</td><td>Ya, dengan akses tulis</td><td>Ya</td></tr>
+                <tr><td>Server NUT</td><td>Ya, jika driver dan pengguna mengizinkan</td><td>Ya</td></tr>
+                <tr><td>APC lewat SNMP</td><td>Tidak</td><td>Ya</td></tr>
+                <tr><td>Eaton lewat SNMP</td><td>Tidak</td><td>Ya</td></tr>
+                <tr><td>Tripp Lite lewat SNMP</td><td>Tidak</td><td>Ya</td></tr>
+                <tr><td>Vertiv Liebert lewat SNMP</td><td>Tidak</td><td>Ya</td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="setup">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Caranya</div><h2 class="sec-title">Bagaimana cara memulai uji mandiri dari aplikasi?</h2></div>
+            <div class="steps">
+                <div class="step fade"><div class="n">1</div><h3>Periksa baterai dulu</h3><p>Muatan sebaiknya mendekati 100 persen. Simpan pekerjaan Anda di perangkat yang berada di belakang UPS.</p></div>
+                <div class="step fade"><div class="n">2</div><h3>Beri akses tulis</h3><p>Untuk UPS CyberPower lewat SNMP v1 atau v2c, masukkan community tulis untuk perangkat. Untuk kartu dengan driver umum, community utama harus punya akses tulis. Untuk v3, beri pengguna akses tulis di kartu. Untuk NUT, gunakan login yang boleh menjalankan perintah uji.</p></div>
+                <div class="step fade"><div class="n">3</div><h3>Mulai uji</h3><p>Buka UPS dan pilih Jalankan Uji Mandiri. UPS beralih ke baterai sesaat.</p></div>
+                <div class="step fade"><div class="n">4</div><h3>Baca hasilnya</h3><p>Tab Baterai menampilkan hasil terakhir mulai versi 2.1.0.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="results" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Hasil</div><h2 class="sec-title">Apa arti setiap hasil?</h2></div>
+            <div class="tbl"><table>
+                <thead><tr><th>Hasil</th><th>Arti</th></tr></thead>
+                <tbody>
+                <tr><td>Lulus</td><td>Baterai sanggup menanggung beban</td></tr>
+                <tr><td>Gagal</td><td>Baterai atau UPS bermasalah</td></tr>
+                <tr><td>Peringatan</td><td>Uji selesai, tetapi ada yang tidak beres</td></tr>
+                <tr><td>Dibatalkan</td><td>Uji dihentikan, misalnya karena listrik padam</td></tr>
+                <tr><td>Sedang berlangsung</td><td>Uji sedang berjalan</td></tr>
+                <tr><td>Belum ada uji yang dijalankan</td><td>UPS tidak punya hasil sejak dinyalakan</td></tr>
+                <tr><td>Tidak diketahui</td><td>UPS tidak memberikan hasil</td></tr>
+                </tbody>
+            </table></div>
+        </div>
+    </section>
+
+    <section id="app">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Aplikasi</div><h2 class="sec-title">Apa yang saya dapat dengan UPSight?</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4>Peringatan</h4><p>UPSight memperingatkan Anda tentang listrik padam, baterai lemah, beban tinggi, dan gangguan saat aplikasi terbuka. Mulai versi 2.1.0, aplikasi juga memeriksa di latar belakang: sekitar setiap 15 menit di Android, saat sistem mengizinkannya di iPhone dan iPad, dan selama aplikasi berjalan di Mac. Windows tidak memiliki pemeriksaan latar belakang.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4>Jaringan Anda, tanpa akun</h4><p>UPSight berkomunikasi langsung dengan UPS atau server NUT Anda. Tidak ada akun dan tidak ada cloud di antaranya. Untuk akses dari luar, gunakan VPN.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4>Satu harga</h4><p>$9.99 sekali per toko. Tanpa langganan, tanpa iklan, dan tanpa pembelian dalam aplikasi.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4>Perangkat keras yang diuji</h4><p>UPSight diuji dengan CyberPower PR1500RTXL2UC lewat SNMP v1 dan v2c, serta dengan CyberPower PR1500RT2U lewat server NUT pada NAS Synology. Kedua pengujian memakai aplikasi Android.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">FAQ</div><h2 class="sec-title">Pertanyaan yang sering diajukan.</h2></div>
+            <div class="faq">
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Apakah uji mandiri berbahaya bagi perangkat saya? <span class="arw">+</span></div><div class="a"><div class="a-in">UPS yang sehat menjaga perangkat tetap menyala. Dengan baterai yang sangat lemah, UPS bisa mati selama pengujian. Simpan pekerjaan Anda dulu.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Seberapa sering saya harus menguji UPS? <span class="arw">+</span></div><div class="a"><div class="a-in">Banyak model menguji diri setiap dua minggu. Uji manual setiap beberapa bulan, dan sekali setelah baterai baru, sudah cukup untuk sebagian besar rumah.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Uji mandiri gagal. Lalu bagaimana? <span class="arw">+</span></div><div class="a"><div class="a-in">Isi daya UPS selama sehari lalu uji lagi. Jika gagal lagi, ganti baterainya. Jika baterai baru juga gagal, hubungi produsen UPS.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Mengapa aplikasi mengatakan uji mandiri memerlukan akses tulis? <span class="arw">+</span></div><div class="a"><div class="a-in">Uji adalah perintah, bukan pembacaan. Kartu hanya menerima perintah dengan community tulis atau pengguna v3 dengan hak tulis.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Mengapa saya tidak bisa memulai uji pada UPS APC atau Eaton? <span class="arw">+</span></div><div class="a"><div class="a-in">UPSight tidak mengirim perintah lewat SNMP untuk merek ini. Mulai uji dari halaman web kartu. UPSight lalu menampilkan hasilnya.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Apakah uji mandiri sama dengan kalibrasi waktu cadangan? <span class="arw">+</span></div><div class="a"><div class="a-in">Tidak. Uji mandiri berlangsung beberapa detik. Kalibrasi menguras baterai untuk mengukur waktu cadangan, jauh lebih lama, dan membuat baterai aus. UPSight tidak memulai kalibrasi.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Apakah uji mandiri berfungsi lewat NAS Synology? <span class="arw">+</span></div><div class="a"><div class="a-in">Server di NAS dibuat untuk membaca. Memulai uji memerlukan pengguna NUT yang punya hak itu, dan menu NAS tidak menyediakannya.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Bisakah saya menjadwalkan uji mandiri setiap bulan? <span class="arw">+</span></div><div class="a"><div class="a-in">Tidak di UPSight. Banyak unit UPS dan kartu jaringan punya jadwal sendiri. Atur di sana, dan baca hasilnya di UPSight.</div></div></div>
+                <div class="qa"><div class="q" onclick="this.parentElement.classList.toggle('open')">Mengapa tidak ada hasil di tab Baterai? <span class="arw">+</span></div><div class="a"><div class="a-in">UPS belum menjalankan uji sejak dinyalakan, atau tidak melaporkan hasilnya. Mulai satu uji di UPS lalu lihat lagi.</div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="related">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Baca selengkapnya</div><h2 class="sec-title">Panduan terkait</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/id/ups-battery-runtime-and-load/">Waktu Cadangan, Beban, dan Baterai UPS</a></h4><p>Berapa lama UPS bertahan? Arti muatan, waktu cadangan, beban, VA, dan watt, serta mengapa angka waktu cadangan melompat.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/id/cyberpower-ups-monitor/">Aplikasi UPS CyberPower untuk RMCARD</a></h4><p>Baca UPS CyberPower lewat kartu jaringan RMCARD atau server NUT di iPhone, iPad, Android, Mac, atau Windows.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/id/ups-status-codes/">Kode Status UPS: Arti OL, OB, LB, RB</a></h4><p>Arti OL, OB, LB, RB, CHRG, BYPASS, dan kode status UPS NUT lainnya, serta apa yang harus dilakukan untuk masing-masing.</p></div></div>
+                <div class="p"><span class="g">&#9634;</span><div><h4><a href="/id/nut-server-setup/">Menyiapkan Server NUT untuk Aplikasi UPS</a></h4><p>Siapkan server NUT di Linux agar aplikasi bisa membaca UPS: ups.conf, upsd.conf, LISTEN, port 3493, dan pengguna baca-saja.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="developer" class="sec-band">
+        <div class="wrap">
+            <div class="sec-head"><div class="kicker">Dari pengembang yang sama</div><h2 class="sec-title">Aplikasi lain dari MiyaraHub</h2></div>
+            <div class="priv">
+                <div class="p"><span class="g">&#9673;</span><div><h4><a href="/id/avr-maestro/">AVR Maestro for Denon Marantz</a></h4><p>Diberi nilai <span class="dev-rate" data-app="avr-maestro">4.8 dari 424 rating</span> di Google Play, App Store, dan Microsoft Store, per Desember 2026.</p></div></div>
+                <div class="p"><span class="g">&#9635;</span><div><h4><a href="/id/projector-pilot/">Projector Pilot PJLink &amp; VP21</a></h4><p>Diberi nilai <span class="dev-rate" data-app="projector-pilot">5.0 dari 2 rating</span> di App Store dan Microsoft Store, per Desember 2026.</p></div></div>
+                <div class="p"><span class="g">&#9678;</span><div><h4><a href="/id/synology-manager/">Syno Manager</a></h4><p>Diberi nilai <span class="dev-rate" data-app="synology-manager">4.5 dari 14 rating</span> di App Store, per Desember 2026.</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section style="padding:2.5rem 0 1rem">
+        <div class="wrap"><div class="legal">
+            <h3>Pemberitahuan hukum &amp; merek dagang</h3>
+            <p>UPSight adalah aplikasi pihak ketiga yang independen, dikembangkan dan diterbitkan oleh MiyaraHub Technologies LLC. Aplikasi ini tidak dibuat oleh, tidak berafiliasi dengan, tidak didukung, tidak disponsori, dan tidak terhubung secara resmi dengan CyberPower, Eaton, APC, Schneider Electric, Tripp Lite, Vertiv, Synology, atau produsen lainnya.</p>
+            <p>"CyberPower," "Eaton," "APC," "Back-UPS," "Smart-UPS," "Tripp Lite," "Vertiv," "Liebert," "Synology," "DiskStation," dan semua nama produk serta logo terkait adalah merek dagang atau merek dagang terdaftar milik pemiliknya masing-masing, digunakan di sini hanya untuk keperluan identifikasi dan kompatibilitas.</p>
+        </div></div>
+    </section>
+
+    <section class="cta">
+        <div class="wrap">
+            <h2>Siap memantau daya Anda?</h2>
+            <p>Dapatkan UPSight di platform pilihan Anda - pembelian satu kali $9.99, tanpa langganan.</p>
+            <div class="store-row" style="justify-content:center">
+                <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.miyarahub.upsight&amp;referrer=utm_source%3Dmiyarahub.com%26utm_medium%3Dups-self-test" target="_blank" rel="noopener">Google Play</a>
+                <a class="btn" href="https://apps.apple.com/us/app/upsight-for-cyberpower-eaton/id6762854779" target="_blank" rel="noopener">App Store</a>
+                <a class="btn" href="https://apps.microsoft.com/detail/9PCH5VFVQSGH" target="_blank" rel="noopener">Microsoft Store</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="wrap"><div class="foot">
+            <div class="c">&copy; 2026 <b>MiyaraHub Technologies LLC</b> &middot; Van Alstyne, TX. Hak cipta dilindungi undang-undang.</div>
+            <ul>
+                <li><a href="/id/">Beranda</a></li>
+                <li><a href="/id/support/">Dukungan</a></li>
+                <li><a href="/id/privacy.html">Privasi</a></li>
+                <li><a href="/id/terms.html">Ketentuan</a></li>
+            </ul>
+        </div></div>
+        <div class="foot-apps" role="navigation" aria-label="Aplikasi MiyaraHub"><span class="fa-h">Aplikasi</span><a href="/id/avr-maestro/">AVR Maestro</a><a href="/id/avr-maestro-onkyo-pioneer/">AVR Maestro for Onkyo Pioneer</a><a href="/id/synology-manager/">Syno Manager</a><a href="/id/upsight/">UPSight</a><a href="/id/fury-path/">FuryPath</a><a href="/id/uc-remote/">UC Remote</a><a href="/id/almanox/">Almanox</a><a href="/id/nexus-deck/">NexusDeck</a><a href="/id/avr-maestro-mc/">AVR Maestro MC</a><a href="/id/network-deck/">Network Deck</a><a href="/id/projector-pilot/">Projector Pilot PJLink &amp; VP21</a><a href="/id/projector-pilot-d-ila/">Projector Pilot D-ILA</a><a href="/id/elan-audio-lab/">Elan Audio Lab</a><a href="/id/support/">Dukungan</a></div>
+    <p class="foot-tm">Aplikasi MiyaraHub bersifat independen dan tidak berafiliasi dengan, didukung oleh, atau disponsori oleh pembuat perangkat keras dan layanan yang bekerja bersama aplikasi tersebut. Semua merek dagang adalah milik pemiliknya masing-masing. <a href="/id/#legal">Pemberitahuan merek dagang</a> &middot; <a href="/id/accessibility.html">Aksesibilitas</a> &middot; <a href="/id/legal-notice.html">Pemberitahuan hukum</a></p>
+    </footer>
+
+    <script>
+        function closeNav(){ document.getElementById('nav-menu').classList.remove('open'); document.getElementById('nav-toggle').classList.remove('open'); }
+        const io = new IntersectionObserver((entries)=>{ entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('vis'); io.unobserve(e.target); } }); }, { threshold:0.08 });
+        document.querySelectorAll('.fade').forEach(el=>{ const r = el.getBoundingClientRect(); if(r.top < window.innerHeight && r.bottom > 0){ el.classList.add('vis'); } else { io.observe(el); } });
+    </script>
+<script src="/assets/lang.js" defer></script>
+</body>
+</html>

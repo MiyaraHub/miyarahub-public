@@ -9638,7 +9638,17 @@ The live dashboard
 See it in action
 
 #### Battery, load, and runtime, live.
-Real screenshots from UPSight - dashboard, device detail, battery gauge, themes, and more. Tap any to zoom.
+Real screenshots from UPSight - dashboard, device detail, battery gauge, events, and more. Tap any to zoom.
+UPS MONITOR
+LIVE POWER FLOW
+ALERTS
+BATTERY HEALTH
+OUTLETS
+INPUT AND OUTPUT
+EVENTS
+NUT AND SNMP
+iPad
+Mac
 Features
 
 #### What does UPSight show about my UPS?

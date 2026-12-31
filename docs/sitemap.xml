@@ -6607,14 +6607,17 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/upsight/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/upsight/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://miyarahub.com/upsight/"/>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/01_dashboard.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/02_device_detail.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/03_battery.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/04_settings.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/05_dashboard_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/06_device_detail_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/07_theme.jpg</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/en/01_dashboard-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/en/02_overview-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/en/03_alerts-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/en/04_battery-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/en/05_outlets-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/en/06_power-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/en/07_events-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/en/08_nut-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/en/ipad-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/en/mac-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://miyarahub.com/usb-ups-monitor/</loc>
@@ -9450,14 +9453,17 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/upsight/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/upsight/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://miyarahub.com/upsight/"/>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/01_dashboard.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/02_device_detail.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/03_battery.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/04_settings.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/05_dashboard_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/06_device_detail_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/07_theme.jpg</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ar/01_dashboard-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ar/02_overview-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ar/03_alerts-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ar/04_battery-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ar/05_outlets-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ar/06_power-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ar/07_events-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ar/08_nut-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ar/ipad-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ar/mac-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://miyarahub.com/ar/usb-ups-monitor/</loc>
@@ -11409,14 +11415,17 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/upsight/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/upsight/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://miyarahub.com/upsight/"/>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/01_dashboard.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/02_device_detail.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/03_battery.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/04_settings.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/05_dashboard_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/06_device_detail_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/07_theme.jpg</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/cs/01_dashboard-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/cs/02_overview-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/cs/03_alerts-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/cs/04_battery-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/cs/05_outlets-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/cs/06_power-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/cs/07_events-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/cs/08_nut-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/cs/ipad-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/cs/mac-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://miyarahub.com/cs/usb-ups-monitor/</loc>
@@ -13368,14 +13377,17 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/upsight/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/upsight/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://miyarahub.com/upsight/"/>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/01_dashboard.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/02_device_detail.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/03_battery.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/04_settings.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/05_dashboard_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/06_device_detail_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/07_theme.jpg</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/da/01_dashboard-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/da/02_overview-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/da/03_alerts-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/da/04_battery-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/da/05_outlets-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/da/06_power-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/da/07_events-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/da/08_nut-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/da/ipad-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/da/mac-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://miyarahub.com/da/usb-ups-monitor/</loc>
@@ -15327,14 +15339,17 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/upsight/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/upsight/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://miyarahub.com/upsight/"/>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/01_dashboard.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/02_device_detail.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/03_battery.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/04_settings.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/05_dashboard_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/06_device_detail_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/07_theme.jpg</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/de/01_dashboard-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/de/02_overview-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/de/03_alerts-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/de/04_battery-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/de/05_outlets-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/de/06_power-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/de/07_events-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/de/08_nut-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/de/ipad-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/de/mac-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://miyarahub.com/de/usb-ups-monitor/</loc>
@@ -17286,14 +17301,17 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/upsight/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/upsight/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://miyarahub.com/upsight/"/>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/01_dashboard.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/02_device_detail.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/03_battery.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/04_settings.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/05_dashboard_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/06_device_detail_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/07_theme.jpg</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/el/01_dashboard-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/el/02_overview-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/el/03_alerts-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/el/04_battery-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/el/05_outlets-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/el/06_power-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/el/07_events-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/el/08_nut-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/el/ipad-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/el/mac-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://miyarahub.com/el/usb-ups-monitor/</loc>
@@ -19245,14 +19263,17 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/upsight/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/upsight/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://miyarahub.com/upsight/"/>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/01_dashboard.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/02_device_detail.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/03_battery.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/04_settings.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/05_dashboard_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/06_device_detail_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/07_theme.jpg</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/es/01_dashboard-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/es/02_overview-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/es/03_alerts-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/es/04_battery-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/es/05_outlets-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/es/06_power-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/es/07_events-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/es/08_nut-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/es/ipad-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/es/mac-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://miyarahub.com/es/usb-ups-monitor/</loc>
@@ -21204,14 +21225,17 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/upsight/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/upsight/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://miyarahub.com/upsight/"/>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/01_dashboard.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/02_device_detail.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/03_battery.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/04_settings.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/05_dashboard_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/06_device_detail_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/07_theme.jpg</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/fi/01_dashboard-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/fi/02_overview-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/fi/03_alerts-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/fi/04_battery-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/fi/05_outlets-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/fi/06_power-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/fi/07_events-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/fi/08_nut-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/fi/ipad-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/fi/mac-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://miyarahub.com/fi/usb-ups-monitor/</loc>
@@ -23163,14 +23187,17 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/upsight/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/upsight/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://miyarahub.com/upsight/"/>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/01_dashboard.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/02_device_detail.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/03_battery.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/04_settings.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/05_dashboard_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/06_device_detail_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/07_theme.jpg</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/fr/01_dashboard-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/fr/02_overview-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/fr/03_alerts-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/fr/04_battery-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/fr/05_outlets-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/fr/06_power-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/fr/07_events-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/fr/08_nut-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/fr/ipad-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/fr/mac-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://miyarahub.com/fr/usb-ups-monitor/</loc>
@@ -25122,14 +25149,17 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/upsight/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/upsight/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://miyarahub.com/upsight/"/>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/01_dashboard.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/02_device_detail.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/03_battery.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/04_settings.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/05_dashboard_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/06_device_detail_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/07_theme.jpg</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/he/01_dashboard-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/he/02_overview-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/he/03_alerts-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/he/04_battery-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/he/05_outlets-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/he/06_power-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/he/07_events-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/he/08_nut-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/he/ipad-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/he/mac-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://miyarahub.com/he/usb-ups-monitor/</loc>
@@ -27081,14 +27111,17 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/upsight/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/upsight/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://miyarahub.com/upsight/"/>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/01_dashboard.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/02_device_detail.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/03_battery.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/04_settings.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/05_dashboard_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/06_device_detail_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/07_theme.jpg</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/hi/01_dashboard-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/hi/02_overview-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/hi/03_alerts-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/hi/04_battery-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/hi/05_outlets-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/hi/06_power-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/hi/07_events-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/hi/08_nut-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/hi/ipad-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/hi/mac-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://miyarahub.com/hi/usb-ups-monitor/</loc>
@@ -29040,14 +29073,17 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/upsight/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/upsight/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://miyarahub.com/upsight/"/>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/01_dashboard.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/02_device_detail.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/03_battery.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/04_settings.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/05_dashboard_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/06_device_detail_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/07_theme.jpg</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/hu/01_dashboard-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/hu/02_overview-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/hu/03_alerts-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/hu/04_battery-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/hu/05_outlets-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/hu/06_power-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/hu/07_events-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/hu/08_nut-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/hu/ipad-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/hu/mac-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://miyarahub.com/hu/usb-ups-monitor/</loc>
@@ -30999,14 +31035,17 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/upsight/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/upsight/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://miyarahub.com/upsight/"/>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/01_dashboard.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/02_device_detail.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/03_battery.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/04_settings.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/05_dashboard_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/06_device_detail_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/07_theme.jpg</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/id/01_dashboard-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/id/02_overview-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/id/03_alerts-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/id/04_battery-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/id/05_outlets-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/id/06_power-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/id/07_events-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/id/08_nut-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/id/ipad-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/id/mac-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://miyarahub.com/id/usb-ups-monitor/</loc>
@@ -32958,14 +32997,17 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/upsight/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/upsight/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://miyarahub.com/upsight/"/>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/01_dashboard.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/02_device_detail.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/03_battery.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/04_settings.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/05_dashboard_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/06_device_detail_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/07_theme.jpg</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/it/01_dashboard-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/it/02_overview-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/it/03_alerts-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/it/04_battery-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/it/05_outlets-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/it/06_power-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/it/07_events-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/it/08_nut-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/it/ipad-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/it/mac-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://miyarahub.com/it/usb-ups-monitor/</loc>
@@ -34917,14 +34959,17 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/upsight/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/upsight/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://miyarahub.com/upsight/"/>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/01_dashboard.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/02_device_detail.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/03_battery.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/04_settings.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/05_dashboard_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/06_device_detail_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/07_theme.jpg</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ja/01_dashboard-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ja/02_overview-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ja/03_alerts-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ja/04_battery-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ja/05_outlets-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ja/06_power-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ja/07_events-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ja/08_nut-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ja/ipad-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ja/mac-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://miyarahub.com/ja/usb-ups-monitor/</loc>
@@ -36876,14 +36921,17 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/upsight/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/upsight/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://miyarahub.com/upsight/"/>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/01_dashboard.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/02_device_detail.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/03_battery.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/04_settings.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/05_dashboard_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/06_device_detail_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/07_theme.jpg</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ko/01_dashboard-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ko/02_overview-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ko/03_alerts-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ko/04_battery-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ko/05_outlets-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ko/06_power-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ko/07_events-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ko/08_nut-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ko/ipad-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ko/mac-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://miyarahub.com/ko/usb-ups-monitor/</loc>
@@ -38835,14 +38883,17 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/upsight/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/upsight/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://miyarahub.com/upsight/"/>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/01_dashboard.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/02_device_detail.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/03_battery.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/04_settings.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/05_dashboard_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/06_device_detail_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/07_theme.jpg</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/nb/01_dashboard-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/nb/02_overview-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/nb/03_alerts-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/nb/04_battery-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/nb/05_outlets-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/nb/06_power-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/nb/07_events-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/nb/08_nut-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/nb/ipad-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/nb/mac-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://miyarahub.com/nb/usb-ups-monitor/</loc>
@@ -40794,14 +40845,17 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/upsight/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/upsight/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://miyarahub.com/upsight/"/>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/01_dashboard.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/02_device_detail.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/03_battery.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/04_settings.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/05_dashboard_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/06_device_detail_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/07_theme.jpg</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/nl/01_dashboard-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/nl/02_overview-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/nl/03_alerts-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/nl/04_battery-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/nl/05_outlets-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/nl/06_power-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/nl/07_events-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/nl/08_nut-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/nl/ipad-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/nl/mac-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://miyarahub.com/nl/usb-ups-monitor/</loc>
@@ -42753,14 +42807,17 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/upsight/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/upsight/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://miyarahub.com/upsight/"/>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/01_dashboard.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/02_device_detail.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/03_battery.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/04_settings.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/05_dashboard_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/06_device_detail_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/07_theme.jpg</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/pl/01_dashboard-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/pl/02_overview-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/pl/03_alerts-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/pl/04_battery-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/pl/05_outlets-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/pl/06_power-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/pl/07_events-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/pl/08_nut-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/pl/ipad-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/pl/mac-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://miyarahub.com/pl/usb-ups-monitor/</loc>
@@ -44712,14 +44769,17 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/upsight/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/upsight/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://miyarahub.com/upsight/"/>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/01_dashboard.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/02_device_detail.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/03_battery.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/04_settings.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/05_dashboard_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/06_device_detail_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/07_theme.jpg</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/pt-br/01_dashboard-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/pt-br/02_overview-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/pt-br/03_alerts-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/pt-br/04_battery-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/pt-br/05_outlets-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/pt-br/06_power-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/pt-br/07_events-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/pt-br/08_nut-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/pt-br/ipad-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/pt-br/mac-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://miyarahub.com/pt-br/usb-ups-monitor/</loc>
@@ -46671,14 +46731,17 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/upsight/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/upsight/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://miyarahub.com/upsight/"/>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/01_dashboard.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/02_device_detail.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/03_battery.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/04_settings.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/05_dashboard_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/06_device_detail_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/07_theme.jpg</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/en/01_dashboard-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/en/02_overview-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/en/03_alerts-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/en/04_battery-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/en/05_outlets-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/en/06_power-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/en/07_events-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/en/08_nut-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/en/ipad-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/en/mac-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://miyarahub.com/pt/usb-ups-monitor/</loc>
@@ -48630,14 +48693,17 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/upsight/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/upsight/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://miyarahub.com/upsight/"/>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/01_dashboard.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/02_device_detail.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/03_battery.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/04_settings.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/05_dashboard_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/06_device_detail_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/07_theme.jpg</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ro/01_dashboard-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ro/02_overview-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ro/03_alerts-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ro/04_battery-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ro/05_outlets-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ro/06_power-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ro/07_events-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ro/08_nut-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ro/ipad-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ro/mac-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://miyarahub.com/ro/usb-ups-monitor/</loc>
@@ -50589,14 +50655,17 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/upsight/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/upsight/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://miyarahub.com/upsight/"/>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/01_dashboard.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/02_device_detail.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/03_battery.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/04_settings.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/05_dashboard_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/06_device_detail_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/07_theme.jpg</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ru/01_dashboard-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ru/02_overview-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ru/03_alerts-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ru/04_battery-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ru/05_outlets-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ru/06_power-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ru/07_events-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ru/08_nut-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ru/ipad-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/ru/mac-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://miyarahub.com/ru/usb-ups-monitor/</loc>
@@ -52548,14 +52617,17 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/upsight/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/upsight/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://miyarahub.com/upsight/"/>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/01_dashboard.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/02_device_detail.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/03_battery.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/04_settings.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/05_dashboard_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/06_device_detail_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/07_theme.jpg</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/sv/01_dashboard-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/sv/02_overview-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/sv/03_alerts-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/sv/04_battery-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/sv/05_outlets-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/sv/06_power-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/sv/07_events-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/sv/08_nut-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/sv/ipad-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/sv/mac-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://miyarahub.com/sv/usb-ups-monitor/</loc>
@@ -54507,14 +54579,17 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/upsight/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/upsight/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://miyarahub.com/upsight/"/>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/01_dashboard.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/02_device_detail.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/03_battery.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/04_settings.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/05_dashboard_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/06_device_detail_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/07_theme.jpg</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/th/01_dashboard-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/th/02_overview-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/th/03_alerts-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/th/04_battery-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/th/05_outlets-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/th/06_power-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/th/07_events-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/th/08_nut-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/th/ipad-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/th/mac-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://miyarahub.com/th/usb-ups-monitor/</loc>
@@ -56466,14 +56541,17 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/upsight/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/upsight/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://miyarahub.com/upsight/"/>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/01_dashboard.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/02_device_detail.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/03_battery.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/04_settings.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/05_dashboard_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/06_device_detail_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/07_theme.jpg</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/tr/01_dashboard-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/tr/02_overview-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/tr/03_alerts-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/tr/04_battery-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/tr/05_outlets-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/tr/06_power-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/tr/07_events-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/tr/08_nut-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/tr/ipad-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/tr/mac-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://miyarahub.com/tr/usb-ups-monitor/</loc>
@@ -58425,14 +58503,17 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/upsight/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/upsight/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://miyarahub.com/upsight/"/>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/01_dashboard.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/02_device_detail.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/03_battery.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/04_settings.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/05_dashboard_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/06_device_detail_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/07_theme.jpg</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/uk/01_dashboard-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/uk/02_overview-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/uk/03_alerts-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/uk/04_battery-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/uk/05_outlets-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/uk/06_power-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/uk/07_events-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/uk/08_nut-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/uk/ipad-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/uk/mac-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://miyarahub.com/uk/usb-ups-monitor/</loc>
@@ -60384,14 +60465,17 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/upsight/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/upsight/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://miyarahub.com/upsight/"/>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/01_dashboard.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/02_device_detail.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/03_battery.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/04_settings.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/05_dashboard_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/06_device_detail_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/07_theme.jpg</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/vi/01_dashboard-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/vi/02_overview-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/vi/03_alerts-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/vi/04_battery-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/vi/05_outlets-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/vi/06_power-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/vi/07_events-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/vi/08_nut-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/vi/ipad-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/vi/mac-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://miyarahub.com/vi/usb-ups-monitor/</loc>
@@ -62343,14 +62427,17 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/upsight/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/upsight/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://miyarahub.com/upsight/"/>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/01_dashboard.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/02_device_detail.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/03_battery.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/04_settings.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/05_dashboard_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/06_device_detail_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/07_theme.jpg</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/zh-hans/01_dashboard-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/zh-hans/02_overview-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/zh-hans/03_alerts-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/zh-hans/04_battery-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/zh-hans/05_outlets-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/zh-hans/06_power-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/zh-hans/07_events-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/zh-hans/08_nut-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/zh-hans/ipad-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/zh-hans/mac-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://miyarahub.com/zh-hans/usb-ups-monitor/</loc>
@@ -64302,14 +64389,17 @@
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://miyarahub.com/zh-hans/upsight/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://miyarahub.com/zh-hant/upsight/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://miyarahub.com/upsight/"/>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/01_dashboard.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/02_device_detail.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/03_battery.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/04_settings.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/05_dashboard_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/06_device_detail_amoled.jpg</image:loc></image:image>
-    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/store/07_theme.jpg</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/device.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/zh-hant/01_dashboard-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/zh-hant/02_overview-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/zh-hant/03_alerts-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/zh-hant/04_battery-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/zh-hant/05_outlets-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/zh-hant/06_power-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/zh-hant/07_events-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/zh-hant/08_nut-1000.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/zh-hant/ipad-1600.webp</image:loc></image:image>
+    <image:image><image:loc>https://miyarahub.com/upsight/screenshots/gallery/zh-hant/mac-1600.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://miyarahub.com/zh-hant/usb-ups-monitor/</loc>
